@@ -31,7 +31,12 @@ def raw(title):
     return None
 # lê as tabelas renderizadas (HTML) da seção de estatísticas: vale para qualquer formato de tabela
 from bs4 import BeautifulSoup
+CACHE = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'acabou_wiki_cache')
 def html(title):
+    os.makedirs(CACHE, exist_ok=True); fc = os.path.join(CACHE, re.sub(r'[^\w]+', '_', title) + '.html')
+    if os.path.exists(fc): return open(fc, encoding='utf-8').read() or None
+    page = html_net(title); open(fc, 'w', encoding='utf-8').write(page or ''); time.sleep(1.5); return page
+def html_net(title):
     url = 'https://en.wikipedia.org/api/rest_v1/page/html/' + urllib.parse.quote(title.replace(' ', '_'))
     for t in range(4):
         try:
@@ -72,7 +77,7 @@ def parse(page):
 P = load('players.js', 'PLAYERS'); clubes = sorted({p['t'] for p in P})
 res, status = {}, {}
 for c in clubes:
-    w = WIKI.get(c); txt = html(f'{SEASON} {w} season') if w else None; time.sleep(1.5)
+    w = WIKI.get(c); txt = html(f'{SEASON} {w} season') if w else None
     tab = parse(txt) if txt else {}
     status[c] = len(tab)
     if not tab: continue
