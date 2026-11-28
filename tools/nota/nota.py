@@ -18,6 +18,10 @@ import csv, json, math, os, statistics, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, 'tools', 'nota')
 PESOS = {'valor': 0.40, 'minutos': 0.20, 'ga90': 0.15, 'fama': 0.10, 'atual': 0.15}
+# sem valor de mercado (dados só da Wikipédia), a nota atual vira a âncora principal
+PESOS_SEM_VALOR = {'minutos': 0.15, 'ga90': 0.25, 'fama': 0.08, 'atual': 0.52}
+MAX_MUDANCA = 3      # cada atualização mexe no máximo 3 pontos por jogador (a nota acompanha a temporada aos poucos)
+MIN_JOGOS_TIME = 8   # temporada muito no começo (ou tabela incompleta): o jogador fica com a nota atual
 BASES = {'europa': ('players.js', 'PLAYERS'), 'brasileirao': ('players_br.js', 'PLAYERS_BR')}
 GRUPO = {'GK': 'GOL', 'CB': 'DEF', 'LB': 'DEF', 'RB': 'DEF', 'LWB': 'DEF', 'RWB': 'DEF', 'CDM': 'MEI', 'CM': 'MEI', 'CAM': 'MEI', 'LM': 'MEI', 'RM': 'MEI',
          'LW': 'ATA', 'RW': 'ATA', 'ST': 'ATA', 'CF': 'ATA'}
@@ -68,7 +72,7 @@ def main(modo, aplicar):
         if GRUPO[p['p']] in ('MEI', 'ATA') and num(d.get('minutos')) and num(d['minutos']) >= 450:
             x['ga90'] = ((num(d.get('gols')) or 0) + (num(d.get('assist')) or 0)) * 90 / num(d['minutos'])
         wk = wiki.get(f"{p['n']}|{p['t']}")
-        if wk and 'minutos' not in x and wk.get('jogos_clube'):
+        if wk and 'minutos' not in x and (wk.get('jogos_clube') or 0) >= 8:  # tabela zerada ou incompleta: ignora
             x['minutos'] = min(1, wk['jogos'] / wk['jogos_clube'])  # participação: jogos do jogador / jogos do clube
             if GRUPO[p['p']] in ('MEI', 'ATA') and wk['jogos'] >= 4: x['ga90'] = wk['gols'] / wk['jogos']  # gols por jogo
         ing.append(x)
@@ -82,20 +86,25 @@ def main(modo, aplicar):
             m, sd = statistics.mean(vals), statistics.pstdev(vals) or 1
             for k in idx:
                 if nome in ing[k]: z[k][nome] = (ing[k][nome] - m) / sd
+    W_ = PESOS if any('valor' in x for x in z) else PESOS_SEM_VALOR
     score = []
     for k in range(len(P)):
-        tot = sum(PESOS[n] for n in z[k]); score.append(sum(PESOS[n] * v for n, v in z[k].items()) / tot if tot else 0)
+        tot = sum(W_.get(n, 0) for n in z[k]); score.append(sum(W_.get(n, 0) * v for n, v in z[k].items()) / tot if tot else 0)
     # régua: mesma distribuição de notas de hoje, ordem pelo escore
     notas = sorted((p['o'] for p in P), reverse=True)
     ordem = sorted(range(len(P)), key=lambda k: -score[k])
     nova = [0] * len(P)
-    for r, k in enumerate(ordem): nova[k] = notas[r] + int(aj.get(f"{P[k]['n']}|{P[k]['t']}", 0))
+    for r, k in enumerate(ordem):
+        alvo = notas[r]
+        if 'minutos' not in ing[k] and 'valor' not in ing[k]: alvo = P[k]['o']  # sem dados da temporada: não mexe
+        alvo = max(P[k]['o'] - MAX_MUDANCA, min(P[k]['o'] + MAX_MUDANCA, alvo))
+        nova[k] = alvo + int(aj.get(f"{P[k]['n']}|{P[k]['t']}", 0))
     usados = collections.Counter(n for x in z for n in x)
     # relatório
     mud = sorted(range(len(P)), key=lambda k: -(nova[k] - P[k]['o']))
     lin = [f'# Prévia da Nota AOD — {modo}', '',
            f'Ingredientes com dados: ' + ', '.join(f'{n} ({usados[n]} jogadores)' for n in PESOS) + '.',
-           '' if dados else '**Sem planilha de desempenho (`dados_%s.csv`)**: esta prévia usa só fama e a nota atual, então serve para conferir a fórmula, não para aplicar.' % modo, '',
+           ('Pesos usados: ' + ', '.join(f'{n} {int(v * 100)}%' for n, v in W_.items()) + f'. Mudança máxima por atualização: {MAX_MUDANCA} pontos; sem dados da temporada, a nota não muda.'), '',
            '## Quem mais sobe', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']
     lin += [f"| {P[k]['n']} | {P[k]['t']} | {P[k]['o']} | {nova[k]} |" for k in mud[:25]]
     lin += ['', '## Quem mais cai', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']
@@ -103,7 +112,7 @@ def main(modo, aplicar):
     out = os.path.join(HERE, f'previa_{modo}.md'); open(out, 'w', encoding='utf-8').write('\n'.join(lin) + '\n')
     print('prévia em', os.path.relpath(out, ROOT), '· mudaram', sum(1 for k in range(len(P)) if nova[k] != P[k]['o']), 'de', len(P))
     if aplicar:
-        if not dados: sys.exit('Sem dados_%s.csv: não aplico só com fama.' % modo)
+        if not dados and not wiki: sys.exit('Sem dados de temporada (planilha ou Wikipédia): não aplico só com fama.')
         for k, p in enumerate(P):
             dl = nova[k] - p['o']; p['o'] = nova[k]; p['s'] = [max(25, min(99, v + dl)) for v in p['s']]
         open(os.path.join(ROOT, f), 'w', encoding='utf-8').write(src[:i] + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + src[j:])
