@@ -839,3 +839,21 @@ details.more[open]{padding-bottom:4px}
   .panel.play .seg.tiles.modes button .tx b{font-size:14px}
   .panel.play .seg.tiles.modes img{width:34px;height:34px}
 }
+.solo-rec{font-size:12.5px;color:var(--muted);text-align:center;margin-top:8px}
+/* tema Libertadores: noite roxa de estádio com laranja de sinalizador */
+body[data-mode=libertadores]:not(.light){
+  --bg:#0e0620; --bg2:#170a31; --card:#1c0d3b; --card2:#251249; --line:rgba(255,190,130,.13); --line2:rgba(255,190,130,.26);
+  --chalk:#f7efe6; --muted:#b5a6c9; --gold:#ff9a3c;
+  background-color:#0e0620;
+  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(255,122,40,.22),transparent 70%),radial-gradient(ellipse 50% 35% at 90% 0%,rgba(120,60,200,.35),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,230,210,.016) 0 90px,transparent 90px 180px)}
+body[data-mode=libertadores]:not(.light) .lot{background:linear-gradient(165deg,#3a1a6b,#140829 70%);border-color:rgba(255,154,60,.45)}
+body[data-mode=libertadores]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#08031a}
+body[data-mode=libertadores]:not(.light) .price{color:#ffc27a;text-shadow:0 0 22px rgba(255,154,60,.45)}
+body[data-mode=libertadores]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#ffc27a,#f07a1f);color:#2a1002;border-color:#ff9a3c}
+body[data-mode=libertadores]:not(.light) .panel h2,body[data-mode=libertadores]:not(.light) .ah h2{color:#ffd9b0}
+body[data-mode=libertadores]:not(.light) .logo .q,body[data-mode=libertadores]:not(.light) .hero h1 em{color:#ff9a3c}
+body.light[data-mode=libertadores]{--gold:#c2560a}
+body[data-mode=libertadores]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
+@media (max-width:640px){ .panel.play .seg.tiles.modes{grid-auto-flow:row;grid-template-columns:1fr 1fr} }

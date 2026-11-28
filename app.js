@@ -388,7 +388,7 @@ const ICON = {
 };
 const miniCard = t => `<span class="mini-card">${t}</span>`;
 /* ---------- jogo solo e desafio do dia ---------- */
-const DAILY_MODES = ['copa', 'europa', 'brasileirao'];
+const DAILY_MODES = ['copa', 'europa', 'brasileirao', 'libertadores'];
 // dia no horário de Brasília (o desafio vira à meia-noite para todo mundo)
 function dayKey(off = 0) { const d = new Date(Date.now() - 3 * 3600e3 + off * 86400e3); return d.toISOString().slice(0, 10); }
 const dayNo = k => Math.round(Date.parse(k + 'T00:00:00Z') / 86400e3);
@@ -405,6 +405,19 @@ function saveDaily(res) {
   return res;
 }
 const SOLO_BOTS = 7;
+function soloRec() { let r = null; try { r = JSON.parse(localStorage.getItem('acabou-solo') || 'null'); } catch (e) {} return r || { rooms: [], modes: {} }; }
+function saveSolo(room, mode, pos) {
+  const r = soloRec(); if (r.rooms.includes(room)) return;
+  r.rooms = [room, ...r.rooms].slice(0, 30);
+  const m = r.modes[mode] = r.modes[mode] || { j: 0, tit: 0, best: 99 };
+  m.j++; if (pos === 1) m.tit++; m.best = Math.min(m.best, pos);
+  try { localStorage.setItem('acabou-solo', JSON.stringify(r)); } catch (e) {}
+}
+function soloLine(mode) {
+  const m = soloRec().modes[mode]; if (!m) return 'Primeira vez? O leilão é rápido: cada lote tem poucos segundos. Lance com coragem!';
+  return `Seu recorde em ${MODES[mode].name}: ${m.tit} ${m.tit === 1 ? 'título' : 'títulos'} em ${m.j} ${m.j === 1 ? 'partida' : 'partidas'}${m.tit ? '' : ` · melhor posição: ${m.best}º`}`;
+}
+function untilMidnight() { const ms = 86400e3 - ((Date.now() - 3 * 3600e3) % 86400e3); const h = Math.floor(ms / 3600e3), mi = Math.floor(ms % 3600e3 / 60e3); return h ? `${h}h ${mi}min` : `${mi}min`; }
 async function startSolo(daily) {
   const nm = ($('#f-name') || {}).value, tm = ($('#f-team') || {}).value;
   if (nm != null) { me.name = nm.trim().slice(0, 18); me.team = (tm || '').trim().slice(0, 22); saveMe(); }
@@ -431,7 +444,7 @@ async function startSolo(daily) {
 function dailyCardHTML() {
   const k = dayKey(), m = MODES[dailyMode(k)], r = dailyRec(), done = r.days[k];
   const streak = r.last === k || r.last === dayKey(-1) ? r.streak : 0;
-  const sub = done ? `Hoje: ${done.posTxt} · ${done.w}V ${done.e}E ${done.d}D. Volte amanhã para o próximo!` : `${m.name}: mesmo pote e mesmos rivais para todo mundo hoje`;
+  const sub = done ? `${done.grid ? done.grid + '<br>' : ''}${done.posTxt} · ${done.w}V ${done.e}E ${done.d}D · próximo em ${untilMidnight()}` : `${m.name}: mesmo pote e mesmos rivais para todo mundo hoje`;
   return `<button class="daily ${done ? 'done' : ''}" id="daily"><img src="${m.icon}" alt="" width="44" height="44"><span class="tx"><b>Desafio do dia #${dailyNo(k)}</b><small>${sub}</small></span><span class="streak" title="Dias seguidos jogando o desafio">🔥 ${streak}</span></button>`;
 }
 
@@ -450,6 +463,7 @@ function renderHome() {
       <div class="lead">Você contra 7 bots: leilão rápido e campeonato de pontos corridos. Uns 10 minutos, sem cadastro.</div>
       <div class="field">${modeSeg}</div>
       <button class="cta" id="solo">Jogar agora</button>
+      <div class="solo-rec" id="solo-rec">${soloLine(ui.settings.base)}</div>
       ${dailyCardHTML()}
     </div>
   </div>
@@ -498,7 +512,7 @@ function renderHome() {
     const b = e.target.closest('button'); if (!b) return;
     const k = sg.dataset.k; ui.settings[k] = b.dataset.v;
     app.querySelectorAll(`.seg[data-k="${k}"] button`).forEach(x => x.classList.toggle('on', x.dataset.v === b.dataset.v));
-    if (k === 'base') setBase(b.dataset.v);
+    if (k === 'base') { setBase(b.dataset.v); $('#solo-rec').textContent = soloLine(b.dataset.v); }
   }));
   $('#f-max').onchange = e => ui.settings.max = e.target.value;
   $('#solo').onclick = () => startSolo(false);
@@ -603,7 +617,7 @@ function chemHint(mt, p) {
   if (!E.chemOn(state) || !mt || !p) return '';
   const L = mt.squad.map(id => ({ q: P(id), l: E.chemLink(p, P(id)) })).filter(x => x.l);
   if (!L.length) return '';
-  return `<div class="chem-hint">🔗 <b>Liga com</b> (se jogarem lado a lado) ${L.slice(0, 4).map(x => `${esc(dn(x.q))} <small>(${esc(x.l.k === 'pais' ? x.l.txt : x.l.k === 'copa' ? x.l.txt : 'clube')})</small>`).join(', ')}${L.length > 4 ? ` e mais ${L.length - 4}` : ''}</div>`;
+  return `<div class="chem-hint">🔗 <b>Liga com</b> (se jogarem lado a lado) ${L.slice(0, 4).map(x => `${esc(dn(x.q))} <small>(${esc(x.l.k === 'pais' ? x.l.txt : x.l.k === 'copa' || x.l.k === 'time' ? x.l.txt : 'clube')})</small>`).join(', ')}${L.length > 4 ? ` e mais ${L.length - 4}` : ''}</div>`;
 }
 function pitchHTML(lineup, formation, o) {
   const slots = E.FORMATIONS[formation];
@@ -638,9 +652,9 @@ function cardHTML(p, hide, scout) {
     <div class="pc-head"><div><div class="pc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="pc-pos">${posLabel(p)}</div></div><div class="pc-nat">${flagImg(p)}<span>${esc(p.c)}</span></div></div>
     <div class="pc-shirt">${jerseySVG(p.t, p.n)}</div>
     <div class="pc-name">${esc(p.n)}</div>
-    ${p.y ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
+    ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
     <div class="pc-traits">${p.x ? `<span class="special" title="Especial${p.l ? ' de lenda' : ''}"><i>${p.xi || specialIcon(p.x)}</i> ${esc(p.x)}</span>${p.l ? '<span class="legend" title="Lenda: jogador histórico">👑 Lenda</span>' : ''}` : p.o < t1 ? '' : (p.k && p.k[0] ? `<span>${esc(p.k[0])}</span>` : '')}</div>
-    <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>Copa do Mundo</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
+    <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>${esc(MODES[state.settings.base].verLabel || 'Ano')}</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
   </div>`;
 }
 // nomes longos diminuem a fonte em vez de quebrar linha (a carta fica sempre da mesma altura)
@@ -1380,11 +1394,12 @@ function renderEnd() {
   const link = location.origin + location.pathname;
   let txt;
   if (state.solo && mt) {
-    const daily = state.daily ? saveDaily({ day: state.daily, pos: myPos, posTxt: posTxt(myPos), w: W, e: D, d: L, ovr: +E.teamOvr(state, mt).toFixed(1) }) : null;
+    const daily = state.daily ? saveDaily({ day: state.daily, pos: myPos, posTxt: posTxt(myPos), w: W, e: D, d: L, grid, ovr: +E.teamOvr(state, mt).toFixed(1) }) : null;
+    saveSolo(code, state.settings.base, myPos);
     const r = dailyRec(); const bst = mt.squad.filter(id => !P(id).base).sort((a, b) => mt.paid[b] - mt.paid[a])[0];
     txt = (state.daily ? `💸 Acabou o dinheiro? · Desafio #${dailyNo(state.daily)} (${BASE_NAMES[state.settings.base]})\n` : `💸 Acabou o dinheiro? · ${BASE_NAMES[state.settings.base]}\n`)
       + `${myPos === 1 ? '🏆 CAMPEÃO' : myPos <= 3 ? ['🥈', '🥉'][myPos - 2] + ' ' + posTxt(myPos) : '📉 ' + posTxt(myPos)} · ${W}V ${D}E ${L}D\n${grid}\n`
-      + `OVR ${E.teamOvr(state, mt).toFixed(1)} · ${mt.formation}${bst != null ? ' · 💰 ' + P(bst).n + ' por R$ ' + mt.paid[bst] : ''}\n`
+      + `OVR ${E.teamOvr(state, mt).toFixed(1)} · ${mt.formation}${bst != null ? ' · 💰 ' + dn(P(bst)) + ' por R$ ' + mt.paid[bst] : ''}\n`
       + (state.daily && daily && daily.day === state.daily && r.streak > 1 ? `🔥 ${r.streak} dias seguidos\n` : '')
       + `Consegue melhor? ${link}`;
     $('#e-share').value = txt;

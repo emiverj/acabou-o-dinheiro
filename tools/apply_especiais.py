@@ -1,13 +1,14 @@
 # Aplica tools/especiais.json (apelido + emoji de cada especial, editados na planilha do Marcos) nas três bases.
-# Chave: "Nome|Clube" (Europa/Brasileirão) ou "Nome|Seleção|Ano" (Copa). Quem não está no arquivo perde o especial.
+# Chave: "Nome|Clube" (Europa/Brasileirão), "Nome|Seleção|Ano" (Copa) ou "Nome|Clube|Ano" (Libertadores). Quem não está no arquivo perde o especial.
 # Se o apelido antigo era também uma característica do motor (Garçom, Decisivo, Xerife…), ela continua valendo em k.
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRAITS = {'Cabeceador', 'Cobrador', 'Decisivo', 'Dono do alto', 'Garçom', 'Pivô', 'Xerife'}
 ESP = json.load(open(os.path.join(ROOT, 'tools', 'especiais.json'), encoding='utf-8'))
 def run(only=None):
-    for f, k, copa in (('players.js', 'PLAYERS = ', 0), ('players_br.js', 'PLAYERS_BR = ', 0), ('players_copa.js', 'PLAYERS_COPA = ', 1)):
+    for f, k, copa in (('players.js', 'PLAYERS = ', 0), ('players_br.js', 'PLAYERS_BR = ', 0), ('players_copa.js', 'PLAYERS_COPA = ', 1), ('players_liberta.js', 'PLAYERS_LIBERTA = ', 1)):
         if only and f not in only: continue
+        if not os.path.exists(os.path.join(ROOT, f)): continue
         p = os.path.join(ROOT, f); s = open(p, encoding='utf-8').read(); i = s.index(k) + len(k); j = s.rindex(']') + 1
         D = json.loads(s[i:j]); n = 0
         for d in D:

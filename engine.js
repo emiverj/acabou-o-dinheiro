@@ -144,6 +144,12 @@ const BASEVOL = { a:3.1, m:3.6, d:5.3 };
    mais fraco, do mesmo país (ou da mesma seleção em outra Copa) se fortalecem quando estão juntos no time titular. */
 export function chemLink(p, q) {
   if (!p || !q || p === q || p.base || q.base) return null;
+  if (BASE_NOW() === 'libertadores') { // modo Libertadores: mesmo time campeão (clube + ano) liga forte; mesmo clube em outro ano, ou mesmo país, liga fraco
+    if (p.t === q.t && p.y === q.y) return { w: 2, k: 'time', txt: `${p.t} ${p.y}` };
+    if (p.t === q.t) return { w: 1, k: 'pais', txt: p.t };
+    if (p.c === q.c && p.c !== 'Brasil' && p.c !== 'Argentina') return { w: 1, k: 'pais', txt: p.c };
+    return null;
+  }
   if (p.y != null) { // modo Copa: cada carta é uma seleção numa Copa
     if (p.c === q.c && p.y === q.y) return { w: 2, k: 'copa', txt: `${p.c} ${p.y}` };
     if (p.c === q.c) return { w: 1, k: 'pais', txt: p.c };

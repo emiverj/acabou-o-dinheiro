@@ -1,91 +1,97 @@
-# Busca no Wikidata a "fama" de cada jogador: em quantas Wikipédias ele tem artigo (sitelinks).
-# Uso: python3 tools/fama/fetch.py  (gera tools/fama/wikidata.json; é incremental, pode rodar de novo)
-import json, os, re, sys, time, urllib.parse, urllib.request
+# Busca no Wikidata (serviço de consultas em lote) os dados "de fama" de cada jogador das bases:
+#   sl  = em quantas Wikipédias ele tem artigo (sitelinks)  ·  b = ano de nascimento
+#   cap = jogos pela seleção principal  ·  gol = gols pela seleção  ·  aw = prêmios registrados (P166)
+# Uso: python3 tools/fama/fetch.py [europa|brasileirao|copa|libertadores ...]   → grava tools/fama/wikidata.json
+# É incremental: quem já foi encontrado não é buscado de novo (apague a chave no JSON para refazer).
+import json, os, sys, time, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'tools/fama/wikidata.json')
-UA = {'User-Agent': 'AcabouODinheiroData/1.0 (https://github.com/emiverj/acabou-o-dinheiro)'}
-FOOT = {'Q937857', 'Q628099', 'Q18515558'}  # jogador de futebol, treinador, goleiro
+UA = {'User-Agent': 'AcabouODinheiroData/1.0 (https://github.com/emiverj/acabou-o-dinheiro)', 'Accept': 'application/sparql-results+json'}
+LANGS = ['en', 'pt', 'es', 'de', 'fr', 'it', 'nl']
 
 def load(f, var):
     s = open(os.path.join(ROOT, f), encoding='utf-8').read(); i = s.index(var + ' = ') + len(var) + 3
     return json.loads(s[i:s.rindex(']') + 1])
 
-def api(**q):
-    q['format'] = 'json'
-    url = 'https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode(q)
-    for t in range(5):
+def sparql(q):
+    for t in range(6):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r: return json.load(r)
+            req = urllib.request.Request('https://query.wikidata.org/sparql', data=urllib.parse.urlencode({'query': q}).encode(), headers=UA)
+            with urllib.request.urlopen(req, timeout=90) as r: return json.load(r)['results']['bindings']
         except Exception as e:
-            time.sleep(2 + 3 * t)
-    raise RuntimeError('falhou: ' + url)
+            print('  tentativa', t + 1, e, flush=True); time.sleep(5 + 10 * t)
+    raise RuntimeError('consulta falhou')
 
-def entity(q):
-    url = 'https://www.wikidata.org/wiki/Special:EntityData/%s.json' % q
-    for t in range(5):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                time.sleep(0.3); return json.load(r)['entities'].popitem()[1]
-        except Exception: time.sleep(3 + 5 * t)
-    return {}
+Q = '''SELECT ?l ?p ?sl ?born (GROUP_CONCAT(DISTINCT ?natL; separator="|") AS ?nat) (MAX(?caps) AS ?cap) (MAX(?ng) AS ?gol) (COUNT(DISTINCT ?aw) AS ?awn) WHERE {
+  VALUES ?l { %s }
+  ?p rdfs:label|skos:altLabel ?l; wdt:P106 ?occ; wikibase:sitelinks ?sl.
+  FILTER(?occ IN (wd:Q937857, wd:Q18515558, wd:Q628099))
+  OPTIONAL { ?p wdt:P569 ?born }
+  OPTIONAL { ?p wdt:P1532|wdt:P27 ?nt. ?nt rdfs:label ?natL. FILTER(lang(?natL) = "pt") }
+  OPTIONAL { ?p p:P54 ?st. ?st ps:P54 ?team; pq:P1350 ?caps. ?team wdt:P31 wd:Q6979593. OPTIONAL { ?st pq:P1351 ?ng } }
+  OPTIONAL { ?p wdt:P166 ?aw }
+} GROUP BY ?l ?p ?sl ?born'''
 
-def ids(claims, p): return [c['mainsnak'].get('datavalue', {}).get('value', {}).get('id') for c in claims.get(p, [])]
-def born(claims):
-    for c in claims.get('P569', []):
-        v = c['mainsnak'].get('datavalue', {}).get('value', {}).get('time')
-        if v: return int(v[1:5])
+def year(x):
+    try: return int(x.lstrip('+')[:4])
+    except ValueError: return None
 
-cache = json.load(open(OUT)) if os.path.exists(OUT) else {}
-def save(): json.dump(cache, open(OUT, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+def lit(s): return '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"'
 
-# quem buscar: chave = modo|nome|ano-de-nascimento-aproximado (Copa) ou modo|nome|país
-jobs = []
-for p in load('players.js', 'PLAYERS'): jobs.append(('europa|' + p['n'], p['n'], None, p['c']))
-for p in load('players_br.js', 'PLAYERS_BR'): jobs.append(('brasileirao|' + p['n'] + '|' + p['t'], p['n'], None, p['c']))
-F = json.load(open(os.path.join(ROOT, 'tools/copa/final.json')))
-seen = set()
-for x in F:
-    if x['pid'] in seen: continue
-    seen.add(x['pid'])
-    by = x['year'] - x['age'] if x.get('age') else None
-    jobs.append(('copa|' + x['pid'], x['name'], by, None))
-    if x['key'] != x['name']: jobs[-1] = ('copa|' + x['pid'], x['name'] + '\t' + x['key'], by, None)
+def fetch(names):
+    vals = ' '.join(lit(n) + '@' + lg for n in names for lg in LANGS)
+    out = {}
+    for b in sparql(Q % vals):
+        n = b['l']['value']; v = lambda k, f=str: f(b[k]['value']) if k in b and b[k]['value'] != '' else None
+        out.setdefault(n, []).append({'q': b['p']['value'].rsplit('/', 1)[1], 'sl': v('sl', int), 'b': v('born', year),
+                                      'nat': (v('nat') or '').split('|'), 'cap': v('cap', lambda x: int(float(x))), 'gol': v('gol', lambda x: int(float(x))), 'aw': v('awn', int)})
+    return out
 
-COUNTRY = {}
-def country_label(q):
-    if q not in COUNTRY:
-        COUNTRY[q] = entity(q).get('labels', {}).get('pt', {}).get('value', '')
-    return COUNTRY[q]
+# ---- quem buscar (chave estável por modo) ----
+def jobs_for(mode):
+    J = []
+    if mode == 'europa':
+        for p in load('players.js', 'PLAYERS'): J.append(('europa|' + p['n'], [p['n']], None, p['c']))
+    elif mode == 'brasileirao':
+        for p in load('players_br.js', 'PLAYERS_BR'): J.append(('brasileirao|' + p['n'] + '|' + p['t'], [p['n']], None, p['c']))
+    elif mode == 'copa':
+        seen = set()
+        for x in json.load(open(os.path.join(ROOT, 'tools/copa/final.json'))):
+            if x['pid'] in seen: continue
+            seen.add(x['pid'])
+            J.append(('copa|' + x['pid'], list(dict.fromkeys([x['name'], x['key']])), x['year'] - x['age'] if x.get('age') else None, None))
+    elif mode == 'libertadores':
+        f = os.path.join(ROOT, 'tools/liberta/lendas.json')
+        if os.path.exists(f):
+            for x in json.load(open(f)): J.append(('libertadores|' + x['id'], x['busca'], x.get('nasc'), x.get('pais')))
+    return J
 
-todo = [j for j in jobs if j[0] not in cache]
-print(len(jobs), 'jogadores,', len(todo), 'a buscar', flush=True)
-for n, (key, names, by, country) in enumerate(todo):
-    cands = []
-    FW = ('football', 'soccer', 'futebol', 'futbol', 'fútbol', 'goalkeeper', 'goleiro')
-    for nm in names.split('\t'):
-        for lang in ('en', 'pt'):
-            r = api(action='wbsearchentities', search=nm, language=lang, uselang=lang, type='item', limit=10)
-            cands += [s['id'] for s in r.get('search', []) if s['id'] not in cands and any(w in s.get('description', '').lower() for w in FW)]
-            time.sleep(0.3)
-            if cands: break
-    cands = cands[:4]
+def choose(cands, by, country):
     best = None
-    if cands:
-        ents = {q: entity(q) for q in cands}
-        for q, e in ents.items():
-            cl = e.get('claims', {})
-            if not FOOT & set(ids(cl, 'P106')): continue
-            b = born(cl); sl = len([k for k in e.get('sitelinks', {}) if k.endswith('wiki') and k not in ('commonswiki', 'specieswiki')])
-            score = sl
-            if by and b:
-                if abs(b - by) > 1: continue
-                score += 1000
-            if country:
-                nat = [country_label(c) for c in (ids(cl, 'P1532') or ids(cl, 'P27'))[:2] if c]
-                if country in nat: score += 500
-                # jogador em atividade: nascido depois de 1980
-                if b and b < 1980: continue
-            if not best or score > best['score']: best = {'q': q, 'sl': sl, 'b': b, 'score': score}
-    cache[key] = best or {'q': None, 'sl': 0}
-    if n % 25 == 0: save(); print(n, key, cache[key], flush=True)
-save(); print('ok')
+    for c in cands:
+        sc = c['sl'] or 0
+        if by and c['b']:
+            if abs(c['b'] - by) > 1: continue
+            sc += 1000
+        if country:
+            if country in c['nat']: sc += 500
+            elif any(c['nat']) and country not in ('Inglaterra', 'Escócia', 'País de Gales', 'Irlanda do Norte'): sc -= 200
+        if not best or sc > best[0]: best = (sc, c)
+    return best[1] if best else None
+
+if __name__ == '__main__':
+    modes = sys.argv[1:] or ['europa', 'brasileirao', 'copa', 'libertadores']
+    cache = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    for mode in modes:
+        todo = [j for j in jobs_for(mode) if not (cache.get(j[0]) or {}).get('q')]
+        print(mode, len(todo), 'a buscar', flush=True)
+        for i in range(0, len(todo), 30):
+            batch = todo[i:i + 30]
+            res = fetch(sorted({n for j in batch for n in j[1]}))
+            for key, names, by, country in batch:
+                cands = [c for n in names for c in res.get(n, [])]
+                cache[key] = choose(cands, by, country) or {'q': None}
+            json.dump(cache, open(OUT, 'w'), ensure_ascii=False, indent=0, sort_keys=True)
+            print(' ', min(i + 30, len(todo)), '/', len(todo), flush=True); time.sleep(1.5)
+        found = [k for k in cache if k.startswith(mode + '|') and cache[k].get('q')]
+        print(mode, 'encontrados:', len(found))
