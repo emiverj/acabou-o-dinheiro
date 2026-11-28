@@ -979,79 +979,14 @@
 "xi": "👑",
 "h": "decisivo"
 },
-"Alberto Spencer|Peñarol|1960": {
-"x": "Cabeça mágica",
-"xi": "🧠",
-"h": "cabeceador"
-},
-"Alberto Spencer|Peñarol|1961": {
-"x": "Cabeça mágica",
-"xi": "🧠",
-"h": "cabeceador"
-},
-"Ricardo Bochini|Independiente|1973": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
-},
-"Ricardo Bochini|Independiente|1974": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
-},
-"Ricardo Bochini|Independiente|1975": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
-},
-"Ricardo Bochini|Independiente|1984": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
-},
 "Zico|Flamengo|1981": {
 "x": "Galinho",
 "xi": "🐓",
 "h": "garcom"
 },
-"Júnior|Flamengo|1981": {
-"x": "Capacete",
-"xi": "🪖",
-"h": "garcom"
-},
-"Renato Gaúcho|Grêmio|1983": {
-"x": "Herói de Tóquio",
-"xi": "🗼",
-"h": "decisivo"
-},
-"Norberto Alonso|River Plate|1986": {
-"x": "Beto",
-"xi": "⭐",
-"h": "garcom"
-},
-"Raí|São Paulo|1992": {
-"x": "Terror do Morumbi",
-"xi": "⚡",
-"h": "decisivo"
-},
-"José Luis Chilavert|Vélez Sarsfield|1994": {
-"x": "Goleiro-artilheiro",
-"xi": "🎯",
-"h": "paredao"
-},
-"Enzo Francescoli|River Plate|1996": {
-"x": "Fino trato",
-"xi": "🪶",
-"h": "garcom"
-},
-"Marcos|Palmeiras|1999": {
-"x": "São Marcos",
-"xi": "😇",
-"h": "paredao"
-},
-"Alex|Palmeiras|1999": {
-"x": "Craque da Academia",
-"xi": "🎓",
+"Juan Román Riquelme|Boca Juniors|2007": {
+"x": "Último camisa 10",
+"xi": "🔟",
 "h": "garcom"
 },
 "Juan Román Riquelme|Boca Juniors|2000": {
@@ -1064,34 +999,19 @@
 "xi": "🔟",
 "h": "garcom"
 },
-"Juan Román Riquelme|Boca Juniors|2007": {
-"x": "Último camisa 10",
-"xi": "🔟",
-"h": "garcom"
-},
-"Martín Palermo|Boca Juniors|2000": {
-"x": "Titã",
-"xi": "🏛️",
-"h": "artilheiro"
-},
-"Carlos Tevez|Boca Juniors|2003": {
-"x": "Apache",
-"xi": "🪶",
+"Raí|São Paulo|1992": {
+"x": "Terror do Morumbi",
+"xi": "⚡",
 "h": "decisivo"
 },
-"Rogério Ceni|São Paulo|2005": {
-"x": "M1TO",
-"xi": "🔥",
-"h": "paredao"
+"Ronaldinho|Atlético-MG|2013": {
+"x": "Bruxo",
+"xi": "🪄",
+"h": "driblador"
 },
-"Fernandão|Internacional|2006": {
-"x": "Capitão colorado",
-"xi": "©️",
-"h": "lider"
-},
-"Juan Sebastián Verón|Estudiantes|2009": {
-"x": "Bruxinha",
-"xi": "🧹",
+"Enzo Francescoli|River Plate|1996": {
+"x": "Fino trato",
+"xi": "🪶",
 "h": "garcom"
 },
 "Neymar|Santos|2011": {
@@ -1099,24 +1019,104 @@
 "xi": "🌟",
 "h": "driblador"
 },
-"Ronaldinho|Atlético-MG|2013": {
-"x": "Bruxo",
-"xi": "🪄",
-"h": "driblador"
+"Ricardo Bochini|Independiente|1974": {
+"x": "Bocha",
+"xi": "🎱",
+"h": "garcom"
+},
+"Ricardo Bochini|Independiente|1975": {
+"x": "Bocha",
+"xi": "🎱",
+"h": "garcom"
+},
+"Alberto Spencer|Peñarol|1961": {
+"x": "Cabeça mágica",
+"xi": "🧠",
+"h": "cabeceador"
+},
+"Carlos Tevez|Boca Juniors|2003": {
+"x": "Apache",
+"xi": "🪶",
+"h": "decisivo"
 },
 "Gabriel Barbosa|Flamengo|2019": {
 "x": "Predestinado",
 "xi": "🔮",
 "h": "decisivo"
 },
+"Giorgian de Arrascaeta|Flamengo|2025": {
+"x": "Regente",
+"xi": "🎼",
+"h": "garcom"
+},
+"Juan Sebastián Verón|Estudiantes|2009": {
+"x": "Bruxinha",
+"xi": "🧹",
+"h": "garcom"
+},
+"Júnior|Flamengo|1981": {
+"x": "Capacete",
+"xi": "🪖",
+"h": "garcom"
+},
+"Renato Gaúcho|Grêmio|1983": {
+"x": "Herói de Tóquio",
+"xi": "🗼",
+"h": "decisivo"
+},
+"Ricardo Bochini|Independiente|1973": {
+"x": "Bocha",
+"xi": "🎱",
+"h": "garcom"
+},
+"Rogério Ceni|São Paulo|2005": {
+"x": "M1TO",
+"xi": "🔥",
+"h": "paredao"
+},
+"Alberto Spencer|Peñarol|1960": {
+"x": "Cabeça mágica",
+"xi": "🧠",
+"h": "cabeceador"
+},
+"Alex|Palmeiras|1999": {
+"x": "Craque da Academia",
+"xi": "🎓",
+"h": "garcom"
+},
 "Bruno Henrique|Flamengo|2019": {
 "x": "Rei dos Clássicos",
 "xi": "🏟️",
 "h": "decisivo"
 },
-"Giorgian de Arrascaeta|Flamengo|2025": {
-"x": "Regente",
-"xi": "🎼",
+"Fernandão|Internacional|2006": {
+"x": "Capitão colorado",
+"xi": "©️",
+"h": "lider"
+},
+"José Luis Chilavert|Vélez Sarsfield|1994": {
+"x": "Goleiro-artilheiro",
+"xi": "🎯",
+"h": "paredao"
+},
+"Marcos|Palmeiras|1999": {
+"x": "São Marcos",
+"xi": "😇",
+"h": "paredao"
+},
+"Martín Palermo|Boca Juniors|2000": {
+"x": "Titã",
+"xi": "🏛️",
+"h": "artilheiro"
+},
+"Norberto Alonso|River Plate|1986": {
+"x": "Beto",
+"xi": "⭐",
+"h": "garcom"
+},
+"Ricardo Bochini|Independiente|1984": {
+"x": "Bocha",
+"xi": "🎱",
 "h": "garcom"
 }
 }
