@@ -210,6 +210,37 @@ function botLocks(state) {
     if (best) useLock(state, id, best.id);
   }));
 }
+/* Habilidades especiais: cada carta especial tem uma (campo hb). Só valem com o jogador entre os titulares.
+   Bônus de setor entram na força do time (aparecem na comparação de setores); os de gol mexem na chance de gol da partida, com teto. */
+export const HAB = {
+  artilheiro: { n: 'Faro de gol', i: '🎯', d: 'Aparece muito mais na hora do gol. Time: +4% de chance de gol.' },
+  decisivo: { n: 'Jogo grande', i: '🏆', d: 'No mata-mata e na última rodada: time +10% de chance de gol e ele aparece mais nos gols.' },
+  garcom: { n: 'Visão de jogo', i: '🎼', d: '+1 no meio-campo e muito mais assistências.' },
+  batedor: { n: 'Bola parada', i: '💥', d: 'Cobra faltas e pênaltis: mais gols de falta. Time: +3% de chance de gol.' },
+  driblador: { n: 'Drible', i: '🌀', d: 'Cava mais pênaltis. Time: +5% de chance de gol.' },
+  velocista: { n: 'Arrancada', i: '🚀', d: 'Time: +5% de chance de gol, ou +10% jogando no contra-ataque.' },
+  cabeceador: { n: 'Dono da área', i: '🗿', d: 'Marca muito mais de cabeça. Com jogo aéreo ou pelas pontas: time +5% de chance de gol.' },
+  motor: { n: 'Pulmão', i: '⚙️', d: '+0,5 no meio e +0,5 na defesa (+1 no meio com pressão alta).' },
+  xerife: { n: 'Xerife', i: '🛡️', d: '+1 na defesa e o adversário marca menos de cabeça.' },
+  paredao: { n: 'Paredão', i: '🧤', d: 'No gol: adversário −7% de chance de gol e mais pênaltis defendidos.' },
+  lider: { n: 'Liderança', i: '©️', d: '+0,4 no ataque, no meio e na defesa.' },
+};
+export const habOf = p => p && p.hb && HAB[p.hb] ? p.hb : null;
+// bônus de setor das habilidades: somam, mas cada setor ganha no máximo +1,5
+function habSectors(state, team, r) {
+  const b = { a: 0, m: 0, d: 0 };
+  (team.lineup || []).forEach(id => {
+    if (id == null) return; const h = habOf(getP(state, id)); if (!h) return;
+    if (h === 'garcom') b.m += 1;
+    if (h === 'motor') { b.m += team.tactic === 'pressao' ? 1 : 0.5; b.d += 0.5; }
+    if (h === 'xerife') b.d += 1;
+    if (h === 'lider') { b.a += 0.4; b.m += 0.4; b.d += 0.4; }
+  });
+  for (const k in b) r[k] += Math.min(1.5, b[k]);
+}
+// jogo grande: mata-mata ou última rodada da liga
+const bigGame = state => { const c = state.cup; return !!c && (c.phase === 'ko' || (c.rounds && c.ri >= c.rounds.length - 1)); };
+let BIG = false;
 export function strength(state, team) {
   const slots = FORMATIONS[team.formation];
   const acc = { a:[0,0], m:[0,0], d:[0,0] };
@@ -221,6 +252,7 @@ export function strength(state, team) {
   });
   const r = {};
   for (const k of ['a','m','d']) { const q = acc[k][1] ? acc[k][0]/acc[k][1] : 60; r[k] = q + 5 * (acc[k][1]/BASEVOL[k] - 1); }
+  habSectors(state, team, r);
   return r;
 }
 export function bestFormation(state, squad) {
@@ -275,16 +307,20 @@ function pickScorer(state, team, header) {
     if (x.p.o >= 95) w *= 1 + (x.p.o - 94) * 0.35;
     if (header) w = (SECT[x.pos].a || 0.25) * Math.pow((x.p.h || 182) / 182, 6) * Math.pow(x.p.s[5] / 80, 2) * (hasK(x.p, 'Cabeceador') || hasK(x.p, 'Dono do alto') ? 1.8 : 1) + (x.pos === 'CB' ? 0.25 : 0);
     if (!header && (hasK(x.p, 'Decisivo'))) w *= 1.25;
+    const hb = habOf(x.p);
+    if (hb === 'artilheiro' && !header) w *= 1.6;
+    if (hb === 'decisivo') w *= BIG ? 1.5 : 1.1;
+    if (hb === 'cabeceador' && header) w *= 2.2;
     if (lockOf(state, team) === x.id) w *= 1.6; // Lock In: o escolhido aparece mais
     return { id: x.id, w };
   }));
 }
 const ASSIST_ROLE = { CAM:1.4, LW:1.3, RW:1.3, LM:1.3, RM:1.3, CM:1, ST:0.8, CF:1, LB:0.7, RB:0.7, LWB:0.8, RWB:0.8, CDM:0.6, CB:0.15, GK:0.02 };
 function pickAssist(state, team, scorer) {
-  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (hasK(x.p, 'Garçom') ? 1.4 : 1) })));
+  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (hasK(x.p, 'Garçom') ? 1.4 : 1) * (habOf(x.p) === 'garcom' ? 1.8 : 1) })));
 }
 function takers(state, team) {
-  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (hasK(x.p, 'Cobrador') ? 8 : 0) + (x.p.pk ? 15 : 0) })).sort((a, b) => b.v - a.v);
+  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (hasK(x.p, 'Cobrador') ? 8 : 0) + (x.p.pk ? 15 : 0) + (habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
 }
 const CARD_ROLE = { CB:1.2, CDM:1.5, LB:1, RB:1, LWB:1, RWB:1, CM:0.9, CAM:0.5, LM:0.6, RM:0.6, LW:0.4, RW:0.4, ST:0.5, CF:0.5, GK:0.1 };
 function pickCard(state, team) { return wpick(onField(state, team).map(x => ({ id: x.id, w: (CARD_ROLE[x.pos] || 0.5) * (x.p.s[5] / 80) * (hasK(x.p, 'Xerife') || hasK(x.p, 'Pivô') ? 1.5 : 1) }))); }
@@ -366,6 +402,22 @@ export function matchup(state, h, a) {
   return { h: sh, a: sa };
 }
 const r1 = v => Math.round(v);
+// efeito das habilidades de um time na chance de gol: up = os gols dele, down = os gols do adversário (com teto)
+function habMult(state, team) {
+  let up = 1, down = 1; const o = { drib: false, bat: false, wall: false, xer: 0 };
+  onField(state, team).forEach(x => {
+    const h = habOf(x.p); if (!h) return;
+    if (h === 'artilheiro') up *= 1.04;
+    if (h === 'batedor') { up *= 1.03; o.bat = true; }
+    if (h === 'driblador') { up *= 1.05; o.drib = true; }
+    if (h === 'velocista') up *= team.tactic === 'contra' ? 1.10 : 1.05;
+    if (h === 'cabeceador' && (team.tactic === 'aereo' || team.tactic === 'pontas')) up *= 1.05;
+    if (h === 'decisivo' && BIG) up *= 1.10;
+    if (h === 'paredao' && x.pos === 'GK') { down *= 0.93; o.wall = true; }
+    if (h === 'xerife') o.xer++;
+  });
+  return { up: Math.min(up, 1.12), down: Math.max(down, 0.93), ...o };
+}
 export function playMatch(state, h, a, knockout, neutral) {
   const mu = matchup(state, h, a), sh = mu.h, sa = mu.a;
   const pow = s => 0.65 * s.a + 0.35 * s.m, wall = s => 0.7 * s.d + 0.3 * s.m;
@@ -374,22 +426,25 @@ export function playMatch(state, h, a, knockout, neutral) {
   // lendas 95+ decidem: cada uma em campo aumenta a chance de gol do time (goleiro 95+ diminui a do adversário)
   const star = t => onField(state, t).reduce((m, x) => m * (x.p.o >= 95 && x.pos !== 'GK' ? 1 + (x.p.o - 94) * 0.05 : 1), 1);
   const wall95 = t => onField(state, t).some(x => x.pos === 'GK' && x.p.o >= 95) ? 0.9 : 1;
-  const ev = [], T = { h, a }, O = { h: a, a: h }, L = { h: Math.min(4.6, lh * star(h) * wall95(a)), a: Math.min(4.6, la * star(a) * wall95(h)) };
+  BIG = bigGame(state) || !!knockout;
+  const hm = { h: habMult(state, h), a: habMult(state, a) };
+  const ev = [], T = { h, a }, O = { h: a, a: h }, L = { h: Math.min(4.6, lh * star(h) * wall95(a) * hm.h.up * hm.a.down), a: Math.min(4.6, la * star(a) * wall95(h) * hm.a.up * hm.h.down) };
   const minute = () => Math.min(90, Math.max(1, Math.round(rnd(0.5, 90.4)))) + Math.random() * 0.9;
   for (const side of ['h', 'a']) {
     const team = T[side], opp = O[side];
     const g = poisson(L[side]);
     for (let i = 0; i < g; i++) {
       const r = Math.random(); let kind = 'jogada';
-      const hd = team.tactic === 'aereo' ? 0.45 : team.tactic === 'pontas' ? 0.37 : 0.31; // jogo aéreo e cruzamentos: mais gols de cabeça
-      if (r < 0.09) kind = 'penalti'; else if (r < 0.15) kind = 'falta'; else if (r < hd) kind = 'cabeca';
+      const hd = (team.tactic === 'aereo' ? 0.45 : team.tactic === 'pontas' ? 0.37 : 0.31) - 0.05 * hm[side === 'h' ? 'a' : 'h'].xer; // jogo aéreo e cruzamentos: mais gols de cabeça; xerife do outro lado corta
+      const pen = 0.09 + (hm[side].drib ? 0.04 : 0), fk = pen + 0.06 + (hm[side].bat ? 0.04 : 0);
+      if (r < pen) kind = 'penalti'; else if (r < fk) kind = 'falta'; else if (r < fk + Math.max(0.1, hd - 0.15)) kind = 'cabeca';
       let p, as = null;
       if (kind === 'penalti' || kind === 'falta') { const tk = takers(state, team); p = (kind === 'falta' ? tk.find(x => getP(state, x.id).pk) || tk.find(x => hasK(getP(state, x.id), 'Cobrador')) || tk[0] : tk[0]).id; }
       else p = pickScorer(state, team, kind === 'cabeca');
       if ((kind === 'jogada' || kind === 'cabeca') && Math.random() < 0.78) as = pickAssist(state, team, p);
       ev.push({ m: minute(), t: 'gol', s: side, kind, p, as });
     }
-    const pm = poisson(0.06); for (let i = 0; i < pm; i++) ev.push({ m: minute(), t: 'penperdido', s: side, p: takers(state, team)[0].id, gk: gkId(opp) });
+    const pm = poisson(hm[side === 'h' ? 'a' : 'h'].wall ? 0.12 : 0.06); for (let i = 0; i < pm; i++) ev.push({ m: minute(), t: 'penperdido', s: side, p: takers(state, team)[0].id, gk: gkId(opp) });
     const TS = tac(team), TO = tac(opp), shotK = Math.max(0.5, 1 + (TS.sh - (TO.tactic === 'retranca' ? 1 : 0)) * 0.08);
     const sv = poisson(L[side] * 1.7 * shotK); for (let i = 0; i < sv; i++) ev.push({ m: minute(), t: 'defesa', s: side, p: pickScorer(state, team, false), gk: gkId(opp) });
     const ch = poisson((L[side] * 1.8 + 1) * shotK); for (let i = 0; i < ch; i++) ev.push({ m: minute(), t: 'chance', s: side, p: pickScorer(state, team, Math.random() < .25) });
@@ -405,7 +460,7 @@ export function playMatch(state, h, a, knockout, neutral) {
   const agg = knockout && knockout.agg ? [hg + knockout.agg[0], ag + knockout.agg[1]] : null;
   if (agg) m.agg = agg;
   if (knockout && (agg ? agg[0] === agg[1] : hg === ag)) {
-    const kp = (t, o) => 0.75 + (strength(state, t).a - strength(state, o).d) * 0.004;
+    const kp = (t, o) => 0.75 + (strength(state, t).a - strength(state, o).d) * 0.004 - (habMult(state, o).wall ? 0.04 : 0);
     const th = takers(state, h), ta = takers(state, a); const shoot = []; let ph = 0, pa = 0, i = 0;
     while (true) {
       const kh = Math.random() < kp(h, a), ka = Math.random() < kp(a, h);

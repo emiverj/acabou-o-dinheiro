@@ -1,4 +1,4 @@
-# Aplica tools/especiais.json (apelido + emoji de cada especial, editados na planilha do Marcos) nas três bases.
+# Aplica tools/especiais.json (apelido + emoji + habilidade "h" de cada especial, editados na planilha do Marcos) nas três bases.
 # Chave: "Nome|Clube" (Europa/Brasileirão), "Nome|Seleção|Ano" (Copa) ou "Nome|Clube|Ano" (Libertadores). Quem não está no arquivo perde o especial.
 # Se o apelido antigo era também uma característica do motor (Garçom, Decisivo, Xerife…), ela continua valendo em k.
 import json, os
@@ -15,8 +15,11 @@ def run(only=None):
             key = f"{d['n']}|{d['t']}" + (f"|{d['y']}" if copa else '')
             old = d.get('x'); e = ESP.get(key)
             if old in TRAITS and (not e or e['x'] != old) and old not in d.get('k', []): d['k'] = (d.get('k') or []) + [old]
-            if e: d['x'], d['xi'] = e['x'], e['xi']; n += 1
-            else: d.pop('x', None); d.pop('xi', None)
+            if e:
+                d['x'], d['xi'] = e['x'], e['xi']; n += 1
+                if e.get('h'): d['hb'] = e['h']
+                else: d.pop('hb', None)
+            else: d.pop('x', None); d.pop('xi', None); d.pop('hb', None)
         open(p, 'w', encoding='utf-8').write(s[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + s[j:])
         print(f, n, 'especiais')
 if __name__ == '__main__': run()

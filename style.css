@@ -857,3 +857,12 @@ body.light[data-mode=libertadores]{--gold:#c2560a}
 body[data-mode=libertadores]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 @media (max-width:640px){ .panel.play .seg.tiles.modes{grid-auto-flow:row;grid-template-columns:1fr 1fr} }
+/* especial na carta: apelido em destaque + habilidade de jogo */
+.pc-sp{display:flex;align-items:center;gap:10px;margin:8px auto 0;max-width:94%;padding:6px 12px 6px 6px;border-radius:14px;background:rgba(0,0,0,.32);border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),0 6px 18px rgba(0,0,0,.25)}
+.pc-sp .sp-ic{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;font-size:20px;line-height:1;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.95),rgba(235,235,245,.8));box-shadow:0 0 0 2px var(--gold),0 0 14px color-mix(in srgb,var(--gold) 55%,transparent)}
+.pc-sp .sp-tx{min-width:0;display:flex;flex-direction:column;text-align:left}
+.pc-sp .sp-tx b{font-family:'Saira Condensed',Anton,sans-serif;font-weight:800;font-size:18px;line-height:1.05;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-sp .sp-tx small{font-size:11.5px;font-weight:700;opacity:.82;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-sp .sp-lenda{flex:none;margin-left:auto;font-size:16px;filter:drop-shadow(0 0 6px rgba(255,215,90,.7))}
+.pcard.gold .pc-sp,.pcard.silver .pc-sp{background:rgba(255,255,255,.28);border-color:rgba(0,0,0,.28)}
+.pcard.gold .pc-sp .sp-ic,.pcard.silver .pc-sp .sp-ic{box-shadow:0 0 0 2px rgba(0,0,0,.55)}
