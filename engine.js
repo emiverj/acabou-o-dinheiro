@@ -232,9 +232,14 @@ export function teamOvr(state, team) {
 }
 
 /* ---------------- Utilidades ---------------- */
-export const rnd = (a, b) => a + Math.random() * (b - a);
-export const pick = a => a[Math.floor(Math.random() * a.length)];
-export const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// sorteio com semente (desafio do dia): o pote, a ordem dos lotes e os rivais saem iguais para todo mundo
+let RNG = Math.random;
+function seeded(state) { let a = (state.rs + 0x6D2B79F5) | 0; state.rs = a; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
+export function withSeed(state, fn) { if (!state || state.rs == null) return fn(); const prev = RNG; RNG = () => seeded(state); try { return fn(); } finally { RNG = prev; } }
+export const seedOf = str => { let h = 2166136261; for (const c of String(str)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h | 0; };
+export const rnd = (a, b) => a + RNG() * (b - a);
+export const pick = a => a[Math.floor(RNG() * a.length)];
+export const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(RNG() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const slots = t => 11 - t.squad.length;
 // bots e técnicos humanos que caíram há mais de 1 minuto (piloto automático)
 export const botLike = t => !!(t.bot || t.auto);
@@ -739,7 +744,8 @@ function lineNeed(state, t, line) {
   const have = t.squad.map(id => getP(state, id)).filter(q => !isGK(q) && lineOf(q) === line).length;
   return Math.max(0, want - have);
 }
-export function startAuction(state) {
+export function startAuction(state) { withSeed(state, () => startAuctionNow(state)); }
+function startAuctionNow(state) {
   const pool = buildPool(state.teams.length, state.settings.order === 'setor');
   state.sector = state.settings.order === 'setor' ? 0 : null;
   state.poolSize = pool.length; state.poolIds = pool.slice();
@@ -772,12 +778,13 @@ function botMax(state, t, p) {
   v = Math.max(v, floorFor(state, p));
   return Math.max(1, Math.min(Math.round(v), maxAllowed(t)));
 }
-export function chooseLot(state, now) {
+export function chooseLot(state, now) { return withSeed(state, () => chooseLotNow(state, now)); }
+function chooseLotNow(state, now) {
   if (state.teams.every(t => slots(t) === 0)) return false;
   const needGK = state.teams.filter(t => slots(t) > 0 && !hasGK(state, t)).length;
   const needField = state.teams.reduce((s, t) => s + Math.max(0, 10 - fieldCount(state, t)), 0);
   const gks = state.pool.filter(id => isGK(PLAYERS[id])), fields = state.pool.filter(id => !isGK(PLAYERS[id]));
-  let wantGK = needGK > 0 && (needField === 0 || Math.random() < needGK / (needGK + needField) * 1.15);
+  let wantGK = needGK > 0 && (needField === 0 || RNG() < needGK / (needGK + needField) * 1.15);
   let cands = wantGK ? gks : fields; if (!cands.length) cands = wantGK ? fields : gks;
   cands = cands.filter(id => state.teams.some(t => slots(t) > 0 && needFor(state, t, PLAYERS[id])));
   // leilão por setor: goleiros → defensores → meias → atacantes; depois, o que faltar sai livre
