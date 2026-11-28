@@ -1,0 +1,97 @@
+# Nota própria do "Acabou o dinheiro?" (Nota AOD) para bases de jogadores em atividade (Europa; serve também para o Brasileirão).
+#
+# Ingredientes (cada um vira um escore padronizado dentro do grupo de posição: GOL, DEF, MEI, ATA):
+#   valor   valor de mercado (em milhões de euros, escala log)          ← planilha
+#   minutos minutos jogados na temporada / minutos possíveis do clube     ← planilha
+#   ga90    gols + assistências por 90 minutos (só MEI e ATA)              ← planilha
+#   fama    em quantas Wikipédias o jogador tem artigo, descontada a idade ← automático (tools/fama/wikidata.json)
+#   atual   a nota que o jogo usa hoje (âncora; peso 0 para não depender dela)
+# Pesos em PESOS abaixo. Se um ingrediente falta para um jogador, o peso dele é redistribuído entre os outros.
+# A nota final mantém a régua do modo (78–94 na Europa): a ordem vem do escore e a distribuição de notas é a mesma de hoje.
+# Ajustes manuais do Marcos (tools/nota/ajustes_<modo>.json, {"Nome|Clube": +2}) são somados no fim.
+#
+# Uso:
+#   python3 tools/nota/nota.py europa            → prévia em tools/nota/previa_europa.md (não mexe no jogo)
+#   python3 tools/nota/nota.py europa --aplicar  → grava as novas notas em players.js (atributos acompanham a nota)
+# Planilha: tools/nota/dados_europa.csv com colunas nome;clube;valor_mi;minutos;minutos_possiveis;gols;assist
+import csv, json, math, os, statistics, sys, collections
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+HERE = os.path.join(ROOT, 'tools', 'nota')
+PESOS = {'valor': 0.40, 'minutos': 0.20, 'ga90': 0.15, 'fama': 0.10, 'atual': 0.15}
+BASES = {'europa': ('players.js', 'PLAYERS'), 'brasileirao': ('players_br.js', 'PLAYERS_BR')}
+GRUPO = {'GK': 'GOL', 'CB': 'DEF', 'LB': 'DEF', 'RB': 'DEF', 'LWB': 'DEF', 'RWB': 'DEF', 'CDM': 'MEI', 'CM': 'MEI', 'CAM': 'MEI', 'LM': 'MEI', 'RM': 'MEI',
+         'LW': 'ATA', 'RW': 'ATA', 'ST': 'ATA', 'CF': 'ATA'}
+ANO = 2026
+
+def load(f, var):
+    s = open(os.path.join(ROOT, f), encoding='utf-8').read(); i = s.index(var + ' = ') + len(var) + 3; j = s.rindex(']') + 1
+    return s, i, j, json.loads(s[i:j])
+
+def num(x):
+    try: return float(str(x).replace(',', '.'))
+    except (TypeError, ValueError): return None
+
+def main(modo, aplicar):
+    f, var = BASES[modo]; src, i, j, P = load(f, var)
+    W = json.load(open(os.path.join(ROOT, 'tools/fama/wikidata.json')))
+    key = (lambda p: f"{modo}|{p['n']}") if modo == 'europa' else (lambda p: f"{modo}|{p['n']}|{p['t']}")
+    dados = {}
+    fcsv = os.path.join(HERE, f'dados_{modo}.csv')
+    if os.path.exists(fcsv):
+        for r in csv.DictReader(open(fcsv, encoding='utf-8'), delimiter=';'): dados[f"{r['nome']}|{r['clube']}"] = r
+    aj = {}
+    faj = os.path.join(HERE, f'ajustes_{modo}.json')
+    if os.path.exists(faj): aj = json.load(open(faj, encoding='utf-8'))
+    # ingredientes brutos
+    ing = []
+    for p in P:
+        w = W.get(key(p)) or {}; d = dados.get(f"{p['n']}|{p['t']}", {})
+        x = {'atual': p['o']}
+        if w.get('sl'):
+            idade = ANO - w['b'] if w.get('b') else 27
+            # fama esperada cresce com a carreira: desconta ~3% por ano acima de 24
+            x['fama'] = math.log1p(w['sl']) - 0.03 * max(0, idade - 24)
+        if num(d.get('valor_mi')): x['valor'] = math.log1p(num(d['valor_mi']))
+        if num(d.get('minutos')) and num(d.get('minutos_possiveis')): x['minutos'] = min(1, num(d['minutos']) / max(1, num(d['minutos_possiveis'])))
+        if GRUPO[p['p']] in ('MEI', 'ATA') and num(d.get('minutos')) and num(d['minutos']) >= 450:
+            x['ga90'] = ((num(d.get('gols')) or 0) + (num(d.get('assist')) or 0)) * 90 / num(d['minutos'])
+        ing.append(x)
+    # padroniza por grupo de posição
+    z = [dict() for _ in P]
+    for g in set(GRUPO.values()):
+        idx = [k for k, p in enumerate(P) if GRUPO[p['p']] == g]
+        for nome in PESOS:
+            vals = [ing[k][nome] for k in idx if nome in ing[k]]
+            if len(vals) < 5: continue
+            m, sd = statistics.mean(vals), statistics.pstdev(vals) or 1
+            for k in idx:
+                if nome in ing[k]: z[k][nome] = (ing[k][nome] - m) / sd
+    score = []
+    for k in range(len(P)):
+        tot = sum(PESOS[n] for n in z[k]); score.append(sum(PESOS[n] * v for n, v in z[k].items()) / tot if tot else 0)
+    # régua: mesma distribuição de notas de hoje, ordem pelo escore
+    notas = sorted((p['o'] for p in P), reverse=True)
+    ordem = sorted(range(len(P)), key=lambda k: -score[k])
+    nova = [0] * len(P)
+    for r, k in enumerate(ordem): nova[k] = notas[r] + int(aj.get(f"{P[k]['n']}|{P[k]['t']}", 0))
+    usados = collections.Counter(n for x in z for n in x)
+    # relatório
+    mud = sorted(range(len(P)), key=lambda k: -(nova[k] - P[k]['o']))
+    lin = [f'# Prévia da Nota AOD — {modo}', '',
+           f'Ingredientes com dados: ' + ', '.join(f'{n} ({usados[n]} jogadores)' for n in PESOS) + '.',
+           '' if dados else '**Sem planilha de desempenho (`dados_%s.csv`)**: esta prévia usa só fama e a nota atual, então serve para conferir a fórmula, não para aplicar.' % modo, '',
+           '## Quem mais sobe', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']
+    lin += [f"| {P[k]['n']} | {P[k]['t']} | {P[k]['o']} | {nova[k]} |" for k in mud[:25]]
+    lin += ['', '## Quem mais cai', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']
+    lin += [f"| {P[k]['n']} | {P[k]['t']} | {P[k]['o']} | {nova[k]} |" for k in mud[::-1][:25]]
+    out = os.path.join(HERE, f'previa_{modo}.md'); open(out, 'w', encoding='utf-8').write('\n'.join(lin) + '\n')
+    print('prévia em', os.path.relpath(out, ROOT), '· mudaram', sum(1 for k in range(len(P)) if nova[k] != P[k]['o']), 'de', len(P))
+    if aplicar:
+        if not dados: sys.exit('Sem dados_%s.csv: não aplico só com fama.' % modo)
+        for k, p in enumerate(P):
+            dl = nova[k] - p['o']; p['o'] = nova[k]; p['s'] = [max(25, min(99, v + dl)) for v in p['s']]
+        open(os.path.join(ROOT, f), 'w', encoding='utf-8').write(src[:i] + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + src[j:])
+        print('notas aplicadas em', f, '— confira tiers/special no db.js e o livro de regras')
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv) > 1 else 'europa', '--aplicar' in sys.argv)

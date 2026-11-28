@@ -1,7 +1,7 @@
 # Fama dos jogadores (Wikidata)
 
-`fetch.py` procura cada jogador das três bases no Wikidata e grava em `wikidata.json` em quantas Wikipédias ele tem artigo (`sl`, de *sitelinks*). É uma medida objetiva de fama, pensada para entrar na nota própria do jogo e para cortar jogadores pouco conhecidos de um pote.
+`fetch.py` consulta em lote o serviço de consultas do Wikidata (query.wikidata.org) e grava em `wikidata.json`, para cada jogador: em quantas Wikipédias ele tem artigo (`sl`), ano de nascimento (`b`), nacionalidades (`nat`) e prêmios registrados (`aw`). Os jogos pela seleção (`cap`) vêm incompletos no Wikidata e não são usados.
 
-- Rode no seu computador: `python3 tools/fama/fetch.py` (leva uns 20 a 30 minutos; dá para interromper e rodar de novo, porque ele continua de onde parou).
-- No ambiente de nuvem do Claude, o Wikidata limita as requisições (erro 429), por isso o script ainda não foi rodado até o fim.
-- Na Copa, a identificação usa o ano de nascimento (ano da Copa menos a idade). Na Europa e no Brasileirão, usa o país do jogador. Confira os casos de nome único (Pedro, Vitinha...).
+- `python3 tools/fama/fetch.py` (todas as bases) ou `python3 tools/fama/fetch.py europa copa ...`. Leva poucos minutos e é incremental.
+- Identificação: na Copa, pelo ano de nascimento; na Europa, no Brasileirão e na Libertadores, pelo país. Não encontrados ficam com `"q": null` (hoje: 14 da Europa, 30 do Brasileirão, 3 da Copa, quase todos apelidos como "Dibu Martínez").
+- Usado pela Nota AOD (`tools/nota`).
