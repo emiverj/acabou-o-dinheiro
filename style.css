@@ -866,3 +866,20 @@ body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 .pc-sp .sp-lenda{flex:none;margin-left:auto;font-size:16px;filter:drop-shadow(0 0 6px rgba(255,215,90,.7))}
 .pcard.gold .pc-sp,.pcard.silver .pc-sp{background:rgba(255,255,255,.28);border-color:rgba(0,0,0,.28)}
 .pcard.gold .pc-sp .sp-ic,.pcard.silver .pc-sp .sp-ic{box-shadow:0 0 0 2px rgba(0,0,0,.55)}
+/* leilão: faixa compacta do meu time ao lado dos lances */
+.my-needs{margin:12px 0 0;font-size:12.5px}
+.my-needs:empty{display:none}
+.nd-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.nd-t{font-weight:800;color:var(--muted);margin-right:2px}
+.nd{padding:3px 8px;border-radius:999px;border:1px solid var(--line2);background:var(--bg2);font-weight:700}
+.nd b{font-family:'IBM Plex Mono',monospace}
+.nd.ok{opacity:.5}
+.my-needs .fit{display:block;margin-top:6px;font-weight:800}
+.my-needs .fit.ok{color:var(--ok)} .my-needs .fit.near{color:var(--warn)} .my-needs .fit.bad{color:var(--bad)}
+/* primeira vez: guia rápido do leilão */
+.guide ol{margin:6px 0 14px 0;padding:0;list-style:none;counter-reset:g}
+.guide li{counter-increment:g;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px dashed var(--line)}
+.guide li:last-child{border-bottom:0}
+.guide li::before{content:counter(g);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#111;font-family:Anton;font-size:17px}
+.guide li > div > b{display:block;margin-bottom:2px}
+.guide li span{color:var(--muted);font-size:14px;line-height:1.45}
