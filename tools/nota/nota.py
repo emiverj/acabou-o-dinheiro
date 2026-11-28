@@ -2,7 +2,7 @@
 #
 # Ingredientes (cada um vira um escore padronizado dentro do grupo de posição: GOL, DEF, MEI, ATA):
 #   valor   valor de mercado (em milhões de euros, escala log)          ← planilha
-#   minutos minutos jogados na temporada / minutos possíveis do clube     ← planilha
+#   minutos minutos jogados na temporada / minutos possíveis do clube     ← planilha (ou, sem planilha, jogos / jogos do clube, da Wikipédia)
 #   ga90    gols + assistências por 90 minutos (só MEI e ATA)              ← planilha
 #   fama    em quantas Wikipédias o jogador tem artigo, descontada a idade ← automático (tools/fama/wikidata.json)
 #   atual   a nota que o jogo usa hoje (âncora; peso 0 para não depender dela)
@@ -49,6 +49,8 @@ def main(modo, aplicar):
             d = {'nome': pega(r, 'jogador'), 'clube': pega(r, 'clube'), 'valor_mi': pega(r, 'valor de mercado'), 'minutos': pega(r, 'minutos jogados'),
                  'minutos_possiveis': pega(r, 'minutos possíveis'), 'gols': pega(r, 'gols'), 'assist': pega(r, 'assistências')}
             if any(d[k] not in (None, '') for k in ('valor_mi', 'minutos')): dados[f"{d['nome']}|{d['clube']}"] = d
+    # sem planilha para o jogador: usa jogos e gols da temporada tirados da Wikipédia (tools/nota/wiki_stats.py)
+    fw = os.path.join(HERE, 'wiki_stats.json'); wiki = json.load(open(fw, encoding='utf-8')) if os.path.exists(fw) and modo == 'europa' else {}
     aj = {}
     faj = os.path.join(HERE, f'ajustes_{modo}.json')
     if os.path.exists(faj): aj = json.load(open(faj, encoding='utf-8'))
@@ -65,6 +67,10 @@ def main(modo, aplicar):
         if num(d.get('minutos')) and num(d.get('minutos_possiveis')): x['minutos'] = min(1, num(d['minutos']) / max(1, num(d['minutos_possiveis'])))
         if GRUPO[p['p']] in ('MEI', 'ATA') and num(d.get('minutos')) and num(d['minutos']) >= 450:
             x['ga90'] = ((num(d.get('gols')) or 0) + (num(d.get('assist')) or 0)) * 90 / num(d['minutos'])
+        wk = wiki.get(f"{p['n']}|{p['t']}")
+        if wk and 'minutos' not in x and wk.get('jogos_clube'):
+            x['minutos'] = min(1, wk['jogos'] / wk['jogos_clube'])  # participação: jogos do jogador / jogos do clube
+            if GRUPO[p['p']] in ('MEI', 'ATA') and wk['jogos'] >= 4: x['ga90'] = wk['gols'] / wk['jogos']  # gols por jogo
         ing.append(x)
     # padroniza por grupo de posição
     z = [dict() for _ in P]
