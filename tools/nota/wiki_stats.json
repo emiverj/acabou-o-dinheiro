@@ -1,0 +1,602 @@
+{
+"Gianluca Mancini|AS Roma": {
+"jogos": 9,
+"gols": 4,
+"jogos_clube": 20,
+"wiki": "Gianluca Mancini"
+},
+"Donyell Malen|AS Roma": {
+"jogos": 9,
+"gols": 20,
+"jogos_clube": 20,
+"wiki": "Donyell Malen"
+},
+"Kouadio Manu Koné|AS Roma": {
+"jogos": 20,
+"gols": 7,
+"jogos_clube": 20,
+"wiki": "Manu Koné"
+},
+"Bryan Cristante|AS Roma": {
+"jogos": 10,
+"gols": 2,
+"jogos_clube": 20,
+"wiki": "Bryan Cristante"
+},
+"Mario Hermoso|AS Roma": {
+"jogos": 7,
+"gols": 10,
+"jogos_clube": 20,
+"wiki": "Mario Hermoso"
+},
+"Boubacar Kamara|Aston Villa": {
+"jogos": 17,
+"gols": 0,
+"jogos_clube": 67,
+"wiki": "Boubacar Kamara"
+},
+"Pau Torres|Aston Villa": {
+"jogos": 20,
+"gols": 8,
+"jogos_clube": 67,
+"wiki": "Pau Torres"
+},
+"Marco Carnesecchi|Atalanta": {
+"jogos": 14,
+"gols": 0,
+"jogos_clube": 42,
+"wiki": "Marco Carnesecchi"
+},
+"Charles De Ketelaere|Atalanta": {
+"jogos": 12,
+"gols": 2,
+"jogos_clube": 42,
+"wiki": "Charles De Ketelaere"
+},
+"Unai Simón|Athletic Club": {
+"jogos": 0,
+"gols": 1,
+"jogos_clube": 0,
+"wiki": "Unai Simón"
+},
+"Morten Hjulmand|Atlético de Madrid": {
+"jogos": 11,
+"gols": 5,
+"jogos_clube": 24,
+"wiki": "Morten Hjulmand"
+},
+"Dávid Hancko|Atlético de Madrid": {
+"jogos": 24,
+"gols": 12,
+"jogos_clube": 24,
+"wiki": "Dávid Hancko"
+},
+"Álex Baena|Atlético de Madrid": {
+"jogos": 19,
+"gols": 16,
+"jogos_clube": 24,
+"wiki": "Álex Baena"
+},
+"Ademola Lookman|Atlético de Madrid": {
+"jogos": 14,
+"gols": 3,
+"jogos_clube": 24,
+"wiki": "Ademola Lookman"
+},
+"Giuliano|Atlético de Madrid": {
+"jogos": 16,
+"gols": 7,
+"jogos_clube": 24,
+"wiki": "Giuliano Simeone"
+},
+"Koke|Atlético de Madrid": {
+"jogos": 7,
+"gols": 7,
+"jogos_clube": 24,
+"wiki": "Koke"
+},
+"Robin Le Normand|Atlético de Madrid": {
+"jogos": 9,
+"gols": 6,
+"jogos_clube": 24,
+"wiki": "Robin Le Normand"
+},
+"Patrik Schick|Bayer Leverkusen": {
+"jogos": 9,
+"gols": 24,
+"jogos_clube": 28,
+"wiki": "Patrik Schick"
+},
+"Harry Kane|Bayern de Munique": {
+"jogos": 16,
+"gols": 17,
+"jogos_clube": 49,
+"wiki": "Harry Kane"
+},
+"Michael Olise|Bayern de Munique": {
+"jogos": 14,
+"gols": 19,
+"jogos_clube": 49,
+"wiki": "Michael Olise"
+},
+"Luis Díaz|Bayern de Munique": {
+"jogos": 10,
+"gols": 6,
+"jogos_clube": 49,
+"wiki": "Luis Díaz"
+},
+"Jamal Musiala|Bayern de Munique": {
+"jogos": 3,
+"gols": 3,
+"jogos_clube": 49,
+"wiki": "Jamal Musiala"
+},
+"Konrad Laimer|Bayern de Munique": {
+"jogos": 14,
+"gols": 7,
+"jogos_clube": 49,
+"wiki": "Konrad Laimer"
+},
+"Serge Gnabry|Bayern de Munique": {
+"jogos": 12,
+"gols": 3,
+"jogos_clube": 49,
+"wiki": "Serge Gnabry"
+},
+"Alphonso Davies|Bayern de Munique": {
+"jogos": 8,
+"gols": 9,
+"jogos_clube": 49,
+"wiki": "Alphonso Davies"
+},
+"Nathaniel Brown|Bayern de Munique": {
+"jogos": 10,
+"gols": 7,
+"jogos_clube": 49,
+"wiki": "Nathaniel Brown"
+},
+"Nico Schlotterbeck|Borussia Dortmund": {
+"jogos": 12,
+"gols": 1,
+"jogos_clube": 38,
+"wiki": "Nico Schlotterbeck"
+},
+"Julian Ryerson|Borussia Dortmund": {
+"jogos": 8,
+"gols": 9,
+"jogos_clube": 38,
+"wiki": "Julian Ryerson"
+},
+"Marcel Sabitzer|Borussia Dortmund": {
+"jogos": 5,
+"gols": 11,
+"jogos_clube": 38,
+"wiki": "Marcel Sabitzer"
+},
+"Maximilian Beier|Borussia Dortmund": {
+"jogos": 12,
+"gols": 9,
+"jogos_clube": 38,
+"wiki": "Maximilian Beier"
+},
+"Luka Vušković|Brighton": {
+"jogos": 48,
+"gols": 15,
+"jogos_clube": 48,
+"wiki": "Luka Vušković"
+},
+"Dean Henderson|Crystal Palace": {
+"jogos": 7,
+"gols": 2,
+"jogos_clube": 14,
+"wiki": "Dean Henderson"
+},
+"Ismaïla Sarr|Crystal Palace": {
+"jogos": 2,
+"gols": 3,
+"jogos_clube": 14,
+"wiki": "Ismaïla Sarr"
+},
+"Jean-Philippe Mateta|Crystal Palace": {
+"jogos": 3,
+"gols": 6,
+"jogos_clube": 14,
+"wiki": "Jean-Philippe Mateta"
+},
+"Mason Greenwood|Fenerbahçe": {
+"jogos": 22,
+"gols": 11,
+"jogos_clube": 23,
+"wiki": "Mason Greenwood"
+},
+"Ederson|Fenerbahçe": {
+"jogos": 18,
+"gols": 0,
+"jogos_clube": 23,
+"wiki": "Ederson"
+},
+"Romelu Lukaku|Fenerbahçe": {
+"jogos": 16,
+"gols": 1,
+"jogos_clube": 23,
+"wiki": "Romelu Lukaku"
+},
+"Mattéo Guendouzi|Fenerbahçe": {
+"jogos": 22,
+"gols": 2,
+"jogos_clube": 23,
+"wiki": "Mattéo Guendouzi"
+},
+"Milan Škriniar|Fenerbahçe": {
+"jogos": 23,
+"gols": 2,
+"jogos_clube": 23,
+"wiki": "Milan Škriniar"
+},
+"Pedro Gonçalves|Fiorentina": {
+"jogos": 2,
+"gols": 7,
+"jogos_clube": 45,
+"wiki": "Pedro Gonçalves"
+},
+"Lautaro Martínez|Inter": {
+"jogos": 11,
+"gols": 7,
+"jogos_clube": 15,
+"wiki": "Lautaro Martínez"
+},
+"Federico Dimarco|Inter": {
+"jogos": 11,
+"gols": 6,
+"jogos_clube": 15,
+"wiki": "Federico Dimarco"
+},
+"Alessandro Bastoni|Inter": {
+"jogos": 15,
+"gols": 1,
+"jogos_clube": 15,
+"wiki": "Alessandro Bastoni"
+},
+"Manuel Akanji|Inter": {
+"jogos": 10,
+"gols": 10,
+"jogos_clube": 15,
+"wiki": "Manuel Akanji"
+},
+"Piotr Zieliński|Inter": {
+"jogos": 11,
+"gols": 7,
+"jogos_clube": 15,
+"wiki": "Piotr Zieliński"
+},
+"Henrikh Mkhitaryan|Inter": {
+"jogos": 7,
+"gols": 4,
+"jogos_clube": 15,
+"wiki": "Henrikh Mkhitaryan"
+},
+"Manuel Locatelli|Juventus": {
+"jogos": 3,
+"gols": 0,
+"jogos_clube": 46,
+"wiki": "Manuel Locatelli"
+},
+"Khéphren Thuram|Juventus": {
+"jogos": 0,
+"gols": 0,
+"jogos_clube": 46,
+"wiki": "Khéphren Thuram"
+},
+"Pierre Kalulu|Juventus": {
+"jogos": 6,
+"gols": 12,
+"jogos_clube": 46,
+"wiki": "Pierre Kalulu"
+},
+"Virgil van Dijk|Liverpool": {
+"jogos": 14,
+"gols": 3,
+"jogos_clube": 19,
+"wiki": "Virgil van Dijk"
+},
+"Alisson|Liverpool": {
+"jogos": 11,
+"gols": 5,
+"jogos_clube": 19,
+"wiki": "Alisson Becker"
+},
+"Dominik Szoboszlai|Liverpool": {
+"jogos": 11,
+"gols": 6,
+"jogos_clube": 19,
+"wiki": "Dominik Szoboszlai"
+},
+"Alexander Isak|Liverpool": {
+"jogos": 19,
+"gols": 7,
+"jogos_clube": 19,
+"wiki": "Alexander Isak"
+},
+"Bradley Barcola|Liverpool": {
+"jogos": 9,
+"gols": 10,
+"jogos_clube": 19,
+"wiki": "Bradley Barcola"
+},
+"Ryan Gravenberch|Liverpool": {
+"jogos": 6,
+"gols": 6,
+"jogos_clube": 19,
+"wiki": "Ryan Gravenberch"
+},
+"Alexis Mac Allister|Liverpool": {
+"jogos": 14,
+"gols": 9,
+"jogos_clube": 19,
+"wiki": "Alexis Mac Allister"
+},
+"Giorgi Mamardashvili|Liverpool": {
+"jogos": 2,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Giorgi Mamardashvili"
+},
+"Jeremie Frimpong|Liverpool": {
+"jogos": 4,
+"gols": 7,
+"jogos_clube": 19,
+"wiki": "Jeremie Frimpong"
+},
+"Corentin Tolisso|Lyon": {
+"jogos": 11,
+"gols": 8,
+"jogos_clube": 47,
+"wiki": "Corentin Tolisso"
+},
+"Dominik Greif|Lyon": {
+"jogos": 13,
+"gols": 0,
+"jogos_clube": 47,
+"wiki": "Dominik Greif"
+},
+"Bryan Mbeumo|Manchester United": {
+"jogos": 46,
+"gols": 88,
+"jogos_clube": 72,
+"wiki": "Mbeumo"
+},
+"Matheus Cunha|Manchester United": {
+"jogos": 72,
+"gols": 110,
+"jogos_clube": 72,
+"wiki": "Cunha"
+},
+"Lewis Hall|Newcastle": {
+"jogos": 15,
+"gols": 0,
+"jogos_clube": 70,
+"wiki": "Lewis Hall"
+},
+"Nico González|Newcastle": {
+"jogos": 10,
+"gols": 0,
+"jogos_clube": 70,
+"wiki": "Nico González"
+},
+"Vitinha|PSG": {
+"jogos": 25,
+"gols": 10,
+"jogos_clube": 25,
+"wiki": "Vitinha"
+},
+"Khvicha Kvaratskhelia|PSG": {
+"jogos": 8,
+"gols": 5,
+"jogos_clube": 25,
+"wiki": "Khvicha Kvaratskhelia"
+},
+"Nuno Mendes|PSG": {
+"jogos": 6,
+"gols": 1,
+"jogos_clube": 25,
+"wiki": "Nuno Mendes"
+},
+"Fabián Ruiz|PSG": {
+"jogos": 16,
+"gols": 10,
+"jogos_clube": 25,
+"wiki": "Fabián Ruiz"
+},
+"Désiré Doué|PSG": {
+"jogos": 22,
+"gols": 11,
+"jogos_clube": 25,
+"wiki": "Désiré Doué"
+},
+"Ferran Torres|PSG": {
+"jogos": 14,
+"gols": 7,
+"jogos_clube": 25,
+"wiki": "Ferran Torres"
+},
+"Warren Zaïre-Emery|PSG": {
+"jogos": 11,
+"gols": 3,
+"jogos_clube": 25,
+"wiki": "Warren Zaïre-Emery"
+},
+"Matvey Safonov|PSG": {
+"jogos": 16,
+"gols": 0,
+"jogos_clube": 25,
+"wiki": "Matvey Safonov"
+},
+"Maghnes Akliouche|PSG": {
+"jogos": 9,
+"gols": 8,
+"jogos_clube": 25,
+"wiki": "Maghnes Akliouche"
+},
+"Nicolas Seiwald|RB Leipzig": {
+"jogos": 4,
+"gols": 8,
+"jogos_clube": 47,
+"wiki": "Nicolas Seiwald"
+},
+"Castello Lukeba|RB Leipzig": {
+"jogos": 11,
+"gols": 0,
+"jogos_clube": 47,
+"wiki": "Castello Lukeba"
+},
+"Thibaut Courtois|Real Madrid": {
+"jogos": 18,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Thibaut Courtois"
+},
+"Jude Bellingham|Real Madrid": {
+"jogos": 19,
+"gols": 7,
+"jogos_clube": 19,
+"wiki": "Jude Bellingham"
+},
+"Federico Valverde|Real Madrid": {
+"jogos": 4,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Federico Valverde"
+},
+"Trent Alexander-Arnold|Real Madrid": {
+"jogos": 9,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Trent Alexander-Arnold"
+},
+"Aurélien Tchouaméni|Real Madrid": {
+"jogos": 12,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Aurélien Tchouaméni"
+},
+"Yan Diomande|Real Madrid": {
+"jogos": 8,
+"gols": 4,
+"jogos_clube": 19,
+"wiki": "Yan Diomande"
+},
+"Bernardo Silva|Real Madrid": {
+"jogos": 1,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Bernardo Silva"
+},
+"Ibrahima Konaté|Real Madrid": {
+"jogos": 16,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Ibrahima Konaté"
+},
+"Denzel Dumfries|Real Madrid": {
+"jogos": 11,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Denzel Dumfries"
+},
+"Antonio Rüdiger|Real Madrid": {
+"jogos": 4,
+"gols": 2,
+"jogos_clube": 19,
+"wiki": "Antonio Rüdiger"
+},
+"Arda Güler|Real Madrid": {
+"jogos": 4,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Arda Güler"
+},
+"Eduardo Camavinga|Real Madrid": {
+"jogos": 15,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Eduardo Camavinga"
+},
+"Álvaro Carreras|Real Madrid": {
+"jogos": 4,
+"gols": 1,
+"jogos_clube": 19,
+"wiki": "Álvaro Carreras"
+},
+"Brahim|Real Madrid": {
+"jogos": 16,
+"gols": 0,
+"jogos_clube": 19,
+"wiki": "Ibrahima Konaté"
+},
+"Álex Remiro|Real Sociedad": {
+"jogos": 0,
+"gols": 1,
+"jogos_clube": 47,
+"wiki": "Alex Remiro"
+},
+"Mattia Zaccagni|SS Lazio": {
+"jogos": 11,
+"gols": 2,
+"jogos_clube": 38,
+"wiki": "Mattia Zaccagni"
+},
+"Stanislav Lobotka|SSC Napoli": {
+"jogos": 11,
+"gols": 2,
+"jogos_clube": 13,
+"wiki": "Stanislav Lobotka"
+},
+"Amir Rrahmani|SSC Napoli": {
+"jogos": 8,
+"gols": 9,
+"jogos_clube": 13,
+"wiki": "Amir Rrahmani"
+},
+"Giovanni Di Lorenzo|SSC Napoli": {
+"jogos": 13,
+"gols": 0,
+"jogos_clube": 13,
+"wiki": "Giovanni Di Lorenzo"
+},
+"Alessandro Buongiorno|SSC Napoli": {
+"jogos": 0,
+"gols": 0,
+"jogos_clube": 13,
+"wiki": "Alessandro Buongiorno"
+},
+"Rodrigo Zalazar|Sporting CP": {
+"jogos": 9,
+"gols": 4,
+"jogos_clube": 79,
+"wiki": "Rodrigo Zalazar"
+},
+"Rui Silva|Sporting CP": {
+"jogos": 11,
+"gols": 0,
+"jogos_clube": 79,
+"wiki": "Rui Silva"
+},
+"Julian Chabot|VfB Stuttgart": {
+"jogos": 32,
+"gols": 10,
+"jogos_clube": 48,
+"wiki": "Jeff Chabot"
+},
+"Moleiro|Villarreal CF": {
+"jogos": 2,
+"gols": 0,
+"jogos_clube": 2,
+"wiki": "Alberto Moleiro"
+},
+"Gerard Moreno|Villarreal CF": {
+"jogos": 2,
+"gols": 1,
+"jogos_clube": 2,
+"wiki": "Gerard Moreno"
+}
+}
