@@ -653,14 +653,16 @@ function cardHTML(p, hide, scout) {
     <div class="pc-shirt">${jerseySVG(p.t, p.n)}</div>
     <div class="pc-name">${esc(p.n)}</div>
     ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
-    ${p.x ? spBlock(p) : `<div class="pc-traits">${p.o < t1 ? '' : (p.k && p.k[0] ? `<span>${esc(p.k[0])}</span>` : '')}</div>`}
+    ${p.x || E.habOf(p) ? spBlock(p) : `<div class="pc-traits">${p.o < t1 ? '' : (p.k && p.k[0] ? `<span>${esc(p.k[0])}</span>` : '')}</div>`}
     <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>${esc(MODES[state.settings.base].verLabel || 'Ano')}</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
   </div>`;
 }
 // especial: apelido em destaque + a habilidade que ele dá no jogo
+// com apelido: apelido em destaque e a habilidade embaixo; sem apelido: a habilidade em destaque e o efeito embaixo
 function spBlock(p) {
-  const h = E.HAB[E.habOf(p)];
-  return `<div class="pc-sp" title="${esc(p.x)}${h ? ' · ' + esc(h.n) + ': ' + esc(h.d) : ''}"><span class="sp-ic">${p.xi || specialIcon(p.x)}</span><span class="sp-tx"><b>${esc(p.x)}</b>${h ? `<small>${h.i} ${esc(h.n)}</small>` : ''}</span>${p.l ? '<span class="sp-lenda" title="Lenda: jogador histórico">👑</span>' : ''}</div>`;
+  const h = E.HAB[E.habOf(p)], tip = h ? esc(h.n) + ': ' + esc(h.d) : '';
+  const [ic, top, sub] = p.x ? [p.xi || specialIcon(p.x), esc(p.x), h ? `${h.i} ${esc(h.n)}` : ''] : [h.i, esc(h.n), esc(h.c || '')];
+  return `<div class="pc-sp${p.x ? '' : ' hab'}" title="${p.x ? esc(p.x) + (tip ? ' · ' + tip : '') : tip}"><span class="sp-ic">${ic}</span><span class="sp-tx"><b>${top}</b>${sub ? `<small>${sub}</small>` : ''}</span>${p.l ? '<span class="sp-lenda" title="Lenda: jogador histórico">👑</span>' : ''}</div>`;
 }
 // nomes longos diminuem a fonte em vez de quebrar linha (a carta fica sempre da mesma altura)
 function shrinkToFit(el, min) { if (!el) return; let fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 1 && fs > min) { fs -= 1; el.style.fontSize = fs + 'px'; } }
@@ -1114,7 +1116,7 @@ function squadStatsHTML(t, formation, lineup) {
     if (id == null) return '';
     const p = P(id), pos = slotsF[i] ? slotsF[i].pos : p.p;
     const cells = p.p === 'GK' ? `<td colspan="6" class="gkc">Goleiro: conta o overall</td>` : p.s.map(v => `<td class="${cls(v)}">${v}</td>`).join('');
-    return `<tr><td class="ps">${E.POS_PT[pos] || pos}</td><td class="nm">${esc(dn(p))}${p.x ? ` <span title="${esc(p.x)}${E.habOf(p) ? ' · ' + esc(E.HAB[E.habOf(p)].n) + ': ' + esc(E.HAB[E.habOf(p)].d) : ''}">${p.xi || '★'}</span>` : ''}</td><td class="ov">${p.o}</td>${cells}</tr>`;
+    return `<tr><td class="ps">${E.POS_PT[pos] || pos}</td><td class="nm">${esc(dn(p))}${p.x || E.habOf(p) ? ` <span title="${p.x ? esc(p.x) + ' · ' : ''}${E.habOf(p) ? esc(E.HAB[E.habOf(p)].n) + ': ' + esc(E.HAB[E.habOf(p)].d) : ''}">${p.xi || E.HAB[E.habOf(p)].i}</span>` : ''}</td><td class="ov">${p.o}</td>${cells}</tr>`;
   }).join('');
   return `<div class="sq-force"><span>⚔️ Ataque <b>${R(st.a)}</b></span><span>⚙️ Meio <b>${R(st.m)}</b></span><span>🛡️ Defesa <b>${R(st.d)}</b></span></div>
     <div class="sq-wrap"><table class="sq-stats"><thead><tr><th>Pos</th><th class="nm">Jogador</th><th>OVR</th><th>RIT</th><th>FIN</th><th>PAS</th><th>DRI</th><th>DEF</th><th>FIS</th></tr></thead><tbody>${rows}</tbody></table></div>`;

@@ -4,7 +4,7 @@
 #   python3 tools/planilha_especiais.py importar   → lê tools/especiais.xlsx, grava tools/especiais.json e aplica nas bases
 #
 # Na planilha, edite só as colunas Apelido, Emoji e Habilidade (a lista de habilidades vem pronta no menu da célula).
-# Apagar o apelido de uma linha tira o especial daquela carta. Para dar especial a uma carta nova, acrescente uma linha
+# Sem apelido, a carta mostra a habilidade em destaque (o emoji é ignorado). Sem apelido e sem habilidade, a carta deixa de ser especial. Para dar especial a uma carta nova, acrescente uma linha
 # com Chave no formato "Nome|Clube" (Europa/Brasileirão) ou "Nome|Seleção-ou-Clube|Ano" (Copa/Libertadores).
 import json, os, re, sys
 from openpyxl import Workbook, load_workbook
@@ -27,7 +27,7 @@ def habilidades():
     # lê o catálogo HAB direto do engine.js (id, nome, ícone, descrição)
     src = open(os.path.join(ROOT, 'engine.js'), encoding='utf-8').read()
     bloco = src[src.index('export const HAB = {'):]; bloco = bloco[:bloco.index('\n};')]
-    return [(m[0], m[1], m[2], m[3]) for m in re.findall(r"(\w+): \{ n: '([^']+)', i: '([^']+)', d: '([^']+)' \}", bloco)]
+    return [(m[0], m[1], m[2], m[3]) for m in re.findall(r"(\w+): \{ n: '([^']+)', i: '([^']+)', d: '([^']+)'", bloco)]
 
 def exportar():
     E = json.load(open(FJSON, encoding='utf-8')); H = habilidades(); nome = {h[0]: f'{h[2]} {h[1]}' for h in H}
@@ -40,9 +40,9 @@ def exportar():
             k = f"{p['n']}|{p['t']}" + (f"|{p['y']}" if ver else '')
             if k not in E or k in vistos: continue
             vistos.add(k); e = E[k]
-            ws.append([modo, p['n'], p['t'], p.get('y') or '', p['o'], POS.get(p['p'], p['p']), e['x'], e['xi'], nome.get(e.get('h'), ''), k])
+            ws.append([modo, p['n'], p['t'], p.get('y') or '', p['o'], POS.get(p['p'], p['p']), e.get('x', ''), e.get('xi', ''), nome.get(e.get('h'), ''), k])
     for k, e in E.items():  # especiais cuja carta não está em nenhuma base (nome ou clube mudou)
-        if k not in vistos: ws.append(['(sem carta)', k.split('|')[0], k.split('|')[1], '', '', '', e['x'], e['xi'], nome.get(e.get('h'), ''), k])
+        if k not in vistos: ws.append(['(sem carta)', k.split('|')[0], k.split('|')[1], '', '', '', e.get('x', ''), e.get('xi', ''), nome.get(e.get('h'), ''), k])
     # aparência e menu de habilidades
     for c in ws[1]: c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='1F3A5F')
     for col, w in zip('ABCDEFGHIJ', [14, 26, 22, 7, 7, 9, 24, 8, 20, 40]): ws.column_dimensions[col].width = w
@@ -66,11 +66,11 @@ def importar():
     E = {}; avisos = []
     for r in ws.iter_rows(min_row=2, values_only=True):
         if not r or not r[9]: continue
-        k, x, xi, h = str(r[9]).strip(), (r[6] or '').strip(), (r[7] or '').strip(), (r[8] or '').strip()
-        if not x: continue  # sem apelido: a carta perde o especial
+        k, x, xi, h = str(r[9]).strip(), str(r[6] or '').strip().strip('"“”'), str(r[7] or '').strip(), str(r[8] or '').strip()
         hid = por_nome.get(h.lower()) if h else None
         if h and not hid: avisos.append(f'habilidade desconhecida "{h}" em {k}')
-        E[k] = {'x': x, 'xi': xi or '★'} | ({'h': hid} if hid else {})
+        if not x and not hid: continue  # sem apelido e sem habilidade: a carta deixa de ser especial
+        E[k] = ({'x': x, 'xi': xi or '★'} if x else {}) | ({'h': hid} if hid else {})
     open(FJSON, 'w', encoding='utf-8').write(json.dumps(E, ensure_ascii=False, indent=0))
     print('especiais.json:', len(E), 'especiais'); [print('  aviso:', a) for a in avisos]
     import importlib.util as u

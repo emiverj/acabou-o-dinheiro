@@ -14,12 +14,12 @@ def run(only=None):
         for d in D:
             key = f"{d['n']}|{d['t']}" + (f"|{d['y']}" if copa else '')
             old = d.get('x'); e = ESP.get(key)
-            if old in TRAITS and (not e or e['x'] != old) and old not in d.get('k', []): d['k'] = (d.get('k') or []) + [old]
-            if e:
-                d['x'], d['xi'] = e['x'], e['xi']; n += 1
-                if e.get('h'): d['hb'] = e['h']
-                else: d.pop('hb', None)
-            else: d.pop('x', None); d.pop('xi', None); d.pop('hb', None)
+            if old in TRAITS and (not e or e.get('x') != old) and old not in d.get('k', []): d['k'] = (d.get('k') or []) + [old]
+            if e and e.get('x'): d['x'], d['xi'] = e['x'], e['xi']; n += 1
+            else: d.pop('x', None); d.pop('xi', None)
+            # habilidade vale com ou sem apelido (sem apelido, a carta mostra a habilidade em destaque)
+            if e and e.get('h'): d['hb'] = e['h']
+            else: d.pop('hb', None)
         open(p, 'w', encoding='utf-8').write(s[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + s[j:])
         print(f, n, 'especiais')
 if __name__ == '__main__': run()

@@ -213,17 +213,17 @@ function botLocks(state) {
 /* Habilidades especiais: cada carta especial tem uma (campo hb). Só valem com o jogador entre os titulares.
    Bônus de setor entram na força do time (aparecem na comparação de setores); os de gol mexem na chance de gol da partida, com teto. */
 export const HAB = {
-  artilheiro: { n: 'Faro de gol', i: '🎯', d: 'Aparece muito mais na hora do gol. Time: +4% de chance de gol.' },
-  decisivo: { n: 'Jogo grande', i: '🏆', d: 'No mata-mata e na última rodada: time +10% de chance de gol e ele aparece mais nos gols.' },
-  garcom: { n: 'Visão de jogo', i: '🎼', d: '+1 no meio-campo e muito mais assistências.' },
-  batedor: { n: 'Bola parada', i: '💥', d: 'Cobra faltas e pênaltis: mais gols de falta. Time: +3% de chance de gol.' },
-  driblador: { n: 'Drible', i: '🌀', d: 'Cava mais pênaltis. Time: +5% de chance de gol.' },
-  velocista: { n: 'Arrancada', i: '🚀', d: 'Time: +5% de chance de gol, ou +10% jogando no contra-ataque.' },
-  cabeceador: { n: 'Dono da área', i: '🗿', d: 'Marca muito mais de cabeça. Com jogo aéreo ou pelas pontas: time +5% de chance de gol.' },
-  motor: { n: 'Pulmão', i: '⚙️', d: '+0,5 no meio e +0,5 na defesa (+1 no meio com pressão alta).' },
-  xerife: { n: 'Xerife', i: '🛡️', d: '+1 na defesa e o adversário marca menos de cabeça.' },
-  paredao: { n: 'Paredão', i: '🧤', d: 'No gol: adversário −7% de chance de gol e mais pênaltis defendidos.' },
-  lider: { n: 'Liderança', i: '©️', d: '+0,4 no ataque, no meio e na defesa.' },
+  artilheiro: { n: 'Faro de gol', i: '🎯', d: 'Aparece muito mais na hora do gol. Time: +4% de chance de gol.', c: 'Marca mais · +4% de gol' },
+  decisivo: { n: 'Jogo grande', i: '🏆', d: 'No mata-mata e na última rodada: time +10% de chance de gol e ele aparece mais nos gols.', c: 'Cresce no mata-mata' },
+  garcom: { n: 'Visão de jogo', i: '🎼', d: '+1 no meio-campo e muito mais assistências.', c: '+1 no meio · mais assistências' },
+  batedor: { n: 'Bola parada', i: '💥', d: 'Cobra faltas e pênaltis: mais gols de falta. Time: +3% de chance de gol.', c: 'Cobra faltas e pênaltis' },
+  driblador: { n: 'Drible', i: '🌀', d: 'Cava mais pênaltis. Time: +5% de chance de gol.', c: 'Cava pênaltis · +5% de gol' },
+  velocista: { n: 'Arrancada', i: '🚀', d: 'Time: +5% de chance de gol, ou +10% jogando no contra-ataque.', c: '+5% de gol · +10% no contra' },
+  cabeceador: { n: 'Dono da área', i: '🗿', d: 'Marca muito mais de cabeça. Com jogo aéreo ou pelas pontas: time +5% de chance de gol.', c: 'Gols de cabeça · jogo aéreo' },
+  motor: { n: 'Pulmão', i: '⚙️', d: '+0,5 no meio e +0,5 na defesa (+1 no meio com pressão alta).', c: '+0,5 no meio e na defesa' },
+  xerife: { n: 'Xerife', i: '🛡️', d: '+1 na defesa e o adversário marca menos de cabeça.', c: '+1 na defesa · corta cabeçadas' },
+  paredao: { n: 'Paredão', i: '🧤', d: 'No gol: adversário −7% de chance de gol e mais pênaltis defendidos.', c: 'Adversário −7% de gol' },
+  lider: { n: 'Liderança', i: '©️', d: '+0,4 no ataque, no meio e na defesa.', c: '+0,4 em todos os setores' },
 };
 export const habOf = p => p && p.hb && HAB[p.hb] ? p.hb : null;
 // bônus de setor das habilidades: somam, mas cada setor ganha no máximo +1,5
