@@ -3,7 +3,7 @@
 #   python3 tools/liberta/planilha.py importar   → reescreve lendas.py com a planilha e gera players_liberta.js (build.py)
 # Colunas editáveis: Jogador, País, Clube, Ano, Posição, Outras posições, Nota e Ação ("remover" tira a carta).
 # Para acrescentar uma carta, preencha uma linha nova no fim. Posições: GOL ZAG LE LD ALE ALD VOL MC MEI ME MD PE PD ATA SA.
-import collections, os, subprocess, sys
+import collections, json, os, subprocess, sys
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
@@ -27,12 +27,19 @@ def ler_lendas():
 def exportar():
     R = sorted(ler_lendas(), key=lambda r: (r['y'], r['t'], -r['o'], r['n']))
     wb = Workbook(); ws = wb.active; ws.title = 'Cartas'
-    ws.append(['Ano do título', 'Clube campeão', 'Jogador', 'País', 'Posição', 'Outras posições', 'Nota', 'Ação', 'Comentário'])
-    for r in R: ws.append([r['y'], r['t'], r['n'], r['c'], PT[r['p']], ' '.join(PT[x] for x in r['a']), r['o'], '', ''])
+    ws.append(['Ano do título', 'Clube campeão', 'Jogador', 'País', 'Posição', 'Outras posições', 'Nota', 'Ação', 'Comentário', 'Conferência'])
+    V = json.load(open(os.path.join(HERE, 'verificacao.json'))) if os.path.exists(os.path.join(HERE, 'verificacao.json')) else {}
+    WEB = set(json.load(open(os.path.join(HERE, 'conferidos_web.json')))) if os.path.exists(os.path.join(HERE, 'conferidos_web.json')) else set()
+    def conf(r):
+        k = f"{r['n']}|{r['t']}|{r['y']}"
+        if k in WEB: return '✓ conferido na web (escalação/notícias)'
+        return {'confirmado': '✓ Wikidata: estava no clube nesse ano'}.get((V.get(k) or {}).get('status'), 'sem confirmação automática (cadastro incompleto na Wikidata)')
+    for r in R: ws.append([r['y'], r['t'], r['n'], r['c'], PT[r['p']], ' '.join(PT[x] for x in r['a']), r['o'], '', '', conf(r)])
     for c in ws[1]: c.font = Font(bold=True, color='FFFFFF'); c.fill = PatternFill('solid', fgColor='3A1F6B')
-    for col, w in zip('ABCDEFGHI', [9, 22, 28, 12, 9, 14, 7, 11, 40]): ws.column_dimensions[col].width = w
+    for col, w in zip('ABCDEFGHIJ', [9, 22, 28, 12, 9, 14, 7, 11, 40, 44]): ws.column_dimensions[col].width = w
     for row in ws.iter_rows(min_row=2):
-        for c in row: c.fill = PatternFill('solid', fgColor='FFF4CC') if c.column > 2 else PatternFill()
+        for c in row: c.fill = PatternFill('solid', fgColor='FFF4CC') if 2 < c.column < 10 else PatternFill()
+        row[9].font = Font(color='1F7A3A' if str(row[9].value).startswith('✓') else '999999')
     ws.freeze_panes = 'D2'; ws.auto_filter.ref = ws.dimensions
     dv = DataValidation(type='list', formula1='"remover"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'H2:H{ws.max_row + 300}')
     dp = DataValidation(type='list', formula1='"' + ','.join(PT.values()) + '"', allow_blank=False); ws.add_data_validation(dp); dp.add(f'E2:E{ws.max_row + 300}')

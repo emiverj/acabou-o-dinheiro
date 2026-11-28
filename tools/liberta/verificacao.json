@@ -1,0 +1,1856 @@
+{
+"Alberto Spencer|Peñarol|1960": {
+"status": "confirmado",
+"q": "Q918388"
+},
+"Alberto Spencer|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q918388"
+},
+"Alberto Spencer|Peñarol|1966": {
+"status": "confirmado",
+"q": "Q918388"
+},
+"Luis Maidana|Peñarol|1960": {
+"status": "confirmado",
+"q": "Q1298658"
+},
+"Luis Maidana|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q1298658"
+},
+"William Martínez|Peñarol|1960": {
+"status": "confirmado",
+"q": "Q977165"
+},
+"William Martínez|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q977165"
+},
+"Néstor Gonçalves|Peñarol|1960": {
+"status": "confirmado",
+"q": "Q2006606"
+},
+"Néstor Gonçalves|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q2006606"
+},
+"Néstor Gonçalves|Peñarol|1966": {
+"status": "confirmado",
+"q": "Q2006606"
+},
+"Luis Cubilla|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q555204"
+},
+"Luis Cubilla|Nacional|1971": {
+"status": "confirmado",
+"q": "Q555204"
+},
+"José Sasía|Peñarol|1961": {
+"status": "confirmado",
+"q": "Q2628435"
+},
+"Pedro Rocha|Peñarol|1966": {
+"status": "confirmado",
+"q": "Q516417"
+},
+"Ladislao Mazurkiewicz|Peñarol|1966": {
+"status": "confirmado",
+"q": "Q608126"
+},
+"Juan Joya|Peñarol|1966": {
+"status": "confirmado",
+"q": "Q2312052"
+},
+"Pelé|Santos|1962": {
+"status": "confirmado",
+"q": "Q12897"
+},
+"Pelé|Santos|1963": {
+"status": "confirmado",
+"q": "Q12897"
+},
+"Coutinho|Santos|1962": {
+"status": "confirmado",
+"q": "Q612073"
+},
+"Coutinho|Santos|1963": {
+"status": "confirmado",
+"q": "Q612073"
+},
+"Pepe|Santos|1962": {
+"status": "confirmado",
+"q": "Q509491"
+},
+"Pepe|Santos|1963": {
+"status": "confirmado",
+"q": "Q509491"
+},
+"Zito|Santos|1962": {
+"status": "confirmado",
+"q": "Q372092"
+},
+"Zito|Santos|1963": {
+"status": "confirmado",
+"q": "Q372092"
+},
+"Gilmar|Santos|1962": {
+"status": "confirmado",
+"q": "Q257606"
+},
+"Gilmar|Santos|1963": {
+"status": "confirmado",
+"q": "Q257606"
+},
+"Mauro Ramos|Santos|1962": {
+"status": "confirmado",
+"q": "Q463460"
+},
+"Mauro Ramos|Santos|1963": {
+"status": "confirmado",
+"q": "Q463460"
+},
+"Dorval|Santos|1962": {
+"status": "outro_periodo",
+"q": "Q2445366",
+"periodos": [
+[
+1965,
+1967
+]
+]
+},
+"Dorval|Santos|1963": {
+"status": "outro_periodo",
+"q": "Q2445366",
+"periodos": [
+[
+1965,
+1967
+]
+]
+},
+"Mengálvio|Santos|1962": {
+"status": "outro_periodo",
+"q": "Q2565981",
+"periodos": [
+[
+1969,
+1969
+]
+]
+},
+"Mengálvio|Santos|1963": {
+"status": "outro_periodo",
+"q": "Q2565981",
+"periodos": [
+[
+1969,
+1969
+]
+]
+},
+"Lima|Santos|1962": {
+"status": "confirmado",
+"q": "Q2449583"
+},
+"Lima|Santos|1963": {
+"status": "confirmado",
+"q": "Q2449583"
+},
+"Miguel Ángel Santoro|Independiente|1964": {
+"status": "confirmado",
+"q": "Q577910"
+},
+"Miguel Ángel Santoro|Independiente|1965": {
+"status": "confirmado",
+"q": "Q577910"
+},
+"Miguel Ángel Santoro|Independiente|1972": {
+"status": "confirmado",
+"q": "Q577910"
+},
+"Miguel Ángel Santoro|Independiente|1973": {
+"status": "confirmado",
+"q": "Q577910"
+},
+"Miguel Ángel Santoro|Independiente|1974": {
+"status": "confirmado",
+"q": "Q577910"
+},
+"Raúl Bernao|Independiente|1964": {
+"status": "confirmado",
+"q": "Q610064"
+},
+"Raúl Bernao|Independiente|1965": {
+"status": "confirmado",
+"q": "Q610064"
+},
+"Mario Rodríguez|Independiente|1964": {
+"status": "confirmado",
+"q": "Q10326478"
+},
+"Raúl Savoy|Independiente|1964": {
+"status": "clube_sem_datas",
+"q": "Q6101038"
+},
+"Tomás Rolan|Independiente|1964": {
+"status": "clube_sem_datas",
+"q": "Q10383124"
+},
+"Roberto Perfumo|Racing|1967": {
+"status": "confirmado",
+"q": "Q734558"
+},
+"Alfio Basile|Racing|1967": {
+"status": "confirmado",
+"q": "Q462819"
+},
+"Juan Carlos Cárdenas|Racing|1967": {
+"status": "confirmado",
+"q": "Q3810791"
+},
+"Agustín Cejas|Racing|1967": {
+"status": "confirmado",
+"q": "Q2617906"
+},
+"Humberto Maschio|Racing|1967": {
+"status": "confirmado",
+"q": "Q934402"
+},
+"Juan Ramón Verón|Estudiantes|1968": {
+"status": "confirmado",
+"q": "Q1389230"
+},
+"Juan Ramón Verón|Estudiantes|1969": {
+"status": "confirmado",
+"q": "Q1389230"
+},
+"Juan Ramón Verón|Estudiantes|1970": {
+"status": "confirmado",
+"q": "Q1389230"
+},
+"Carlos Bilardo|Estudiantes|1968": {
+"status": "confirmado",
+"q": "Q360765"
+},
+"Carlos Bilardo|Estudiantes|1969": {
+"status": "confirmado",
+"q": "Q360765"
+},
+"Carlos Bilardo|Estudiantes|1970": {
+"status": "confirmado",
+"q": "Q360765"
+},
+"Alberto Poletti|Estudiantes|1968": {
+"status": "sem_registro",
+"q": null
+},
+"Alberto Poletti|Estudiantes|1969": {
+"status": "sem_registro",
+"q": null
+},
+"Alberto Poletti|Estudiantes|1970": {
+"status": "sem_registro",
+"q": null
+},
+"Ramón Aguirre Suárez|Estudiantes|1968": {
+"status": "confirmado",
+"q": "Q7290431"
+},
+"Ramón Aguirre Suárez|Estudiantes|1969": {
+"status": "confirmado",
+"q": "Q7290431"
+},
+"Ramón Aguirre Suárez|Estudiantes|1970": {
+"status": "confirmado",
+"q": "Q7290431"
+},
+"Oscar Malbernat|Estudiantes|1968": {
+"status": "confirmado",
+"q": "Q736584"
+},
+"Oscar Malbernat|Estudiantes|1969": {
+"status": "confirmado",
+"q": "Q736584"
+},
+"Oscar Malbernat|Estudiantes|1970": {
+"status": "confirmado",
+"q": "Q736584"
+},
+"Marcos Conigliaro|Estudiantes|1968": {
+"status": "confirmado",
+"q": "Q3846637"
+},
+"Marcos Conigliaro|Estudiantes|1969": {
+"status": "confirmado",
+"q": "Q3846637"
+},
+"Luis Artime|Nacional|1971": {
+"status": "confirmado",
+"q": "Q690387"
+},
+"Atilio Ancheta|Nacional|1971": {
+"status": "confirmado",
+"q": "Q755895"
+},
+"Manga|Nacional|1971": {
+"status": "confirmado",
+"q": "Q984275"
+},
+"Víctor Espárrago|Nacional|1971": {
+"status": "confirmado",
+"q": "Q1345108"
+},
+"Ricardo Bochini|Independiente|1973": {
+"status": "confirmado",
+"q": "Q318304"
+},
+"Ricardo Bochini|Independiente|1974": {
+"status": "confirmado",
+"q": "Q318304"
+},
+"Ricardo Bochini|Independiente|1975": {
+"status": "confirmado",
+"q": "Q318304"
+},
+"Ricardo Bochini|Independiente|1984": {
+"status": "confirmado",
+"q": "Q318304"
+},
+"Daniel Bertoni|Independiente|1973": {
+"status": "confirmado",
+"q": "Q446923"
+},
+"Daniel Bertoni|Independiente|1974": {
+"status": "confirmado",
+"q": "Q446923"
+},
+"Daniel Bertoni|Independiente|1975": {
+"status": "confirmado",
+"q": "Q446923"
+},
+"Ricardo Pavoni|Independiente|1972": {
+"status": "confirmado",
+"q": "Q781385"
+},
+"Ricardo Pavoni|Independiente|1973": {
+"status": "confirmado",
+"q": "Q781385"
+},
+"Ricardo Pavoni|Independiente|1974": {
+"status": "confirmado",
+"q": "Q781385"
+},
+"Ricardo Pavoni|Independiente|1975": {
+"status": "confirmado",
+"q": "Q781385"
+},
+"Francisco Sá|Independiente|1972": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Francisco Sá|Independiente|1973": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Francisco Sá|Independiente|1974": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Francisco Sá|Independiente|1975": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Francisco Sá|Boca Juniors|1977": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Francisco Sá|Boca Juniors|1978": {
+"status": "confirmado",
+"q": "Q677135"
+},
+"Agustín Balbuena|Independiente|1972": {
+"status": "confirmado",
+"q": "Q969550"
+},
+"Agustín Balbuena|Independiente|1973": {
+"status": "confirmado",
+"q": "Q969550"
+},
+"Rubén Galván|Independiente|1973": {
+"status": "confirmado",
+"q": "Q923286"
+},
+"Rubén Galván|Independiente|1974": {
+"status": "confirmado",
+"q": "Q923286"
+},
+"Nelinho|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q919825"
+},
+"Jairzinho|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q210102"
+},
+"Joãozinho|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q1617994"
+},
+"Palhinha|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q2570605"
+},
+"Wilson Piazza|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q535520"
+},
+"Dirceu Lopes|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q2570335"
+},
+"Raul Plassmann|Cruzeiro|1976": {
+"status": "confirmado",
+"q": "Q1616952"
+},
+"Hugo Gatti|Boca Juniors|1977": {
+"status": "confirmado",
+"q": "Q116650"
+},
+"Hugo Gatti|Boca Juniors|1978": {
+"status": "confirmado",
+"q": "Q116650"
+},
+"Roberto Mouzo|Boca Juniors|1977": {
+"status": "confirmado",
+"q": "Q937809"
+},
+"Roberto Mouzo|Boca Juniors|1978": {
+"status": "confirmado",
+"q": "Q937809"
+},
+"Vicente Pernía|Boca Juniors|1977": {
+"status": "confirmado",
+"q": "Q3065508"
+},
+"Vicente Pernía|Boca Juniors|1978": {
+"status": "confirmado",
+"q": "Q3065508"
+},
+"Ernesto Mastrángelo|Boca Juniors|1977": {
+"status": "confirmado",
+"q": "Q3057275"
+},
+"Ever Hugo Almeida|Olimpia|1979": {
+"status": "confirmado",
+"q": "Q2731629"
+},
+"Ever Hugo Almeida|Olimpia|1990": {
+"status": "confirmado",
+"q": "Q2731629"
+},
+"Waldemar Victorino|Nacional|1980": {
+"status": "confirmado",
+"q": "Q976595"
+},
+"Rodolfo Rodríguez|Nacional|1980": {
+"status": "confirmado",
+"q": "Q443423"
+},
+"Hugo de León|Nacional|1980": {
+"status": "confirmado",
+"q": "Q2087275"
+},
+"Hugo de León|Nacional|1988": {
+"status": "confirmado",
+"q": "Q2087275"
+},
+"Hugo de León|Grêmio|1983": {
+"status": "confirmado",
+"q": "Q2087275"
+},
+"Zico|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q47526"
+},
+"Júnior|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q311424"
+},
+"Leandro|Flamengo|1981": {
+"status": "sem_registro",
+"q": null
+},
+"Adílio|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q380405"
+},
+"Andrade|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q2520149"
+},
+"Nunes|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q2448647"
+},
+"Tita|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q1353800"
+},
+"Mozer|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q927507"
+},
+"Raul Plassmann|Flamengo|1981": {
+"status": "confirmado",
+"q": "Q1616952"
+},
+"Lico|Flamengo|1981": {
+"status": "sem_registro",
+"q": null
+},
+"Fernando Morena|Peñarol|1982": {
+"status": "confirmado",
+"q": "Q543368"
+},
+"Venancio Ramos|Peñarol|1982": {
+"status": "confirmado",
+"q": "Q977220"
+},
+"Santiago Ostolaza|Nacional|1988": {
+"status": "confirmado",
+"q": "Q1366132"
+},
+"Jorge Seré|Nacional|1988": {
+"status": "confirmado",
+"q": "Q1984552"
+},
+"Renato Gaúcho|Grêmio|1983": {
+"status": "confirmado",
+"q": "Q1345763"
+},
+"Mazarópi|Grêmio|1983": {
+"status": "confirmado",
+"q": "Q2449611"
+},
+"Tarciso|Grêmio|1983": {
+"status": "confirmado",
+"q": "Q1988696"
+},
+"Jorge Burruchaga|Independiente|1984": {
+"status": "confirmado",
+"q": "Q313774"
+},
+"Enzo Trossero|Independiente|1984": {
+"status": "confirmado",
+"q": "Q921404"
+},
+"Ricardo Giusti|Independiente|1984": {
+"status": "confirmado",
+"q": "Q721996"
+},
+"Claudio Marangoni|Independiente|1984": {
+"status": "confirmado",
+"q": "Q2006562"
+},
+"Claudio Borghi|Argentinos Juniors|1985": {
+"status": "confirmado",
+"q": "Q516805"
+},
+"Sergio Batista|Argentinos Juniors|1985": {
+"status": "confirmado",
+"q": "Q318195"
+},
+"Enrique Vidallé|Argentinos Juniors|1985": {
+"status": "confirmado",
+"q": "Q2459785"
+},
+"Norberto Alonso|River Plate|1986": {
+"status": "confirmado",
+"q": "Q94949"
+},
+"Nery Pumpido|River Plate|1986": {
+"status": "confirmado",
+"q": "Q461838"
+},
+"Oscar Ruggeri|River Plate|1986": {
+"status": "confirmado",
+"q": "Q346942"
+},
+"Antonio Alzamendi|River Plate|1986": {
+"status": "confirmado",
+"q": "Q467967"
+},
+"Juan Gilberto Funes|River Plate|1986": {
+"status": "confirmado",
+"q": "Q2460408"
+},
+"Héctor Enrique|River Plate|1986": {
+"status": "confirmado",
+"q": "Q516743"
+},
+"Américo Gallego|River Plate|1986": {
+"status": "confirmado",
+"q": "Q465487"
+},
+"Diego Aguirre|Peñarol|1987": {
+"status": "confirmado",
+"q": "Q1220376"
+},
+"René Higuita|Atlético Nacional|1989": {
+"status": "confirmado",
+"q": "Q237494"
+},
+"Andrés Escobar|Atlético Nacional|1989": {
+"status": "confirmado",
+"q": "Q210616"
+},
+"Leonel Álvarez|Atlético Nacional|1989": {
+"status": "confirmado",
+"q": "Q720014"
+},
+"Albeiro Usuriaga|Atlético Nacional|1989": {
+"status": "confirmado",
+"q": "Q2448967"
+},
+"Luis Fernando Herrera|Atlético Nacional|1989": {
+"status": "confirmado",
+"q": "Q936134"
+},
+"Raúl Vicente Amarilla|Olimpia|1990": {
+"status": "confirmado",
+"q": "Q47731"
+},
+"Jaime Pizarro|Colo-Colo|1991": {
+"status": "confirmado",
+"q": "Q547441"
+},
+"Marcelo Barticciotto|Colo-Colo|1991": {
+"status": "confirmado",
+"q": "Q3289656"
+},
+"Daniel Morón|Colo-Colo|1991": {
+"status": "confirmado",
+"q": "Q2330436"
+},
+"Gabriel Mendoza|Colo-Colo|1991": {
+"status": "confirmado",
+"q": "Q938447"
+},
+"Raí|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q312895"
+},
+"Zetti|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q196897"
+},
+"Zetti|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q196897"
+},
+"Cafu|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q178683"
+},
+"Cafu|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q178683"
+},
+"Müller|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q381729"
+},
+"Müller|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q381729"
+},
+"Palhinha|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q979528"
+},
+"Palhinha|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q979528"
+},
+"Toninho Cerezo|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q552917"
+},
+"Ronaldão|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q929023"
+},
+"Ronaldão|São Paulo|1993": {
+"status": "confirmado",
+"q": "Q929023"
+},
+"Antônio Carlos|São Paulo|1992": {
+"status": "sem_registro",
+"q": null
+},
+"Leonardo|São Paulo|1993": {
+"status": "outro_periodo",
+"q": "Q1271370",
+"periodos": [
+[
+2009,
+2011
+]
+]
+},
+"Pintado|São Paulo|1992": {
+"status": "confirmado",
+"q": "Q2092969"
+},
+"José Luis Chilavert|Vélez Sarsfield|1994": {
+"status": "confirmado",
+"q": "Q216312"
+},
+"Omar Asad|Vélez Sarsfield|1994": {
+"status": "confirmado",
+"q": "Q2437399"
+},
+"Roberto Trotta|Vélez Sarsfield|1994": {
+"status": "confirmado",
+"q": "Q1174368"
+},
+"Christian Bassedas|Vélez Sarsfield|1994": {
+"status": "confirmado",
+"q": "Q548328"
+},
+"José Oscar Flores|Vélez Sarsfield|1994": {
+"status": "confirmado",
+"q": "Q2551098"
+},
+"Mário Jardel|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q317863"
+},
+"Paulo Nunes|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q2734022"
+},
+"Paulo Nunes|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q2734022"
+},
+"Danrlei|Grêmio|1995": {
+"status": "sem_registro",
+"q": null
+},
+"Francisco Arce|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q264228"
+},
+"Francisco Arce|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q264228"
+},
+"Adílson Batista|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q380411"
+},
+"Dinho|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q2429057"
+},
+"Carlos Miguel|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q2397321"
+},
+"Roger|Grêmio|1995": {
+"status": "sem_registro",
+"q": null
+},
+"Catalino Rivarola|Grêmio|1995": {
+"status": "confirmado",
+"q": "Q2565211"
+},
+"Enzo Francescoli|River Plate|1996": {
+"status": "confirmado",
+"q": "Q210083"
+},
+"Hernán Crespo|River Plate|1996": {
+"status": "confirmado",
+"q": "Q160206"
+},
+"Ariel Ortega|River Plate|1996": {
+"status": "confirmado",
+"q": "Q296965"
+},
+"Marcelo Gallardo|River Plate|1996": {
+"status": "confirmado",
+"q": "Q266507"
+},
+"Matías Almeyda|River Plate|1996": {
+"status": "confirmado",
+"q": "Q359494"
+},
+"Germán Burgos|River Plate|1996": {
+"status": "confirmado",
+"q": "Q350288"
+},
+"Celso Ayala|River Plate|1996": {
+"status": "confirmado",
+"q": "Q704960"
+},
+"Juan Pablo Sorín|River Plate|1996": {
+"status": "confirmado",
+"q": "Q220746"
+},
+"Hernán Díaz|River Plate|1996": {
+"status": "confirmado",
+"q": "Q2604244"
+},
+"Dida|Cruzeiro|1997": {
+"status": "confirmado",
+"q": "Q188544"
+},
+"Ricardinho|Cruzeiro|1997": {
+"status": "confirmado",
+"q": "Q180889"
+},
+"Marcelo Ramos|Cruzeiro|1997": {
+"status": "outro_periodo",
+"q": "Q928137",
+"periodos": [
+[
+1995,
+1996
+],
+[
+1996,
+1996
+],
+[
+1998,
+1999
+],
+[
+2002,
+2003
+]
+]
+},
+"Elivélton|Cruzeiro|1997": {
+"status": "confirmado",
+"q": "Q47766"
+},
+"Juninho Pernambucano|Vasco|1998": {
+"status": "confirmado",
+"q": "Q203451"
+},
+"Luizão|Vasco|1998": {
+"status": "confirmado",
+"q": "Q350756"
+},
+"Luizão|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q350756"
+},
+"Donizete|Vasco|1998": {
+"status": "sem_registro",
+"q": null
+},
+"Felipe|Vasco|1998": {
+"status": "confirmado",
+"q": "Q2579383"
+},
+"Carlos Germano|Vasco|1998": {
+"status": "confirmado",
+"q": "Q2469877"
+},
+"Mauro Galvão|Vasco|1998": {
+"status": "confirmado",
+"q": "Q928184"
+},
+"Pedrinho|Vasco|1998": {
+"status": "confirmado",
+"q": "Q2602055"
+},
+"Marcos|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q342474"
+},
+"Alex|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q507815"
+},
+"Zinho|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q204555"
+},
+"César Sampaio|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q316436"
+},
+"Oséas|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q197578"
+},
+"Evair|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q195426"
+},
+"Júnior Baiano|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q440945"
+},
+"Roque Júnior|Palmeiras|1999": {
+"status": "confirmado",
+"q": "Q315831"
+},
+"Júnior|Palmeiras|1999": {
+"status": "sem_registro",
+"q": null
+},
+"Juan Román Riquelme|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q192965"
+},
+"Juan Román Riquelme|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q192965"
+},
+"Juan Román Riquelme|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q192965"
+},
+"Martín Palermo|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q208436"
+},
+"Martín Palermo|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q208436"
+},
+"Óscar Córdoba|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q293267"
+},
+"Óscar Córdoba|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q293267"
+},
+"Walter Samuel|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q193702"
+},
+"Jorge Bermúdez|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q2583266"
+},
+"Jorge Bermúdez|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q2583266"
+},
+"Hugo Ibarra|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q2085243"
+},
+"Hugo Ibarra|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q2085243"
+},
+"Hugo Ibarra|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q2085243"
+},
+"Sebastián Battaglia|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q437282"
+},
+"Sebastián Battaglia|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q437282"
+},
+"Sebastián Battaglia|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q437282"
+},
+"Sebastián Battaglia|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q437282"
+},
+"Marcelo Delgado|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q507163"
+},
+"Marcelo Delgado|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q507163"
+},
+"Marcelo Delgado|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q507163"
+},
+"Guillermo Barros Schelotto|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q509165"
+},
+"Guillermo Barros Schelotto|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q509165"
+},
+"Guillermo Barros Schelotto|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q509165"
+},
+"Mauricio Serna|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q2383612"
+},
+"Mauricio Serna|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q2383612"
+},
+"Aníbal Matellán|Boca Juniors|2000": {
+"status": "confirmado",
+"q": "Q615168"
+},
+"Aníbal Matellán|Boca Juniors|2001": {
+"status": "confirmado",
+"q": "Q615168"
+},
+"Carlos Tevez|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q50600"
+},
+"Rolando Schiavi|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q1355593"
+},
+"Roberto Abbondanzieri|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q296961"
+},
+"Clemente Rodríguez|Boca Juniors|2003": {
+"status": "confirmado",
+"q": "Q310727"
+},
+"Ricardo Tavarelli|Olimpia|2002": {
+"status": "confirmado",
+"q": "Q999718"
+},
+"Julio César Cáceres|Olimpia|2002": {
+"status": "confirmado",
+"q": "Q316728"
+},
+"Sergio Órteman|Olimpia|2002": {
+"status": "confirmado",
+"q": "Q1751471"
+},
+"Richart Báez|Olimpia|2002": {
+"status": "confirmado",
+"q": "Q530286"
+},
+"Juan Carlos Henao|Once Caldas|2004": {
+"status": "confirmado",
+"q": "Q960226"
+},
+"Jhon Viáfara|Once Caldas|2004": {
+"status": "confirmado",
+"q": "Q2499195"
+},
+"Rogério Ceni|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q1249859"
+},
+"Diego Lugano|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q373547"
+},
+"Fabão|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q2314727"
+},
+"Cicinho|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q221798"
+},
+"Danilo|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q555391"
+},
+"Amoroso|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q309731"
+},
+"Mineiro|São Paulo|2005": {
+"status": "confirmado",
+"q": "Q312687"
+},
+"Josué|São Paulo|2005": {
+"status": "sem_registro",
+"q": null
+},
+"Júnior|São Paulo|2005": {
+"status": "sem_registro",
+"q": null
+},
+"Fernandão|Internacional|2006": {
+"status": "confirmado",
+"q": "Q664053"
+},
+"Rafael Sóbis|Internacional|2006": {
+"status": "confirmado",
+"q": "Q350493"
+},
+"Rafael Sóbis|Internacional|2010": {
+"status": "confirmado",
+"q": "Q350493"
+},
+"Iarley|Internacional|2006": {
+"status": "confirmado",
+"q": "Q2066580"
+},
+"Clemer|Internacional|2006": {
+"status": "confirmado",
+"q": "Q1132464"
+},
+"Índio|Internacional|2006": {
+"status": "confirmado",
+"q": "Q4282220"
+},
+"Índio|Internacional|2010": {
+"status": "confirmado",
+"q": "Q4282220"
+},
+"Fabiano Eller|Internacional|2006": {
+"status": "confirmado",
+"q": "Q503242"
+},
+"Tinga|Internacional|2006": {
+"status": "confirmado",
+"q": "Q531080"
+},
+"Tinga|Internacional|2010": {
+"status": "confirmado",
+"q": "Q531080"
+},
+"Jorge Wagner|Internacional|2006": {
+"status": "confirmado",
+"q": "Q601752"
+},
+"Rodrigo Palacio|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q310635"
+},
+"Ever Banega|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q19392"
+},
+"Mauricio Caranta|Boca Juniors|2007": {
+"status": "confirmado",
+"q": "Q2539014"
+},
+"José Francisco Cevallos|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q2322197"
+},
+"Joffre Guerrón|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q2457820"
+},
+"Claudio Bieler|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q582521"
+},
+"Damián Manso|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q736416"
+},
+"Patricio Urrutia|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q710219"
+},
+"Norberto Araujo|LDU Quito|2008": {
+"status": "confirmado",
+"q": "Q2525342"
+},
+"Juan Sebastián Verón|Estudiantes|2009": {
+"status": "confirmado",
+"q": "Q46502"
+},
+"Mauro Boselli|Estudiantes|2009": {
+"status": "confirmado",
+"q": "Q561087"
+},
+"Leandro Desábato|Estudiantes|2009": {
+"status": "confirmado",
+"q": "Q2662218"
+},
+"Mariano Andújar|Estudiantes|2009": {
+"status": "confirmado",
+"q": "Q321321"
+},
+"Enzo Pérez|Estudiantes|2009": {
+"status": "confirmado",
+"q": "Q926353"
+},
+"Enzo Pérez|River Plate|2018": {
+"status": "confirmado",
+"q": "Q926353"
+},
+"Andrés D'Alessandro|Internacional|2010": {
+"status": "confirmado",
+"q": "Q313741"
+},
+"Giuliano|Internacional|2010": {
+"status": "confirmado",
+"q": "Q713886"
+},
+"Leandro Damião|Internacional|2010": {
+"status": "confirmado",
+"q": "Q62733"
+},
+"Alecsandro|Internacional|2010": {
+"status": "confirmado",
+"q": "Q2002761"
+},
+"Bolívar|Internacional|2010": {
+"status": "confirmado",
+"q": "Q1248192"
+},
+"Kléber|Internacional|2010": {
+"status": "sem_registro",
+"q": null
+},
+"Sandro|Internacional|2010": {
+"status": "confirmado",
+"q": "Q59255"
+},
+"Renan|Internacional|2010": {
+"status": "confirmado",
+"q": "Q371215"
+},
+"Neymar|Santos|2011": {
+"status": "confirmado",
+"q": "Q142794"
+},
+"Paulo Henrique Ganso|Santos|2011": {
+"status": "confirmado",
+"q": "Q313835"
+},
+"Paulo Henrique Ganso|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Elano|Santos|2011": {
+"status": "confirmado",
+"q": "Q207407"
+},
+"Arouca|Santos|2011": {
+"status": "confirmado",
+"q": "Q2722553"
+},
+"Rafael Cabral|Santos|2011": {
+"status": "confirmado",
+"q": "Q615668"
+},
+"Edu Dracena|Santos|2011": {
+"status": "confirmado",
+"q": "Q559474"
+},
+"Durval|Santos|2011": {
+"status": "confirmado",
+"q": "Q1185500"
+},
+"Danilo|Santos|2011": {
+"status": "confirmado",
+"q": "Q437329"
+},
+"Danilo|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q437329"
+},
+"Léo|Santos|2011": {
+"status": "sem_registro",
+"q": null
+},
+"Cássio|Corinthians|2012": {
+"status": "sem_registro",
+"q": null
+},
+"Emerson Sheik|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q59870"
+},
+"Paulinho|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q73082"
+},
+"Ralf|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q73018"
+},
+"Danilo|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q555391"
+},
+"Chicão|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q2352244"
+},
+"Leandro Castán|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q1573556"
+},
+"Fábio Santos|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q2316179"
+},
+"Alessandro|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q2735135"
+},
+"Jorge Henrique|Corinthians|2012": {
+"status": "confirmado",
+"q": "Q2352258"
+},
+"Ronaldinho|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q39444"
+},
+"Victor|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q563649"
+},
+"Diego Tardelli|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q905206"
+},
+"Jô|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q314099"
+},
+"Bernard|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q137242"
+},
+"Réver|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q1363213"
+},
+"Leonardo Silva|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q3830364"
+},
+"Marcos Rocha|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q218611"
+},
+"Marcos Rocha|Palmeiras|2020": {
+"status": "sem_registro",
+"q": null
+},
+"Marcos Rocha|Palmeiras|2021": {
+"status": "sem_registro",
+"q": null
+},
+"Pierre|Atlético-MG|2013": {
+"status": "confirmado",
+"q": "Q6158497"
+},
+"Néstor Ortigoza|San Lorenzo|2014": {
+"status": "confirmado",
+"q": "Q462230"
+},
+"Leandro Romagnoli|San Lorenzo|2014": {
+"status": "confirmado",
+"q": "Q372755"
+},
+"Sebastián Torrico|San Lorenzo|2014": {
+"status": "confirmado",
+"q": "Q3476914"
+},
+"Juan Mercier|San Lorenzo|2014": {
+"status": "confirmado",
+"q": "Q2420778"
+},
+"Marcelo Barovero|River Plate|2015": {
+"status": "confirmado",
+"q": "Q1640486"
+},
+"Carlos Sánchez|River Plate|2015": {
+"status": "confirmado",
+"q": "Q5041766"
+},
+"Leonardo Ponzio|River Plate|2015": {
+"status": "confirmado",
+"q": "Q964030"
+},
+"Leonardo Ponzio|River Plate|2018": {
+"status": "confirmado",
+"q": "Q964030"
+},
+"Lucas Alario|River Plate|2015": {
+"status": "confirmado",
+"q": "Q5981833"
+},
+"Rodrigo Mora|River Plate|2015": {
+"status": "confirmado",
+"q": "Q965316"
+},
+"Teófilo Gutiérrez|River Plate|2015": {
+"status": "confirmado",
+"q": "Q369056"
+},
+"Ramiro Funes Mori|River Plate|2015": {
+"status": "confirmado",
+"q": "Q401554"
+},
+"Matías Kranevitter|River Plate|2015": {
+"status": "confirmado",
+"q": "Q3559484"
+},
+"Leonel Vangioni|River Plate|2015": {
+"status": "confirmado",
+"q": "Q2001995"
+},
+"Gabriel Mercado|River Plate|2015": {
+"status": "confirmado",
+"q": "Q1372491"
+},
+"Franco Armani|Atlético Nacional|2016": {
+"status": "confirmado",
+"q": "Q5484508"
+},
+"Franco Armani|River Plate|2018": {
+"status": "confirmado",
+"q": "Q5484508"
+},
+"Marlos Moreno|Atlético Nacional|2016": {
+"status": "confirmado",
+"q": "Q20994192"
+},
+"Miguel Borja|Atlético Nacional|2016": {
+"status": "confirmado",
+"q": "Q4094820"
+},
+"Macnelly Torres|Atlético Nacional|2016": {
+"status": "outro_periodo",
+"q": "Q2723797",
+"periodos": [
+[
+2011,
+2013
+],
+[
+2020,
+2021
+]
+]
+},
+"Davinson Sánchez|Atlético Nacional|2016": {
+"status": "confirmado",
+"q": "Q20737387"
+},
+"Orlando Berrío|Atlético Nacional|2016": {
+"status": "confirmado",
+"q": "Q6053031"
+},
+"Luan|Grêmio|2017": {
+"status": "sem_registro",
+"q": null
+},
+"Arthur|Grêmio|2017": {
+"status": "sem_registro",
+"q": null
+},
+"Pedro Geromel|Grêmio|2017": {
+"status": "confirmado",
+"q": "Q266410"
+},
+"Walter Kannemann|Grêmio|2017": {
+"status": "confirmado",
+"q": "Q3612361"
+},
+"Marcelo Grohe|Grêmio|2017": {
+"status": "confirmado",
+"q": "Q1408157"
+},
+"Fernandinho|Grêmio|2017": {
+"status": "outro_periodo",
+"q": "Q3840503",
+"periodos": [
+[
+2014,
+2015
+]
+]
+},
+"Lucas Barrios|Grêmio|2017": {
+"status": "confirmado",
+"q": "Q154623"
+},
+"Everton|Grêmio|2017": {
+"status": "outro_periodo",
+"q": "Q488139",
+"periodos": [
+[
+2020,
+null
+]
+]
+},
+"Bruno Cortez|Grêmio|2017": {
+"status": "confirmado",
+"q": "Q2476736"
+},
+"Gonzalo Martínez|River Plate|2018": {
+"status": "confirmado",
+"q": "Q5883075"
+},
+"Lucas Pratto|River Plate|2018": {
+"status": "sem_registro",
+"q": null
+},
+"Juan Fernando Quintero|River Plate|2018": {
+"status": "confirmado",
+"q": "Q2092409"
+},
+"Exequiel Palacios|River Plate|2018": {
+"status": "confirmado",
+"q": "Q19345715"
+},
+"Ignacio Fernández|River Plate|2018": {
+"status": "confirmado",
+"q": "Q6447402"
+},
+"Rafael Santos Borré|River Plate|2018": {
+"status": "confirmado",
+"q": "Q18719633"
+},
+"Javier Pinola|River Plate|2018": {
+"status": "sem_registro",
+"q": null
+},
+"Gonzalo Montiel|River Plate|2018": {
+"status": "confirmado",
+"q": "Q26255087"
+},
+"Milton Casco|River Plate|2018": {
+"status": "sem_registro",
+"q": null
+},
+"Gabriel Barbosa|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q13646572"
+},
+"Gabriel Barbosa|Flamengo|2022": {
+"status": "confirmado",
+"q": "Q13646572"
+},
+"Bruno Henrique|Flamengo|2019": {
+"status": "sem_registro",
+"q": null
+},
+"Bruno Henrique|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"Giorgian de Arrascaeta|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q13578003"
+},
+"Giorgian de Arrascaeta|Flamengo|2022": {
+"status": "confirmado",
+"q": "Q13578003"
+},
+"Giorgian de Arrascaeta|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q13578003"
+},
+"Everton Ribeiro|Flamengo|2019": {
+"status": "clube_sem_datas",
+"q": "Q4025436"
+},
+"Everton Ribeiro|Flamengo|2022": {
+"status": "clube_sem_datas",
+"q": "Q4025436"
+},
+"Gerson|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q18617137"
+},
+"Filipe Luís|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q350547"
+},
+"Filipe Luís|Flamengo|2022": {
+"status": "confirmado",
+"q": "Q350547"
+},
+"Rafinha|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q174926"
+},
+"Rodrigo Caio|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q3438450"
+},
+"Pablo Marí|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q7121685"
+},
+"Diego Alves|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q313082"
+},
+"Willian Arão|Flamengo|2019": {
+"status": "confirmado",
+"q": "Q2035459"
+},
+"Weverton|Palmeiras|2020": {
+"status": "confirmado",
+"q": "Q8040741"
+},
+"Weverton|Palmeiras|2021": {
+"status": "confirmado",
+"q": "Q8040741"
+},
+"Gustavo Gómez|Palmeiras|2020": {
+"status": "sem_registro",
+"q": null
+},
+"Gustavo Gómez|Palmeiras|2021": {
+"status": "sem_registro",
+"q": null
+},
+"Raphael Veiga|Palmeiras|2020": {
+"status": "confirmado",
+"q": "Q27443365"
+},
+"Raphael Veiga|Palmeiras|2021": {
+"status": "confirmado",
+"q": "Q27443365"
+},
+"Rony|Palmeiras|2020": {
+"status": "sem_registro",
+"q": null
+},
+"Rony|Palmeiras|2021": {
+"status": "sem_registro",
+"q": null
+},
+"Dudu|Palmeiras|2021": {
+"status": "confirmado",
+"q": "Q1341709"
+},
+"Danilo|Palmeiras|2020": {
+"status": "clube_sem_datas",
+"q": "Q99557093"
+},
+"Danilo|Palmeiras|2021": {
+"status": "clube_sem_datas",
+"q": "Q99557093"
+},
+"Zé Rafael|Palmeiras|2020": {
+"status": "sem_registro",
+"q": null
+},
+"Zé Rafael|Palmeiras|2021": {
+"status": "sem_registro",
+"q": null
+},
+"Gabriel Menino|Palmeiras|2020": {
+"status": "clube_sem_datas",
+"q": "Q60842145"
+},
+"Breno Lopes|Palmeiras|2020": {
+"status": "confirmado",
+"q": "Q101230488"
+},
+"Luiz Adriano|Palmeiras|2020": {
+"status": "confirmado",
+"q": "Q72904"
+},
+"Matías Viña|Palmeiras|2020": {
+"status": "confirmado",
+"q": "Q28663925"
+},
+"Gustavo Scarpa|Palmeiras|2021": {
+"status": "confirmado",
+"q": "Q19709176"
+},
+"Deyverson|Palmeiras|2021": {
+"status": "sem_registro",
+"q": null
+},
+"Pedro|Flamengo|2022": {
+"status": "sem_registro",
+"q": null
+},
+"Pedro|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"João Gomes|Flamengo|2022": {
+"status": "sem_registro",
+"q": null
+},
+"Santos|Flamengo|2022": {
+"status": "sem_registro",
+"q": null
+},
+"David Luiz|Flamengo|2022": {
+"status": "confirmado",
+"q": "Q193706"
+},
+"Léo Pereira|Flamengo|2022": {
+"status": "sem_registro",
+"q": null
+},
+"Léo Pereira|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"Rodinei|Flamengo|2022": {
+"status": "confirmado",
+"q": "Q20048828"
+},
+"Thiago Maia|Flamengo|2022": {
+"status": "sem_registro",
+"q": null
+},
+"Germán Cano|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Fábio|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"John Kennedy|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"André|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Marcelo|Fluminense|2023": {
+"status": "outro_periodo",
+"q": "Q84314202",
+"periodos": [
+[
+2019,
+2020
+]
+]
+},
+"Jhon Arias|Fluminense|2023": {
+"status": "confirmado",
+"q": "Q65378670"
+},
+"Keno|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Nino|Fluminense|2023": {
+"status": "clube_sem_datas",
+"q": "Q63871021"
+},
+"Felipe Melo|Fluminense|2023": {
+"status": "confirmado",
+"q": "Q204450"
+},
+"Samuel Xavier|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Matheus Martinelli|Fluminense|2023": {
+"status": "sem_registro",
+"q": null
+},
+"Luiz Henrique|Botafogo|2024": {
+"status": "confirmado",
+"q": "Q101764291"
+},
+"Thiago Almada|Botafogo|2024": {
+"status": "confirmado",
+"q": "Q57293140"
+},
+"Igor Jesus|Botafogo|2024": {
+"status": "confirmado",
+"q": "Q65030995"
+},
+"John|Botafogo|2024": {
+"status": "sem_registro",
+"q": null
+},
+"Alexander Barboza|Botafogo|2024": {
+"status": "sem_registro",
+"q": null
+},
+"Gregore|Botafogo|2024": {
+"status": "sem_registro",
+"q": null
+},
+"Marlon Freitas|Botafogo|2024": {
+"status": "sem_registro",
+"q": null
+},
+"Jefferson Savarino|Botafogo|2024": {
+"status": "confirmado",
+"q": "Q20735677"
+},
+"Alex Telles|Botafogo|2024": {
+"status": "confirmado",
+"q": "Q15214940"
+},
+"Vitinho|Botafogo|2024": {
+"status": "outro_periodo",
+"q": "Q14584722",
+"periodos": [
+[
+2011,
+2013
+]
+]
+},
+"Júnior Santos|Botafogo|2024": {
+"status": "sem_registro",
+"q": null
+},
+"Agustín Rossi|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"Guillermo Varela|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"Léo Ortiz|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q55816003"
+},
+"Alex Sandro|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q551192"
+},
+"Erick Pulgar|Flamengo|2025": {
+"status": "sem_registro",
+"q": null
+},
+"Jorginho|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q3810078"
+},
+"Nicolás de la Cruz|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q20994037"
+},
+"Jorge Carrascal|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q19362872"
+},
+"Samuel Lino|Flamengo|2025": {
+"status": "confirmado",
+"q": "Q67222776"
+}
+}

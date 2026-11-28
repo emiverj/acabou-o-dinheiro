@@ -24,6 +24,10 @@ Dorval | RW | RM | Brasil | Santos | 1962:85 1963:85
 Mengálvio | CM | CAM | Brasil | Santos | 1962:84 1963:84
 Lima | RB | LB CDM | Brasil | Santos | 1962:83 1963:84
 Miguel Ángel Santoro | GK | | Argentina | Independiente | 1964:84 1965:85 1972:86 1973:86 1974:85
+Raúl Bernao | RW | RM | Argentina | Independiente | 1964:85 1965:85
+Mario Rodríguez | ST | | Argentina | Independiente | 1964:84
+Raúl Savoy | LW | LM | Argentina | Independiente | 1964:83
+Tomás Rolan | LB | | Uruguai | Independiente | 1964:83
 Roberto Perfumo | CB | | Argentina | Racing | 1967:89
 Alfio Basile | CB | | Argentina | Racing | 1967:84
 Juan Carlos Cárdenas | ST | | Argentina | Racing | 1967:85
@@ -62,7 +66,7 @@ Ever Hugo Almeida | GK | | Uruguai | Olimpia | 1979:86 1990:85
 # ---------- anos 80 ----------
 Waldemar Victorino | ST | | Uruguai | Nacional | 1980:87
 Rodolfo Rodríguez | GK | | Uruguai | Nacional | 1980:86
-Hugo de León | CB | | Uruguai | Nacional | 1980:86
+Hugo de León | CB | | Uruguai | Nacional | 1980:86 1988:85
 Hugo de León | CB | | Uruguai | Grêmio | 1983:89
 Zico | CAM | CF | Brasil | Flamengo | 1981:97
 Júnior | LB | CM | Brasil | Flamengo | 1981:91
@@ -75,6 +79,9 @@ Mozer | CB | | Brasil | Flamengo | 1981:85
 Raul Plassmann | GK | | Brasil | Flamengo | 1981:86
 Lico | LW | LM | Brasil | Flamengo | 1981:84
 Fernando Morena | ST | | Uruguai | Peñarol | 1982:89
+Venancio Ramos | LW | RW | Uruguai | Peñarol | 1982:84
+Santiago Ostolaza | CM | CAM | Uruguai | Nacional | 1988:84
+Jorge Seré | GK | | Uruguai | Nacional | 1988:84
 Renato Gaúcho | RW | ST | Brasil | Grêmio | 1983:91
 Mazarópi | GK | | Brasil | Grêmio | 1983:84
 Tarciso | ST | RW | Brasil | Grêmio | 1983:84
@@ -176,6 +183,10 @@ Carlos Tevez | ST | CF | Argentina | Boca Juniors | 2003:91
 Rolando Schiavi | CB | | Argentina | Boca Juniors | 2003:84
 Roberto Abbondanzieri | GK | | Argentina | Boca Juniors | 2003:87
 Clemente Rodríguez | LB | | Argentina | Boca Juniors | 2003:83
+Ricardo Tavarelli | GK | | Paraguai | Olimpia | 2002:84
+Julio César Cáceres | CB | | Paraguai | Olimpia | 2002:84
+Sergio Órteman | CM | CAM | Uruguai | Olimpia | 2002:83
+Richart Báez | ST | | Paraguai | Olimpia | 2002:83
 Juan Carlos Henao | GK | | Colômbia | Once Caldas | 2004:84
 Jhon Viáfara | CDM | CM | Colômbia | Once Caldas | 2004:83
 Rogério Ceni | GK | | Brasil | São Paulo | 2005:91

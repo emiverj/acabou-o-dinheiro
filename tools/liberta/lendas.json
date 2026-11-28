@@ -133,16 +133,16 @@
 "pais": "Paraguai"
 },
 {
-"id": "Alex|Brasil",
+"id": "Marcos|Brasil",
 "busca": [
-"Alex"
+"Marcos"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Marcos|Brasil",
+"id": "Alex|Brasil",
 "busca": [
-"Marcos"
+"Alex"
 ],
 "pais": "Brasil"
 },
@@ -189,16 +189,16 @@
 "pais": "Argentina"
 },
 {
-"id": "Jairzinho|Brasil",
+"id": "Nelinho|Brasil",
 "busca": [
-"Jairzinho"
+"Nelinho"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Nelinho|Brasil",
+"id": "Jairzinho|Brasil",
 "busca": [
-"Nelinho"
+"Jairzinho"
 ],
 "pais": "Brasil"
 },
@@ -357,16 +357,16 @@
 "pais": "Uruguai"
 },
 {
-"id": "Dirceu Lopes|Brasil",
+"id": "Palhinha|Brasil|Cruzeiro",
 "busca": [
-"Dirceu Lopes"
+"Palhinha"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Palhinha|Brasil|Cruzeiro",
+"id": "Dirceu Lopes|Brasil",
 "busca": [
-"Palhinha"
+"Dirceu Lopes"
 ],
 "pais": "Brasil"
 },
@@ -413,18 +413,18 @@
 "pais": "Colômbia"
 },
 {
-"id": "Amoroso|Brasil",
-"busca": [
-"Amoroso"
-],
-"pais": "Brasil"
-},
-{
 "id": "Diego Lugano|Uruguai",
 "busca": [
 "Diego Lugano"
 ],
 "pais": "Uruguai"
+},
+{
+"id": "Amoroso|Brasil",
+"busca": [
+"Amoroso"
+],
+"pais": "Brasil"
 },
 {
 "id": "Cássio|Brasil",
@@ -462,18 +462,18 @@
 "pais": "Brasil"
 },
 {
-"id": "Gustavo Gómez|Paraguai",
-"busca": [
-"Gustavo Gómez"
-],
-"pais": "Paraguai"
-},
-{
 "id": "Weverton|Brasil",
 "busca": [
 "Weverton"
 ],
 "pais": "Brasil"
+},
+{
+"id": "Gustavo Gómez|Paraguai",
+"busca": [
+"Gustavo Gómez"
+],
+"pais": "Paraguai"
 },
 {
 "id": "Germán Cano|Argentina",
@@ -574,6 +574,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Toninho Cerezo|Brasil",
+"busca": [
+"Toninho Cerezo"
+],
+"pais": "Brasil"
+},
+{
 "id": "Leonardo|Brasil",
 "busca": [
 "Leonardo"
@@ -581,9 +588,9 @@
 "pais": "Brasil"
 },
 {
-"id": "Toninho Cerezo|Brasil",
+"id": "Paulo Nunes|Brasil",
 "busca": [
-"Toninho Cerezo"
+"Paulo Nunes"
 ],
 "pais": "Brasil"
 },
@@ -593,13 +600,6 @@
 "Francisco Arce"
 ],
 "pais": "Paraguai"
-},
-{
-"id": "Paulo Nunes|Brasil",
-"busca": [
-"Paulo Nunes"
-],
-"pais": "Brasil"
 },
 {
 "id": "Marcelo Gallardo|Argentina",
@@ -672,16 +672,16 @@
 "pais": "Colômbia"
 },
 {
-"id": "Filipe Luís|Brasil",
+"id": "Gerson|Brasil",
 "busca": [
-"Filipe Luís"
+"Gerson"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Gerson|Brasil",
+"id": "Filipe Luís|Brasil",
 "busca": [
-"Gerson"
+"Filipe Luís"
 ],
 "pais": "Brasil"
 },
@@ -742,16 +742,16 @@
 "pais": "Uruguai"
 },
 {
-"id": "Raul Plassmann|Brasil",
+"id": "Tita|Brasil",
 "busca": [
-"Raul Plassmann"
+"Tita"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Tita|Brasil",
+"id": "Raul Plassmann|Brasil",
 "busca": [
-"Tita"
+"Raul Plassmann"
 ],
 "pais": "Brasil"
 },
@@ -784,13 +784,6 @@
 "pais": "Brasil"
 },
 {
-"id": "Juan Pablo Sorín|Argentina",
-"busca": [
-"Juan Pablo Sorín"
-],
-"pais": "Argentina"
-},
-{
 "id": "Matías Almeyda|Argentina",
 "busca": [
 "Matías Almeyda"
@@ -798,11 +791,11 @@
 "pais": "Argentina"
 },
 {
-"id": "Felipe|Brasil",
+"id": "Juan Pablo Sorín|Argentina",
 "busca": [
-"Felipe"
+"Juan Pablo Sorín"
 ],
-"pais": "Brasil"
+"pais": "Argentina"
 },
 {
 "id": "Luizão|Brasil",
@@ -812,9 +805,9 @@
 "pais": "Brasil"
 },
 {
-"id": "César Sampaio|Brasil",
+"id": "Felipe|Brasil",
 "busca": [
-"César Sampaio"
+"Felipe"
 ],
 "pais": "Brasil"
 },
@@ -822,6 +815,13 @@
 "id": "Zinho|Brasil",
 "busca": [
 "Zinho"
+],
+"pais": "Brasil"
+},
+{
+"id": "César Sampaio|Brasil",
+"busca": [
+"César Sampaio"
 ],
 "pais": "Brasil"
 },
@@ -861,13 +861,6 @@
 "pais": "Argentina"
 },
 {
-"id": "Bernard|Brasil",
-"busca": [
-"Bernard"
-],
-"pais": "Brasil"
-},
-{
 "id": "Diego Tardelli|Brasil",
 "busca": [
 "Diego Tardelli"
@@ -882,11 +875,11 @@
 "pais": "Brasil"
 },
 {
-"id": "Carlos Sánchez|Uruguai",
+"id": "Bernard|Brasil",
 "busca": [
-"Carlos Sánchez"
+"Bernard"
 ],
-"pais": "Uruguai"
+"pais": "Brasil"
 },
 {
 "id": "Marcelo Barovero|Argentina",
@@ -894,6 +887,13 @@
 "Marcelo Barovero"
 ],
 "pais": "Argentina"
+},
+{
+"id": "Carlos Sánchez|Uruguai",
+"busca": [
+"Carlos Sánchez"
+],
+"pais": "Uruguai"
 },
 {
 "id": "Miguel Borja|Colômbia",
@@ -938,16 +938,16 @@
 "pais": "Brasil"
 },
 {
-"id": "André|Brasil",
+"id": "Fábio|Brasil",
 "busca": [
-"André"
+"Fábio"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Fábio|Brasil",
+"id": "André|Brasil",
 "busca": [
-"Fábio"
+"André"
 ],
 "pais": "Brasil"
 },
@@ -994,9 +994,9 @@
 "pais": "Brasil"
 },
 {
-"id": "Humberto Maschio|Argentina",
+"id": "Raúl Bernao|Argentina",
 "busca": [
-"Humberto Maschio"
+"Raúl Bernao"
 ],
 "pais": "Argentina"
 },
@@ -1004,6 +1004,13 @@
 "id": "Juan Carlos Cárdenas|Argentina",
 "busca": [
 "Juan Carlos Cárdenas"
+],
+"pais": "Argentina"
+},
+{
+"id": "Humberto Maschio|Argentina",
+"busca": [
+"Humberto Maschio"
 ],
 "pais": "Argentina"
 },
@@ -1029,16 +1036,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Claudio Marangoni|Argentina",
+"id": "Enzo Trossero|Argentina",
 "busca": [
-"Claudio Marangoni"
+"Enzo Trossero"
 ],
 "pais": "Argentina"
 },
 {
-"id": "Enzo Trossero|Argentina",
+"id": "Claudio Marangoni|Argentina",
 "busca": [
-"Enzo Trossero"
+"Claudio Marangoni"
 ],
 "pais": "Argentina"
 },
@@ -1092,18 +1099,18 @@
 "pais": "Brasil"
 },
 {
-"id": "Celso Ayala|Paraguai",
-"busca": [
-"Celso Ayala"
-],
-"pais": "Paraguai"
-},
-{
 "id": "Germán Burgos|Argentina",
 "busca": [
 "Germán Burgos"
 ],
 "pais": "Argentina"
+},
+{
+"id": "Celso Ayala|Paraguai",
+"busca": [
+"Celso Ayala"
+],
+"pais": "Paraguai"
 },
 {
 "id": "Marcelo Ramos|Brasil",
@@ -1113,16 +1120,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Carlos Germano|Brasil",
+"id": "Donizete|Brasil",
 "busca": [
-"Carlos Germano"
+"Donizete"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Donizete|Brasil",
+"id": "Carlos Germano|Brasil",
 "busca": [
-"Donizete"
+"Carlos Germano"
 ],
 "pais": "Brasil"
 },
@@ -1190,18 +1197,18 @@
 "pais": "Brasil"
 },
 {
-"id": "Damián Manso|Argentina",
-"busca": [
-"Damián Manso"
-],
-"pais": "Argentina"
-},
-{
 "id": "Joffre Guerrón|Equador",
 "busca": [
 "Joffre Guerrón"
 ],
 "pais": "Equador"
+},
+{
+"id": "Damián Manso|Argentina",
+"busca": [
+"Damián Manso"
+],
+"pais": "Argentina"
 },
 {
 "id": "Giuliano|Brasil",
@@ -1218,13 +1225,6 @@
 "pais": "Brasil"
 },
 {
-"id": "Arouca|Brasil",
-"busca": [
-"Arouca"
-],
-"pais": "Brasil"
-},
-{
 "id": "Elano|Brasil",
 "busca": [
 "Elano"
@@ -1232,9 +1232,9 @@
 "pais": "Brasil"
 },
 {
-"id": "Leandro Castán|Brasil",
+"id": "Arouca|Brasil",
 "busca": [
-"Leandro Castán"
+"Arouca"
 ],
 "pais": "Brasil"
 },
@@ -1242,6 +1242,13 @@
 "id": "Ralf|Brasil",
 "busca": [
 "Ralf"
+],
+"pais": "Brasil"
+},
+{
+"id": "Leandro Castán|Brasil",
+"busca": [
+"Leandro Castán"
 ],
 "pais": "Brasil"
 },
@@ -1316,13 +1323,6 @@
 "pais": "Brasil"
 },
 {
-"id": "David Luiz|Brasil",
-"busca": [
-"David Luiz"
-],
-"pais": "Brasil"
-},
-{
 "id": "João Gomes|Brasil",
 "busca": [
 "João Gomes"
@@ -1330,9 +1330,23 @@
 "pais": "Brasil"
 },
 {
+"id": "David Luiz|Brasil",
+"busca": [
+"David Luiz"
+],
+"pais": "Brasil"
+},
+{
 "id": "Nino|Brasil",
 "busca": [
 "Nino"
+],
+"pais": "Brasil"
+},
+{
+"id": "John|Brasil",
+"busca": [
+"John"
 ],
 "pais": "Brasil"
 },
@@ -1351,6 +1365,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Marlon Freitas|Brasil",
+"busca": [
+"Marlon Freitas"
+],
+"pais": "Brasil"
+},
+{
 "id": "Jefferson Savarino|Venezuela",
 "busca": [
 "Jefferson Savarino"
@@ -1358,16 +1379,9 @@
 "pais": "Venezuela"
 },
 {
-"id": "John|Brasil",
+"id": "Danilo|Brasil|LAT",
 "busca": [
-"John"
-],
-"pais": "Brasil"
-},
-{
-"id": "Marlon Freitas|Brasil",
-"busca": [
-"Marlon Freitas"
+"Danilo"
 ],
 "pais": "Brasil"
 },
@@ -1379,9 +1393,9 @@
 "pais": "Brasil"
 },
 {
-"id": "Danilo|Brasil|LAT",
+"id": "Léo Ortiz|Brasil",
 "busca": [
-"Danilo"
+"Léo Ortiz"
 ],
 "pais": "Brasil"
 },
@@ -1391,13 +1405,6 @@
 "Jorginho"
 ],
 "pais": "Itália"
-},
-{
-"id": "Léo Ortiz|Brasil",
-"busca": [
-"Léo Ortiz"
-],
-"pais": "Brasil"
 },
 {
 "id": "Nicolás de la Cruz|Uruguai",
@@ -1428,6 +1435,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Mario Rodríguez|Argentina",
+"busca": [
+"Mario Rodríguez"
+],
+"pais": "Argentina"
+},
+{
 "id": "Juan Joya|Peru",
 "busca": [
 "Juan Joya"
@@ -1435,16 +1449,16 @@
 "pais": "Peru"
 },
 {
-"id": "Agustín Cejas|Argentina",
+"id": "Alfio Basile|Argentina",
 "busca": [
-"Agustín Cejas"
+"Alfio Basile"
 ],
 "pais": "Argentina"
 },
 {
-"id": "Alfio Basile|Argentina",
+"id": "Agustín Cejas|Argentina",
 "busca": [
-"Alfio Basile"
+"Agustín Cejas"
 ],
 "pais": "Argentina"
 },
@@ -1491,16 +1505,16 @@
 "pais": "Argentina"
 },
 {
-"id": "Ernesto Mastrángelo|Argentina",
+"id": "Roberto Mouzo|Argentina",
 "busca": [
-"Ernesto Mastrángelo"
+"Roberto Mouzo"
 ],
 "pais": "Argentina"
 },
 {
-"id": "Roberto Mouzo|Argentina",
+"id": "Ernesto Mastrángelo|Argentina",
 "busca": [
-"Roberto Mouzo"
+"Ernesto Mastrángelo"
 ],
 "pais": "Argentina"
 },
@@ -1510,6 +1524,13 @@
 "Lico"
 ],
 "pais": "Brasil"
+},
+{
+"id": "Venancio Ramos|Uruguai",
+"busca": [
+"Venancio Ramos"
+],
+"pais": "Uruguai"
 },
 {
 "id": "Mazarópi|Brasil",
@@ -1533,6 +1554,13 @@
 "pais": "Argentina"
 },
 {
+"id": "Héctor Enrique|Argentina",
+"busca": [
+"Héctor Enrique"
+],
+"pais": "Argentina"
+},
+{
 "id": "Américo Gallego|Argentina",
 "busca": [
 "Américo Gallego"
@@ -1540,11 +1568,18 @@
 "pais": "Argentina"
 },
 {
-"id": "Héctor Enrique|Argentina",
+"id": "Santiago Ostolaza|Uruguai",
 "busca": [
-"Héctor Enrique"
+"Santiago Ostolaza"
 ],
-"pais": "Argentina"
+"pais": "Uruguai"
+},
+{
+"id": "Jorge Seré|Uruguai",
+"busca": [
+"Jorge Seré"
+],
+"pais": "Uruguai"
 },
 {
 "id": "Albeiro Usuriaga|Colômbia",
@@ -1561,13 +1596,6 @@
 "pais": "Argentina"
 },
 {
-"id": "Pintado|Brasil",
-"busca": [
-"Pintado"
-],
-"pais": "Brasil"
-},
-{
 "id": "Ronaldão|Brasil",
 "busca": [
 "Ronaldão"
@@ -1575,18 +1603,11 @@
 "pais": "Brasil"
 },
 {
-"id": "Christian Bassedas|Argentina",
+"id": "Pintado|Brasil",
 "busca": [
-"Christian Bassedas"
+"Pintado"
 ],
-"pais": "Argentina"
-},
-{
-"id": "José Oscar Flores|Argentina",
-"busca": [
-"José Oscar Flores"
-],
-"pais": "Argentina"
+"pais": "Brasil"
 },
 {
 "id": "Omar Asad|Argentina",
@@ -1603,11 +1624,18 @@
 "pais": "Argentina"
 },
 {
-"id": "Carlos Miguel|Brasil",
+"id": "Christian Bassedas|Argentina",
 "busca": [
-"Carlos Miguel"
+"Christian Bassedas"
 ],
-"pais": "Brasil"
+"pais": "Argentina"
+},
+{
+"id": "José Oscar Flores|Argentina",
+"busca": [
+"José Oscar Flores"
+],
+"pais": "Argentina"
 },
 {
 "id": "Dinho|Brasil",
@@ -1617,9 +1645,9 @@
 "pais": "Brasil"
 },
 {
-"id": "Elivélton|Brasil",
+"id": "Carlos Miguel|Brasil",
 "busca": [
-"Elivélton"
+"Carlos Miguel"
 ],
 "pais": "Brasil"
 },
@@ -1631,6 +1659,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Elivélton|Brasil",
+"busca": [
+"Elivélton"
+],
+"pais": "Brasil"
+},
+{
 "id": "Pedrinho|Brasil",
 "busca": [
 "Pedrinho"
@@ -1638,16 +1673,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Júnior|Brasil|Palmeiras",
+"id": "Oséas|Brasil",
 "busca": [
-"Júnior"
+"Oséas"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Oséas|Brasil",
+"id": "Júnior|Brasil|Palmeiras",
 "busca": [
-"Oséas"
+"Júnior"
 ],
 "pais": "Brasil"
 },
@@ -1664,6 +1699,20 @@
 "Mauricio Serna"
 ],
 "pais": "Colômbia"
+},
+{
+"id": "Ricardo Tavarelli|Paraguai",
+"busca": [
+"Ricardo Tavarelli"
+],
+"pais": "Paraguai"
+},
+{
+"id": "Julio César Cáceres|Paraguai",
+"busca": [
+"Julio César Cáceres"
+],
+"pais": "Paraguai"
 },
 {
 "id": "Rolando Schiavi|Argentina",
@@ -1701,6 +1750,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Índio|Brasil",
+"busca": [
+"Índio"
+],
+"pais": "Brasil"
+},
+{
 "id": "Fabiano Eller|Brasil",
 "busca": [
 "Fabiano Eller"
@@ -1711,13 +1767,6 @@
 "id": "Jorge Wagner|Brasil",
 "busca": [
 "Jorge Wagner"
-],
-"pais": "Brasil"
-},
-{
-"id": "Índio|Brasil",
-"busca": [
-"Índio"
 ],
 "pais": "Brasil"
 },
@@ -1757,16 +1806,16 @@
 "pais": "Argentina"
 },
 {
-"id": "Bolívar|Brasil",
+"id": "Leandro Damião|Brasil",
 "busca": [
-"Bolívar"
+"Leandro Damião"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Leandro Damião|Brasil",
+"id": "Bolívar|Brasil",
 "busca": [
-"Leandro Damião"
+"Bolívar"
 ],
 "pais": "Brasil"
 },
@@ -1778,16 +1827,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Edu Dracena|Brasil",
+"id": "Rafael Cabral|Brasil",
 "busca": [
-"Edu Dracena"
+"Rafael Cabral"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Rafael Cabral|Brasil",
+"id": "Edu Dracena|Brasil",
 "busca": [
-"Rafael Cabral"
+"Edu Dracena"
 ],
 "pais": "Brasil"
 },
@@ -1820,13 +1869,6 @@
 "pais": "Brasil"
 },
 {
-"id": "Leandro Romagnoli|Argentina",
-"busca": [
-"Leandro Romagnoli"
-],
-"pais": "Argentina"
-},
-{
 "id": "Néstor Ortigoza|Paraguai",
 "busca": [
 "Néstor Ortigoza"
@@ -1834,9 +1876,9 @@
 "pais": "Paraguai"
 },
 {
-"id": "Matías Kranevitter|Argentina",
+"id": "Leandro Romagnoli|Argentina",
 "busca": [
-"Matías Kranevitter"
+"Leandro Romagnoli"
 ],
 "pais": "Argentina"
 },
@@ -1848,9 +1890,16 @@
 "pais": "Argentina"
 },
 {
-"id": "Davinson Sánchez|Colômbia",
+"id": "Matías Kranevitter|Argentina",
 "busca": [
-"Davinson Sánchez"
+"Matías Kranevitter"
+],
+"pais": "Argentina"
+},
+{
+"id": "Marlos Moreno|Colômbia",
+"busca": [
+"Marlos Moreno"
 ],
 "pais": "Colômbia"
 },
@@ -1862,18 +1911,11 @@
 "pais": "Colômbia"
 },
 {
-"id": "Marlos Moreno|Colômbia",
+"id": "Davinson Sánchez|Colômbia",
 "busca": [
-"Marlos Moreno"
+"Davinson Sánchez"
 ],
 "pais": "Colômbia"
-},
-{
-"id": "Everton|Brasil",
-"busca": [
-"Everton"
-],
-"pais": "Brasil"
 },
 {
 "id": "Fernandinho|Brasil",
@@ -1890,6 +1932,13 @@
 "pais": "Paraguai"
 },
 {
+"id": "Everton|Brasil",
+"busca": [
+"Everton"
+],
+"pais": "Brasil"
+},
+{
 "id": "Exequiel Palacios|Argentina",
 "busca": [
 "Exequiel Palacios"
@@ -1904,18 +1953,18 @@
 "pais": "Argentina"
 },
 {
-"id": "Javier Pinola|Argentina",
-"busca": [
-"Javier Pinola"
-],
-"pais": "Argentina"
-},
-{
 "id": "Rafael Santos Borré|Colômbia",
 "busca": [
 "Rafael Santos Borré"
 ],
 "pais": "Colômbia"
+},
+{
+"id": "Javier Pinola|Argentina",
+"busca": [
+"Javier Pinola"
+],
+"pais": "Argentina"
 },
 {
 "id": "Pablo Marí|Espanha",
@@ -1932,16 +1981,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Luiz Adriano|Brasil",
+"id": "Zé Rafael|Brasil",
 "busca": [
-"Luiz Adriano"
+"Zé Rafael"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Zé Rafael|Brasil",
+"id": "Luiz Adriano|Brasil",
 "busca": [
-"Zé Rafael"
+"Luiz Adriano"
 ],
 "pais": "Brasil"
 },
@@ -1960,16 +2009,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Felipe Melo|Brasil",
+"id": "John Kennedy|Brasil",
 "busca": [
-"Felipe Melo"
+"John Kennedy"
 ],
 "pais": "Brasil"
 },
 {
-"id": "John Kennedy|Brasil",
+"id": "Felipe Melo|Brasil",
 "busca": [
-"John Kennedy"
+"Felipe Melo"
 ],
 "pais": "Brasil"
 },
@@ -1988,6 +2037,13 @@
 "pais": "Brasil"
 },
 {
+"id": "Guillermo Varela|Uruguai",
+"busca": [
+"Guillermo Varela"
+],
+"pais": "Uruguai"
+},
+{
 "id": "Alex Sandro|Brasil",
 "busca": [
 "Alex Sandro"
@@ -2002,13 +2058,6 @@
 "pais": "Chile"
 },
 {
-"id": "Guillermo Varela|Uruguai",
-"busca": [
-"Guillermo Varela"
-],
-"pais": "Uruguai"
-},
-{
 "id": "Jorge Carrascal|Colômbia",
 "busca": [
 "Jorge Carrascal"
@@ -2021,6 +2070,20 @@
 "Samuel Lino"
 ],
 "pais": "Brasil"
+},
+{
+"id": "Raúl Savoy|Argentina",
+"busca": [
+"Raúl Savoy"
+],
+"pais": "Argentina"
+},
+{
+"id": "Tomás Rolan|Uruguai",
+"busca": [
+"Tomás Rolan"
+],
+"pais": "Uruguai"
 },
 {
 "id": "Ramón Aguirre Suárez|Argentina",
@@ -2058,18 +2121,18 @@
 "pais": "Chile"
 },
 {
-"id": "Catalino Rivarola|Paraguai",
-"busca": [
-"Catalino Rivarola"
-],
-"pais": "Paraguai"
-},
-{
 "id": "Roger|Brasil",
 "busca": [
 "Roger"
 ],
 "pais": "Brasil"
+},
+{
+"id": "Catalino Rivarola|Paraguai",
+"busca": [
+"Catalino Rivarola"
+],
+"pais": "Paraguai"
 },
 {
 "id": "Hernán Díaz|Argentina",
@@ -2084,6 +2147,20 @@
 "Aníbal Matellán"
 ],
 "pais": "Argentina"
+},
+{
+"id": "Sergio Órteman|Uruguai",
+"busca": [
+"Sergio Órteman"
+],
+"pais": "Uruguai"
+},
+{
+"id": "Richart Báez|Paraguai",
+"busca": [
+"Richart Báez"
+],
+"pais": "Paraguai"
 },
 {
 "id": "Clemente Rodríguez|Argentina",
@@ -2163,13 +2240,6 @@
 "pais": "Brasil"
 },
 {
-"id": "Juan Mercier|Argentina",
-"busca": [
-"Juan Mercier"
-],
-"pais": "Argentina"
-},
-{
 "id": "Sebastián Torrico|Argentina",
 "busca": [
 "Sebastián Torrico"
@@ -2177,9 +2247,9 @@
 "pais": "Argentina"
 },
 {
-"id": "Gabriel Mercado|Argentina",
+"id": "Juan Mercier|Argentina",
 "busca": [
-"Gabriel Mercado"
+"Juan Mercier"
 ],
 "pais": "Argentina"
 },
@@ -2187,6 +2257,13 @@
 "id": "Leonel Vangioni|Argentina",
 "busca": [
 "Leonel Vangioni"
+],
+"pais": "Argentina"
+},
+{
+"id": "Gabriel Mercado|Argentina",
+"busca": [
+"Gabriel Mercado"
 ],
 "pais": "Argentina"
 },
@@ -2254,16 +2331,16 @@
 "pais": "Brasil"
 },
 {
-"id": "Matheus Martinelli|Brasil",
+"id": "Samuel Xavier|Brasil",
 "busca": [
-"Matheus Martinelli"
+"Samuel Xavier"
 ],
 "pais": "Brasil"
 },
 {
-"id": "Samuel Xavier|Brasil",
+"id": "Matheus Martinelli|Brasil",
 "busca": [
-"Samuel Xavier"
+"Matheus Martinelli"
 ],
 "pais": "Brasil"
 },
