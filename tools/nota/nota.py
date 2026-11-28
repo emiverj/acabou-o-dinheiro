@@ -13,7 +13,7 @@
 # Uso:
 #   python3 tools/nota/nota.py europa            → prévia em tools/nota/previa_europa.md (não mexe no jogo)
 #   python3 tools/nota/nota.py europa --aplicar  → grava as novas notas em players.js (atributos acompanham a nota)
-# Planilha: tools/nota/dados_europa.csv com colunas nome;clube;valor_mi;minutos;minutos_possiveis;gols;assist
+# Dados: tools/nota/dados_europa.xlsx (gerada por tools/nota/planilha.py, é só preencher) ou dados_europa.csv com colunas nome;clube;valor_mi;minutos;minutos_possiveis;gols;assist
 import csv, json, math, os, statistics, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, 'tools', 'nota')
@@ -36,9 +36,19 @@ def main(modo, aplicar):
     W = json.load(open(os.path.join(ROOT, 'tools/fama/wikidata.json')))
     key = (lambda p: f"{modo}|{p['n']}") if modo == 'europa' else (lambda p: f"{modo}|{p['n']}|{p['t']}")
     dados = {}
-    fcsv = os.path.join(HERE, f'dados_{modo}.csv')
+    fcsv, fxl = os.path.join(HERE, f'dados_{modo}.csv'), os.path.join(HERE, f'dados_{modo}.xlsx')
     if os.path.exists(fcsv):
         for r in csv.DictReader(open(fcsv, encoding='utf-8'), delimiter=';'): dados[f"{r['nome']}|{r['clube']}"] = r
+    elif os.path.exists(fxl):  # planilha gerada por tools/nota/planilha.py (colunas com os nomes abaixo, na 1ª aba)
+        from openpyxl import load_workbook
+        ws = load_workbook(fxl, data_only=True).worksheets[0]; rows = list(ws.iter_rows(values_only=True))
+        col = {str(c).split(' (')[0].strip().lower(): i for i, c in enumerate(rows[0]) if c}
+        pega = lambda r, k: r[col[k]] if k in col else None
+        for r in rows[1:]:
+            if not r or not pega(r, 'jogador'): continue
+            d = {'nome': pega(r, 'jogador'), 'clube': pega(r, 'clube'), 'valor_mi': pega(r, 'valor de mercado'), 'minutos': pega(r, 'minutos jogados'),
+                 'minutos_possiveis': pega(r, 'minutos possíveis'), 'gols': pega(r, 'gols'), 'assist': pega(r, 'assistências')}
+            if any(d[k] not in (None, '') for k in ('valor_mi', 'minutos')): dados[f"{d['nome']}|{d['clube']}"] = d
     aj = {}
     faj = os.path.join(HERE, f'ajustes_{modo}.json')
     if os.path.exists(faj): aj = json.load(open(faj, encoding='utf-8'))
