@@ -17,9 +17,10 @@
 import csv, json, math, os, statistics, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, 'tools', 'nota')
-PESOS = {'valor': 0.40, 'minutos': 0.20, 'ga90': 0.15, 'fama': 0.10, 'atual': 0.15}
+PESOS = {'valor': 0.30, 'atual': 0.40, 'ga90': 0.12, 'minutos': 0.10, 'fama': 0.08}  # com valor de mercado: valor + nota atual pesam 70%; a temporada, 22%
 # sem valor de mercado (dados só da Wikipédia), a nota atual vira a âncora principal
 PESOS_SEM_VALOR = {'minutos': 0.15, 'ga90': 0.25, 'fama': 0.08, 'atual': 0.52}
+SUAVE = 0.5          # fração do caminho até a nota da fórmula que cada atualização anda
 MAX_MUDANCA = 3      # cada atualização mexe no máximo 3 pontos por jogador (a nota acompanha a temporada aos poucos)
 MIN_JOGOS_TIME = 8   # temporada muito no começo (ou tabela incompleta): o jogador fica com a nota atual
 BASES = {'europa': ('players.js', 'PLAYERS'), 'brasileirao': ('players_br.js', 'PLAYERS_BR')}
@@ -51,7 +52,7 @@ def main(modo, aplicar):
         for r in rows[1:]:
             if not r or not pega(r, 'jogador'): continue
             d = {'nome': pega(r, 'jogador'), 'clube': pega(r, 'clube'), 'valor_mi': pega(r, 'valor de mercado'), 'minutos': pega(r, 'minutos jogados'),
-                 'minutos_possiveis': pega(r, 'minutos possíveis'), 'gols': pega(r, 'gols'), 'assist': pega(r, 'assistências')}
+                 'minutos_possiveis': pega(r, 'minutos possíveis'), 'gols': pega(r, 'gols'), 'assist': pega(r, 'assistências')}  # noqa
             if any(d[k] not in (None, '') for k in ('valor_mi', 'minutos')): dados[f"{d['nome']}|{d['clube']}"] = d
     # sem planilha para o jogador: usa jogos e gols da temporada tirados da Wikipédia (tools/nota/wiki_stats.py)
     fw = os.path.join(HERE, 'wiki_stats.json'); wiki = json.load(open(fw, encoding='utf-8')) if os.path.exists(fw) and modo == 'europa' else {}
@@ -67,7 +68,10 @@ def main(modo, aplicar):
             idade = ANO - w['b'] if w.get('b') else 27
             # fama esperada cresce com a carreira: desconta ~3% por ano acima de 24
             x['fama'] = math.log1p(w['sl']) - 0.03 * max(0, idade - 24)
-        if num(d.get('valor_mi')): x['valor'] = math.log1p(num(d['valor_mi']))
+        if num(d.get('valor_mi')):
+            # valor de mercado corrigido pela idade: depois dos 27 o mercado desconta o jogador todo ano, mesmo jogando bem
+            idade = ANO - w['b'] if w.get('b') else 27
+            x['valor'] = math.log1p(num(d['valor_mi'])) + 0.18 * min(8, max(0, idade - 27))
         if num(d.get('minutos')) and num(d.get('minutos_possiveis')): x['minutos'] = min(1, num(d['minutos']) / max(1, num(d['minutos_possiveis'])))
         if GRUPO[p['p']] in ('MEI', 'ATA') and num(d.get('minutos')) and num(d['minutos']) >= 450:
             x['ga90'] = ((num(d.get('gols')) or 0) + (num(d.get('assist')) or 0)) * 90 / num(d['minutos'])
@@ -95,8 +99,9 @@ def main(modo, aplicar):
     ordem = sorted(range(len(P)), key=lambda k: -score[k])
     nova = [0] * len(P)
     for r, k in enumerate(ordem):
-        alvo = notas[r]
-        if 'minutos' not in ing[k] and 'valor' not in ing[k]: alvo = P[k]['o']  # sem dados da temporada: não mexe
+        # anda só uma parte do caminho até a nota indicada pela fórmula (SUAVE), para ninguém despencar ou disparar de uma vez
+        alvo = P[k]['o'] + int(round(SUAVE * (notas[r] - P[k]['o'])))
+        if 'minutos' not in ing[k] and 'valor' not in ing[k]: alvo = P[k]['o']  # sem dados: não mexe
         alvo = max(P[k]['o'] - MAX_MUDANCA, min(P[k]['o'] + MAX_MUDANCA, alvo))
         nova[k] = alvo + int(aj.get(f"{P[k]['n']}|{P[k]['t']}", 0))
     usados = collections.Counter(n for x in z for n in x)
@@ -104,7 +109,7 @@ def main(modo, aplicar):
     mud = sorted(range(len(P)), key=lambda k: -(nova[k] - P[k]['o']))
     lin = [f'# Prévia da Nota AOD — {modo}', '',
            f'Ingredientes com dados: ' + ', '.join(f'{n} ({usados[n]} jogadores)' for n in PESOS) + '.',
-           ('Pesos usados: ' + ', '.join(f'{n} {int(v * 100)}%' for n, v in W_.items()) + f'. Mudança máxima por atualização: {MAX_MUDANCA} pontos; sem dados da temporada, a nota não muda.'), '',
+           ('Pesos usados: ' + ', '.join(f'{n} {int(v * 100)}%' for n, v in W_.items()) + f'. Cada atualização anda {int(SUAVE * 100)}% do caminho até a nota da fórmula, no máximo {MAX_MUDANCA} pontos; sem dados da temporada, a nota não muda.'), '',
            '## Quem mais sobe', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']
     lin += [f"| {P[k]['n']} | {P[k]['t']} | {P[k]['o']} | {nova[k]} |" for k in mud[:25]]
     lin += ['', '## Quem mais cai', '', '| Jogador | Clube | Hoje | Nova |', '|---|---|---|---|']

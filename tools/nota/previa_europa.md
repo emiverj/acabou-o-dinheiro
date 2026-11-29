@@ -1,64 +1,64 @@
 # Prévia da Nota AOD — europa
 
-Ingredientes com dados: valor (0 jogadores), minutos (281 jogadores), ga90 (157 jogadores), fama (327 jogadores), atual (341 jogadores).
-Pesos usados: minutos 15%, ga90 25%, fama 8%, atual 52%. Mudança máxima por atualização: 3 pontos; sem dados da temporada, a nota não muda.
+Ingredientes com dados: valor (341 jogadores), atual (341 jogadores), ga90 (157 jogadores), minutos (281 jogadores), fama (327 jogadores).
+Pesos usados: valor 30%, atual 40%, ga90 12%, minutos 10%, fama 8%. Cada atualização anda 50% do caminho até a nota da fórmula, no máximo 3 pontos; sem dados da temporada, a nota não muda.
 
 ## Quem mais sobe
 
 | Jogador | Clube | Hoje | Nova |
 |---|---|---|---|
-| Gabriel | Arsenal | 90 | 93 |
-| Achraf Hakimi | PSG | 90 | 93 |
-| Virgil van Dijk | Liverpool | 89 | 92 |
-| Federico Dimarco | Inter | 87 | 90 |
-| Fermín | FC Barcelona | 85 | 88 |
-| Christian Pulisic | Milan | 81 | 84 |
-| Donyell Malen | AS Roma | 81 | 84 |
-| Mason Greenwood | Fenerbahçe | 81 | 84 |
-| Vangelis Pavlidis | SL Benfica | 80 | 83 |
-| Jonathan Burkardt | Eintracht Frankfurt | 79 | 82 |
-| Pedro Neto | Chelsea | 78 | 81 |
-| Michael Olise | Bayern de Munique | 92 | 94 |
-| Willian Pacho | PSG | 90 | 92 |
+| Gabriel | Arsenal | 90 | 92 |
+| William Saliba | Arsenal | 88 | 90 |
+| Achraf Hakimi | PSG | 90 | 92 |
 | Dayot Upamecano | Bayern de Munique | 87 | 89 |
-| Rúben Dias | Manchester City | 87 | 89 |
-| Jonathan Tah | Bayern de Munique | 87 | 89 |
-| Cucurella | Real Madrid | 86 | 88 |
-| Bremer | Juventus | 85 | 87 |
-| Alessandro Bastoni | Inter | 86 | 88 |
-| Joško Gvardiol | Manchester City | 85 | 87 |
-| Marcos Llorente | Atlético de Madrid | 85 | 87 |
-| Cole Palmer | Chelsea | 84 | 86 |
-| Morgan Rogers | Chelsea | 84 | 86 |
-| Alexis Mac Allister | Liverpool | 83 | 85 |
-| Nico Paz | Como | 83 | 85 |
+| Pau Cubarsí | FC Barcelona | 85 | 87 |
+| Fermín | FC Barcelona | 85 | 87 |
+| Ezri Konsa | Arsenal | 82 | 84 |
+| Arda Güler | Real Madrid | 81 | 83 |
+| Giuliano | Atlético de Madrid | 80 | 82 |
+| Riccardo Calafiori | Arsenal | 80 | 82 |
+| Balde | FC Barcelona | 80 | 82 |
+| Alex Scott | AFC Bournemouth | 78 | 80 |
+| Nathaniel Brown | Bayern de Munique | 78 | 80 |
+| Pedro Neto | Chelsea | 78 | 80 |
+| Dean Huijsen | Real Madrid | 78 | 80 |
+| Jan Paul van Hecke | Tottenham | 78 | 80 |
+| Luka Vušković | Brighton | 78 | 80 |
+| Michael Olise | Bayern de Munique | 92 | 93 |
+| Virgil van Dijk | Liverpool | 89 | 90 |
+| Rúben Dias | Manchester City | 87 | 88 |
+| Cucurella | Real Madrid | 86 | 87 |
+| Federico Dimarco | Inter | 87 | 88 |
+| Joško Gvardiol | Manchester City | 85 | 86 |
+| Cole Palmer | Chelsea | 84 | 85 |
+| Marc Guéhi | Manchester City | 84 | 85 |
 
 ## Quem mais cai
 
 | Jogador | Clube | Hoje | Nova |
 |---|---|---|---|
-| Ivan Provedel | Inter | 81 | 78 |
-| Rodrygo | Real Madrid | 82 | 79 |
-| Manuel Locatelli | Juventus | 83 | 80 |
-| Kenan Yıldız | Juventus | 83 | 80 |
-| Hugo Ekitiké | Liverpool | 84 | 81 |
-| Antoine Semenyo | Manchester City | 84 | 81 |
-| Mile Svilar | AS Roma | 85 | 82 |
-| Ryan Gravenberch | Liverpool | 85 | 82 |
-| Paulo Dybala | AS Roma | 84 | 81 |
-| Frenkie de Jong | FC Barcelona | 86 | 83 |
-| Moisés Caicedo | Chelsea | 86 | 83 |
-| Julián Alvarez | Atlético de Madrid | 87 | 84 |
-| Bukayo Saka | Arsenal | 88 | 85 |
-| Joshua Kimmich | Bayern de Munique | 89 | 86 |
-| João Neves | PSG | 90 | 87 |
-| Khvicha Kvaratskhelia | PSG | 91 | 88 |
-| Rodri | FC Barcelona | 92 | 89 |
-| Ousmane Dembélé | PSG | 93 | 90 |
-| Christos Tzolis | Arsenal | 80 | 78 |
-| Balde | FC Barcelona | 80 | 78 |
-| Juan Musso | Atlético de Madrid | 80 | 78 |
-| Alexander Sørloth | Atlético de Madrid | 81 | 79 |
-| Giorgi Mamardashvili | Liverpool | 81 | 79 |
-| Morten Hjulmand | Atlético de Madrid | 82 | 80 |
-| Boubacar Kamara | Aston Villa | 82 | 80 |
+| Isco | Real Betis | 81 | 79 |
+| Konstantinos Fortounis | Olympiacos FC | 81 | 79 |
+| Ivan Provedel | Inter | 81 | 79 |
+| Wladimiro Falcone | Lecce | 82 | 80 |
+| Manuel Locatelli | Juventus | 83 | 81 |
+| Oyarzabal | Real Sociedad | 83 | 81 |
+| Éder Militão | Real Madrid | 83 | 81 |
+| Oliver Baumann | TSG Hoffenheim | 83 | 81 |
+| Yann Sommer | Club Brugge | 83 | 81 |
+| Luka Modrić | Milan | 84 | 82 |
+| Dibu Martínez | Chelsea | 85 | 83 |
+| Paulo Dybala | AS Roma | 84 | 82 |
+| Frenkie de Jong | FC Barcelona | 86 | 84 |
+| Joshua Kimmich | Bayern de Munique | 89 | 87 |
+| Khvicha Kvaratskhelia | PSG | 91 | 89 |
+| Ousmane Dembélé | PSG | 93 | 91 |
+| Péter Gulácsi | Villarreal CF | 80 | 79 |
+| Juan Musso | Atlético de Madrid | 80 | 79 |
+| Mattia Zaccagni | SS Lazio | 80 | 79 |
+| Riccardo Orsolini | Bologna | 80 | 79 |
+| Anguissa | SSC Napoli | 80 | 79 |
+| Sancet | Athletic Club | 80 | 79 |
+| Kim Min Jae | Bayern de Munique | 80 | 79 |
+| Matthias Ginter | SC Freiburg | 80 | 79 |
+| Alexander Sørloth | Atlético de Madrid | 81 | 80 |
