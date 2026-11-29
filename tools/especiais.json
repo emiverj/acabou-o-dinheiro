@@ -99,9 +99,6 @@
 "Jan Oblak|Atlético de Madrid": {
 "h": "paredao"
 },
-"Joshua Kimmich|Bayern de Munique": {
-"h": "motor"
-},
 "Luis Díaz|Bayern de Munique": {
 "x": "Lucho",
 "xi": "💨",
@@ -118,11 +115,6 @@
 "Alisson|Liverpool": {
 "h": "paredao"
 },
-"Bukayo Saka|Arsenal": {
-"x": "Starboy",
-"xi": "🌠",
-"h": "driblador"
-},
 "Federico Valverde|Real Madrid": {
 "x": "Fede",
 "xi": "🔋",
@@ -136,9 +128,6 @@
 },
 "Nico Schlotterbeck|Borussia Dortmund": {
 "h": "xerife"
-},
-"Nicolò Barella|Inter": {
-"h": "motor"
 },
 "William Saliba|Arsenal": {
 "h": "xerife"
@@ -1137,5 +1126,14 @@
 "x": "Bocha",
 "xi": "🎱",
 "h": "garcom"
+},
+"Dayot Upamecano|Bayern de Munique": {
+"h": "xerife"
+},
+"Rúben Dias|Manchester City": {
+"h": "lider"
+},
+"Federico Dimarco|Inter": {
+"h": "batedor"
 }
 }
