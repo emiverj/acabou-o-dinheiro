@@ -143,6 +143,22 @@ export const KITS = {
   'Mirassol': K('#ffd200', '#0a7d3e', '#0a7d3e'),
   'Remo': K('#0b1f4d', '#ffffff', '#ffffff'),
   'Chapecoense': K('#0a8a3e', '#ffffff', '#ffffff'),
+  // Libertadores
+  'Peñarol': K('#ffd200', '#111111', '#111111', 'stripes'),
+  'Independiente': K('#d0202e', '#ffffff', '#ffffff'),
+  'Racing': K('#7fc4ef', '#ffffff', '#0b2a4a', 'stripes'),
+  'Estudiantes': K('#d0202e', '#ffffff', '#ffffff', 'stripes'),
+  'Nacional': K('#ffffff', '#1d3f9a', '#1d3f9a'),
+  'Boca Juniors': K('#0b3c8c', '#ffd200', '#ffd200', 'hband'),
+  'Olimpia': K('#ffffff', '#111111', '#111111', 'hband'),
+  'Argentinos Juniors': K('#d0202e', '#ffffff', '#ffffff'),
+  'River Plate': K('#ffffff', '#d0202e', '#111111', 'sash'),
+  'Atlético Nacional': K('#0a8a3e', '#ffffff', '#ffffff', 'stripes'),
+  'Colo-Colo': K('#ffffff', '#111111', '#111111'),
+  'Vélez Sarsfield': K('#ffffff', '#1d3f9a', '#1d3f9a', 'chevron'),
+  'Once Caldas': K('#ffffff', '#111111', '#111111'),
+  'LDU Quito': K('#ffffff', '#d0202e', '#1d3f9a'),
+  'San Lorenzo': K('#1d3f9a', '#d0202e', '#ffffff', 'stripes'),
 };
 const DEFAULT = K('#3a4a42', '#f3ecd8', '#f3ecd8');
 
@@ -160,6 +176,8 @@ export function jerseySVG(club, name) {
   if (k.pat === 'hoops') for (let y = 30; y < 200; y += 30) pat += `<rect x="0" y="${y}" width="200" height="15" fill="${k.s}"/>`;
   if (k.pat === 'halves') pat = `<rect x="100" y="0" width="100" height="200" fill="${k.s}"/>`;
   if (k.pat === 'sash') pat = `<polygon points="40,40 70,40 170,190 140,190" fill="${k.s}"/>`;
+  if (k.pat === 'hband') pat = `<rect x="0" y="78" width="200" height="34" fill="${k.s}"/>`;
+  if (k.pat === 'chevron') pat = `<polygon points="62,22 100,96 138,22 124,22 100,70 76,22" fill="${k.s}"/>`;
   if (k.pat === 'band') pat = `<rect x="88" y="0" width="24" height="200" fill="${k.s}"/>`;
   if (k.pat === 'sleeves') pat = `<path d="${SLEEVE_L}" fill="${k.s}"/><path d="${SLEEVE_R}" fill="${k.s}"/>`;
   const parts = String(name).split(' ');

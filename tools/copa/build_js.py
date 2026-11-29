@@ -5,6 +5,12 @@ import json, hashlib, os, sys
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(os.path.dirname(HERE))
 F=json.load(open(sys.argv[1] if len(sys.argv)>1 else os.path.join(HERE,'final.json')))
 U=json.load(open(os.path.join(HERE,'user_ovr.json')))
+# Copas antigas (até 1966): só ficam os jogadores realmente famosos, ou seja, os da lista curada (talent.py),
+# os vencedores de Bola de Ouro / Chuteira de Ouro da Copa e quem o Marcos resgatar em fama_manter.json.
+MANTER=set(json.load(open(os.path.join(HERE,'fama_manter.json'))))
+def famoso(x): return x['year']>1966 or bool(x['cur']) or bool({'Golden Ball','Golden Boot'} & set(x['aw'])) or x['name'] in MANTER or x['key'] in MANTER
+saiu=[x for x in F if not famoso(x)]; F=[x for x in F if famoso(x)]
+print('Copas antigas: saíram', len(saiu), 'versões pouco conhecidas')
 def remap(o): return int(round(75 + (o - 71) * 24 / 28))
 def final(o75): return int(81 + (o75 - 75) * 18 / 24 + .5)
 TEAM={'Brazil':'Brasil','Spain':'Espanha','Argentina':'Argentina','France':'França','Italy':'Itália','England':'Inglaterra','Germany':'Alemanha','West Germany':'Alemanha Ocidental','Netherlands':'Holanda','Belgium':'Bélgica','Uruguay':'Uruguai','Portugal':'Portugal','Croatia':'Croácia','Poland':'Polônia','Hungary':'Hungria','Sweden':'Suécia','South Korea':'Coreia do Sul','Soviet Union':'União Soviética','Switzerland':'Suíça','Czechoslovakia':'Tchecoslováquia','Yugoslavia':'Iugoslávia','United States':'Estados Unidos','USA':'Estados Unidos','Morocco':'Marrocos','Chile':'Chile','Austria':'Áustria','Mexico':'México','Colombia':'Colômbia','Denmark':'Dinamarca','Turkey':'Turquia','Nigeria':'Nigéria','Romania':'Romênia','Bulgaria':'Bulgária','Japan':'Japão','Ghana':'Gana','Scotland':'Escócia','Cameroon':'Camarões','Russia':'Rússia','Ivory Coast':'Costa do Marfim','Norway':'Noruega','Egypt':'Egito','Peru':'Peru','Ecuador':'Equador','Northern Ireland':'Irlanda do Norte','Slovakia':'Eslováquia','Czech Republic':'República Tcheca','Iran':'Irã','Australia':'Austrália','Senegal':'Senegal','Paraguay':'Paraguai','Canada':'Canadá'}
