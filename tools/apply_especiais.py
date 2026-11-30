@@ -22,10 +22,12 @@ def run(only=None):
         D = json.loads(s[i:j]); aj = AJ.get(modo, {}); out = []; n = na = 0
         base = lambda d: f"{d['n']}|{d['t']}" + (f"|{d['y']}" if copa else '')
         rep = {}
+        ren = {f"{a['n']}|{k.split('|', 1)[1]}": k for k, a in aj.items() if a.get('n')}
         for d in D: rep[base(d)] = rep.get(base(d), 0) + 1
         for d in D:
             # homônimos no mesmo clube (ex.: dois Danilo no Botafogo) ganham a altura na chave: "Danilo|Botafogo|h177"
             key = base(d) + (f"|h{d.get('h')}" if rep[base(d)] > 1 else '')
+            key = ren.get(key, key)  # carta já renomeada numa aplicação anterior: volta para a chave original
             a = aj.get(key)
             if a:
                 if a.get('remover'): continue
