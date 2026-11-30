@@ -1,0 +1,1116 @@
+{
+ "europa": {
+  "Pedri|FC Barcelona": {
+   "o": 91
+  },
+  "Khvicha Kvaratskhelia|PSG": {
+   "o": 90
+  },
+  "Vini Jr.|Real Madrid": {
+   "o": 89
+  },
+  "Gabriel|Arsenal": {
+   "o": 89
+  },
+  "Lionel Messi|Inter Miami": {
+   "o": 88
+  },
+  "Raphinha|FC Barcelona": {
+   "o": 91
+  },
+  "Lautaro Martínez|Inter": {
+   "o": 88
+  },
+  "Marquinhos|PSG": {
+   "a": [
+    "RB",
+    "CDM"
+   ]
+  },
+  "Désiré Doué|PSG": {
+   "o": 88
+  },
+  "Julián Alvarez|Atlético de Madrid": {
+   "o": 87,
+   "pk": 1
+  },
+  "Federico Dimarco|Inter": {
+   "pk": 1
+  },
+  "Dominik Szoboszlai|Liverpool": {
+   "pk": 1
+  },
+  "Alexander Isak|Liverpool": {
+   "o": 86
+  },
+  "Alessandro Bastoni|Inter": {
+   "o": 87
+  },
+  "Paulo Dybala|AS Roma": {
+   "l": 1,
+   "pk": 1
+  },
+  "Dibu Martínez|Chelsea": {
+   "n": "Emiliano Martínez"
+  },
+  "Hakan Çalhanoğlu|Inter": {
+   "pk": 1
+  },
+  "Grimaldo|Atlético de Madrid": {
+   "pk": 1
+  },
+  "Kevin De Bruyne|SSC Napoli": {
+   "pk": 1
+  },
+  "Cole Palmer|Chelsea": {
+   "pk": 1
+  },
+  "Reece James|Chelsea": {
+   "pk": 1
+  },
+  "Trent Alexander-Arnold|Real Madrid": {
+   "a": [
+    "RM",
+    "CDM"
+   ],
+   "pk": 1
+  },
+  "Éder Militão|Real Madrid": {
+   "a": [
+    "RB"
+   ]
+  },
+  "Ezri Konsa|Arsenal": {
+   "a": [
+    "RB"
+   ]
+  },
+  "Bernardo Silva|Real Madrid": {
+   "l": 0
+  },
+  "Arda Güler|Real Madrid": {
+   "pk": 1
+  },
+  "Orkun Kökçü|Beşiktaş": {
+   "pk": 1
+  },
+  "Lisandro Martínez|Manchester United": {
+   "a": [
+    "CDM"
+   ]
+  },
+  "James Maddison|Tottenham": {
+   "pk": 1
+  },
+  "John Stones|Inter": {
+   "a": [
+    "CDM"
+   ]
+  },
+  "Henrikh Mkhitaryan|Inter": {
+   "l": 0
+  },
+  "Koke|Atlético de Madrid": {
+   "l": 0
+  },
+  "Anderson Talisca|Al-Jazira": {
+   "pk": 1
+  },
+  "Kai Havertz|Arsenal": {
+   "l": 0
+  },
+  "Iago Aspas|Celta": {
+   "l": 0
+  },
+  "Mason Greenwood|Fenerbahçe": {
+   "remover": 1
+  }
+ },
+ "brasileirao": {
+  "Kaio Jorge|Cruzeiro": {
+   "o": 87
+  },
+  "Kevin Viveros|Athletico-PR": {
+   "o": 86
+  },
+  "Lucas Paquetá|Flamengo": {
+   "a": [
+    "CM",
+    "LM",
+    "RM"
+   ]
+  },
+  "Arrascaeta|Flamengo": {
+   "o": 88,
+   "l": 1,
+   "pk": 1
+  },
+  "Jorge Carrascal|Flamengo": {
+   "o": 87
+  },
+  "Matheus Pereira|Cruzeiro": {
+   "o": 87,
+   "a": [
+    "CM",
+    "RW",
+    "RM"
+   ]
+  },
+  "Vitor Roque|Palmeiras": {
+   "a": [
+    "LW"
+   ]
+  },
+  "Jhon Arias|Palmeiras": {
+   "o": 86
+  },
+  "Danilo|Botafogo|h177": {
+   "o": 86
+  },
+  "Gerson|Cruzeiro": {
+   "o": 86
+  },
+  "Léo Ortiz|Flamengo": {
+   "a": [
+    "CDM"
+   ]
+  },
+  "Neymar|Santos": {
+   "o": 89,
+   "a": [
+    "CM",
+    "LW"
+   ],
+   "pk": 1
+  },
+  "Yuri Alberto|Corinthians": {
+   "o": 84
+  },
+  "Carlos Miguel|Palmeiras": {
+   "o": 85
+  },
+  "John Kennedy|Fluminense": {
+   "o": 80
+  },
+  "Arthur Cabral|Botafogo": {
+   "o": 78
+  },
+  "Carlos Vinícius|Grêmio": {
+   "o": 83
+  },
+  "Evertton Araújo|Flamengo": {
+   "o": 78
+  },
+  "Gabigol|Santos": {
+   "o": 86
+  },
+  "Gustavo Gómez|Palmeiras": {
+   "o": 84
+  },
+  "Jorginho|Flamengo": {
+   "o": 86,
+   "pk": 1
+  },
+  "Rodrigo Garro|Corinthians": {
+   "o": 82
+  },
+  "Bruno Duarte|Vasco": {
+   "o": 79
+  },
+  "Mateo Cassierra|Atlético-MG": {
+   "o": 76
+  },
+  "Alexander Barboza|Palmeiras": {
+   "o": 81
+  },
+  "Fred|Atlético-MG": {
+   "o": 84,
+   "pk": 1
+  },
+  "Memphis Depay|Corinthians": {
+   "o": 83
+  },
+  "Santiago Sosa|Vasco": {
+   "o": 81
+  },
+  "Everton Ribeiro|Bahia": {
+   "o": 79
+  },
+  "Gustavo Scarpa|Atlético-MG": {
+   "pk": 1
+  },
+  "Hulk|Fluminense": {
+   "o": 79
+  },
+  "Luciano|São Paulo": {
+   "o": 78
+  },
+  "Tiago Volpi|Bragantino": {
+   "pk": 1
+  },
+  "Wallace Yan|Bragantino": {
+   "o": 79
+  },
+  "Gui Negão|Corinthians": {
+   "o": 72
+  },
+  "Jesse Lingard|Corinthians": {
+   "l": 0
+  },
+  "Reinaldo|Mirassol": {
+   "o": 79,
+   "pk": 1
+  },
+  "Bruno Henrique|Internacional": {
+   "o": 77
+  },
+  "Fagner|Cruzeiro": {
+   "l": 0
+  },
+  "Giovanni Augusto|Chapecoense": {
+   "o": 76,
+   "pk": 1
+  },
+  "Walter Kannemann|Grêmio": {
+   "l": 0
+  }
+ },
+ "copa": {
+  "Johan Cruyff|Holanda|1974": {
+   "o": 98
+  },
+  "Jude Bellingham|Inglaterra|2026": {
+   "o": 90
+  },
+  "Ousmane Dembélé|França|2026": {
+   "o": 88
+  },
+  "Rodri|Espanha|2026": {
+   "o": 89
+  },
+  "Pedri|Espanha|2026": {
+   "o": 87
+  },
+  "Lamine Yamal|Espanha|2026": {
+   "o": 89
+  },
+  "Garrincha|Brasil|1958": {
+   "o": 95
+  },
+  "Bobby Charlton|Inglaterra|1966": {
+   "o": 95
+  },
+  "Franz Beckenbauer|Alemanha Ocidental|1970": {
+   "o": 95
+  },
+  "Andrés Iniesta|Espanha|2010": {
+   "a": [
+    "CAM",
+    "LW",
+    "LM"
+   ]
+  },
+  "Manuel Neuer|Alemanha|2014": {
+   "o": 96
+  },
+  "Harry Kane|Inglaterra|2018": {
+   "o": 88
+  },
+  "Gabriel Batistuta|Argentina|1994": {
+   "o": 89
+  },
+  "Gabriel Batistuta|Argentina|1998": {
+   "o": 90
+  },
+  "Thierry Henry|França|2002": {
+   "o": 88
+  },
+  "Roberto Carlos|Brasil|2002": {
+   "o": 93
+  },
+  "Gianluigi Buffon|Itália|2002": {
+   "o": 93
+  },
+  "Kaká|Brasil|2006": {
+   "o": 89
+  },
+  "Xavi|Espanha|2006": {
+   "o": 90
+  },
+  "Thierry Henry|França|2006": {
+   "o": 90
+  },
+  "Wesley Sneijder|Holanda|2010": {
+   "o": 90
+  },
+  "David Villa|Espanha|2010": {
+   "o": 88
+  },
+  "Manuel Neuer|Alemanha|2010": {
+   "o": 93
+  },
+  "Arjen Robben|Holanda|2010": {
+   "o": 90
+  },
+  "Xavi|Espanha|2010": {
+   "o": 93
+  },
+  "Thomas Müller|Alemanha|2014": {
+   "o": 90
+  },
+  "Arjen Robben|Holanda|2014": {
+   "o": 88
+  },
+  "Kevin De Bruyne|Bélgica|2014": {
+   "o": 85
+  },
+  "Toni Kroos|Alemanha|2014": {
+   "o": 88
+  },
+  "Neymar|Brasil|2014": {
+   "o": 87
+  },
+  "Mohamed Salah|Egito|2018": {
+   "o": 89
+  },
+  "Eden Hazard|Bélgica|2018": {
+   "o": 88
+  },
+  "Antoine Griezmann|França|2018": {
+   "o": 89
+  },
+  "Cristiano Ronaldo|Portugal|2018": {
+   "o": 94
+  },
+  "Kevin De Bruyne|Bélgica|2018": {
+   "o": 89
+  },
+  "Neymar|Brasil|2018": {
+   "o": 90
+  },
+  "Harry Kane|Inglaterra|2022": {
+   "o": 90
+  },
+  "Ousmane Dembélé|França|2022": {
+   "o": 86
+  },
+  "Rodri|Espanha|2022": {
+   "o": 88
+  },
+  "Neymar|Brasil|2022": {
+   "o": 89
+  },
+  "Gabriel Magalhães|Brasil|2026": {
+   "o": 87
+  },
+  "Bruno Fernandes|Portugal|2026": {
+   "o": 89
+  },
+  "Declan Rice|Inglaterra|2026": {
+   "o": 88
+  },
+  "Nuno Mendes|Portugal|2026": {
+   "o": 89
+  },
+  "David Raya|Espanha|2026": {
+   "o": 88
+  },
+  "Vitinha|Portugal|2026": {
+   "o": 87
+  },
+  "Lautaro Martínez|Argentina|2026": {
+   "o": 86
+  },
+  "Michael Olise|França|2026": {
+   "o": 90
+  },
+  "Vinícius Júnior|Brasil|2026": {
+   "o": 89
+  },
+  "Carlos Alberto|Brasil|1970": {
+   "o": 94
+  },
+  "Thierry Henry|França|1998": {
+   "o": 89
+  },
+  "Cafu|Brasil|1998": {
+   "o": 93
+  },
+  "Roberto Carlos|Brasil|1998": {
+   "o": 92
+  },
+  "Francesco Totti|Itália|2006": {
+   "o": 89
+  },
+  "James Rodríguez|Colômbia|2014": {
+   "o": 87
+  },
+  "Luis Suárez|Uruguai|2014": {
+   "o": 90
+  },
+  "Mikel Oyarzabal|Espanha|2026": {
+   "o": 81
+  },
+  "Djalma Santos|Brasil|1958": {
+   "o": 91
+  },
+  "Giacinto Facchetti|Itália|1970": {
+   "o": 92
+  },
+  "Cláudio Taffarel|Brasil|1994": {
+   "o": 89
+  },
+  "Oliver Kahn|Alemanha|2002": {
+   "o": 92
+  },
+  "Zlatan Ibrahimović|Suécia|2006": {
+   "o": 85
+  },
+  "Robin van Persie|Holanda|2010": {
+   "o": 87
+  },
+  "Luis Suárez|Uruguai|2010": {
+   "o": 87
+  },
+  "Diego Forlán|Uruguai|2010": {
+   "o": 86
+  },
+  "Cristiano Ronaldo|Portugal|2010": {
+   "o": 92
+  },
+  "Sergio Agüero|Argentina|2014": {
+   "o": 87
+  },
+  "Ángel Di María|Argentina|2014": {
+   "o": 88
+  },
+  "Luka Modrić|Croácia|2014": {
+   "o": 88
+  },
+  "Paul Pogba|França|2018": {
+   "o": 92
+  },
+  "Bruno Fernandes|Portugal|2022": {
+   "o": 88
+  },
+  "Julián Álvarez|Argentina|2026": {
+   "o": 87
+  },
+  "Joan García|Espanha|2026": {
+   "o": 86
+  },
+  "Pau Cubarsí|Espanha|2026": {
+   "o": 88
+  },
+  "Marc Cucurella|Espanha|2026": {
+   "o": 87
+  },
+  "Raphinha|Brasil|2026": {
+   "o": 87
+  },
+  "Bukayo Saka|Inglaterra|2026": {
+   "o": 84
+  },
+  "Enzo Fernández|Argentina|2026": {
+   "o": 86
+  },
+  "Fabián Ruiz|Espanha|2026": {
+   "o": 86
+  },
+  "William Saliba|França|2026": {
+   "o": 89
+  },
+  "João Neves|Portugal|2026": {
+   "o": 87
+  },
+  "Luis Díaz|Colômbia|2026": {
+   "o": 85
+  },
+  "Alessandro Del Piero|Itália|1998": {
+   "o": 88
+  },
+  "Xabi Alonso|Espanha|2006": {
+   "o": 87
+  },
+  "Arjen Robben|Holanda|2006": {
+   "o": 86
+  },
+  "Samuel Eto'o|Camarões|2010": {
+   "o": 88
+  },
+  "Wayne Rooney|Inglaterra|2010": {
+   "o": 90
+  },
+  "Bastian Schweinsteiger|Alemanha|2010": {
+   "o": 90
+  },
+  "Thibaut Courtois|Bélgica|2014": {
+   "o": 86
+  },
+  "Bastian Schweinsteiger|Alemanha|2014": {
+   "o": 88
+  },
+  "Mesut Özil|Alemanha|2014": {
+   "o": 88
+  },
+  "Cristiano Ronaldo|Portugal|2014": {
+   "o": 90
+  },
+  "Ángel Di María|Argentina|2018": {
+   "o": 87
+  },
+  "Ousmane Dembélé|França|2018": {
+   "o": 82
+  },
+  "Luis Suárez|Uruguai|2018": {
+   "o": 83
+  },
+  "Philippe Coutinho|Brasil|2018": {
+   "o": 86
+  },
+  "James Rodríguez|Colômbia|2018": {
+   "o": 85
+  },
+  "Casemiro|Brasil|2018": {
+   "o": 91
+  },
+  "Toni Kroos|Alemanha|2018": {
+   "o": 91
+  },
+  "Cristiano Ronaldo|Portugal|2022": {
+   "o": 86,
+   "p": "ST",
+   "a": []
+  },
+  "Casemiro|Brasil|2022": {
+   "o": 90
+  },
+  "Achraf Hakimi|Marrocos|2022": {
+   "o": 86
+  },
+  "Lautaro Martínez|Argentina|2022": {
+   "o": 84
+  },
+  "Alisson|Brasil|2022": {
+   "o": 90
+  },
+  "Thibaut Courtois|Bélgica|2022": {
+   "o": 91
+  },
+  "Kevin De Bruyne|Bélgica|2022": {
+   "o": 90
+  },
+  "Emiliano Martínez|Argentina|2022": {
+   "o": 90
+  },
+  "Vinícius Júnior|Brasil|2022": {
+   "o": 85
+  },
+  "Luka Modrić|Croácia|2022": {
+   "o": 90
+  },
+  "Ferran Torres|Espanha|2026": {
+   "o": 82
+  },
+  "Rayan Cherki|França|2026": {
+   "o": 83
+  },
+  "Álex Grimaldo|Espanha|2026": {
+   "o": 81
+  },
+  "Eric García|Espanha|2026": {
+   "o": 84
+  },
+  "Marcos Llorente|Espanha|2026": {
+   "o": 83
+  },
+  "Alisson|Brasil|2026": {
+   "o": 88
+  },
+  "Jamal Musiala|Alemanha|2026": {
+   "o": 86
+  },
+  "Gregor Kobel|Suíça|2026": {
+   "o": 86
+  },
+  "Mohamed Salah|Egito|2026": {
+   "o": 85
+  },
+  "Désiré Doué|França|2026": {
+   "o": 84
+  },
+  "Joshua Kimmich|Alemanha|2026": {
+   "o": 88
+  },
+  "Mike Maignan|França|2026": {
+   "o": 87
+  },
+  "Bradley Barcola|França|2026": {
+   "o": 84
+  },
+  "Júnior|Brasil|1982": {
+   "o": 92
+  },
+  "Dunga|Brasil|1990": {
+   "o": 86
+  },
+  "Cláudio Taffarel|Brasil|1990": {
+   "o": 86
+  },
+  "Cafu|Brasil|1994": {
+   "o": 85
+  },
+  "Lothar Matthäus|Alemanha|1994": {
+   "o": 90
+  },
+  "Cafu|Brasil|2002": {
+   "o": 91
+  },
+  "David Villa|Espanha|2006": {
+   "o": 85
+  },
+  "Franck Ribéry|França|2006": {
+   "o": 87
+  },
+  "Adriano|Brasil|2006": {
+   "o": 87,
+   "a": [
+    "RW"
+   ]
+  },
+  "Frank Lampard|Inglaterra|2006": {
+   "o": 90
+  },
+  "Robin van Persie|Holanda|2006": {
+   "o": 85
+  },
+  "Sergio Busquets|Espanha|2010": {
+   "o": 90
+  },
+  "Edinson Cavani|Uruguai|2010": {
+   "o": 84
+  },
+  "Carlos Tevez|Argentina|2010": {
+   "o": 86
+  },
+  "Fernando Torres|Espanha|2010": {
+   "o": 87
+  },
+  "Javier Mascherano|Argentina|2010": {
+   "o": 90
+  },
+  "Gonzalo Higuaín|Argentina|2014": {
+   "o": 86
+  },
+  "Hugo Lloris|França|2014": {
+   "o": 87
+  },
+  "Jérôme Boateng|Alemanha|2014": {
+   "remover": 1
+  },
+  "Edinson Cavani|Uruguai|2014": {
+   "o": 85
+  },
+  "Eden Hazard|Bélgica|2014": {
+   "o": 87
+  },
+  "Marcelo|Brasil|2014": {
+   "o": 84
+  },
+  "Sergio Agüero|Argentina|2018": {
+   "o": 86
+  },
+  "Bernardo Silva|Portugal|2018": {
+   "o": 83
+  },
+  "Sadio Mané|Senegal|2018": {
+   "o": 87
+  },
+  "Ivan Perišić|Croácia|2018": {
+   "o": 84
+  },
+  "Heung-min Son|Coreia do Sul|2018": {
+   "o": 85
+  },
+  "Rodrigo De Paul|Argentina|2022": {
+   "o": 83
+  },
+  "Jude Bellingham|Inglaterra|2022": {
+   "o": 86
+  },
+  "Frenkie de Jong|Holanda|2022": {
+   "o": 87
+  },
+  "Bukayo Saka|Inglaterra|2022": {
+   "o": 84
+  },
+  "Alexis Mac Allister|Argentina|2022": {
+   "o": 85
+  },
+  "Bernardo Silva|Portugal|2022": {
+   "o": 86
+  },
+  "Joshua Kimmich|Alemanha|2022": {
+   "o": 87
+  },
+  "Florian Wirtz|Alemanha|2026": {
+   "o": 83
+  },
+  "Frenkie de Jong|Holanda|2026": {
+   "o": 87
+  },
+  "Álex Baena|Espanha|2026": {
+   "o": 81
+  },
+  "Jordan Pickford|Inglaterra|2026": {
+   "o": 83
+  },
+  "Marc Guéhi|Inglaterra|2026": {
+   "o": 84
+  },
+  "Jules Koundé|França|2026": {
+   "o": 85
+  },
+  "Adrien Rabiot|França|2026": {
+   "o": 82
+  },
+  "Marcus Thuram|França|2026": {
+   "o": 82
+  },
+  "Alexis Mac Allister|Argentina|2026": {
+   "o": 87
+  },
+  "Kevin De Bruyne|Bélgica|2026": {
+   "o": 84
+  },
+  "Youri Tielemans|Bélgica|2026": {
+   "o": 83
+  },
+  "Granit Xhaka|Suíça|2026": {
+   "o": 83
+  },
+  "Aymeric Laporte|Espanha|2026": {
+   "o": 85
+  },
+  "Martín Zubimendi|Espanha|2026": {
+   "o": 83
+  },
+  "Dani Olmo|Espanha|2026": {
+   "o": 83
+  },
+  "Nico Williams|Espanha|2026": {
+   "o": 82
+  },
+  "Bremer|Brasil|2026": {
+   "o": 84
+  },
+  "Bruno Guimarães|Brasil|2026": {
+   "o": 85
+  },
+  "Diogo Costa|Portugal|2026": {
+   "o": 84
+  },
+  "Matheus Cunha|Brasil|2026": {
+   "o": 82
+  },
+  "Emiliano Martínez|Argentina|2026": {
+   "o": 85
+  },
+  "Martin Ødegaard|Noruega|2026": {
+   "o": 86
+  },
+  "Pedro Porro|Espanha|2026": {
+   "o": 84
+  },
+  "Mikel Merino|Espanha|2026": {
+   "o": 83
+  },
+  "Deniz Undav|Alemanha|2026": {
+   "o": 80
+  },
+  "Kaká|Brasil|2002": {
+   "o": 82
+  },
+  "Xavi|Espanha|2002": {
+   "o": 85
+  },
+  "Wayne Rooney|Inglaterra|2006": {
+   "o": 85
+  },
+  "Cristiano Ronaldo|Portugal|2006": {
+   "o": 86,
+   "p": "RW",
+   "a": [
+    "RM",
+    "LW",
+    "LM"
+   ]
+  },
+  "Mesut Özil|Alemanha|2010": {
+   "o": 85
+  },
+  "Gonzalo Higuaín|Argentina|2010": {
+   "o": 85
+  },
+  "Ángel Di María|Argentina|2010": {
+   "o": 85
+  },
+  "Antoine Griezmann|França|2014": {
+   "o": 84
+  },
+  "Paul Pogba|França|2014": {
+   "o": 86
+  },
+  "Granit Xhaka|Suíça|2018": {
+   "o": 82
+  },
+  "Joshua Kimmich|Alemanha|2018": {
+   "o": 84
+  },
+  "Sergio Busquets|Espanha|2018": {
+   "o": 85
+  },
+  "Edinson Cavani|Uruguai|2018": {
+   "o": 86
+  },
+  "Federico Valverde|Uruguai|2022": {
+   "o": 84
+  },
+  "Eden Hazard|Bélgica|2022": {
+   "o": 83
+  },
+  "Pedri|Espanha|2022": {
+   "o": 85
+  },
+  "Declan Rice|Inglaterra|2022": {
+   "o": 84
+  },
+  "Antoine Griezmann|França|2022": {
+   "o": 90
+  },
+  "Hakim Ziyech|Marrocos|2022": {
+   "o": 84
+  },
+  "Heung-min Son|Coreia do Sul|2022": {
+   "o": 84
+  },
+  "Raphinha|Brasil|2022": {
+   "o": 82
+  },
+  "Enzo Fernández|Argentina|2022": {
+   "o": 82
+  },
+  "Reece James|Inglaterra|2026": {
+   "o": 85
+  },
+  "Elliot Anderson|Inglaterra|2026": {
+   "o": 84
+  },
+  "Morgan Rogers|Inglaterra|2026": {
+   "o": 79
+  },
+  "Gavi|Espanha|2026": {
+   "o": 81
+  },
+  "Cristiano Ronaldo|Portugal|2026": {
+   "o": 86
+  },
+  "Nico Paz|Argentina|2026": {
+   "o": 78
+  },
+  "Felix Nmecha|Alemanha|2026": {
+   "o": 81
+  },
+  "Sofyan Amrabat|Marrocos|2026": {
+   "o": 82
+  },
+  "Ismael Saibari|Marrocos|2026": {
+   "o": 81
+  },
+  "Ezri Konsa|Inglaterra|2026": {
+   "o": 83
+  },
+  "Kenny Dalglish|Escócia|1974": {
+   "o": 84
+  },
+  "Clarence Seedorf|Holanda|1998": {
+   "o": 88
+  },
+  "Gilberto Silva|Brasil|2002": {
+   "o": 88
+  },
+  "Samuel Eto'o|Camarões|2002": {
+   "o": 83
+  },
+  "Javier Mascherano|Argentina|2006": {
+   "o": 87
+  },
+  "Gennaro Gattuso|Itália|2006": {
+   "o": 89
+  },
+  "Frank Lampard|Inglaterra|2010": {
+   "o": 88
+  },
+  "Alexis Sánchez|Chile|2010": {
+   "o": 84
+  },
+  "Asamoah Gyan|Gana|2010": {
+   "o": 83
+  },
+  "Arturo Vidal|Chile|2010": {
+   "o": 85
+  },
+  "Heung-min Son|Coreia do Sul|2014": {
+   "o": 79
+  },
+  "Mario Mandžukić|Croácia|2014": {
+   "o": 82
+  },
+  "Ivan Perišić|Croácia|2014": {
+   "o": 81
+  },
+  "Achraf Hakimi|Marrocos|2018": {
+   "o": 82
+  },
+  "Hakim Ziyech|Marrocos|2018": {
+   "o": 82
+  },
+  "Radamel Falcao|Colômbia|2018": {
+   "o": 83
+  },
+  "Raheem Sterling|Inglaterra|2018": {
+   "o": 83
+  },
+  "Granit Xhaka|Suíça|2022": {
+   "o": 83
+  },
+  "Sofyan Amrabat|Marrocos|2022": {
+   "o": 78
+  },
+  "Yassine Bounou|Marrocos|2022": {
+   "o": 85
+  },
+  "Richarlison|Brasil|2022": {
+   "o": 78
+  },
+  "Raheem Sterling|Inglaterra|2022": {
+   "o": 82
+  },
+  "Zlatan Ibrahimović|Suécia|2002": {
+   "o": 83
+  },
+  "Sergio Agüero|Argentina|2010": {
+   "o": 83
+  },
+  "Andrea Pirlo|Itália|2010": {
+   "o": 88
+  },
+  "Asamoah Gyan|Gana|2014": {
+   "o": 77
+  },
+  "Olivier Giroud|França|2014": {
+   "o": 82
+  },
+  "Hulk|Brasil|2014": {
+   "o": 82
+  },
+  "Xherdan Shaqiri|Suíça|2014": {
+   "o": 83
+  },
+  "Mario Mandžukić|Croácia|2018": {
+   "o": 79
+  },
+  "Xherdan Shaqiri|Suíça|2018": {
+   "o": 81
+  },
+  "Jamal Musiala|Alemanha|2022": {
+   "o": 80
+  },
+  "Christian Pulisic|Estados Unidos|2022": {
+   "o": 79
+  },
+  "Peter Schmeichel|Dinamarca|1998": {
+   "o": 86
+  },
+  "Kléberson|Brasil|2002": {
+   "o": 78
+  },
+  "Maxi Rodríguez|Argentina|2006": {
+   "o": 82
+  },
+  "Claude Makélélé|França|2006": {
+   "o": 86
+  },
+  "Luka Modrić|Croácia|2006": {
+   "o": 81
+  },
+  "Andrés Guardado|México|2014": {
+   "o": 80
+  },
+  "Romelu Lukaku|Bélgica|2014": {
+   "o": 79
+  },
+  "Willian|Brasil|2018": {
+   "o": 78
+  },
+  "Olivier Giroud|França|2018": {
+   "o": 81
+  },
+  "Romelu Lukaku|Bélgica|2022": {
+   "o": 86
+  },
+  "Ferran Torres|Espanha|2022": {
+   "o": 78
+  },
+  "Pavel Nedvěd|República Tcheca|2006": {
+   "o": 86
+  },
+  "Andrés Guardado|México|2010": {
+   "o": 79
+  },
+  "Karim Benzema|França|2014": {
+   "o": 86
+  },
+  "Fernando Muslera|Uruguai|2014": {
+   "o": 82
+  },
+  "Denis Cheryshev|Rússia|2018": {
+   "o": 77
+  },
+  "Axel Witsel|Bélgica|2018": {
+   "o": 80
+  },
+  "Youssef En-Nesyri|Marrocos|2022": {
+   "o": 76
+  },
+  "Ivan Perišić|Croácia|2022": {
+   "o": 80
+  },
+  "Andrej Kramarić|Croácia|2022": {
+   "o": 75
+  },
+  "Gonçalo Ramos|Portugal|2022": {
+   "o": 79
+  },
+  "Enner Valencia|Equador|2022": {
+   "o": 77
+  },
+  "Robinho|Brasil|2010": {
+   "remover": 1
+  },
+  "Paul Gascoigne|Inglaterra|1990": {
+   "remover": 1
+  },
+  "Jérôme Boateng|Alemanha|2010": {
+   "remover": 1
+  },
+  "Jérôme Boateng|Alemanha|2018": {
+   "remover": 1
+  }
+ },
+ "libertadores": {
+  "Leandro Desábato|Estudiantes|2009": {
+   "remover": 1
+  }
+ }
+}
