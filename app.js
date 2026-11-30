@@ -228,6 +228,7 @@ function handleAction(a) {
     case 'scout': if (t) { const err = E.useScout(state, a.id, a.lotNo); if (err) note(a.id, err); publish(); } break;
     case 'lockin': if (t) { const err = E.useLock(state, a.id, +a.pid); if (err) note(a.id, err); publish(); } break;
     case 'lockcancel': if (t) { E.cancelLock(state, a.id); publish(); } break;
+    case 'want': if (t && state.phase === 'trades') { E.setWant(state, a.id, a.want); publish(); } break;
     case 'sign': if (t && state.phase === 'trades') { const err = E.signFree(state, a.id, a.pid, a.release, now); if (err) note(a.id, err); publish(); } break;
   }
 }
@@ -925,6 +926,7 @@ function renderTrades() {
     app.innerHTML = `
     <div class="ah"><h2>${mkOnly ? 'Mercado de sobras' : 'Janela de trocas'}</h2><div class="prog">A bola rola em <span class="countdown" id="tr-cd"></span></div></div>
     <div class="tr-top" id="tr-top"></div>
+    <div class="tr-wants" id="tr-wants"></div>
     <div class="tr-tabs seg" ${mkOnly ? 'style="display:none"' : ''}><button data-tab="trade">🔁 Trocas</button><button data-tab="free">🛒 Mercado de sobras</button></div>
     <div class="tgrid" id="tr-trade">
       <div class="panel" id="tr-build">
@@ -936,7 +938,7 @@ function renderTrades() {
       </div>
       <div class="side"><div id="tr-props"></div><div class="box"><h3>Últimos negócios</h3><ul class="feed small" id="tr-deals"></ul></div></div>
     </div>
-    <div class="panel" id="tr-freep" style="display:none"><div class="lead" style="margin-bottom:10px">Jogadores que sobraram do leilão (inclusive os que ficaram sem lance), a preço fixo. Escolha quem sai do seu elenco (goleiro por goleiro, linha por linha). Quando terminar, clique em <b>Pronto</b> para ir à tática.</div><div id="tr-free"></div></div>`;
+    <div class="panel" id="tr-freep" style="display:none"><div class="lead" style="margin-bottom:10px">Jogadores que sobraram do leilão (inclusive os que ficaram sem lance), a preço fixo. Escolha quem sai do seu elenco (goleiro por goleiro, linha por linha). Quando terminar, clique em <b>Pronto</b> para ir à tática.</div><div class="mk-bar" id="mk-bar"></div><div id="tr-free"></div></div>`;
     $('#tr-to').onchange = e => { ui.tr.to = e.target.value; ui.tr.get = []; renderTrades(); };
     const num = v => Math.max(0, Math.floor(+String(v).replace(/\D/g, '') || 0));
     $('#tr-dir').onchange = e => { ui.tr.dir = e.target.value; sumLine(); };
@@ -956,8 +958,12 @@ function renderTrades() {
   setHTML($('#tr-top'), mt ? `<span>💰 <b>${fmt(mt.budget)}</b></span>${mkOnly ? '' : `<span>🔁 <b>${E.TRADE_LIMIT - left}/${E.TRADE_LIMIT}</b> trocas</span>`}
     <button class="${mt.ready ? 'ghost' : 'gold'}" id="tr-ready">${mt.ready ? 'Pronto ✓' : 'Pronto'}</button><button class="ghost small" id="tr-attr">📋 Atributos</button>
     ${isHost ? '<button class="ghost small" id="tr-go">Encerrar janela</button>' : ''}${waiting ? `<span class="tr-wait">${waiting} ${waiting > 1 ? 'técnicos' : 'técnico'} decidindo</span>` : ''}` : '');
-  setHTML($('#tr-to'), others.map(t => `<option value="${t.id}" ${t.id === ui.tr.to ? 'selected' : ''}>${esc(t.name)}${E.botLike(t) ? ' (bot)' : ''} · ${fmt(t.budget)}</option>`).join(''));
-  const row = (id, side) => { const p = P(id), on = ui.tr[side].includes(id); return `<label class="tr-p ${on ? 'on' : ''}" data-tp="${side}:${id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[p.p]}</span><span class="pn">${esc(dn(p))}${state.penal[id] ? ' <i class="st-off">−5</i>' : ''}</span></label>`; };
+  setHTML($('#tr-wants'), mt ? `<div class="wants-me"><span class="lbl">Seu time procura</span>${E.GROUPS.map(g => `<button class="chip ${(mt.want || []).includes(g) ? 'on' : ''}" data-want="${g}">${g}</button>`).join('')}<small>até 2 setores · todo mundo vê</small></div>
+    <div class="wants-all">${E.GROUPS.map(g => { const ts = others.filter(t => (t.want || []).includes(g)); return ts.length ? `<div class="want-g"><b class="wg">Procuram ${g}</b>${ts.map(t => `<span class="want-tag" data-wto="${t.id}"><i class="dot" style="background:${t.color}"></i>${esc(t.name)}</span>`).join('')}</div>` : ''; }).join('') || '<span class="empty">Ninguém declarou interesse ainda</span>'}</div>` : '');
+  setHTML($('#tr-to'), others.map(t => `<option value="${t.id}" ${t.id === ui.tr.to ? 'selected' : ''}>${esc(t.name)}${E.botLike(t) ? ' (bot)' : ''} · ${fmt(t.budget)}${(t.want || []).length ? ' · procura ' + t.want.join('/') : ''}</option>`).join(''));
+  // quem procura o setor deste jogador (nos meus: outros times; nos do outro time: eu)
+  const wantedBy = (id, side) => { const g = E.POS_GROUP[P(id).p]; return side === 'give' ? others.filter(t => (t.want || []).includes(g)) : (mt && (mt.want || []).includes(g) ? [mt] : []); };
+  const row = (id, side) => { const p = P(id), on = ui.tr[side].includes(id), wb = wantedBy(id, side); return `<label class="tr-p ${on ? 'on' : ''} ${wb.length ? 'wanted' : ''}" data-tp="${side}:${id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[p.p]}</span><span class="pn">${esc(dn(p))}${p.xi ? ` <span title="${esc(p.x)}">${p.xi}</span>` : ''}${state.penal[id] ? ' <i class="st-off">−5</i>' : ''}${wb.length ? `<small class="wb">🔎 ${side === 'give' ? wb.map(t => esc(t.name)).join(', ') + ' procura' : 'você procura'}</small>` : ''}</span></label>`; };
   const byPos = list => list.slice().sort((a, b) => (P(a).p === 'GK' ? -1 : 0) - (P(b).p === 'GK' ? -1 : 0) || P(b).o - P(a).o);
   if (mt) setHTML($('#tr-mine'), byPos(mt.squad).map(id => row(id, 'give')).join(''));
   if (T) setHTML($('#tr-theirs'), byPos(T.squad).map(id => row(id, 'get')).join(''));
@@ -968,10 +974,34 @@ function renderTrades() {
   setHTML($('#tr-deals'), tr.deals.filter(d => d.t !== 'no').slice(0, 5).map(d => d.t === 'free' ? `<li>🛒 ${esc(teamById(d.from).name)} contratou ${pn(d.get[0])}</li>`
     : `<li class="ev-gol">🤝 ${esc(teamById(d.from).name)} ⇄ ${esc(teamById(d.to).name)}: ${[...d.give, ...d.get].map(pn).join(', ')}</li>`).join('') || '<li class="empty">Nenhum negócio ainda</li>');
   if (tr.deals.length && tr.deals[0].t === 'ok' && ui.lastDeal !== tr.deals[0].at) { if (ui.lastDeal) play('gavel'); ui.lastDeal = tr.deals[0].at; }
-  const free = state.pool.slice().sort((a, b) => P(b).o - P(a).o).slice(0, 20);
-  setHTML($('#tr-free'), free.length ? `<div class="free-list">${free.map(id => { const p = P(id), pr = E.freePrice(state, id); const opts = mt ? mt.squad.filter(x => (P(x).p === 'GK') === (p.p === 'GK')).sort((a, b) => P(a).o - P(b).o) : [];
-    return `<div class="free-row"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[p.p]}</span><span class="pn">${esc(dn(p))}</span><span class="pr">${fmt(pr)}</span>
-    ${mt ? `<select data-rel="${id}">${opts.map(x => `<option value="${x}">sai ${esc(dn(P(x)))} (${P(x).o})</option>`).join('')}</select><button class="ghost" data-sign="${id}" ${mt.budget < pr ? 'disabled' : ''}>Contratar</button>` : ''}</div>`; }).join('')}</div>` : '<div class="empty">Não sobrou ninguém no pote.</div>');
+  // mercado de sobras: filtro por setor, ordenação e cartas
+  ui.mk = ui.mk || { g: 'all', sort: 'ovr', n: 24 };
+  const mine = mt ? (mt.want || []) : [];
+  setHTML($('#mk-bar'), `<div class="seg mk-f">${[['all', 'Todos'], ...E.GROUPS.map(g => [g, g])].map(([v, l]) => `<button data-mkg="${v}" class="${ui.mk.g === v ? 'on' : ''}">${l}${mine.includes(v) ? ' 🔎' : ''}</button>`).join('')}</div>
+    <div class="seg mk-s"><button data-mks="ovr" class="${ui.mk.sort === 'ovr' ? 'on' : ''}">Maior nota</button><button data-mks="price" class="${ui.mk.sort === 'price' ? 'on' : ''}">Mais barato</button></div>`);
+  let free = state.pool.filter(id => ui.mk.g === 'all' || E.POS_GROUP[P(id).p] === ui.mk.g);
+  free.sort((a, b) => ui.mk.sort === 'price' ? E.freePrice(state, a) - E.freePrice(state, b) || P(b).o - P(a).o : P(b).o - P(a).o);
+  const total = free.length; free = free.slice(0, ui.mk.n);
+  setHTML($('#tr-free'), total ? `<div class="mk-grid">${free.map(id => mkCard(id, mt)).join('')}</div>${total > free.length ? `<button class="ghost mk-more" data-mkmore="1">Ver mais (${total - free.length})</button>` : ''}` : '<div class="empty">Nenhum jogador sobrando nesse setor.</div>');
+}
+// carta compacta do mercado de sobras
+function mkCard(id, mt) {
+  const p = P(id), pr = E.freePrice(state, id), [t1, t2] = tiersOf(state.settings.base), tier = p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
+  const h = E.HAB[E.habOf(p)], sp = p.x ? `${p.xi} ${esc(p.x)}` : h ? `${h.i} ${esc(h.n)}` : '';
+  return `<div class="mcard ${tier}"><div class="mc-top"><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
+    <div class="mc-name">${esc(dn(p))}</div><div class="mc-club">${esc(p.t)}</div>${sp ? `<div class="mc-sp">${sp}</div>` : '<div class="mc-sp none"></div>'}
+    <div class="mc-foot"><span class="mc-price">${fmt(pr)}</span>${mt ? `<button class="gold" data-sign="${id}" ${mt.budget < pr ? 'disabled' : ''}>Contratar</button>` : ''}</div></div>`;
+}
+// escolher quem sai para contratar das sobras
+function showSign(pid) {
+  const mt = myTeam(); if (!mt) return; const p = P(pid), pr = E.freePrice(state, pid);
+  const opts = mt.squad.filter(x => (P(x).p === 'GK') === (p.p === 'GK')).sort((a, b) => P(a).o - P(b).o);
+  $('#modal').innerHTML = `<div class="modal" id="mbg"><div class="inner" style="max-width:520px"><div class="top"><h2>Contratar ${esc(dn(p))}</h2><button class="ghost" id="mclose">Fechar</button></div>
+    <div class="lead">Custa <b>${fmt(pr)}</b> (você tem ${fmt(mt.budget)}). Quem sai do seu elenco volta para as sobras.</div>
+    <div class="sign-list">${opts.map(x => { const q = P(x); return `<button class="sign-opt" data-rel="${x}"><span class="po">${q.o}</span><span class="pp">${posLabel(q)}</span><span class="pn">${esc(dn(q))}</span><span class="delta ${p.o - q.o >= 0 ? 'up' : 'down'}">${p.o - q.o >= 0 ? '+' : ''}${p.o - q.o}</span></button>`; }).join('')}</div></div></div>`;
+  $('#mclose').onclick = () => $('#modal').innerHTML = '';
+  $('#mbg').onclick = e => { if (e.target.id === 'mbg') $('#modal').innerHTML = ''; };
+  $('#modal').querySelectorAll('[data-rel]').forEach(b => b.onclick = () => { act({ type: 'sign', pid, release: +b.dataset.rel }); $('#modal').innerHTML = ''; toast(`${p.n} contratado!`); });
 }
 function sumLine() {
   const mt = myTeam(); if (!mt || !$('#tr-sum')) return;
@@ -983,11 +1013,16 @@ function tradeClicks(e) {
   const tb = e.target.closest('[data-tab]'); if (tb) { ui.tr.tab = tb.dataset.tab; renderTrades(); return; }
   const tp = e.target.closest('[data-tp]');
   if (tp) { e.preventDefault(); const [side, id] = tp.dataset.tp.split(':'); const n = +id, L = ui.tr[side]; const i = L.indexOf(n); if (i >= 0) L.splice(i, 1); else L.push(n); renderTrades(); return; }
+  const wt = e.target.closest('[data-wto]'); if (wt && !state.tr.marketOnly) { ui.tr.to = wt.dataset.wto; ui.tr.get = []; ui.tr.tab = 'trade'; renderTrades(); return; }
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.ok) act({ type: 'offerResp', oid: +b.dataset.ok, ok: true });
   else if (b.dataset.no) act({ type: 'offerResp', oid: +b.dataset.no, ok: false });
   else if (b.dataset.cancel) act({ type: 'offerCancel', oid: +b.dataset.cancel });
-  else if (b.dataset.sign) { const sel = app.querySelector(`select[data-rel="${b.dataset.sign}"]`); act({ type: 'sign', pid: +b.dataset.sign, release: sel ? +sel.value : null }); }
+  else if (b.dataset.sign) showSign(+b.dataset.sign);
+  else if (b.dataset.mkg) { ui.mk.g = b.dataset.mkg; ui.mk.n = 24; renderTrades(); }
+  else if (b.dataset.mks) { ui.mk.sort = b.dataset.mks; renderTrades(); }
+  else if (b.dataset.mkmore) { ui.mk.n += 24; renderTrades(); }
+  else if (b.dataset.want) { const m = myTeam(); if (!m) return; const w = (m.want || []).slice(); const i = w.indexOf(b.dataset.want); if (i >= 0) w.splice(i, 1); else { w.push(b.dataset.want); if (w.length > 2) w.shift(); } m.want = w; act({ type: 'want', want: w }); renderTrades(); }
   else if (b.id === 'tr-ready') { const m = myTeam(); act({ type: 'ready', ready: !(m && m.ready) }); }
   else if (b.id === 'tr-attr') showMySquad();
   else if (b.id === 'tr-go' && isHost) { state.teams.forEach(t => t.ready = true); E.tickTrades(state, Date.now()); publish(); }

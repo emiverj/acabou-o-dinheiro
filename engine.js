@@ -1022,7 +1022,7 @@ export function endAuction(state) {
   state.prepEndsAt = Date.now() + PREP_MS; state.lineupEndsAt = state.prepEndsAt;
   // sempre abre o mercado de sobras; as trocas entre técnicos só com a janela de trocas ligada
   state.phase = 'trades'; state.tr = { offers: [], deals: [], count: {}, seq: 0, marketOnly: !state.settings.trades };
-  state.teams.forEach(t => { t.ready = botLike(t); });
+  state.teams.forEach(t => { t.ready = botLike(t); t.want = t.bot ? botWant(state, t) : []; });
 }
 export const PREP_MS = 300000, TRADE_LIMIT = 3, LINEUP_MIN_MS = 45000;
 
@@ -1035,6 +1035,19 @@ function squadOk(state, squad) { const g = squad.filter(id => isGK(getP(state, i
 export function freePrice(state, id) {
   const p = getP(state, id), r = Math.max(0, (p.o - state.lo) / Math.max(1, state.hi - state.lo));
   return Math.max(1, Math.round(1 + r * r * state.settings.budget * 0.2));
+}
+// grupos de posição usados no filtro do mercado e no "procura" de cada time
+export const POS_GROUP = { GK: 'GOL', CB: 'DEF', LB: 'DEF', RB: 'DEF', LWB: 'DEF', RWB: 'DEF', CDM: 'MEI', CM: 'MEI', CAM: 'MEI', LM: 'MEI', RM: 'MEI', LW: 'ATA', RW: 'ATA', ST: 'ATA', CF: 'ATA' };
+export const GROUPS = ['GOL', 'DEF', 'MEI', 'ATA'];
+export function setWant(state, teamId, want) {
+  const t = state.teams.find(x => x.id === teamId); if (!t || state.phase !== 'trades') return 'A janela está fechada';
+  t.want = (Array.isArray(want) ? want : []).filter(g => GROUPS.includes(g)).slice(0, 2); return null;
+}
+// bot procura o setor onde está o titular mais fraco (pela nota na posição)
+function botWant(state, t) {
+  const sl = FORMATIONS[t.formation]; let worst = null, wv = 1e9;
+  (t.lineup || []).forEach((id, i) => { if (id == null) return; const v = slotScore(getP(state, id), sl[i].pos); if (v < wv) { wv = v; worst = sl[i].pos; } });
+  return worst ? [POS_GROUP[worst]] : [];
 }
 export const tradesLeft = (state, t) => TRADE_LIMIT - ((state.tr && state.tr.count[t.id]) || 0);
 function swapOut(state, t, outIds, inIds) {
