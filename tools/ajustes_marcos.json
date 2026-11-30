@@ -121,6 +121,9 @@
   },
   "Iago Aspas|Celta": {
    "l": 0
+  },
+  "Mason Greenwood|Fenerbahçe": {
+   "remover": 1
   }
  },
  "brasileirao": {
@@ -703,7 +706,7 @@
    "o": 87
   },
   "Jérôme Boateng|Alemanha|2014": {
-   "o": 86
+   "remover": 1
   },
   "Edinson Cavani|Uruguai|2014": {
    "o": 85
@@ -1094,7 +1097,20 @@
   },
   "Robinho|Brasil|2010": {
    "remover": 1
+  },
+  "Paul Gascoigne|Inglaterra|1990": {
+   "remover": 1
+  },
+  "Jérôme Boateng|Alemanha|2010": {
+   "remover": 1
+  },
+  "Jérôme Boateng|Alemanha|2018": {
+   "remover": 1
   }
  },
- "libertadores": {}
+ "libertadores": {
+  "Leandro Desábato|Estudiantes|2009": {
+   "remover": 1
+  }
+ }
 }
