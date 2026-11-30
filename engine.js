@@ -30,7 +30,7 @@ export const FORMATIONS = {
   '5-4-1':          f(GKS, BACK5, [['LM',13,57],['CM',38,50],['CM',62,50],['RM',87,57],['ST',50,85]]),
 };
 export const FORMATION_NAMES = Object.keys(FORMATIONS);
-/* Ligações do Fechamento (como o entrosamento do antigo Ultimate Team): só jogadores vizinhos no campinho se ligam.
+/* Ligações do Fechamento: só jogadores vizinhos no campinho se ligam.
    Vizinho = ninguém fica mais perto dos dois ao mesmo tempo; o goleiro liga com os zagueiros, a linha de defesa liga em sequência
    e todo jogador tem pelo menos 2 ligações. */
 function formationLinks(sl) {
@@ -49,6 +49,9 @@ function formationLinks(sl) {
     const c = sl.map((_, j) => j).filter(j => j !== i && j !== gk && !has(i, j)).sort((a, b) => d(pt[i], pt[a]) - d(pt[i], pt[b]))[0];
     if (c == null) break; ed.push([i, c]);
   }
+  // simetria: toda ligação de um lado ganha a do lado espelhado (empates de distância não deixam a formação torta)
+  const mirror = i => { const m = sl.findIndex(t => Math.abs(t.x - (100 - sl[i].x)) <= 3 && Math.abs(t.y - sl[i].y) <= 3); return m < 0 ? i : m; };
+  for (const [i, j] of ed.slice()) { const a = mirror(i), b = mirror(j); if (a !== b && !has(a, b)) ed.push([a, b]); }
   return ed;
 }
 export const FORMATION_LINKS = Object.fromEntries(FORMATION_NAMES.map(n => [n, formationLinks(FORMATIONS[n])]));
@@ -193,10 +196,55 @@ export function useLock(state, teamId, pid) {
   const cup = state.cup, t = state.teams.find(x => x.id === teamId);
   if (!cardsOn(state) || state.phase !== 'cup' || !cup || cup.live || cup.done || !t) return 'O Lock In é escolhido entre as rodadas';
   if (!(t.lineup || []).includes(pid)) return 'Escolha um titular';
+  if (playOf(state, teamId)) return 'Só dá para usar uma carta por rodada';
   const c = cardsOf(state, teamId), cur = lockedPlayer(state, teamId);
   if (cur == null && c.lock >= LOCK_USES) return 'Você já usou o Lock In neste campeonato';
   if (cur == null) c.lock++;
   cup.lock = cup.lock || {}; cup.lock[teamId] = pid; return null;
+}
+/* Cartas de campeonato (além do Lock In): cada uma vale 1 vez por campeonato e cada time usa no máximo 1 carta por rodada. */
+export const CUP_CARDS = {
+  lock: { n: 'Lock In', i: '🔒', d: `Um titular joga a rodada com +${LOCK_BONUS} de rendimento e mais chance de fazer gol.` },
+  temporada: { n: 'Jogo da Temporada', i: '🔥', d: 'O time dá tudo: +3 no ataque, no meio e na defesa nesta rodada. Na rodada seguinte, o cansaço cobra: −2 nos três setores.' },
+  caldeirao: { n: 'Caldeirão', i: '🏟️', d: 'A torcida empurra: +12% de chance de gol para o seu time e −6% para o adversário nesta partida (vale até em final de campo neutro).' },
+  marcacao: { n: 'Marcação individual', i: '🎯', d: 'Escolha um titular do adversário: nesta partida ele joga com −8, aparece metade das vezes na hora do gol e a habilidade especial dele não vale.' },
+};
+export const TEMPORADA_BONUS = 3, CANSACO = 2, MARCACAO = 8;
+const playOf = (state, teamId) => (state.cup && state.cup.play && state.cup.play[teamId]) || null;
+export const cardUsed = (state, id, k) => !!(state.cards && state.cards[id] && state.cards[id].used && state.cards[id].used[k]);
+// qual carta o time já escolheu para a próxima rodada (Lock In conta)
+export function roundCard(state, teamId) { if (lockedPlayer(state, teamId) != null) return 'lock'; const p = playOf(state, teamId); return p ? p.card : null; }
+export function opponentOf(state, teamId) { const m = currentRound(state).find(x => x.h === teamId || x.a === teamId); return m ? (m.h === teamId ? m.a : m.h) : null; }
+export function useCupCard(state, teamId, card, target) {
+  const cup = state.cup, t = state.teams.find(x => x.id === teamId);
+  if (!cardsOn(state) || state.phase !== 'cup' || !cup || cup.live || cup.done || !t) return 'As cartas são usadas entre as rodadas';
+  if (!CUP_CARDS[card] || card === 'lock') return 'Carta inválida';
+  const cur = roundCard(state, teamId);
+  if (cur && cur !== card) return 'Só dá para usar uma carta por rodada';
+  const c = cardsOf(state, teamId); c.used = c.used || {};
+  if (c.used[card] && cur !== card) return 'Você já usou essa carta neste campeonato';
+  const opp = opponentOf(state, teamId); if (!opp) return 'Você não joga nesta rodada';
+  if (card === 'marcacao') { const O = state.teams.find(x => x.id === opp); if (!(O.lineup || []).includes(+target)) return 'Escolha um titular do adversário'; }
+  c.used[card] = true; cup.play = cup.play || {}; cup.play[teamId] = { card, target: card === 'marcacao' ? +target : null }; return null;
+}
+export function cancelCupCard(state, teamId) { const p = playOf(state, teamId); if (!p || state.cup.live) return; delete state.cup.play[teamId]; cardsOf(state, teamId).used[p.card] = false; }
+// jogador sob marcação individual de algum adversário nesta rodada
+function marked(state, pid) { const P_ = state.cup && state.cup.play; if (!P_ || pid == null) return false; for (const k in P_) if (P_[k].card === 'marcacao' && P_[k].target === pid) return true; return false; }
+// bots: Caldeirão no mata-mata; Marcação no melhor jogador (de preferência especial) de um adversário mais forte; Jogo da Temporada na reta final
+function botCards(state) {
+  const cup = state.cup; if (!cardsOn(state) || !cup) return;
+  const late = cup.phase === 'ko' || (cup.rounds && cup.ri >= cup.rounds.length - 2);
+  currentRound(state).forEach(m => [m.h, m.a].forEach(id => {
+    const t = state.teams.find(x => x.id === id); if (!t || !t.bot || roundCard(state, id)) return;
+    const oid = m.h === id ? m.a : m.h, O = state.teams.find(x => x.id === oid); if (!O) return;
+    const s_ = strength(state, t), o = strength(state, O), gap = (o.a + o.m + o.d) - (s_.a + s_.m + s_.d);
+    if (cup.phase === 'ko' && !cardUsed(state, id, 'caldeirao')) { useCupCard(state, id, 'caldeirao'); return; }
+    if (gap > 4 && !cardUsed(state, id, 'marcacao')) {
+      const alvo = onField(state, O).filter(x => x.pos !== 'GK').sort((a, b) => (habOf(b.p) ? 6 : 0) + b.p.o - ((habOf(a.p) ? 6 : 0) + a.p.o))[0];
+      if (alvo) { useCupCard(state, id, 'marcacao', alvo.id); return; }
+    }
+    if ((gap > 2 || late) && !cardUsed(state, id, 'temporada') && Math.random() < 0.5) useCupCard(state, id, 'temporada');
+  }));
 }
 export function cancelLock(state, teamId) { const cup = state.cup; if (!cup || cup.live || !cup.lock || cup.lock[teamId] == null) return; delete cup.lock[teamId]; cardsOf(state, teamId).lock--; }
 // bots guardam o Lock In para a reta final (última rodada da liga ou mata-mata) e escolhem o melhor do ataque
@@ -205,7 +253,7 @@ function botLocks(state) {
   const late = cup.phase === 'ko' || (cup.rounds && cup.ri >= cup.rounds.length - 1);
   if (!late) return;
   currentRound(state).forEach(m => [m.h, m.a].forEach(id => {
-    const t = state.teams.find(x => x.id === id); if (!t || !botLike(t) || lockLeft(state, id) <= 0 || lockedPlayer(state, id) != null) return;
+    const t = state.teams.find(x => x.id === id); if (!t || !botLike(t) || lockLeft(state, id) <= 0 || lockedPlayer(state, id) != null || playOf(state, id)) return;
     const best = onField(state, t).filter(x => x.pos !== 'GK').sort((a, b) => b.p.o * (SECT[b.pos].a || .3) - a.p.o * (SECT[a.pos].a || .3))[0];
     if (best) useLock(state, id, best.id);
   }));
@@ -230,7 +278,7 @@ export const habOf = p => p && p.hb && HAB[p.hb] ? p.hb : null;
 function habSectors(state, team, r) {
   const b = { a: 0, m: 0, d: 0 };
   (team.lineup || []).forEach(id => {
-    if (id == null) return; const h = habOf(getP(state, id)); if (!h) return;
+    if (id == null || marked(state, id)) return; const h = habOf(getP(state, id)); if (!h) return;
     if (h === 'garcom') b.m += 1;
     if (h === 'motor') { b.m += team.tactic === 'pressao' ? 1 : 0.5; b.d += 0.5; }
     if (h === 'xerife') b.d += 1;
@@ -247,12 +295,15 @@ export function strength(state, team) {
   const ch = chemOn(state) && team.lineup && !team.lineup.every(x => x == null) ? chemFor(state, team) : null;
   const lk = lockOf(state, team);
   slots.forEach((s, i) => {
-    const p = getP(state, team.lineup[i]); const sc = slotScore(p, s.pos) + (ch ? ch.bonus[i] : 0) + (lk != null && team.lineup[i] === lk ? LOCK_BONUS : 0);
+    const p = getP(state, team.lineup[i]); const sc = slotScore(p, s.pos) + (ch ? ch.bonus[i] : 0) + (lk != null && team.lineup[i] === lk ? LOCK_BONUS : 0) - (marked(state, team.lineup[i]) ? MARCACAO : 0);
     for (const k in SECT[s.pos]) { acc[k][0] += SECT[s.pos][k] * sc; acc[k][1] += SECT[s.pos][k]; }
   });
   const r = {};
   for (const k of ['a','m','d']) { const q = acc[k][1] ? acc[k][0]/acc[k][1] : 60; r[k] = q + 5 * (acc[k][1]/BASEVOL[k] - 1); }
   habSectors(state, team, r);
+  const pl = team.id != null && playOf(state, team.id), tired = state.cup && state.cup.tired && state.cup.tired[team.id];
+  if (pl && pl.card === 'temporada') { r.a += TEMPORADA_BONUS; r.m += TEMPORADA_BONUS; r.d += TEMPORADA_BONUS; }
+  if (tired) { r.a -= CANSACO; r.m -= CANSACO; r.d -= CANSACO; }
   return r;
 }
 export function bestFormation(state, squad) {
@@ -307,7 +358,8 @@ function pickScorer(state, team, header) {
     if (x.p.o >= 95) w *= 1 + (x.p.o - 94) * 0.35;
     if (header) w = (SECT[x.pos].a || 0.25) * Math.pow((x.p.h || 182) / 182, 6) * Math.pow(x.p.s[5] / 80, 2) * (hasK(x.p, 'Cabeceador') || hasK(x.p, 'Dono do alto') ? 1.8 : 1) + (x.pos === 'CB' ? 0.25 : 0);
     if (!header && (hasK(x.p, 'Decisivo'))) w *= 1.25;
-    const hb = habOf(x.p);
+    const hb = marked(state, x.id) ? null : habOf(x.p);
+    if (marked(state, x.id)) w *= 0.5; // marcação individual: aparece metade das vezes na hora do gol
     if (hb === 'artilheiro' && !header) w *= 1.6;
     if (hb === 'decisivo') w *= BIG ? 1.5 : 1.1;
     if (hb === 'cabeceador' && header) w *= 2.2;
@@ -317,10 +369,10 @@ function pickScorer(state, team, header) {
 }
 const ASSIST_ROLE = { CAM:1.4, LW:1.3, RW:1.3, LM:1.3, RM:1.3, CM:1, ST:0.8, CF:1, LB:0.7, RB:0.7, LWB:0.8, RWB:0.8, CDM:0.6, CB:0.15, GK:0.02 };
 function pickAssist(state, team, scorer) {
-  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (hasK(x.p, 'Garçom') ? 1.4 : 1) * (habOf(x.p) === 'garcom' ? 1.8 : 1) })));
+  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (hasK(x.p, 'Garçom') ? 1.4 : 1) * (!marked(state, x.id) && habOf(x.p) === 'garcom' ? 1.8 : 1) })));
 }
 function takers(state, team) {
-  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (hasK(x.p, 'Cobrador') ? 8 : 0) + (x.p.pk ? 15 : 0) + (habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
+  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (hasK(x.p, 'Cobrador') ? 8 : 0) + (x.p.pk ? 15 : 0) + (!marked(state, x.id) && habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
 }
 const CARD_ROLE = { CB:1.2, CDM:1.5, LB:1, RB:1, LWB:1, RWB:1, CM:0.9, CAM:0.5, LM:0.6, RM:0.6, LW:0.4, RW:0.4, ST:0.5, CF:0.5, GK:0.1 };
 function pickCard(state, team) { return wpick(onField(state, team).map(x => ({ id: x.id, w: (CARD_ROLE[x.pos] || 0.5) * (x.p.s[5] / 80) * (hasK(x.p, 'Xerife') || hasK(x.p, 'Pivô') ? 1.5 : 1) }))); }
@@ -406,7 +458,7 @@ const r1 = v => Math.round(v);
 function habMult(state, team) {
   let up = 1, down = 1; const o = { drib: false, bat: false, wall: false, xer: 0 };
   onField(state, team).forEach(x => {
-    const h = habOf(x.p); if (!h) return;
+    const h = marked(state, x.id) ? null : habOf(x.p); if (!h) return;
     if (h === 'artilheiro') up *= 1.04;
     if (h === 'batedor') { up *= 1.03; o.bat = true; }
     if (h === 'driblador') { up *= 1.05; o.drib = true; }
@@ -428,6 +480,10 @@ export function playMatch(state, h, a, knockout, neutral) {
   const wall95 = t => onField(state, t).some(x => x.pos === 'GK' && x.p.o >= 95) ? 0.9 : 1;
   BIG = bigGame(state) || !!knockout;
   const hm = { h: habMult(state, h), a: habMult(state, a) };
+  // Caldeirão: up aumenta os gols do time; down de um time reduz os gols do adversário (L.a usa hm.h.down)
+  const cald = t => { const p = playOf(state, t.id); return !!p && p.card === 'caldeirao'; };
+  if (cald(h)) { hm.h.up *= 1.12; hm.h.down *= 0.94; }
+  if (cald(a)) { hm.a.up *= 1.12; hm.a.down *= 0.94; }
   const ev = [], T = { h, a }, O = { h: a, a: h }, L = { h: Math.min(4.6, lh * star(h) * wall95(a) * hm.h.up * hm.a.down), a: Math.min(4.6, la * star(a) * wall95(h) * hm.a.up * hm.h.down) };
   const minute = () => Math.min(90, Math.max(1, Math.round(rnd(0.5, 90.4)))) + Math.random() * 0.9;
   for (const side of ['h', 'a']) {
@@ -638,7 +694,7 @@ function playCup(state, m) {
 }
 export function startRound(state, now, speed) {
   const cup = state.cup; if (!cup || cup.done || cup.live) return;
-  botLocks(state);
+  botLocks(state); botCards(state);
   const ms = currentRound(state);
   ms.forEach(m => {
     if (m.played) return;
@@ -669,6 +725,10 @@ export function commitRound(state) {
   cup.live = null;
   // o Lock In vale só para a rodada em que foi usado
   if (cup.lock) { ms.forEach(m => { if (!m.bye) m.locks = { h: cup.lock[m.h] ?? null, a: cup.lock[m.a] ?? null }; }); cup.lock = {}; }
+  // cartas da rodada: ficam registradas no jogo; quem jogou o Jogo da Temporada fica cansado na próxima rodada
+  const pl = cup.play || {}; ms.forEach(m => { if (!m.bye && (pl[m.h] || pl[m.a])) m.plays = { h: pl[m.h] || null, a: pl[m.a] || null }; });
+  cup.tired = {}; for (const id in pl) if (pl[id].card === 'temporada') cup.tired[id] = true;
+  cup.play = {};
   if (cup.phase === 'liga') {
     ms.forEach(m => applyTable(cup.table, m)); cup.ri++;
     if (cup.ri >= cup.rounds.length) {
@@ -1019,7 +1079,7 @@ export function endAuction(state) {
   state.prepEndsAt = Date.now() + PREP_MS; state.lineupEndsAt = state.prepEndsAt;
   // sempre abre o mercado de sobras; as trocas entre técnicos só com a janela de trocas ligada
   state.phase = 'trades'; state.tr = { offers: [], deals: [], count: {}, seq: 0, marketOnly: !state.settings.trades };
-  state.teams.forEach(t => { t.ready = botLike(t); });
+  state.teams.forEach(t => { t.ready = botLike(t); t.want = t.bot ? botWant(state, t) : []; });
 }
 export const PREP_MS = 300000, TRADE_LIMIT = 3, LINEUP_MIN_MS = 45000;
 
@@ -1032,6 +1092,19 @@ function squadOk(state, squad) { const g = squad.filter(id => isGK(getP(state, i
 export function freePrice(state, id) {
   const p = getP(state, id), r = Math.max(0, (p.o - state.lo) / Math.max(1, state.hi - state.lo));
   return Math.max(1, Math.round(1 + r * r * state.settings.budget * 0.2));
+}
+// grupos de posição usados no filtro do mercado e no "procura" de cada time
+export const POS_GROUP = { GK: 'GOL', CB: 'DEF', LB: 'DEF', RB: 'DEF', LWB: 'DEF', RWB: 'DEF', CDM: 'MEI', CM: 'MEI', CAM: 'MEI', LM: 'MEI', RM: 'MEI', LW: 'ATA', RW: 'ATA', ST: 'ATA', CF: 'ATA' };
+export const GROUPS = ['GOL', 'DEF', 'MEI', 'ATA'];
+export function setWant(state, teamId, want) {
+  const t = state.teams.find(x => x.id === teamId); if (!t || state.phase !== 'trades') return 'A janela está fechada';
+  t.want = (Array.isArray(want) ? want : []).filter(g => GROUPS.includes(g)).slice(0, 2); return null;
+}
+// bot procura o setor onde está o titular mais fraco (pela nota na posição)
+function botWant(state, t) {
+  const sl = FORMATIONS[t.formation]; let worst = null, wv = 1e9;
+  (t.lineup || []).forEach((id, i) => { if (id == null) return; const v = slotScore(getP(state, id), sl[i].pos); if (v < wv) { wv = v; worst = sl[i].pos; } });
+  return worst ? [POS_GROUP[worst]] : [];
 }
 export const tradesLeft = (state, t) => TRADE_LIMIT - ((state.tr && state.tr.count[t.id]) || 0);
 function swapOut(state, t, outIds, inIds) {
@@ -1061,7 +1134,7 @@ export function makeOffer(state, from, to, give, get, cash, now) {
   state.tr.offers = state.tr.offers.filter(x => !(x.from === from && x.to === to));
   state.tr.offers.push(o);
   const B = state.teams.find(t => t.id === to);
-  if (botLike(B)) o.botAt = now + rnd(1200, 2600);
+  if (B.bot) o.botAt = now + rnd(1200, 2600); // só bots de verdade respondem sozinhos; humano no piloto automático decide quando voltar
   return null;
 }
 export function respondOffer(state, oid, teamId, ok, now) {
@@ -1112,9 +1185,9 @@ export function tickTrades(state, now) {
     const ok = gain >= 1 && (after.a + after.m + after.d) >= (before.a + before.m + before.d) - 0.5;
     respondOffer(state, o.id, o.to, ok, now); changed = true;
   }
-  // bots com dinheiro sobrando reforçam o time no mercado de sobras (uma vez)
+  // bots com dinheiro sobrando reforçam o time no mercado de sobras (uma vez). Humano no piloto automático nunca tem o elenco mexido.
   for (const t of state.teams) {
-    if (!botLike(t) || t._mk) continue; t._mk = true;
+    if (!t.bot || t._mk) continue; t._mk = true;
     const weakest = t.squad.slice().sort((a, b) => getP(state, a).o - getP(state, b).o);
     for (const rel of weakest.slice(0, 2)) {
       const cand = state.pool.filter(id => lineKind(getP(state, id)) === lineKind(getP(state, rel)) && getP(state, id).o >= getP(state, rel).o + 2 && freePrice(state, id) <= t.budget).sort((a, b) => getP(state, b).o - getP(state, a).o)[0];
@@ -1125,7 +1198,11 @@ export function tickTrades(state, now) {
   // fim da janela (todos prontos ou tempo esgotado): sempre passa pela tela de tática, com pelo menos 45 s para escalar
   if (now > state.prepEndsAt || humans.every(t => t.ready)) {
     state.phase = 'lineup'; state.tr.offers = [];
-    state.teams.forEach(t => { t.ready = botLike(t); if (botLike(t)) { const b = bestFormation(state, t.squad); t.formation = b.name; t.lineup = b.lineup; } });
+    state.teams.forEach(t => {
+      t.ready = botLike(t);
+      if (t.bot) { const b = bestFormation(state, t.squad); t.formation = b.name; t.lineup = b.lineup; }
+      else if (!t.lineup || t.lineup.some(x => x == null)) t.lineup = arrange(state, t, t.formation); // humano: mantém formação e escalação, só completa vaga vazia
+    });
     state.lineupEndsAt = Math.max(state.prepEndsAt, now + LINEUP_MIN_MS); return true;
   }
   return changed;
