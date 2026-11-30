@@ -30,7 +30,7 @@ export const FORMATIONS = {
   '5-4-1':          f(GKS, BACK5, [['LM',13,57],['CM',38,50],['CM',62,50],['RM',87,57],['ST',50,85]]),
 };
 export const FORMATION_NAMES = Object.keys(FORMATIONS);
-/* Ligações do Fechamento (como o entrosamento do antigo Ultimate Team): só jogadores vizinhos no campinho se ligam.
+/* Ligações do Fechamento: só jogadores vizinhos no campinho se ligam.
    Vizinho = ninguém fica mais perto dos dois ao mesmo tempo; o goleiro liga com os zagueiros, a linha de defesa liga em sequência
    e todo jogador tem pelo menos 2 ligações. */
 function formationLinks(sl) {
@@ -49,6 +49,9 @@ function formationLinks(sl) {
     const c = sl.map((_, j) => j).filter(j => j !== i && j !== gk && !has(i, j)).sort((a, b) => d(pt[i], pt[a]) - d(pt[i], pt[b]))[0];
     if (c == null) break; ed.push([i, c]);
   }
+  // simetria: toda ligação de um lado ganha a do lado espelhado (empates de distância não deixam a formação torta)
+  const mirror = i => { const m = sl.findIndex(t => Math.abs(t.x - (100 - sl[i].x)) <= 3 && Math.abs(t.y - sl[i].y) <= 3); return m < 0 ? i : m; };
+  for (const [i, j] of ed.slice()) { const a = mirror(i), b = mirror(j); if (a !== b && !has(a, b)) ed.push([a, b]); }
   return ed;
 }
 export const FORMATION_LINKS = Object.fromEntries(FORMATION_NAMES.map(n => [n, formationLinks(FORMATIONS[n])]));
@@ -1061,7 +1064,7 @@ export function makeOffer(state, from, to, give, get, cash, now) {
   state.tr.offers = state.tr.offers.filter(x => !(x.from === from && x.to === to));
   state.tr.offers.push(o);
   const B = state.teams.find(t => t.id === to);
-  if (botLike(B)) o.botAt = now + rnd(1200, 2600);
+  if (B.bot) o.botAt = now + rnd(1200, 2600); // só bots de verdade respondem sozinhos; humano no piloto automático decide quando voltar
   return null;
 }
 export function respondOffer(state, oid, teamId, ok, now) {
@@ -1112,9 +1115,9 @@ export function tickTrades(state, now) {
     const ok = gain >= 1 && (after.a + after.m + after.d) >= (before.a + before.m + before.d) - 0.5;
     respondOffer(state, o.id, o.to, ok, now); changed = true;
   }
-  // bots com dinheiro sobrando reforçam o time no mercado de sobras (uma vez)
+  // bots com dinheiro sobrando reforçam o time no mercado de sobras (uma vez). Humano no piloto automático nunca tem o elenco mexido.
   for (const t of state.teams) {
-    if (!botLike(t) || t._mk) continue; t._mk = true;
+    if (!t.bot || t._mk) continue; t._mk = true;
     const weakest = t.squad.slice().sort((a, b) => getP(state, a).o - getP(state, b).o);
     for (const rel of weakest.slice(0, 2)) {
       const cand = state.pool.filter(id => lineKind(getP(state, id)) === lineKind(getP(state, rel)) && getP(state, id).o >= getP(state, rel).o + 2 && freePrice(state, id) <= t.budget).sort((a, b) => getP(state, b).o - getP(state, a).o)[0];
@@ -1125,7 +1128,11 @@ export function tickTrades(state, now) {
   // fim da janela (todos prontos ou tempo esgotado): sempre passa pela tela de tática, com pelo menos 45 s para escalar
   if (now > state.prepEndsAt || humans.every(t => t.ready)) {
     state.phase = 'lineup'; state.tr.offers = [];
-    state.teams.forEach(t => { t.ready = botLike(t); if (botLike(t)) { const b = bestFormation(state, t.squad); t.formation = b.name; t.lineup = b.lineup; } });
+    state.teams.forEach(t => {
+      t.ready = botLike(t);
+      if (t.bot) { const b = bestFormation(state, t.squad); t.formation = b.name; t.lineup = b.lineup; }
+      else if (!t.lineup || t.lineup.some(x => x == null)) t.lineup = arrange(state, t, t.formation); // humano: mantém formação e escalação, só completa vaga vazia
+    });
     state.lineupEndsAt = Math.max(state.prepEndsAt, now + LINEUP_MIN_MS); return true;
   }
   return changed;

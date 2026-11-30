@@ -818,7 +818,7 @@ function renderAuction() {
     $('#my-title').textContent = `${mt.name} · ${mt.squad.length}/11 · gasto ${fmt(state.settings.budget - mt.budget)}` + (E.chemOn(state) ? ` · 🔗 +${E.chemFor(state, mt).total}` : '');
     if ($('#aform') && $('#aform').value !== mt.formation && document.activeElement !== $('#aform')) $('#aform').value = mt.formation;
     const lu = (mt.lineup && mt.lineup.length === 11) ? mt.lineup : previewAssign(mt);
-    setHTML($('#mypitch'), pitchHTML(lu, mt.formation, { prices: mt.paid, ovr: !state.settings.hideOvr, click: true, sel: ui.asel }));
+    setHTML($('#mypitch'), pitchHTML(lu, mt.formation, { prices: mt.paid, ovr: true, click: true, sel: ui.asel }));
     $('#mypitch').onclick = e => {
       const el = e.target.closest('.fslot[data-i]'); if (!el) return;
       const i = +el.dataset.i, m = myTeam(); if (!m) return;
@@ -830,7 +830,7 @@ function renderAuction() {
     };
   } else $('#mypitch').innerHTML = '';
   const hist = state.history || [];
-  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}</b><small>${t ? `<i class="dot" style="background:${t.color}"></i> ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
+  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `<i class="dot" style="background:${t.color}"></i> ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
   const top = hist.filter(h => h.team).sort((a, b) => b.price - a.price || a.no - b.no).slice(0, 10);
   $('#top10').innerHTML = top.length ? top.map(row).join('') : '<li class="empty">Nenhuma venda ainda</li>';
   const last = hist.slice(-5).reverse();

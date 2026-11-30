@@ -883,3 +883,4 @@ body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 .guide li::before{content:counter(g);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#111;font-family:Anton;font-size:17px}
 .guide li > div > b{display:block;margin-bottom:2px}
 .guide li span{color:var(--muted);font-size:14px;line-height:1.45}
+.tline .ovr-mini{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;padding:1px 5px;border-radius:6px;background:var(--bg2);border:1px solid var(--line2);margin-left:4px}
