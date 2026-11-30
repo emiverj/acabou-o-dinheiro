@@ -351,13 +351,11 @@ export function minBid(state, t) {
 function poisson(l) { const L = Math.exp(-l); let k = 0, p = 1; do { k++; p *= Math.random(); } while (p > L); return k - 1; }
 function wpick(arr) { let r = Math.random() * arr.reduce((s, x) => s + x.w, 0); for (const x of arr) { r -= x.w; if (r <= 0) return x.id; } return arr[arr.length - 1].id; }
 function onField(state, team) { return FORMATIONS[team.formation].map((s, i) => ({ id: team.lineup[i], pos: s.pos, p: getP(state, team.lineup[i]) })); }
-const hasK = (p, k) => (p.k || []).includes(k) || p.x === k;
 function pickScorer(state, team, header) {
   return wpick(onField(state, team).filter(x => x.pos !== 'GK').map(x => {
     let w = ((SECT[x.pos].a || 0) + 0.05) * Math.pow((x.p.p === 'GK' ? 30 : x.p.s[1]) / 80, 4);
     if (x.p.o >= 95) w *= 1 + (x.p.o - 94) * 0.35;
-    if (header) w = (SECT[x.pos].a || 0.25) * Math.pow((x.p.h || 182) / 182, 6) * Math.pow(x.p.s[5] / 80, 2) * (hasK(x.p, 'Cabeceador') || hasK(x.p, 'Dono do alto') ? 1.8 : 1) + (x.pos === 'CB' ? 0.25 : 0);
-    if (!header && (hasK(x.p, 'Decisivo'))) w *= 1.25;
+    if (header) w = (SECT[x.pos].a || 0.25) * Math.pow((x.p.h || 182) / 182, 6) * Math.pow(x.p.s[5] / 80, 2) + (x.pos === 'CB' ? 0.25 : 0);
     const hb = marked(state, x.id) ? null : habOf(x.p);
     if (marked(state, x.id)) w *= 0.5; // marcação individual: aparece metade das vezes na hora do gol
     if (hb === 'artilheiro' && !header) w *= 1.6;
@@ -369,13 +367,13 @@ function pickScorer(state, team, header) {
 }
 const ASSIST_ROLE = { CAM:1.4, LW:1.3, RW:1.3, LM:1.3, RM:1.3, CM:1, ST:0.8, CF:1, LB:0.7, RB:0.7, LWB:0.8, RWB:0.8, CDM:0.6, CB:0.15, GK:0.02 };
 function pickAssist(state, team, scorer) {
-  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (hasK(x.p, 'Garçom') ? 1.4 : 1) * (!marked(state, x.id) && habOf(x.p) === 'garcom' ? 1.8 : 1) })));
+  return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (!marked(state, x.id) && habOf(x.p) === 'garcom' ? 1.8 : 1) })));
 }
 function takers(state, team) {
-  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (hasK(x.p, 'Cobrador') ? 8 : 0) + (x.p.pk ? 15 : 0) + (!marked(state, x.id) && habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
+  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (x.p.pk ? 15 : 0) + (!marked(state, x.id) && habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
 }
 const CARD_ROLE = { CB:1.2, CDM:1.5, LB:1, RB:1, LWB:1, RWB:1, CM:0.9, CAM:0.5, LM:0.6, RM:0.6, LW:0.4, RW:0.4, ST:0.5, CF:0.5, GK:0.1 };
-function pickCard(state, team) { return wpick(onField(state, team).map(x => ({ id: x.id, w: (CARD_ROLE[x.pos] || 0.5) * (x.p.s[5] / 80) * (hasK(x.p, 'Xerife') || hasK(x.p, 'Pivô') ? 1.5 : 1) }))); }
+function pickCard(state, team) { return wpick(onField(state, team).map(x => ({ id: x.id, w: (CARD_ROLE[x.pos] || 0.5) * (x.p.s[5] / 80) * (habOf(x.p) === 'xerife' ? 1.5 : 1) }))); }
 const gkId = team => team.lineup[FORMATIONS[team.formation].findIndex(s => s.pos === 'GK')];
 
 /* Estilos de jogo (táticas): mexem nos setores, na posse e no ritmo da partida */
@@ -403,7 +401,7 @@ export const STYLE_FIT = {
   contra: { who: x => ATK.has(x.pos) || WIDE.has(x.pos), at: [0], txt: 'velocidade do ataque' },
   pressao: { who: x => x.pos !== 'GK', at: [5, 0], txt: 'físico e fôlego do time todo' },
   pontas: { who: x => WIDE.has(x.pos) || FBK.has(x.pos), at: [0, 3, 2], txt: 'velocidade e drible de pontas e laterais' },
-  aereo: { who: x => x.pos === 'ST' || x.pos === 'CF' || x.pos === 'CB', at: [5, 1], trait: ['Cabeceador', 'Dono do alto', 'Pivô'], txt: 'físico e cabeceio de atacantes e zagueiros' },
+  aereo: { who: x => x.pos === 'ST' || x.pos === 'CF' || x.pos === 'CB', at: [5, 1], hab: ['cabeceador'], txt: 'físico e cabeceio de atacantes e zagueiros (e de quem é Dono da área)' },
 };
 let _bl = null, _blFor = null;
 function attrBaseline() {
@@ -423,7 +421,7 @@ export function styleFit(state, team, k) {
   const F = STYLE_FIT[k]; if (!F || !team.lineup || team.lineup.length !== 11 || team.lineup.some(x => x == null)) return 0;
   const xs = onField(state, team).filter(x => x.p && x.pos !== 'GK' && F.who(x)); if (!xs.length) return -1;
   let sum = 0, n = 0;
-  xs.forEach(x => { F.at.forEach(i => { sum += attrDev(x.p, i); n++; }); (F.trait || []).forEach(tr => { if (hasK(x.p, tr)) sum += 1.5; }); });
+  xs.forEach(x => { F.at.forEach(i => { sum += attrDev(x.p, i); n++; }); if ((F.hab || []).includes(habOf(x.p))) sum += 1.5; });
   let f = Math.max(-1, Math.min(1, sum / n / 0.7));
   if (k === 'pontas' && !xs.some(x => WIDE.has(x.pos))) f = Math.min(f, -0.6); // sem pontas na formação, o estilo não funciona
   return f;
@@ -495,7 +493,7 @@ export function playMatch(state, h, a, knockout, neutral) {
       const pen = 0.09 + (hm[side].drib ? 0.04 : 0), fk = pen + 0.06 + (hm[side].bat ? 0.04 : 0);
       if (r < pen) kind = 'penalti'; else if (r < fk) kind = 'falta'; else if (r < fk + Math.max(0.1, hd - 0.15)) kind = 'cabeca';
       let p, as = null;
-      if (kind === 'penalti' || kind === 'falta') { const tk = takers(state, team); p = (kind === 'falta' ? tk.find(x => getP(state, x.id).pk) || tk.find(x => hasK(getP(state, x.id), 'Cobrador')) || tk[0] : tk[0]).id; }
+      if (kind === 'penalti' || kind === 'falta') { const tk = takers(state, team); p = (kind === 'falta' ? tk.find(x => getP(state, x.id).pk) || tk.find(x => habOf(getP(state, x.id)) === 'batedor') || tk[0] : tk[0]).id; }
       else p = pickScorer(state, team, kind === 'cabeca');
       if ((kind === 'jogada' || kind === 'cabeca') && Math.random() < 0.78) as = pickAssist(state, team, p);
       ev.push({ m: minute(), t: 'gol', s: side, kind, p, as });

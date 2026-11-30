@@ -1,35 +1,12 @@
 {
-"Erling Haaland|Manchester City": {
-"x": "Majin Boo",
-"xi": "🍬",
-"h": "artilheiro"
-},
 "Kylian Mbappé|Real Madrid": {
 "x": "Ditador",
 "xi": "🫡",
 "h": "artilheiro"
 },
-"Jude Bellingham|Real Madrid": {
-"x": "Hey Jude",
-"xi": "🙌",
-"h": "decisivo"
-},
-"Ousmane Dembélé|PSG": {
-"x": "Dembouz",
-"xi": "🦟",
-"h": "velocista"
-},
-"Pedri|FC Barcelona": {
-"h": "garcom"
-},
-"Thibaut Courtois|Real Madrid": {
-"x": "Tibu",
-"xi": "🗼",
-"h": "paredao"
-},
-"Harry Kane|Bayern de Munique": {
-"x": "Furacão",
-"xi": "🌪️",
+"Erling Haaland|Manchester City": {
+"x": "Majin Boo",
+"xi": "🍬",
 "h": "artilheiro"
 },
 "Lamine Yamal|FC Barcelona": {
@@ -37,36 +14,46 @@
 "xi": "✂️",
 "h": "driblador"
 },
+"Harry Kane|Bayern de Munique": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "artilheiro"
+},
+"Ousmane Dembélé|PSG": {
+"x": "Dembouz",
+"xi": "🦟",
+"h": "velocista"
+},
+"Rodri|FC Barcelona": {
+"h": "lider"
+},
 "Michael Olise|Bayern de Munique": {
 "x": "Mr. Nonchalant",
 "xi": "😌",
 "h": "driblador"
 },
-"Rodri|FC Barcelona": {
-"h": "lider"
+"Thibaut Courtois|Real Madrid": {
+"x": "Tibu",
+"xi": "🗼",
+"h": "paredao"
 },
-"Vitinha|PSG": {
+"Pedri|FC Barcelona": {
 "h": "garcom"
 },
-"Bruno Fernandes|Manchester United": {
-"x": "Magnífico",
-"xi": "💎",
-"h": "batedor"
+"Vitinha|PSG": {
+"x": "Maestrinho",
+"xi": "🎼",
+"h": "garcom"
 },
-"Gianluigi Donnarumma|Manchester City": {
-"x": "Gigi",
-"xi": "🧤",
-"h": "paredao"
+"Jude Bellingham|Real Madrid": {
+"x": "Hey Jude",
+"xi": "🙌",
+"h": "decisivo"
 },
 "Khvicha Kvaratskhelia|PSG": {
 "x": "Kvaradona",
 "xi": "💫",
 "h": "driblador"
-},
-"Lionel Messi|Inter Miami": {
-"x": "E.T",
-"xi": "🛸",
-"h": "decisivo"
 },
 "Nuno Mendes|PSG": {
 "h": "velocista"
@@ -76,41 +63,73 @@
 "xi": "😈",
 "h": "driblador"
 },
-"Achraf Hakimi|PSG": {
-"h": "velocista"
-},
-"David Raya|Arsenal": {
-"h": "paredao"
+"Bruno Fernandes|Manchester United": {
+"x": "Magnífico",
+"xi": "💎",
+"h": "batedor"
 },
 "Gabriel|Arsenal": {
 "h": "cabeceador"
+},
+"Willian Pacho|PSG": {
+"h": "xerife"
+},
+"Gianluigi Donnarumma|Manchester City": {
+"x": "Gigi",
+"xi": "🧤",
+"h": "paredao"
+},
+"Lionel Messi|Inter Miami": {
+"x": "E.T",
+"xi": "🛸",
+"h": "decisivo"
+},
+"William Saliba|Arsenal": {
+"h": "xerife"
 },
 "João Neves|PSG": {
 "x": "Formiguinha",
 "xi": "🐜",
 "h": "motor"
 },
-"Willian Pacho|PSG": {
-"h": "xerife"
+"Raphinha|FC Barcelona": {
+"h": "batedor"
+},
+"Joshua Kimmich|Bayern de Munique": {
+"h": "garcom"
+},
+"David Raya|Arsenal": {
+"h": "paredao"
 },
 "Declan Rice|Arsenal": {
 "h": "motor"
 },
-"Jan Oblak|Atlético de Madrid": {
-"h": "paredao"
+"Achraf Hakimi|PSG": {
+"h": "velocista"
 },
 "Luis Díaz|Bayern de Munique": {
 "x": "Lucho",
 "xi": "💨",
 "h": "velocista"
 },
-"Raphinha|FC Barcelona": {
-"h": "batedor"
-},
 "Virgil van Dijk|Liverpool": {
 "x": "VVD",
 "xi": "🤠",
 "h": "xerife"
+},
+"Jan Oblak|Atlético de Madrid": {
+"h": "paredao"
+},
+"Lautaro Martínez|Inter": {
+"x": "El Toro",
+"xi": "🐂",
+"h": "artilheiro"
+},
+"Dayot Upamecano|Bayern de Munique": {
+"h": "xerife"
+},
+"Mike Maignan|Milan": {
+"h": "paredao"
 },
 "Alisson|Liverpool": {
 "h": "paredao"
@@ -120,22 +139,93 @@
 "xi": "🔋",
 "h": "motor"
 },
-"Jamal Musiala|Bayern de Munique": {
-"h": "garcom"
-},
-"Mike Maignan|Milan": {
-"h": "paredao"
+"Marquinhos|PSG": {
+"h": "lider"
 },
 "Nico Schlotterbeck|Borussia Dortmund": {
 "h": "xerife"
 },
-"William Saliba|Arsenal": {
+"Rúben Dias|Manchester City": {
+"h": "lider"
+},
+"Gregor Kobel|Borussia Dortmund": {
+"h": "paredao"
+},
+"Nicolò Barella|Inter": {
+"h": "motor"
+},
+"Jonathan Tah|Bayern de Munique": {
+"h": "cabeceador"
+},
+"Jamal Musiala|Bayern de Munique": {
+"h": "driblador"
+},
+"Désiré Doué|PSG": {
+"h": "driblador"
+},
+"Julián Alvarez|Atlético de Madrid": {
+"h": "artilheiro"
+},
+"Scott McTominay|SSC Napoli": {
+"h": "cabeceador"
+},
+"Federico Dimarco|Inter": {
+"h": "batedor"
+},
+"Moisés Caicedo|Chelsea": {
+"h": "motor"
+},
+"Dominik Szoboszlai|Liverpool": {
+"h": "batedor"
+},
+"Bremer|Juventus": {
 "h": "xerife"
 },
-"Cristiano Ronaldo|Al-Nassr": {
-"x": "ROBOZÃO",
-"xi": "🤖",
-"h": "decisivo"
+"Diogo Costa|FC Porto": {
+"h": "paredao"
+},
+"Martin Ødegaard|Arsenal": {
+"h": "garcom"
+},
+"Viktor Gyökeres|Arsenal": {
+"h": "artilheiro"
+},
+"Rayan Cherki|Manchester City": {
+"h": "driblador"
+},
+"Florian Wirtz|Liverpool": {
+"h": "garcom"
+},
+"Bradley Barcola|Liverpool": {
+"h": "velocista"
+},
+"Paulo Dybala|AS Roma": {
+"x": "La Joya",
+"xi": "💍",
+"h": "batedor"
+},
+"Jordan Pickford|Everton": {
+"h": "paredao"
+},
+"Mile Svilar|AS Roma": {
+"h": "paredao"
+},
+"Dibu Martínez|Chelsea": {
+"x": "Dibu",
+"xi": "🕺",
+"h": "paredao"
+},
+"Hakan Çalhanoğlu|Inter": {
+"h": "batedor"
+},
+"Grimaldo|Atlético de Madrid": {
+"h": "batedor"
+},
+"Unai Simón|Athletic Club": {
+"h": "paredao"
+},
+"Victor Osimhen|Galatasaray": {
+"h": "cabeceador"
 },
 "Kevin De Bruyne|SSC Napoli": {
 "x": "KDB",
@@ -145,43 +235,159 @@
 "Luka Modrić|Milan": {
 "h": "garcom"
 },
+"Cole Palmer|Chelsea": {
+"x": "Cold",
+"xi": "🧊",
+"h": "batedor"
+},
+"Serhou Guirassy|Borussia Dortmund": {
+"h": "cabeceador"
+},
+"Cristiano Ronaldo|Al-Nassr": {
+"x": "ROBOZÃO",
+"xi": "🤖",
+"h": "decisivo"
+},
+"Trent Alexander-Arnold|Real Madrid": {
+"h": "batedor"
+},
+"Yann Sommer|Club Brugge": {
+"h": "paredao"
+},
+"Yan Diomande|Real Madrid": {
+"h": "driblador"
+},
+"Jérémy Doku|Manchester City": {
+"h": "driblador"
+},
+"Nico Williams|Athletic Club": {
+"h": "driblador"
+},
 "Bernardo Silva|Real Madrid": {
 "h": "driblador"
 },
-"De Gea|Fiorentina": {
-"h": "paredao"
+"Ibrahima Konaté|Real Madrid": {
+"h": "xerife"
 },
-"Isco|Real Betis": {
-"h": "driblador"
+"Denzel Dumfries|Real Madrid": {
+"h": "cabeceador"
 },
 "N'Golo Kanté|Fenerbahçe": {
 "h": "motor"
 },
-"Henrikh Mkhitaryan|Inter": {
-"h": "garcom"
+"De Gea|Fiorentina": {
+"h": "paredao"
 },
-"Ivan Perišić|PSV": {
-"h": "motor"
+"Álex Baena|Atlético de Madrid": {
+"h": "batedor"
+},
+"Rafael Leão|Galatasaray": {
+"h": "velocista"
+},
+"Antonio Rüdiger|Real Madrid": {
+"h": "xerife"
+},
+"Arda Güler|Real Madrid": {
+"h": "batedor"
+},
+"Isco|Real Betis": {
+"h": "driblador"
+},
+"Alexander Sørloth|Atlético de Madrid": {
+"h": "cabeceador"
+},
+"Patrik Schick|Bayer Leverkusen": {
+"h": "cabeceador"
+},
+"Kim Min Jae|Bayern de Munique": {
+"h": "xerife"
+},
+"Alphonso Davies|Bayern de Munique": {
+"h": "velocista"
+},
+"Orkun Kökçü|Beşiktaş": {
+"h": "batedor"
+},
+"Anthony Gordon|FC Barcelona": {
+"h": "velocista"
+},
+"Karim Adeyemi|FC Barcelona": {
+"h": "velocista"
+},
+"Jack Grealish|Everton": {
+"h": "driblador"
+},
+"Lisandro Martínez|Manchester United": {
+"h": "xerife"
+},
+"Omar Marmoush|Tottenham": {
+"h": "batedor"
+},
+"Florian Thauvin|RC Lens": {
+"h": "batedor"
+},
+"James Maddison|Tottenham": {
+"x": "Madders",
+"xi": "🎯",
+"h": "batedor"
 },
 "Romelu Lukaku|Fenerbahçe": {
 "x": "Big ROM",
 "xi": "🚜",
 "h": "cabeceador"
 },
-"Iago Aspas|Celta": {
+"Ante Budimir|CA Osasuna": {
+"h": "cabeceador"
+},
+"Cristian Romero|Atlético de Madrid": {
+"h": "xerife"
+},
+"José María Giménez|Deportivo La Coruña": {
+"h": "cabeceador"
+},
+"Harry Maguire|Manchester United": {
+"h": "cabeceador"
+},
+"Ivan Perišić|PSV": {
+"h": "motor"
+},
+"Mohammed Kudus|Tottenham": {
 "h": "driblador"
 },
-"Kai Havertz|Arsenal": {
-"h": "decisivo"
+"Jeremie Frimpong|Liverpool": {
+"h": "velocista"
+},
+"Kaoru Mitoma|Brighton": {
+"h": "driblador"
+},
+"Manuel Neuer|Bayern de Munique": {
+"x": "Goleiro-líbero",
+"xi": "🧤",
+"h": "paredao"
+},
+"Pedro Neto|Chelsea": {
+"h": "velocista"
 },
 "Koke|Atlético de Madrid": {
 "h": "lider"
 },
-"Manuel Neuer|Bayern de Munique": {
-"h": "paredao"
+"Anderson Talisca|Al-Jazira": {
+"h": "batedor"
 },
-"Wojciech Szczęsny|FC Barcelona": {
-"h": "paredao"
+"Kai Havertz|Arsenal": {
+"h": "decisivo"
+},
+"David Neres|SSC Napoli": {
+"h": "driblador"
+},
+"Iago Aspas|Celta": {
+"h": "batedor"
+},
+"Vedat Muriqi|Fenerbahçe": {
+"h": "cabeceador"
+},
+"Chris Wood|Nottingham Forest": {
+"h": "cabeceador"
 },
 "Flaco López|Palmeiras": {
 "h": "artilheiro"
@@ -211,6 +417,14 @@
 "xi": "😎",
 "h": "driblador"
 },
+"Agustín Rossi|Flamengo": {
+"h": "paredao"
+},
+"Arrascaeta|Flamengo": {
+"x": "Regente",
+"xi": "🎼",
+"h": "garcom"
+},
 "Jorge Carrascal|Flamengo": {
 "h": "driblador"
 },
@@ -224,35 +438,113 @@
 "xi": "🐯",
 "h": "artilheiro"
 },
-"Agustín Rossi|Flamengo": {
-"h": "paredao"
-},
 "Andreas Pereira|Palmeiras": {
 "x": "Pitico",
 "xi": "🐥",
-"h": "garcom"
-},
-"Arrascaeta|Flamengo": {
-"x": "Regente",
-"xi": "🎼",
-"h": "garcom"
+"h": "batedor"
 },
 "Jhon Arias|Palmeiras": {
 "h": "driblador"
+},
+"Léo Pereira|Flamengo": {
+"h": "cabeceador"
+},
+"Danilo|Botafogo|h177": {
+"h": "motor"
+},
+"Gerson|Cruzeiro": {
+"x": "Coringa",
+"xi": "🃏",
+"h": "lider"
+},
+"Léo Ortiz|Flamengo": {
+"h": "garcom"
 },
 "Neymar|Santos": {
 "x": "Príncipe da Vila",
 "xi": "🤴",
 "h": "driblador"
 },
+"Yuri Alberto|Corinthians": {
+"h": "artilheiro"
+},
+"Carlos Miguel|Palmeiras": {
+"h": "paredao"
+},
+"Erick Pulga|Bahia": {
+"h": "driblador"
+},
+"John Kennedy|Fluminense": {
+"x": "Tropa do Urso",
+"xi": "🐻"
+},
+"Luciano Juba|Bahia": {
+"x": "Jubagol",
+"xi": "💣",
+"h": "artilheiro"
+},
+"Léo Jardim|Vasco": {
+"h": "paredao"
+},
+"Martinelli|Fluminense": {
+"h": "motor"
+},
+"Arthur Cabral|Botafogo": {
+"h": "cabeceador"
+},
+"Carlos Vinícius|Grêmio": {
+"x": "CV",
+"xi": "📄",
+"h": "cabeceador"
+},
+"Fabrício Bruno|Cruzeiro": {
+"h": "cabeceador"
+},
 "Gabigol|Santos": {
 "x": "Predestinado",
 "xi": "🔮",
 "h": "decisivo"
 },
+"Gonzalo Plata|Flamengo": {
+"h": "velocista"
+},
+"Gustavo Gómez|Palmeiras": {
+"x": "El Capitán",
+"xi": "🎖️",
+"h": "artilheiro"
+},
+"Hugo Souza|Corinthians": {
+"x": "Neneca",
+"xi": "🧤",
+"h": "paredao"
+},
+"Jefferson Savarino|Fluminense": {
+"h": "driblador"
+},
 "Jorginho|Flamengo": {
 "x": "Maestro",
 "xi": "🎻",
+"h": "garcom"
+},
+"Lucho Acosta|Fluminense": {
+"h": "garcom"
+},
+"Ramón Sosa|Palmeiras": {
+"h": "driblador"
+},
+"Rodrigo Garro|Corinthians": {
+"h": "batedor"
+},
+"Murilo|Palmeiras": {
+"h": "cabeceador"
+},
+"Alex Telles|Botafogo": {
+"h": "batedor"
+},
+"Jonathan Calleri|São Paulo": {
+"h": "cabeceador"
+},
+"Fred|Atlético-MG": {
 "h": "garcom"
 },
 "Lucas Moura|São Paulo": {
@@ -269,14 +561,32 @@
 "xi": "🏟️",
 "h": "decisivo"
 },
-"Felipe Anderson|Palmeiras": {
-"h": "driblador"
-},
 "Everton Ribeiro|Bahia": {
 "h": "garcom"
 },
+"Felipe Anderson|Palmeiras": {
+"h": "driblador"
+},
+"Gustavo Scarpa|Atlético-MG": {
+"x": "Scarpinha",
+"xi": "🎨",
+"h": "batedor"
+},
 "Hulk|Fluminense": {
 "h": "batedor"
+},
+"Rony|Santos": {
+"x": "Rústico",
+"xi": "🪓"
+},
+"Willian José|Bahia": {
+"h": "cabeceador"
+},
+"Yeferson Soteldo|Fluminense": {
+"h": "driblador"
+},
+"Gustavo Henrique|Corinthians": {
+"h": "cabeceador"
 },
 "Thiago Silva|Fluminense": {
 "h": "lider"
@@ -287,23 +597,30 @@
 "Jesse Lingard|Corinthians": {
 "h": "driblador"
 },
-"Fagner|Cruzeiro": {
-"h": "motor"
+"Reinaldo|Mirassol": {
+"h": "batedor"
+},
+"Dell|Bahia": {
+"x": "Haaland do Sertão",
+"xi": "🌵"
 },
 "Ganso|Fluminense": {
 "h": "garcom"
 },
-"Walter Kannemann|Grêmio": {
-"h": "xerife"
+"Giovanni Augusto|Chapecoense": {
+"h": "batedor"
 },
-"Diego Maradona|Argentina|1986": {
-"x": "D10S",
-"xi": "🙌",
-"h": "decisivo"
+"Yannick Bolasie|Chapecoense": {
+"h": "driblador"
 },
 "Pelé|Brasil|1970": {
 "x": "O REI",
 "xi": "👑",
+"h": "decisivo"
+},
+"Diego Maradona|Argentina|1986": {
+"x": "D10S",
+"xi": "🙌",
 "h": "decisivo"
 },
 "Lionel Messi|Argentina|2022": {
@@ -311,55 +628,45 @@
 "xi": "🛸",
 "h": "decisivo"
 },
-"Franz Beckenbauer|Alemanha Ocidental|1974": {
-"x": "Der Kaiser",
-"xi": "🦅",
-"h": "lider"
-},
 "Johan Cruyff|Holanda|1974": {
 "x": "Nummer 14",
 "xi": "👕",
 "h": "driblador"
 },
-"Kylian Mbappé|França|2026": {
-"x": "Tartaruga",
-"xi": "🐢",
-"h": "velocista"
-},
-"Ronaldo|Brasil|2002": {
-"x": "Fenômeno",
-"xi": "👽",
-"h": "artilheiro"
+"Franz Beckenbauer|Alemanha Ocidental|1974": {
+"x": "Der Kaiser",
+"xi": "🦅",
+"h": "lider"
 },
 "Zinedine Zidane|França|1998": {
 "x": "Zizou",
 "xi": "💫",
 "h": "decisivo"
 },
-"Kylian Mbappé|França|2022": {
+"Ronaldo|Brasil|2002": {
+"x": "Fenômeno",
+"xi": "👽",
+"h": "artilheiro"
+},
+"Kylian Mbappé|França|2026": {
 "x": "Tartaruga",
 "xi": "🐢",
 "h": "velocista"
-},
-"Lionel Messi|Argentina|2014": {
-"x": "E.T",
-"xi": "🛸",
-"h": "decisivo"
 },
 "Pelé|Brasil|1958": {
 "x": "O REI",
 "xi": "👑",
 "h": "decisivo"
 },
-"Erling Haaland|Noruega|2026": {
-"x": "Ciborgue",
-"xi": "🦾",
-"h": "artilheiro"
+"Lionel Messi|Argentina|2014": {
+"x": "E.T",
+"xi": "🛸",
+"h": "decisivo"
 },
-"Eusébio|Portugal|1966": {
-"x": "Pantera Negra",
-"xi": "🐆",
-"h": "artilheiro"
+"Kylian Mbappé|França|2022": {
+"x": "Tartaruga",
+"xi": "🐢",
+"h": "velocista"
 },
 "Ferenc Puskás|Hungria|1954": {
 "x": "Major Galopante",
@@ -371,6 +678,11 @@
 "xi": "🐦",
 "h": "driblador"
 },
+"Eusébio|Portugal|1966": {
+"x": "Pantera Negra",
+"xi": "🐆",
+"h": "artilheiro"
+},
 "Gerd Müller|Alemanha Ocidental|1970": {
 "x": "Bombardeiro",
 "xi": "💣",
@@ -381,52 +693,90 @@
 "xi": "💣",
 "h": "artilheiro"
 },
-"Gianluigi Buffon|Itália|2006": {
-"x": "Gigi",
-"xi": "🧤",
-"h": "paredao"
-},
-"Harry Kane|Inglaterra|2026": {
-"x": "Furacão",
-"xi": "🌪️",
-"h": "artilheiro"
-},
-"Jude Bellingham|Inglaterra|2026": {
-"x": "Hey Jude",
-"xi": "🙌",
-"h": "decisivo"
-},
-"Ousmane Dembélé|França|2026": {
-"x": "Dembouz",
-"xi": "🦟",
-"h": "velocista"
-},
-"Rivaldo|Brasil|2002": {
-"h": "driblador"
+"Zico|Brasil|1982": {
+"x": "Galinho",
+"xi": "🐓",
+"h": "garcom"
 },
 "Romário|Brasil|1994": {
 "x": "Baixinho",
 "xi": "🎯",
 "h": "artilheiro"
 },
-"Ronaldinho|Brasil|2006": {
-"x": "Bruxo",
-"xi": "🪄",
-"h": "driblador"
-},
 "Ronaldo|Brasil|1998": {
 "x": "Fenômeno",
 "xi": "👽",
 "h": "artilheiro"
 },
-"Zico|Brasil|1982": {
-"x": "Galinho",
-"xi": "🐓",
-"h": "garcom"
+"Rivaldo|Brasil|2002": {
+"x": "Canhota de ouro",
+"xi": "✨",
+"h": "driblador"
+},
+"Ronaldinho|Brasil|2006": {
+"x": "Bruxo",
+"xi": "🪄",
+"h": "driblador"
+},
+"Gianluigi Buffon|Itália|2006": {
+"x": "Gigi",
+"xi": "🧤",
+"h": "paredao"
 },
 "Zinedine Zidane|França|2006": {
 "x": "Zizou",
 "xi": "💫",
+"h": "garcom"
+},
+"Jude Bellingham|Inglaterra|2026": {
+"x": "Hey Jude",
+"xi": "🙌",
+"h": "decisivo"
+},
+"Harry Kane|Inglaterra|2026": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "artilheiro"
+},
+"Ousmane Dembélé|França|2026": {
+"x": "Dembouz",
+"xi": "🦟",
+"h": "velocista"
+},
+"Erling Haaland|Noruega|2026": {
+"x": "Majin Boo",
+"xi": "🍬",
+"h": "artilheiro"
+},
+"Lev Yashin|União Soviética|1958": {
+"x": "Aranha negra",
+"xi": "🕷️",
+"h": "paredao"
+},
+"Pelé|Brasil|1962": {
+"x": "O REI",
+"xi": "👑",
+"h": "decisivo"
+},
+"Michel Platini|França|1982": {
+"x": "Le Roi",
+"xi": "♟️",
+"h": "batedor"
+},
+"Lothar Matthäus|Alemanha Ocidental|1990": {
+"x": "Motor alemão",
+"xi": "⚙️",
+"h": "motor"
+},
+"Ronaldo|Brasil|2006": {
+"x": "Fenômeno",
+"xi": "👽",
+"h": "artilheiro"
+},
+"Rodri|Espanha|2026": {
+"h": "garcom"
+},
+"Pedri|Espanha|2026": {
 "h": "garcom"
 },
 "Lamine Yamal|Espanha|2026": {
@@ -434,59 +784,41 @@
 "xi": "✂️",
 "h": "driblador"
 },
-"Lev Yashin|União Soviética|1958": {
-"x": "Aranha negra",
-"xi": "🕷️",
-"h": "paredao"
-},
-"Lothar Matthäus|Alemanha Ocidental|1990": {
-"x": "Motor alemão",
-"xi": "⚙️",
-"h": "motor"
-},
-"Michel Platini|França|1982": {
-"x": "Le Roi",
-"xi": "♟️",
-"h": "batedor"
-},
-"Pedri|Espanha|2026": {
-"h": "garcom"
-},
-"Pelé|Brasil|1962": {
-"x": "O REI",
-"xi": "👑",
-"h": "decisivo"
-},
-"Rodri|Espanha|2026": {
-"h": "garcom"
-},
-"Ronaldo|Brasil|2006": {
-"x": "Fenômeno",
-"xi": "👽",
-"h": "artilheiro"
-},
-"Andrés Iniesta|Espanha|2010": {
-"x": "Ilusionista",
-"xi": "🎩",
+"Garrincha|Brasil|1958": {
+"x": "Alegria do Povo",
+"xi": "🐦",
 "h": "driblador"
 },
 "Bobby Charlton|Inglaterra|1966": {
 "h": "garcom"
-},
-"Diego Maradona|Argentina|1990": {
-"x": "D10S",
-"xi": "🙌",
-"h": "decisivo"
 },
 "Franz Beckenbauer|Alemanha Ocidental|1970": {
 "x": "Der Kaiser",
 "xi": "🦅",
 "h": "lider"
 },
-"Garrincha|Brasil|1958": {
-"x": "Alegria do povo",
-"xi": "🐦",
+"Diego Maradona|Argentina|1990": {
+"x": "D10S",
+"xi": "🙌",
+"h": "decisivo"
+},
+"Paolo Maldini|Itália|1994": {
+"x": "Il Capitano",
+"xi": "🛡️",
+"h": "lider"
+},
+"Roberto Baggio|Itália|1994": {
+"h": "decisivo"
+},
+"Andrés Iniesta|Espanha|2010": {
+"x": "Ilusionista",
+"xi": "🎩",
 "h": "driblador"
+},
+"Manuel Neuer|Alemanha|2014": {
+"x": "Goleiro-líbero",
+"xi": "🧤",
+"h": "paredao"
 },
 "Harry Kane|Inglaterra|2018": {
 "x": "Furacão",
@@ -498,44 +830,67 @@
 "xi": "🛸",
 "h": "decisivo"
 },
-"Manuel Neuer|Alemanha|2014": {
-"x": "Goleiro-líbero",
-"xi": "🧤",
-"h": "paredao"
+"Giuseppe Meazza|Itália|1934": {
+"h": "artilheiro"
 },
-"Paolo Maldini|Itália|1994": {
-"x": "Il Capitano",
-"xi": "🛡️",
-"h": "lider"
+"Leônidas|Brasil|1938": {
+"x": "Diamante Negro",
+"xi": "💎",
+"h": "driblador"
 },
-"Roberto Baggio|Itália|1994": {
-"h": "decisivo"
+"Giuseppe Meazza|Itália|1938": {
+"h": "artilheiro"
+},
+"Zizinho|Brasil|1950": {
+"h": "garcom"
 },
 "Ademir|Brasil|1950": {
 "h": "artilheiro"
 },
-"Andrea Pirlo|Itália|2006": {
-"x": "Arquiteto",
-"xi": "📐",
+"Juan Alberto Schiaffino|Uruguai|1950": {
 "h": "garcom"
 },
-"Antoine Griezmann|França|2018": {
-"x": "Grizz",
-"xi": "🎯",
+"Didi|Brasil|1954": {
+"x": "Folha Seca",
+"xi": "🍂",
+"h": "batedor"
+},
+"Juan Alberto Schiaffino|Uruguai|1954": {
 "h": "garcom"
 },
-"Arjen Robben|Holanda|2010": {
-"x": "Corta pra dentro",
-"xi": "✂️",
-"h": "driblador"
+"Sándor Kocsis|Hungria|1954": {
+"x": "Cabeça de Ouro",
+"xi": "🗿",
+"h": "cabeceador"
 },
-"Arjen Robben|Holanda|2014": {
-"x": "Corta pra dentro",
-"xi": "✂️",
-"h": "driblador"
+"Didi|Brasil|1958": {
+"x": "Folha Seca",
+"xi": "🍂",
+"h": "batedor"
+},
+"Just Fontaine|França|1958": {
+"h": "artilheiro"
+},
+"Raymond Kopa|França|1958": {
+"h": "garcom"
 },
 "Bobby Charlton|Inglaterra|1962": {
 "h": "garcom"
+},
+"Pelé|Brasil|1966": {
+"x": "O REI",
+"xi": "👑",
+"h": "decisivo"
+},
+"Franz Beckenbauer|Alemanha Ocidental|1966": {
+"x": "Der Kaiser",
+"xi": "🦅",
+"h": "lider"
+},
+"Gordon Banks|Inglaterra|1966": {
+"x": "Defesa do Século",
+"xi": "🙌",
+"h": "paredao"
 },
 "Bobby Moore|Inglaterra|1966": {
 "x": "The Captain",
@@ -547,264 +902,15 @@
 "xi": "©️",
 "h": "lider"
 },
-"Bruno Fernandes|Portugal|2026": {
-"x": "Magnífico",
-"xi": "💎",
-"h": "driblador"
-},
-"Cristiano Ronaldo|Portugal|2018": {
-"x": "Robozão",
-"xi": "🤖",
-"h": "decisivo"
-},
-"David Raya|Espanha|2026": {
-"h": "paredao"
-},
-"David Villa|Espanha|2010": {
-"x": "El Guaje",
-"xi": "🎯",
-"h": "artilheiro"
-},
-"Declan Rice|Inglaterra|2026": {
-"h": "motor"
-},
-"Dennis Bergkamp|Holanda|1994": {
-"x": "Toque de Seda",
-"xi": "🪶",
-"h": "garcom"
-},
-"Dennis Bergkamp|Holanda|1998": {
-"x": "Toque de Seda",
-"xi": "🪶",
-"h": "garcom"
-},
-"Didi|Brasil|1954": {
-"x": "Folha Seca",
-"xi": "🍂",
-"h": "batedor"
-},
-"Didi|Brasil|1958": {
-"x": "Folha Seca",
-"xi": "🍂",
-"h": "batedor"
-},
-"Eden Hazard|Bélgica|2018": {
-"h": "driblador"
-},
-"Fabio Cannavaro|Itália|1998": {
-"x": "Muralha",
-"xi": "🧱",
-"h": "xerife"
-},
-"Fabio Cannavaro|Itália|2002": {
-"x": "Muralha",
-"xi": "🧱",
-"h": "xerife"
-},
-"Falcão|Brasil|1982": {
-"x": "Rei de Roma",
-"xi": "🏛️",
-"h": "garcom"
-},
-"Franz Beckenbauer|Alemanha Ocidental|1966": {
-"x": "Der Kaiser",
-"xi": "🦅",
-"h": "lider"
-},
-"Gabriel Batistuta|Argentina|1994": {
-"x": "Batigol",
-"xi": "🔫",
-"h": "artilheiro"
-},
-"Gabriel Batistuta|Argentina|1998": {
-"x": "Batigol",
-"xi": "🔫",
-"h": "artilheiro"
-},
-"Gabriel Magalhães|Brasil|2026": {
-"h": "cabeceador"
-},
-"Gheorghe Hagi|Romênia|1994": {
-"h": "driblador"
-},
-"Gianluigi Buffon|Itália|2002": {
-"x": "Gigi",
-"xi": "🧤",
-"h": "paredao"
-},
-"Giuseppe Meazza|Itália|1934": {
-"h": "artilheiro"
-},
-"Giuseppe Meazza|Itália|1938": {
-"h": "artilheiro"
-},
-"Gordon Banks|Inglaterra|1966": {
-"x": "Defesa do Século",
-"xi": "🙌",
-"h": "paredao"
-},
 "Gérson|Brasil|1970": {
 "x": "Canhotinha de ouro",
 "xi": "🎯",
 "h": "garcom"
 },
-"Harry Kane|Inglaterra|2022": {
-"x": "Furacão",
-"xi": "🌪️",
-"h": "artilheiro"
-},
-"Hristo Stoichkov|Bulgária|1994": {
-"h": "driblador"
-},
-"Iker Casillas|Espanha|2010": {
-"x": "San Iker",
-"xi": "😇",
-"h": "paredao"
-},
 "Jairzinho|Brasil|1970": {
 "x": "Furacão",
 "xi": "🌪️",
 "h": "velocista"
-},
-"Juan Alberto Schiaffino|Uruguai|1950": {
-"h": "garcom"
-},
-"Juan Alberto Schiaffino|Uruguai|1954": {
-"h": "garcom"
-},
-"Just Fontaine|França|1958": {
-"h": "artilheiro"
-},
-"Kaká|Brasil|2006": {
-"x": "Temente a Deus",
-"xi": "💨",
-"h": "velocista"
-},
-"Karl-Heinz Rummenigge|Alemanha Ocidental|1982": {
-"h": "artilheiro"
-},
-"Kevin De Bruyne|Bélgica|2014": {
-"x": "KDB",
-"xi": "🍽️",
-"h": "garcom"
-},
-"Kevin De Bruyne|Bélgica|2018": {
-"x": "KDB",
-"xi": "🍽️",
-"h": "garcom"
-},
-"Kylian Mbappé|França|2018": {
-"x": "Tartaruga",
-"xi": "🐢",
-"h": "velocista"
-},
-"Lautaro Martínez|Argentina|2026": {
-"h": "artilheiro"
-},
-"Leônidas|Brasil|1938": {
-"x": "Diamante Negro",
-"xi": "💎",
-"h": "driblador"
-},
-"Lionel Messi|Argentina|2010": {
-"x": "E.T",
-"xi": "🛸",
-"h": "decisivo"
-},
-"Lionel Messi|Argentina|2018": {
-"x": "E.T",
-"xi": "🛸",
-"h": "decisivo"
-},
-"Lothar Matthäus|Alemanha Ocidental|1986": {
-"x": "Motor alemão",
-"xi": "⚙️",
-"h": "motor"
-},
-"Luka Modrić|Croácia|2018": {
-"h": "garcom"
-},
-"Manuel Neuer|Alemanha|2010": {
-"x": "Goleiro-líbero",
-"xi": "🧤",
-"h": "paredao"
-},
-"Marco van Basten|Holanda|1990": {
-"h": "artilheiro"
-},
-"Mario Kempes|Argentina|1978": {
-"x": "Matador",
-"xi": "🎯",
-"h": "artilheiro"
-},
-"Michael Olise|França|2026": {
-"h": "driblador"
-},
-"Michel Platini|França|1978": {
-"x": "Le Roi",
-"xi": "♟️",
-"h": "batedor"
-},
-"Michel Platini|França|1986": {
-"x": "Le Roi",
-"xi": "♟️",
-"h": "batedor"
-},
-"Mohamed Salah|Egito|2018": {
-"x": "Rei do Egito",
-"xi": "🐫",
-"h": "artilheiro"
-},
-"Neymar|Brasil|2014": {
-"x": "Ousadia & Alegria",
-"xi": "🌟",
-"h": "driblador"
-},
-"Neymar|Brasil|2018": {
-"x": "Ousadia & Alegria",
-"xi": "🌟",
-"h": "driblador"
-},
-"Neymar|Brasil|2022": {
-"x": "Ousadia & Alegria",
-"xi": "🌟",
-"h": "driblador"
-},
-"Nuno Mendes|Portugal|2026": {
-"h": "velocista"
-},
-"Ousmane Dembélé|França|2022": {
-"x": "Dembouz",
-"xi": "🦟",
-"h": "driblador"
-},
-"Paolo Maldini|Itália|1990": {
-"x": "Il Capitano",
-"xi": "🛡️",
-"h": "lider"
-},
-"Paolo Maldini|Itália|1998": {
-"x": "Il Capitano",
-"xi": "🛡️",
-"h": "lider"
-},
-"Paolo Rossi|Itália|1982": {
-"x": "Pablito",
-"xi": "🔥",
-"h": "decisivo"
-},
-"Pelé|Brasil|1966": {
-"x": "O REI",
-"xi": "👑",
-"h": "decisivo"
-},
-"Raymond Kopa|França|1958": {
-"h": "garcom"
-},
-"Rivaldo|Brasil|1998": {
-"x": "Canhota de ouro",
-"xi": "✨",
-"h": "batedor"
 },
 "Rivellino|Brasil|1970": {
 "x": "Patada Atômica",
@@ -816,23 +922,206 @@
 "xi": "💥",
 "h": "batedor"
 },
-"Roberto Carlos|Brasil|2002": {
+"Michel Platini|França|1978": {
+"x": "Le Roi",
+"xi": "♟️",
 "h": "batedor"
 },
-"Rodri|Espanha|2022": {
-"h": "lider"
+"Mario Kempes|Argentina|1978": {
+"x": "Matador",
+"xi": "🎯",
+"h": "artilheiro"
 },
-"Ruud Gullit|Holanda|1990": {
+"Zico|Brasil|1978": {
+"x": "Galinho",
+"xi": "🐓",
 "h": "garcom"
-},
-"Sándor Kocsis|Hungria|1954": {
-"x": "Cabeça de Ouro",
-"xi": "🗿",
-"h": "cabeceador"
 },
 "Sócrates|Brasil|1982": {
 "x": "Doutor",
 "xi": "🩺",
+"h": "garcom"
+},
+"Falcão|Brasil|1982": {
+"x": "Rei de Roma",
+"xi": "🏛️",
+"h": "garcom"
+},
+"Karl-Heinz Rummenigge|Alemanha Ocidental|1982": {
+"h": "artilheiro"
+},
+"Paolo Rossi|Itália|1982": {
+"x": "Pablito",
+"xi": "🔥",
+"h": "decisivo"
+},
+"Lothar Matthäus|Alemanha Ocidental|1986": {
+"x": "Motor alemão",
+"xi": "⚙️",
+"h": "motor"
+},
+"Michel Platini|França|1986": {
+"x": "Le Roi",
+"xi": "♟️",
+"h": "batedor"
+},
+"Ruud Gullit|Holanda|1990": {
+"h": "garcom"
+},
+"Paolo Maldini|Itália|1990": {
+"x": "Il Capitano",
+"xi": "🛡️",
+"h": "lider"
+},
+"Marco van Basten|Holanda|1990": {
+"h": "artilheiro"
+},
+"Gheorghe Hagi|Romênia|1994": {
+"h": "driblador"
+},
+"Hristo Stoichkov|Bulgária|1994": {
+"h": "driblador"
+},
+"Gabriel Batistuta|Argentina|1994": {
+"x": "Batigol",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"Dennis Bergkamp|Holanda|1994": {
+"x": "Toque de Seda",
+"xi": "🪶",
+"h": "garcom"
+},
+"Fabio Cannavaro|Itália|1998": {
+"x": "Muralha",
+"xi": "🧱",
+"h": "xerife"
+},
+"Paolo Maldini|Itália|1998": {
+"x": "Il Capitano",
+"xi": "🛡️",
+"h": "lider"
+},
+"Dennis Bergkamp|Holanda|1998": {
+"x": "Toque de Seda",
+"xi": "🪶",
+"h": "garcom"
+},
+"Gabriel Batistuta|Argentina|1998": {
+"x": "Batigol",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"Rivaldo|Brasil|1998": {
+"x": "Canhota de ouro",
+"xi": "✨",
+"h": "batedor"
+},
+"Fabio Cannavaro|Itália|2002": {
+"x": "Muralha",
+"xi": "🧱",
+"h": "xerife"
+},
+"Thierry Henry|França|2002": {
+"x": "Titi",
+"xi": "🧊",
+"h": "velocista"
+},
+"Roberto Carlos|Brasil|2002": {
+"h": "batedor"
+},
+"Gianluigi Buffon|Itália|2002": {
+"x": "Gigi",
+"xi": "🧤",
+"h": "paredao"
+},
+"Kaká|Brasil|2006": {
+"x": "Temente a Deus",
+"xi": "💨",
+"h": "velocista"
+},
+"Xavi|Espanha|2006": {
+"x": "Relógio",
+"xi": "⏱️",
+"h": "garcom"
+},
+"Andrea Pirlo|Itália|2006": {
+"x": "Il Maestro",
+"xi": "📐",
+"h": "garcom"
+},
+"Thierry Henry|França|2006": {
+"x": "Titi",
+"xi": "🧊",
+"h": "velocista"
+},
+"Lionel Messi|Argentina|2010": {
+"x": "E.T",
+"xi": "🛸",
+"h": "decisivo"
+},
+"Wesley Sneijder|Holanda|2010": {
+"h": "garcom"
+},
+"David Villa|Espanha|2010": {
+"x": "El Guaje",
+"xi": "🎯",
+"h": "artilheiro"
+},
+"Manuel Neuer|Alemanha|2010": {
+"x": "Goleiro-líbero",
+"xi": "🧤",
+"h": "paredao"
+},
+"Arjen Robben|Holanda|2010": {
+"x": "Corta pra dentro",
+"xi": "✂️",
+"h": "driblador"
+},
+"Xavi|Espanha|2010": {
+"x": "Relógio",
+"xi": "⏱️",
+"h": "garcom"
+},
+"Iker Casillas|Espanha|2010": {
+"x": "San Iker",
+"xi": "😇",
+"h": "paredao"
+},
+"Thomas Müller|Alemanha|2014": {
+"x": "Raumdeuter",
+"xi": "📡",
+"h": "artilheiro"
+},
+"Arjen Robben|Holanda|2014": {
+"x": "Corta pra dentro",
+"xi": "✂️",
+"h": "driblador"
+},
+"Kevin De Bruyne|Bélgica|2014": {
+"x": "KDB",
+"xi": "🍽️",
+"h": "garcom"
+},
+"Toni Kroos|Alemanha|2014": {
+"h": "garcom"
+},
+"Neymar|Brasil|2014": {
+"x": "Ousadia & Alegria",
+"xi": "🌟",
+"h": "driblador"
+},
+"Mohamed Salah|Egito|2018": {
+"x": "Rei do Egito",
+"xi": "🐫",
+"h": "artilheiro"
+},
+"Eden Hazard|Bélgica|2018": {
+"h": "driblador"
+},
+"Antoine Griezmann|França|2018": {
+"x": "Grizz",
+"xi": "🎯",
 "h": "garcom"
 },
 "Thibaut Courtois|Bélgica|2018": {
@@ -840,74 +1129,103 @@
 "xi": "🗼",
 "h": "paredao"
 },
-"Thibaut Courtois|Bélgica|2026": {
-"x": "Tibu",
-"xi": "🗼",
-"h": "paredao"
+"Lionel Messi|Argentina|2018": {
+"x": "E.T",
+"xi": "🛸",
+"h": "decisivo"
 },
-"Thierry Henry|França|2002": {
-"x": "Titi",
-"xi": "🧊",
-"h": "velocista"
+"Cristiano Ronaldo|Portugal|2018": {
+"x": "CR7",
+"xi": "🤖",
+"h": "decisivo"
 },
-"Thierry Henry|França|2006": {
-"x": "Titi",
-"xi": "🧊",
-"h": "velocista"
-},
-"Thomas Müller|Alemanha|2014": {
-"x": "Raumdeuter",
-"xi": "📡",
-"h": "artilheiro"
-},
-"Toni Kroos|Alemanha|2014": {
+"Kevin De Bruyne|Bélgica|2018": {
+"x": "KDB",
+"xi": "🍽️",
 "h": "garcom"
 },
-"Vinícius Júnior|Brasil|2026": {
-"x": "Malvadeza",
-"xi": "😈",
+"Kylian Mbappé|França|2018": {
+"x": "Tartaruga",
+"xi": "🐢",
+"h": "velocista"
+},
+"Neymar|Brasil|2018": {
+"x": "Ousadia & Alegria",
+"xi": "🌟",
 "h": "driblador"
+},
+"Luka Modrić|Croácia|2018": {
+"h": "garcom"
+},
+"Harry Kane|Inglaterra|2022": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "artilheiro"
+},
+"Ousmane Dembélé|França|2022": {
+"x": "Dembouz",
+"xi": "🦟",
+"h": "driblador"
+},
+"Rodri|Espanha|2022": {
+"h": "lider"
+},
+"Neymar|Brasil|2022": {
+"x": "Ousadia & Alegria",
+"xi": "🌟",
+"h": "driblador"
+},
+"Gabriel Magalhães|Brasil|2026": {
+"h": "cabeceador"
+},
+"Bruno Fernandes|Portugal|2026": {
+"x": "Magnífico",
+"xi": "💎",
+"h": "driblador"
+},
+"Declan Rice|Inglaterra|2026": {
+"h": "motor"
+},
+"Nuno Mendes|Portugal|2026": {
+"h": "velocista"
+},
+"David Raya|Espanha|2026": {
+"h": "paredao"
 },
 "Vitinha|Portugal|2026": {
 "x": "Maestrinho",
 "xi": "🎼",
 "h": "garcom"
 },
-"Wesley Sneijder|Holanda|2010": {
-"h": "garcom"
+"Thibaut Courtois|Bélgica|2026": {
+"x": "Tibu",
+"xi": "🗼",
+"h": "paredao"
 },
-"Xavi|Espanha|2006": {
-"x": "Relógio",
-"xi": "⏱️",
-"h": "garcom"
+"Lautaro Martínez|Argentina|2026": {
+"x": "El Toro",
+"xi": "🐂",
+"h": "artilheiro"
 },
-"Xavi|Espanha|2010": {
-"x": "Relógio",
-"xi": "⏱️",
-"h": "garcom"
+"Michael Olise|França|2026": {
+"x": "Mr. Nonchalant",
+"xi": "😌",
+"h": "driblador"
 },
-"Zico|Brasil|1978": {
-"x": "Galinho",
-"xi": "🐓",
-"h": "garcom"
+"Vinícius Júnior|Brasil|2026": {
+"x": "Malvadeza",
+"xi": "😈",
+"h": "driblador"
 },
-"Zizinho|Brasil|1950": {
-"h": "garcom"
-},
-"Achraf Hakimi|Marrocos|2026": {
-"h": "velocista"
+"Silvio Piola|Itália|1938": {
+"h": "artilheiro"
 },
 "Alcides Ghiggia|Uruguai|1950": {
 "x": "Maracanazo",
 "xi": "😶",
 "h": "decisivo"
 },
-"Cafu|Brasil|1998": {
-"x": "Pendolino",
-"xi": "🚄",
-"h": "velocista"
-},
-"Careca|Brasil|1986": {
+"Tostão|Brasil|1970": {
 "h": "artilheiro"
 },
 "Carlos Alberto|Brasil|1970": {
@@ -915,68 +1233,1599 @@
 "xi": "©️",
 "h": "lider"
 },
-"Daniel Passarella|Argentina|1978": {
-"h": "lider"
-},
-"Davor Šuker|Croácia|1998": {
-"h": "artilheiro"
-},
-"Francesco Totti|Itália|2006": {
-"h": "garcom"
-},
-"Gary Lineker|Inglaterra|1986": {
-"h": "artilheiro"
-},
 "Gigi Riva|Itália|1970": {
 "h": "artilheiro"
-},
-"James Rodríguez|Colômbia|2014": {
-"h": "batedor"
 },
 "Johan Neeskens|Holanda|1974": {
 "h": "motor"
 },
-"Jürgen Klinsmann|Alemanha Ocidental|1990": {
-"h": "artilheiro"
-},
-"Luis Suárez|Uruguai|2014": {
-"x": "Pistolero",
-"xi": "🔫",
-"h": "artilheiro"
-},
-"Michael Ballack|Alemanha|2002": {
-"h": "garcom"
-},
-"Mikel Oyarzabal|Espanha|2026": {
-"h": "artilheiro"
-},
-"Roberto Carlos|Brasil|1998": {
-"h": "batedor"
-},
-"Sergio Ramos|Espanha|2010": {
-"h": "xerife"
-},
-"Silvio Piola|Itália|1938": {
-"h": "artilheiro"
+"Daniel Passarella|Argentina|1978": {
+"h": "lider"
 },
 "Teófilo Cubillas|Peru|1978": {
 "h": "garcom"
+},
+"Zbigniew Boniek|Polônia|1982": {
+"h": "garcom"
+},
+"Careca|Brasil|1986": {
+"h": "artilheiro"
+},
+"Gary Lineker|Inglaterra|1986": {
+"h": "artilheiro"
+},
+"Jürgen Klinsmann|Alemanha Ocidental|1990": {
+"h": "artilheiro"
 },
 "Thierry Henry|França|1998": {
 "x": "Titi",
 "xi": "🧊",
 "h": "velocista"
 },
-"Tostão|Brasil|1970": {
+"Cafu|Brasil|1998": {
+"x": "Pendolino",
+"xi": "🚄",
+"h": "velocista"
+},
+"Roberto Carlos|Brasil|1998": {
+"h": "batedor"
+},
+"Davor Šuker|Croácia|1998": {
 "h": "artilheiro"
 },
-"Zbigniew Boniek|Polônia|1982": {
+"Michael Ballack|Alemanha|2002": {
+"h": "garcom"
+},
+"Francesco Totti|Itália|2006": {
+"h": "garcom"
+},
+"Sergio Ramos|Espanha|2010": {
+"h": "xerife"
+},
+"James Rodríguez|Colômbia|2014": {
+"h": "batedor"
+},
+"Luis Suárez|Uruguai|2014": {
+"x": "Pistolero",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"Mikel Oyarzabal|Espanha|2026": {
+"h": "artilheiro"
+},
+"Achraf Hakimi|Marrocos|2026": {
+"h": "velocista"
+},
+"Matthias Sindelar|Áustria|1934": {
+"h": "driblador"
+},
+"Oldřich Nejedlý|Tchecoslováquia|1934": {
+"h": "artilheiro"
+},
+"Nílton Santos|Brasil|1950": {
+"h": "velocista"
+},
+"Nílton Santos|Brasil|1954": {
+"h": "velocista"
+},
+"Helmut Rahn|Alemanha Ocidental|1958": {
+"h": "decisivo"
+},
+"Djalma Santos|Brasil|1958": {
+"h": "velocista"
+},
+"Vavá|Brasil|1962": {
+"h": "decisivo"
+},
+"Uwe Seeler|Alemanha Ocidental|1962": {
+"h": "cabeceador"
+},
+"Lev Yashin|União Soviética|1962": {
+"x": "Aranha negra",
+"xi": "🕷️",
+"h": "paredao"
+},
+"Geoff Hurst|Inglaterra|1966": {
+"h": "decisivo"
+},
+"Giacinto Facchetti|Itália|1970": {
+"h": "velocista"
+},
+"Kazimierz Deyna|Polônia|1974": {
+"h": "garcom"
+},
+"Grzegorz Lato|Polônia|1974": {
+"h": "artilheiro"
+},
+"Paul Breitner|Alemanha Ocidental|1974": {
+"h": "decisivo"
+},
+"Johan Neeskens|Holanda|1978": {
+"h": "motor"
+},
+"Frank Rijkaard|Holanda|1990": {
+"h": "motor"
+},
+"Gheorghe Hagi|Romênia|1990": {
+"h": "driblador"
+},
+"Roberto Baggio|Itália|1990": {
+"h": "decisivo"
+},
+"Franco Baresi|Itália|1990": {
+"h": "lider"
+},
+"Bebeto|Brasil|1994": {
+"h": "artilheiro"
+},
+"Cláudio Taffarel|Brasil|1994": {
+"h": "paredao"
+},
+"Diego Maradona|Argentina|1994": {
+"x": "D10S",
+"xi": "🙌",
+"h": "decisivo"
+},
+"Lilian Thuram|França|1998": {
+"h": "decisivo"
+},
+"Christian Vieri|Itália|1998": {
+"h": "artilheiro"
+},
+"Francesco Totti|Itália|2002": {
+"h": "garcom"
+},
+"Alessandro Nesta|Itália|2002": {
+"h": "xerife"
+},
+"Oliver Kahn|Alemanha|2002": {
+"h": "paredao"
+},
+"Steven Gerrard|Inglaterra|2006": {
+"h": "lider"
+},
+"Alessandro Nesta|Itália|2006": {
+"h": "xerife"
+},
+"Iker Casillas|Espanha|2006": {
+"x": "San Iker",
+"xi": "😇",
+"h": "paredao"
+},
+"Robin van Persie|Holanda|2010": {
+"h": "artilheiro"
+},
+"Luis Suárez|Uruguai|2010": {
+"x": "Pistolero",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"Diego Forlán|Uruguai|2010": {
+"h": "batedor"
+},
+"Cristiano Ronaldo|Portugal|2010": {
+"x": "CR7",
+"xi": "🤖",
+"h": "driblador"
+},
+"Sergio Agüero|Argentina|2014": {
+"x": "El Kun",
+"xi": "🦴",
+"h": "artilheiro"
+},
+"Thiago Silva|Brasil|2014": {
+"h": "lider"
+},
+"Andrés Iniesta|Espanha|2014": {
+"x": "Ilusionista",
+"xi": "🎩",
+"h": "driblador"
+},
+"Ángel Di María|Argentina|2014": {
+"x": "Fideo",
+"xi": "🍝",
+"h": "decisivo"
+},
+"Luka Modrić|Croácia|2014": {
 "h": "garcom"
 },
 "Paul Pogba|França|2018": {
 "x": "Pogboom",
 "xi": "🧨",
 "h": "garcom"
+},
+"Alisson|Brasil|2018": {
+"h": "paredao"
+},
+"N'Golo Kanté|França|2018": {
+"h": "motor"
+},
+"Bruno Fernandes|Portugal|2022": {
+"x": "Magnífico",
+"xi": "💎",
+"h": "driblador"
+},
+"Julián Álvarez|Argentina|2026": {
+"h": "artilheiro"
+},
+"Raphinha|Brasil|2026": {
+"h": "batedor"
+},
+"Virgil van Dijk|Holanda|2026": {
+"x": "VVD",
+"xi": "🤠",
+"h": "xerife"
+},
+"William Saliba|França|2026": {
+"h": "xerife"
+},
+"João Neves|Portugal|2026": {
+"x": "Formiguinha",
+"xi": "🐜",
+"h": "motor"
+},
+"Luis Díaz|Colômbia|2026": {
+"x": "Lucho",
+"xi": "💨",
+"h": "velocista"
+},
+"Djalma Santos|Brasil|1954": {
+"h": "velocista"
+},
+"Helmut Rahn|Alemanha Ocidental|1954": {
+"h": "decisivo"
+},
+"Mário Zagallo|Brasil|1958": {
+"h": "motor"
+},
+"Vavá|Brasil|1958": {
+"h": "decisivo"
+},
+"Josef Masopust|Tchecoslováquia|1958": {
+"h": "garcom"
+},
+"Bobby Moore|Inglaterra|1962": {
+"x": "The Captain",
+"xi": "©️",
+"h": "lider"
+},
+"Josef Masopust|Tchecoslováquia|1962": {
+"h": "garcom"
+},
+"Gérson|Brasil|1966": {
+"x": "Canhotinha de ouro",
+"xi": "🎯",
+"h": "garcom"
+},
+"Uwe Seeler|Alemanha Ocidental|1966": {
+"h": "cabeceador"
+},
+"Wolfgang Overath|Alemanha Ocidental|1970": {
+"h": "garcom"
+},
+"Teófilo Cubillas|Peru|1970": {
+"h": "garcom"
+},
+"Sepp Maier|Alemanha Ocidental|1970": {
+"h": "paredao"
+},
+"Rob Rensenbrink|Holanda|1974": {
+"h": "driblador"
+},
+"Sepp Maier|Alemanha Ocidental|1974": {
+"h": "paredao"
+},
+"Jairzinho|Brasil|1974": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "velocista"
+},
+"Rob Rensenbrink|Holanda|1978": {
+"h": "driblador"
+},
+"Ubaldo Fillol|Argentina|1978": {
+"h": "paredao"
+},
+"Marco Tardelli|Itália|1982": {
+"h": "motor"
+},
+"Mario Kempes|Argentina|1982": {
+"x": "Matador",
+"xi": "🎯",
+"h": "artilheiro"
+},
+"Gaetano Scirea|Itália|1982": {
+"h": "xerife"
+},
+"Daniel Passarella|Argentina|1982": {
+"h": "lider"
+},
+"Diego Maradona|Argentina|1982": {
+"x": "D10S",
+"xi": "🙌",
+"h": "decisivo"
+},
+"Michael Laudrup|Dinamarca|1986": {
+"h": "garcom"
+},
+"Sócrates|Brasil|1986": {
+"x": "Doutor",
+"xi": "🩺",
+"h": "garcom"
+},
+"Enzo Francescoli|Uruguai|1986": {
+"x": "Fino trato",
+"xi": "🪶",
+"h": "garcom"
+},
+"Rudi Völler|Alemanha Ocidental|1986": {
+"h": "artilheiro"
+},
+"Carlos Valderrama|Colômbia|1990": {
+"h": "garcom"
+},
+"Andreas Brehme|Alemanha Ocidental|1990": {
+"h": "batedor"
+},
+"Gary Lineker|Inglaterra|1990": {
+"h": "artilheiro"
+},
+"Enzo Francescoli|Uruguai|1990": {
+"x": "Fino trato",
+"xi": "🪶",
+"h": "garcom"
+},
+"Dragan Stojković|Iugoslávia|1990": {
+"h": "garcom"
+},
+"Rudi Völler|Alemanha Ocidental|1990": {
+"h": "artilheiro"
+},
+"Jürgen Klinsmann|Alemanha|1994": {
+"h": "artilheiro"
+},
+"Alessandro Del Piero|Itália|1998": {
+"h": "batedor"
+},
+"Alan Shearer|Inglaterra|1998": {
+"h": "artilheiro"
+},
+"Marcel Desailly|França|1998": {
+"h": "xerife"
+},
+"Carles Puyol|Espanha|2002": {
+"h": "lider"
+},
+"Lúcio|Brasil|2002": {
+"h": "xerife"
+},
+"Christian Vieri|Itália|2002": {
+"h": "artilheiro"
+},
+"Raúl|Espanha|2002": {
+"h": "artilheiro"
+},
+"Luís Figo|Portugal|2002": {
+"h": "driblador"
+},
+"David Beckham|Inglaterra|2002": {
+"h": "batedor"
+},
+"Miroslav Klose|Alemanha|2002": {
+"h": "cabeceador"
+},
+"Zinedine Zidane|França|2002": {
+"x": "Zizou",
+"xi": "💫",
+"h": "decisivo"
+},
+"Ronaldinho|Brasil|2002": {
+"x": "Bruxo",
+"xi": "🪄",
+"h": "driblador"
+},
+"Bastian Schweinsteiger|Alemanha|2006": {
+"h": "motor"
+},
+"Xabi Alonso|Espanha|2006": {
+"h": "garcom"
+},
+"Philipp Lahm|Alemanha|2006": {
+"h": "lider"
+},
+"Didier Drogba|Costa do Marfim|2006": {
+"h": "cabeceador"
+},
+"Arjen Robben|Holanda|2006": {
+"x": "Corta pra dentro",
+"xi": "✂️",
+"h": "driblador"
+},
+"Deco|Portugal|2006": {
+"h": "garcom"
+},
+"Carles Puyol|Espanha|2006": {
+"h": "lider"
+},
+"Juan Román Riquelme|Argentina|2006": {
+"x": "El Torero",
+"xi": "🔟",
+"h": "garcom"
+},
+"Fabio Cannavaro|Itália|2006": {
+"x": "Muralha",
+"xi": "🧱",
+"h": "xerife"
+},
+"Patrick Vieira|França|2006": {
+"h": "motor"
+},
+"Miroslav Klose|Alemanha|2006": {
+"h": "cabeceador"
+},
+"Steven Gerrard|Inglaterra|2010": {
+"h": "lider"
+},
+"Kaká|Brasil|2010": {
+"x": "Temente a Deus",
+"xi": "💨",
+"h": "velocista"
+},
+"Samuel Eto'o|Camarões|2010": {
+"h": "artilheiro"
+},
+"Xabi Alonso|Espanha|2010": {
+"h": "garcom"
+},
+"Bastian Schweinsteiger|Alemanha|2010": {
+"h": "motor"
+},
+"Philipp Lahm|Alemanha|2010": {
+"h": "lider"
+},
+"Diego Godín|Uruguai|2014": {
+"h": "cabeceador"
+},
+"Robin van Persie|Holanda|2014": {
+"h": "artilheiro"
+},
+"Mats Hummels|Alemanha|2014": {
+"h": "cabeceador"
+},
+"Thibaut Courtois|Bélgica|2014": {
+"x": "Tibu",
+"xi": "🗼",
+"h": "paredao"
+},
+"Sergio Ramos|Espanha|2014": {
+"h": "xerife"
+},
+"Bastian Schweinsteiger|Alemanha|2014": {
+"h": "motor"
+},
+"Mesut Özil|Alemanha|2014": {
+"h": "garcom"
+},
+"Cristiano Ronaldo|Portugal|2014": {
+"x": "CR7",
+"xi": "🤖",
+"h": "driblador"
+},
+"Ángel Di María|Argentina|2018": {
+"x": "Fideo",
+"xi": "🍝",
+"h": "decisivo"
+},
+"Romelu Lukaku|Bélgica|2018": {
+"x": "Big ROM",
+"xi": "🚜",
+"h": "cabeceador"
+},
+"Ousmane Dembélé|França|2018": {
+"x": "Dembouz",
+"xi": "🦟",
+"h": "driblador"
+},
+"Luis Suárez|Uruguai|2018": {
+"x": "Pistolero",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"James Rodríguez|Colômbia|2018": {
+"h": "batedor"
+},
+"Casemiro|Brasil|2018": {
+"h": "xerife"
+},
+"Raphaël Varane|França|2018": {
+"h": "xerife"
+},
+"Toni Kroos|Alemanha|2018": {
+"h": "garcom"
+},
+"Cristiano Ronaldo|Portugal|2022": {
+"x": "CR7",
+"xi": "🤖",
+"h": "decisivo"
+},
+"Julián Álvarez|Argentina|2022": {
+"h": "artilheiro"
+},
+"Casemiro|Brasil|2022": {
+"h": "xerife"
+},
+"Raphaël Varane|França|2022": {
+"h": "xerife"
+},
+"Achraf Hakimi|Marrocos|2022": {
+"h": "velocista"
+},
+"Lautaro Martínez|Argentina|2022": {
+"x": "El Toro",
+"xi": "🐂",
+"h": "artilheiro"
+},
+"Alisson|Brasil|2022": {
+"h": "paredao"
+},
+"Thibaut Courtois|Bélgica|2022": {
+"x": "Tibu",
+"xi": "🗼",
+"h": "paredao"
+},
+"Kevin De Bruyne|Bélgica|2022": {
+"x": "KDB",
+"xi": "🍽️",
+"h": "garcom"
+},
+"Emiliano Martínez|Argentina|2022": {
+"x": "Dibu",
+"xi": "🕺",
+"h": "paredao"
+},
+"Vinícius Júnior|Brasil|2022": {
+"x": "Malvadeza",
+"xi": "😈",
+"h": "driblador"
+},
+"Luka Modrić|Croácia|2022": {
+"h": "garcom"
+},
+"Rayan Cherki|França|2026": {
+"h": "driblador"
+},
+"Unai Simón|Espanha|2026": {
+"h": "paredao"
+},
+"Alisson|Brasil|2026": {
+"h": "paredao"
+},
+"Marquinhos|Brasil|2026": {
+"h": "lider"
+},
+"Rúben Dias|Portugal|2026": {
+"h": "lider"
+},
+"Nico Schlotterbeck|Alemanha|2026": {
+"h": "xerife"
+},
+"Jamal Musiala|Alemanha|2026": {
+"h": "driblador"
+},
+"Gregor Kobel|Suíça|2026": {
+"h": "paredao"
+},
+"Mohamed Salah|Egito|2026": {
+"x": "Rei do Egito",
+"xi": "🐫",
+"h": "artilheiro"
+},
+"Désiré Doué|França|2026": {
+"h": "driblador"
+},
+"Joshua Kimmich|Alemanha|2026": {
+"h": "garcom"
+},
+"Mike Maignan|França|2026": {
+"h": "paredao"
+},
+"Dayot Upamecano|França|2026": {
+"h": "xerife"
+},
+"Bradley Barcola|França|2026": {
+"h": "velocista"
+},
+"Guillermo Stábile|Argentina|1930": {
+"h": "artilheiro"
+},
+"José Nasazzi|Uruguai|1930": {
+"h": "lider"
+},
+"František Plánička|Tchecoslováquia|1934": {
+"h": "paredao"
+},
+"Raymond Kopa|França|1954": {
+"h": "garcom"
+},
+"Nílton Santos|Brasil|1958": {
+"h": "velocista"
+},
+"Uwe Seeler|Alemanha Ocidental|1958": {
+"h": "cabeceador"
+},
+"Zito|Brasil|1958": {
+"h": "motor"
+},
+"Bobby Charlton|Inglaterra|1958": {
+"h": "garcom"
+},
+"Zito|Brasil|1962": {
+"h": "motor"
+},
+"Wolfgang Overath|Alemanha Ocidental|1966": {
+"h": "garcom"
+},
+"Giacinto Facchetti|Itália|1966": {
+"h": "velocista"
+},
+"Sepp Maier|Alemanha Ocidental|1966": {
+"h": "paredao"
+},
+"Bobby Charlton|Inglaterra|1970": {
+"h": "garcom"
+},
+"Geoff Hurst|Inglaterra|1970": {
+"h": "decisivo"
+},
+"Gianni Rivera|Itália|1970": {
+"h": "garcom"
+},
+"Dragan Džajić|Iugoslávia|1974": {
+"h": "driblador"
+},
+"Andrzej Szarmach|Polônia|1974": {
+"h": "artilheiro"
+},
+"Elías Figueroa|Chile|1974": {
+"h": "lider"
+},
+"Wolfgang Overath|Alemanha Ocidental|1974": {
+"h": "garcom"
+},
+"Grzegorz Lato|Polônia|1978": {
+"h": "artilheiro"
+},
+"Zbigniew Boniek|Polônia|1978": {
+"h": "garcom"
+},
+"Karl-Heinz Rummenigge|Alemanha Ocidental|1978": {
+"h": "artilheiro"
+},
+"Paolo Rossi|Itália|1978": {
+"x": "Pablito",
+"xi": "🔥",
+"h": "decisivo"
+},
+"Gaetano Scirea|Itália|1978": {
+"h": "xerife"
+},
+"Claudio Gentile|Itália|1982": {
+"h": "xerife"
+},
+"Jean Tigana|França|1982": {
+"h": "motor"
+},
+"Rinat Dasayev|União Soviética|1982": {
+"h": "paredao"
+},
+"Oleh Blokhin|União Soviética|1982": {
+"h": "velocista"
+},
+"Júnior|Brasil|1982": {
+"x": "Maestro",
+"xi": "🎤",
+"h": "garcom"
+},
+"Paul Breitner|Alemanha Ocidental|1982": {
+"h": "decisivo"
+},
+"Zbigniew Boniek|Polônia|1986": {
+"h": "garcom"
+},
+"Rinat Dasayev|União Soviética|1986": {
+"h": "paredao"
+},
+"Oscar Ruggeri|Argentina|1986": {
+"h": "xerife"
+},
+"Andreas Brehme|Alemanha Ocidental|1986": {
+"h": "batedor"
+},
+"Hugo Sánchez|México|1986": {
+"h": "artilheiro"
+},
+"Oscar Ruggeri|Argentina|1990": {
+"h": "xerife"
+},
+"Salvatore Schillaci|Itália|1990": {
+"h": "decisivo"
+},
+"Dunga|Brasil|1990": {
+"h": "lider"
+},
+"Romário|Brasil|1990": {
+"x": "Baixinho",
+"xi": "🎯",
+"h": "artilheiro"
+},
+"Careca|Brasil|1990": {
+"h": "artilheiro"
+},
+"Cláudio Taffarel|Brasil|1990": {
+"h": "paredao"
+},
+"Dunga|Brasil|1994": {
+"h": "lider"
+},
+"Cafu|Brasil|1994": {
+"x": "Pendolino",
+"xi": "🚄",
+"h": "velocista"
+},
+"Lothar Matthäus|Alemanha|1994": {
+"x": "Motor alemão",
+"xi": "⚙️",
+"h": "motor"
+},
+"Claudio Caniggia|Argentina|1994": {
+"h": "velocista"
+},
+"Fernando Hierro|Espanha|1994": {
+"h": "lider"
+},
+"Javier Zanetti|Argentina|1998": {
+"h": "motor"
+},
+"Brian Laudrup|Dinamarca|1998": {
+"h": "driblador"
+},
+"Edgar Davids|Holanda|1998": {
+"h": "motor"
+},
+"Roberto Baggio|Itália|1998": {
+"h": "decisivo"
+},
+"David Beckham|Inglaterra|1998": {
+"h": "batedor"
+},
+"Alessandro Nesta|Itália|1998": {
+"h": "xerife"
+},
+"Paolo Maldini|Itália|2002": {
+"x": "Il Capitano",
+"xi": "🛡️",
+"h": "lider"
+},
+"Patrick Vieira|França|2002": {
+"h": "motor"
+},
+"Cafu|Brasil|2002": {
+"x": "Pendolino",
+"xi": "🚄",
+"h": "velocista"
+},
+"Iker Casillas|Espanha|2002": {
+"x": "San Iker",
+"xi": "😇",
+"h": "paredao"
+},
+"David Beckham|Inglaterra|2006": {
+"h": "batedor"
+},
+"David Villa|Espanha|2006": {
+"x": "El Guaje",
+"xi": "🎯",
+"h": "artilheiro"
+},
+"Franck Ribéry|França|2006": {
+"h": "driblador"
+},
+"Lúcio|Brasil|2006": {
+"h": "xerife"
+},
+"Adriano|Brasil|2006": {
+"x": "Imperador",
+"xi": "⚜️",
+"h": "artilheiro"
+},
+"Frank Lampard|Inglaterra|2006": {
+"h": "artilheiro"
+},
+"Michael Ballack|Alemanha|2006": {
+"h": "garcom"
+},
+"Robin van Persie|Holanda|2006": {
+"h": "artilheiro"
+},
+"Sergio Busquets|Espanha|2010": {
+"h": "garcom"
+},
+"Edinson Cavani|Uruguai|2010": {
+"x": "El Matador",
+"xi": "🗡️",
+"h": "artilheiro"
+},
+"Carles Puyol|Espanha|2010": {
+"h": "lider"
+},
+"Carlos Tevez|Argentina|2010": {
+"x": "Apache",
+"xi": "🪶",
+"h": "decisivo"
+},
+"Thomas Müller|Alemanha|2010": {
+"x": "Raumdeuter",
+"xi": "📡",
+"h": "artilheiro"
+},
+"Diego Godín|Uruguai|2010": {
+"h": "cabeceador"
+},
+"Javier Mascherano|Argentina|2010": {
+"h": "lider"
+},
+"Alexis Sánchez|Chile|2014": {
+"h": "driblador"
+},
+"Javier Mascherano|Argentina|2014": {
+"h": "lider"
+},
+"Hugo Lloris|França|2014": {
+"h": "paredao"
+},
+"Philipp Lahm|Alemanha|2014": {
+"h": "lider"
+},
+"Edinson Cavani|Uruguai|2014": {
+"x": "El Matador",
+"xi": "🗡️",
+"h": "artilheiro"
+},
+"Eden Hazard|Bélgica|2014": {
+"h": "driblador"
+},
+"Sergio Agüero|Argentina|2018": {
+"x": "El Kun",
+"xi": "🦴",
+"h": "artilheiro"
+},
+"Bernardo Silva|Portugal|2018": {
+"h": "driblador"
+},
+"Sadio Mané|Senegal|2018": {
+"h": "velocista"
+},
+"Ivan Perišić|Croácia|2018": {
+"h": "motor"
+},
+"Manuel Neuer|Alemanha|2018": {
+"x": "Goleiro-líbero",
+"xi": "🧤",
+"h": "paredao"
+},
+"Robert Lewandowski|Polônia|2018": {
+"h": "artilheiro"
+},
+"Jude Bellingham|Inglaterra|2022": {
+"x": "Hey Jude",
+"xi": "🙌",
+"h": "decisivo"
+},
+"Cristian Romero|Argentina|2022": {
+"h": "xerife"
+},
+"Marquinhos|Brasil|2022": {
+"h": "lider"
+},
+"Virgil van Dijk|Holanda|2022": {
+"x": "VVD",
+"xi": "🤠",
+"h": "xerife"
+},
+"Rúben Dias|Portugal|2022": {
+"h": "lider"
+},
+"Bernardo Silva|Portugal|2022": {
+"h": "driblador"
+},
+"Joshua Kimmich|Alemanha|2022": {
+"h": "garcom"
+},
+"Florian Wirtz|Alemanha|2026": {
+"h": "garcom"
+},
+"Álex Baena|Espanha|2026": {
+"h": "batedor"
+},
+"Jordan Pickford|Inglaterra|2026": {
+"h": "paredao"
+},
+"Federico Valverde|Uruguai|2026": {
+"x": "Fede",
+"xi": "🔋",
+"h": "motor"
+},
+"Kevin De Bruyne|Bélgica|2026": {
+"x": "KDB",
+"xi": "🍽️",
+"h": "garcom"
+},
+"Nico Williams|Espanha|2026": {
+"h": "driblador"
+},
+"Bremer|Brasil|2026": {
+"h": "xerife"
+},
+"Diogo Costa|Portugal|2026": {
+"h": "paredao"
+},
+"Emiliano Martínez|Argentina|2026": {
+"x": "Dibu",
+"xi": "🕺",
+"h": "paredao"
+},
+"Martin Ødegaard|Noruega|2026": {
+"h": "garcom"
+},
+"Jonathan Tah|Alemanha|2026": {
+"h": "cabeceador"
+},
+"Leônidas|Brasil|1934": {
+"x": "Diamante Negro",
+"xi": "💎",
+"h": "driblador"
+},
+"Oldřich Nejedlý|Tchecoslováquia|1938": {
+"h": "artilheiro"
+},
+"Fritz Walter|Alemanha Ocidental|1954": {
+"h": "lider"
+},
+"Mário Zagallo|Brasil|1962": {
+"h": "motor"
+},
+"Didi|Brasil|1962": {
+"x": "Folha Seca",
+"xi": "🍂",
+"h": "batedor"
+},
+"Amarildo|Brasil|1962": {
+"h": "decisivo"
+},
+"Jairzinho|Brasil|1966": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "velocista"
+},
+"Gianni Rivera|Itália|1966": {
+"h": "garcom"
+},
+"Garrincha|Brasil|1966": {
+"x": "Alegria do Povo",
+"xi": "🐦",
+"h": "driblador"
+},
+"Gordon Banks|Inglaterra|1970": {
+"x": "Defesa do Século",
+"xi": "🙌",
+"h": "paredao"
+},
+"Gianni Rivera|Itália|1974": {
+"h": "garcom"
+},
+"Gigi Riva|Itália|1974": {
+"h": "artilheiro"
+},
+"Berti Vogts|Alemanha Ocidental|1974": {
+"h": "xerife"
+},
+"Zico|Brasil|1986": {
+"x": "Galinho",
+"xi": "🐓",
+"h": "garcom"
+},
+"Sergio Goycochea|Argentina|1990": {
+"h": "paredao"
+},
+"Claudio Caniggia|Argentina|1990": {
+"h": "velocista"
+},
+"Paul Gascoigne|Inglaterra|1990": {
+"h": "driblador"
+},
+"Frank Rijkaard|Holanda|1994": {
+"h": "motor"
+},
+"Cláudio Taffarel|Brasil|1998": {
+"h": "paredao"
+},
+"Kaká|Brasil|2002": {
+"x": "Temente a Deus",
+"xi": "💨",
+"h": "velocista"
+},
+"Xavi|Espanha|2002": {
+"x": "Relógio",
+"xi": "⏱️",
+"h": "garcom"
+},
+"Andrés Iniesta|Espanha|2006": {
+"x": "Ilusionista",
+"xi": "🎩",
+"h": "driblador"
+},
+"Sergio Ramos|Espanha|2006": {
+"h": "xerife"
+},
+"Raúl|Espanha|2006": {
+"h": "artilheiro"
+},
+"Michael Owen|Inglaterra|2006": {
+"h": "velocista"
+},
+"Cristiano Ronaldo|Portugal|2006": {
+"x": "CR7",
+"xi": "🤖",
+"h": "driblador"
+},
+"Hugo Lloris|França|2010": {
+"h": "paredao"
+},
+"Mesut Özil|Alemanha|2010": {
+"h": "garcom"
+},
+"Pepe|Portugal|2010": {
+"h": "xerife"
+},
+"Ángel Di María|Argentina|2010": {
+"x": "Fideo",
+"xi": "🍝",
+"h": "decisivo"
+},
+"Franck Ribéry|França|2010": {
+"h": "driblador"
+},
+"Arturo Vidal|Chile|2014": {
+"h": "motor"
+},
+"Antoine Griezmann|França|2014": {
+"x": "Grizz",
+"xi": "🎯",
+"h": "garcom"
+},
+"Paul Pogba|França|2014": {
+"x": "Pogboom",
+"xi": "🧨",
+"h": "garcom"
+},
+"Wesley Sneijder|Holanda|2014": {
+"h": "garcom"
+},
+"Sergio Busquets|Espanha|2014": {
+"h": "garcom"
+},
+"David Silva|Espanha|2014": {
+"h": "garcom"
+},
+"Joshua Kimmich|Alemanha|2018": {
+"h": "garcom"
+},
+"Sergio Busquets|Espanha|2018": {
+"h": "garcom"
+},
+"Sergio Ramos|Espanha|2018": {
+"h": "xerife"
+},
+"Edinson Cavani|Uruguai|2018": {
+"x": "El Matador",
+"xi": "🗡️",
+"h": "artilheiro"
+},
+"Federico Valverde|Uruguai|2022": {
+"x": "Fede",
+"xi": "🔋",
+"h": "motor"
+},
+"Eden Hazard|Bélgica|2022": {
+"h": "driblador"
+},
+"Pedri|Espanha|2022": {
+"h": "garcom"
+},
+"Declan Rice|Inglaterra|2022": {
+"h": "motor"
+},
+"Antoine Griezmann|França|2022": {
+"x": "Grizz",
+"xi": "🎯",
+"h": "garcom"
+},
+"Raphinha|Brasil|2022": {
+"h": "batedor"
+},
+"Cristiano Ronaldo|Portugal|2026": {
+"x": "CR7",
+"xi": "🤖",
+"h": "decisivo"
+},
+"Sofyan Amrabat|Marrocos|2026": {
+"h": "motor"
+},
+"Obdulio Varela|Uruguai|1950": {
+"h": "lider"
+},
+"Djalma Santos|Brasil|1962": {
+"h": "velocista"
+},
+"Elías Figueroa|Chile|1966": {
+"h": "lider"
+},
+"Tostão|Brasil|1966": {
+"h": "artilheiro"
+},
+"Mário Coluna|Portugal|1966": {
+"h": "lider"
+},
+"Uwe Seeler|Alemanha Ocidental|1970": {
+"h": "cabeceador"
+},
+"Berti Vogts|Alemanha Ocidental|1970": {
+"h": "xerife"
+},
+"Günter Netzer|Alemanha Ocidental|1974": {
+"h": "garcom"
+},
+"Giacinto Facchetti|Itália|1974": {
+"h": "velocista"
+},
+"Mario Kempes|Argentina|1974": {
+"x": "Matador",
+"xi": "🎯",
+"h": "artilheiro"
+},
+"Dino Zoff|Itália|1974": {
+"h": "paredao"
+},
+"Rivellino|Brasil|1978": {
+"x": "Patada Atômica",
+"xi": "💥",
+"h": "batedor"
+},
+"Andrzej Szarmach|Polônia|1978": {
+"h": "artilheiro"
+},
+"Kazimierz Deyna|Polônia|1978": {
+"h": "garcom"
+},
+"Claudio Gentile|Itália|1978": {
+"h": "xerife"
+},
+"Marco Tardelli|Itália|1978": {
+"h": "motor"
+},
+"Grzegorz Lato|Polônia|1982": {
+"h": "artilheiro"
+},
+"Lothar Matthäus|Alemanha Ocidental|1982": {
+"x": "Motor alemão",
+"xi": "⚙️",
+"h": "motor"
+},
+"Júnior|Brasil|1986": {
+"x": "Maestro",
+"xi": "🎤",
+"h": "garcom"
+},
+"Jean Tigana|França|1986": {
+"h": "motor"
+},
+"Karl-Heinz Rummenigge|Alemanha Ocidental|1986": {
+"h": "artilheiro"
+},
+"Jorge Burruchaga|Argentina|1986": {
+"h": "decisivo"
+},
+"Bebeto|Brasil|1990": {
+"h": "artilheiro"
+},
+"Jorge Burruchaga|Argentina|1990": {
+"h": "decisivo"
+},
+"Kennet Andersson|Suécia|1994": {
+"h": "cabeceador"
+},
+"Franco Baresi|Itália|1994": {
+"h": "lider"
+},
+"Michael Laudrup|Dinamarca|1998": {
+"h": "garcom"
+},
+"Patrick Vieira|França|1998": {
+"h": "motor"
+},
+"Bebeto|Brasil|1998": {
+"h": "artilheiro"
+},
+"Raúl|Espanha|1998": {
+"h": "artilheiro"
+},
+"Jay-Jay Okocha|Nigéria|1998": {
+"h": "driblador"
+},
+"Gheorghe Hagi|Romênia|1998": {
+"h": "driblador"
+},
+"Fernando Hierro|Espanha|1998": {
+"h": "lider"
+},
+"Didier Deschamps|França|1998": {
+"h": "lider"
+},
+"Lilian Thuram|França|2002": {
+"h": "decisivo"
+},
+"Jay-Jay Okocha|Nigéria|2002": {
+"h": "driblador"
+},
+"Javier Zanetti|Argentina|2002": {
+"h": "motor"
+},
+"Gabriel Batistuta|Argentina|2002": {
+"x": "Batigol",
+"xi": "🔫",
+"h": "artilheiro"
+},
+"Alessandro Del Piero|Itália|2002": {
+"h": "batedor"
+},
+"Gilberto Silva|Brasil|2002": {
+"h": "motor"
+},
+"Samuel Eto'o|Camarões|2002": {
+"h": "artilheiro"
+},
+"Michael Owen|Inglaterra|2002": {
+"h": "velocista"
+},
+"Wesley Sneijder|Holanda|2006": {
+"h": "garcom"
+},
+"Luís Figo|Portugal|2006": {
+"h": "driblador"
+},
+"Javier Mascherano|Argentina|2006": {
+"h": "lider"
+},
+"Roberto Carlos|Brasil|2006": {
+"h": "batedor"
+},
+"Gennaro Gattuso|Itália|2006": {
+"h": "motor"
+},
+"Rafael Márquez|México|2006": {
+"h": "lider"
+},
+"Frank Lampard|Inglaterra|2010": {
+"h": "artilheiro"
+},
+"Alexis Sánchez|Chile|2010": {
+"h": "driblador"
+},
+"Lúcio|Brasil|2010": {
+"h": "xerife"
+},
+"Ji-sung Park|Coreia do Sul|2010": {
+"h": "motor"
+},
+"David Silva|Espanha|2010": {
+"h": "garcom"
+},
+"Didier Drogba|Costa do Marfim|2010": {
+"h": "cabeceador"
+},
+"Arturo Vidal|Chile|2010": {
+"h": "motor"
+},
+"Iker Casillas|Espanha|2014": {
+"x": "San Iker",
+"xi": "😇",
+"h": "paredao"
+},
+"Mario Mandžukić|Croácia|2014": {
+"h": "cabeceador"
+},
+"Raphaël Varane|França|2014": {
+"h": "xerife"
+},
+"Ivan Perišić|Croácia|2014": {
+"h": "motor"
+},
+"Mats Hummels|Alemanha|2018": {
+"h": "cabeceador"
+},
+"Achraf Hakimi|Marrocos|2018": {
+"h": "velocista"
+},
+"David Silva|Espanha|2018": {
+"h": "garcom"
+},
+"Thiago Silva|Brasil|2018": {
+"h": "lider"
+},
+"Bruno Fernandes|Portugal|2018": {
+"x": "Magnífico",
+"xi": "💎",
+"h": "driblador"
+},
+"Diego Godín|Uruguai|2018": {
+"h": "cabeceador"
+},
+"Thomas Müller|Alemanha|2018": {
+"x": "Raumdeuter",
+"xi": "📡",
+"h": "artilheiro"
+},
+"Andrés Iniesta|Espanha|2018": {
+"x": "Ilusionista",
+"xi": "🎩",
+"h": "driblador"
+},
+"Hugo Lloris|França|2018": {
+"h": "paredao"
+},
+"Mesut Özil|Alemanha|2018": {
+"h": "garcom"
+},
+"Jordan Pickford|Inglaterra|2022": {
+"h": "paredao"
+},
+"Vitinha|Portugal|2022": {
+"x": "Maestrinho",
+"xi": "🎼",
+"h": "garcom"
+},
+"Ángel Di María|Argentina|2022": {
+"x": "Fideo",
+"xi": "🍝",
+"h": "decisivo"
+},
+"Robert Lewandowski|Polônia|2022": {
+"h": "artilheiro"
+},
+"Sofyan Amrabat|Marrocos|2022": {
+"h": "motor"
+},
+"Yassine Bounou|Marrocos|2022": {
+"h": "paredao"
+},
+"Unai Simón|Espanha|2022": {
+"h": "paredao"
+},
+"Gianni Rivera|Itália|1962": {
+"h": "garcom"
+},
+"Ubaldo Fillol|Argentina|1974": {
+"h": "paredao"
+},
+"Hugo Sánchez|México|1978": {
+"h": "artilheiro"
+},
+"Teófilo Cubillas|Peru|1982": {
+"h": "garcom"
+},
+"Roger Milla|Camarões|1982": {
+"h": "decisivo"
+},
+"Ubaldo Fillol|Argentina|1982": {
+"h": "paredao"
+},
+"Gaetano Scirea|Itália|1986": {
+"h": "xerife"
+},
+"Dejan Savićević|Iugoslávia|1990": {
+"h": "driblador"
+},
+"Oscar Ruggeri|Argentina|1994": {
+"h": "xerife"
+},
+"Myung-bo Hong|Coreia do Sul|1994": {
+"h": "lider"
+},
+"Iván Zamorano|Chile|1998": {
+"h": "cabeceador"
+},
+"Jürgen Klinsmann|Alemanha|1998": {
+"h": "artilheiro"
+},
+"Dragan Stojković|Iugoslávia|1998": {
+"h": "garcom"
+},
+"Hristo Stoichkov|Bulgária|1998": {
+"h": "driblador"
+},
+"Diego Forlán|Uruguai|2002": {
+"h": "batedor"
+},
+"Rafael Márquez|México|2002": {
+"h": "lider"
+},
+"Carlos Tevez|Argentina|2006": {
+"x": "Apache",
+"xi": "🪶",
+"h": "decisivo"
+},
+"Alessandro Del Piero|Itália|2006": {
+"h": "batedor"
+},
+"Tim Cahill|Austrália|2006": {
+"h": "cabeceador"
+},
+"Fabio Grosso|Itália|2006": {
+"h": "decisivo"
+},
+"Ji-sung Park|Coreia do Sul|2006": {
+"h": "motor"
+},
+"Sergio Agüero|Argentina|2010": {
+"x": "El Kun",
+"xi": "🦴",
+"h": "artilheiro"
+},
+"Toni Kroos|Alemanha|2010": {
+"h": "garcom"
+},
+"Andrea Pirlo|Itália|2010": {
+"x": "Il Maestro",
+"xi": "📐",
+"h": "batedor"
+},
+"Rafael Márquez|México|2010": {
+"h": "lider"
+},
+"Miroslav Klose|Alemanha|2010": {
+"h": "cabeceador"
+},
+"Mario Götze|Alemanha|2014": {
+"h": "decisivo"
+},
+"Olivier Giroud|França|2014": {
+"h": "cabeceador"
+},
+"Pepe|Portugal|2014": {
+"h": "xerife"
+},
+"Hulk|Brasil|2014": {
+"h": "batedor"
+},
+"Nicolás Otamendi|Argentina|2018": {
+"h": "xerife"
+},
+"Marquinhos|Brasil|2018": {
+"h": "lider"
+},
+"Mario Mandžukić|Croácia|2018": {
+"h": "cabeceador"
+},
+"Jordan Pickford|Inglaterra|2018": {
+"h": "paredao"
+},
+"Jamal Musiala|Alemanha|2022": {
+"h": "driblador"
+},
+"Sepp Maier|Alemanha Ocidental|1978": {
+"h": "paredao"
+},
+"Peter Shilton|Inglaterra|1982": {
+"h": "paredao"
+},
+"Falcão|Brasil|1986": {
+"x": "Rei de Roma",
+"xi": "🏛️",
+"h": "garcom"
+},
+"Pierre Littbarski|Alemanha Ocidental|1990": {
+"h": "driblador"
+},
+"Carlos Valderrama|Colômbia|1994": {
+"h": "garcom"
+},
+"Rudi Völler|Alemanha|1994": {
+"h": "artilheiro"
+},
+"Myung-bo Hong|Coreia do Sul|1998": {
+"h": "lider"
+},
+"Peter Schmeichel|Dinamarca|1998": {
+"h": "paredao"
+},
+"Claude Makélélé|França|2002": {
+"h": "motor"
+},
+"Rui Costa|Portugal|2002": {
+"h": "garcom"
+},
+"Ji-sung Park|Coreia do Sul|2002": {
+"h": "motor"
+},
+"Claude Makélélé|França|2006": {
+"h": "motor"
+},
+"Luka Modrić|Croácia|2006": {
+"h": "garcom"
+},
+"Nicolás Otamendi|Argentina|2010": {
+"h": "xerife"
+},
+"Romelu Lukaku|Bélgica|2014": {
+"x": "Big ROM",
+"xi": "🚜",
+"h": "cabeceador"
+},
+"Xabi Alonso|Espanha|2014": {
+"h": "garcom"
+},
+"Olivier Giroud|França|2018": {
+"h": "cabeceador"
+},
+"Romelu Lukaku|Bélgica|2022": {
+"x": "Big ROM",
+"xi": "🚜",
+"h": "cabeceador"
+},
+"William Saliba|França|2022": {
+"h": "xerife"
+},
+"Kurt Hamrin|Suécia|1958": {
+"h": "driblador"
+},
+"Ladislao Mazurkiewicz|Uruguai|1970": {
+"h": "paredao"
+},
+"Pierre Littbarski|Alemanha Ocidental|1982": {
+"h": "driblador"
+},
+"Thomas Häßler|Alemanha Ocidental|1990": {
+"h": "batedor"
+},
+"Tomáš Skuhravý|Tchecoslováquia|1990": {
+"h": "cabeceador"
+},
+"Oleg Salenko|Rússia|1994": {
+"h": "artilheiro"
+},
+"Branco|Brasil|1994": {
+"h": "batedor"
+},
+"Fernando Morientes|Espanha|2002": {
+"h": "cabeceador"
+},
+"Marcel Desailly|França|2002": {
+"h": "xerife"
+},
+"Gilberto Silva|Brasil|2006": {
+"h": "motor"
+},
+"Pavel Nedvěd|República Tcheca|2006": {
+"h": "motor"
+},
+"Dirk Kuyt|Holanda|2010": {
+"h": "motor"
+},
+"Steven Gerrard|Inglaterra|2014": {
+"h": "lider"
+},
+"Ivan Perišić|Croácia|2022": {
+"h": "motor"
 },
 "Pelé|Santos|1962": {
 "x": "O REI",
@@ -1003,29 +2852,19 @@
 "xi": "🔟",
 "h": "garcom"
 },
-"Juan Román Riquelme|Boca Juniors|2001": {
-"x": "El Torero",
-"xi": "🔟",
-"h": "garcom"
-},
 "Raí|São Paulo|1992": {
 "x": "Terror do Morumbi",
 "xi": "⚡",
 "h": "decisivo"
 },
+"Juan Román Riquelme|Boca Juniors|2001": {
+"x": "El Torero",
+"xi": "🔟",
+"h": "garcom"
+},
 "Ronaldinho|Atlético-MG|2013": {
 "x": "Bruxo",
 "xi": "🪄",
-"h": "driblador"
-},
-"Enzo Francescoli|River Plate|1996": {
-"x": "Fino trato",
-"xi": "🪶",
-"h": "garcom"
-},
-"Neymar|Santos|2011": {
-"x": "Ousadia & Alegria",
-"xi": "🌟",
 "h": "driblador"
 },
 "Ricardo Bochini|Independiente|1974": {
@@ -1038,29 +2877,24 @@
 "xi": "🎱",
 "h": "garcom"
 },
+"Enzo Francescoli|River Plate|1996": {
+"x": "Fino trato",
+"xi": "🪶",
+"h": "garcom"
+},
+"Neymar|Santos|2011": {
+"x": "Ousadia & Alegria",
+"xi": "🌟",
+"h": "driblador"
+},
 "Alberto Spencer|Peñarol|1961": {
 "x": "Cabeça mágica",
 "xi": "🧠",
 "h": "cabeceador"
 },
-"Carlos Tevez|Boca Juniors|2003": {
-"x": "Apache",
-"xi": "🪶",
-"h": "decisivo"
-},
-"Gabriel Barbosa|Flamengo|2019": {
-"x": "Predestinado",
-"xi": "🔮",
-"h": "decisivo"
-},
-"Giorgian de Arrascaeta|Flamengo|2025": {
-"x": "Regente",
-"xi": "🎼",
-"h": "garcom"
-},
-"Juan Sebastián Verón|Estudiantes|2009": {
-"x": "Bruxinha",
-"xi": "🧹",
+"Ricardo Bochini|Independiente|1973": {
+"x": "Bocha",
+"xi": "🎱",
 "h": "garcom"
 },
 "Júnior|Flamengo|1981": {
@@ -1073,36 +2907,48 @@
 "xi": "🗼",
 "h": "decisivo"
 },
-"Ricardo Bochini|Independiente|1973": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
+"Carlos Tevez|Boca Juniors|2003": {
+"x": "Apache",
+"xi": "🪶",
+"h": "decisivo"
 },
 "Rogério Ceni|São Paulo|2005": {
 "x": "M1TO",
 "xi": "🔥",
 "h": "paredao"
 },
+"Juan Sebastián Verón|Estudiantes|2009": {
+"x": "Bruxinha",
+"xi": "🧹",
+"h": "garcom"
+},
+"Gabriel Barbosa|Flamengo|2019": {
+"x": "Predestinado",
+"xi": "🔮",
+"h": "decisivo"
+},
+"Giorgian de Arrascaeta|Flamengo|2025": {
+"x": "Regente",
+"xi": "🎼",
+"h": "garcom"
+},
 "Alberto Spencer|Peñarol|1960": {
 "x": "Cabeça mágica",
 "xi": "🧠",
 "h": "cabeceador"
 },
-"Alex|Palmeiras|1999": {
-"x": "Cabeção",
-"xi": "🎓",
-"h": "garcom"
-},
-"Bruno Henrique|Flamengo|2019": {
-"x": "Rei dos Clássicos",
-"xi": "🏟️",
-"h": "decisivo"
-},
 "Coutinho|Santos|1962": {
 "h": "artilheiro"
 },
-"Fernandão|Internacional|2006": {
-"h": "lider"
+"Ricardo Bochini|Independiente|1984": {
+"x": "Bocha",
+"xi": "🎱",
+"h": "garcom"
+},
+"Norberto Alonso|River Plate|1986": {
+"x": "Beto",
+"xi": "⭐",
+"h": "garcom"
 },
 "José Luis Chilavert|Vélez Sarsfield|1994": {
 "h": "paredao"
@@ -1112,36 +2958,308 @@
 "xi": "😇",
 "h": "paredao"
 },
+"Alex|Palmeiras|1999": {
+"x": "Cabeção",
+"xi": "🎓",
+"h": "garcom"
+},
 "Martín Palermo|Boca Juniors|2000": {
 "x": "Titã",
 "xi": "🏛️",
 "h": "artilheiro"
 },
-"Norberto Alonso|River Plate|1986": {
-"x": "Beto",
-"xi": "⭐",
-"h": "garcom"
-},
-"Ricardo Bochini|Independiente|1984": {
-"x": "Bocha",
-"xi": "🎱",
-"h": "garcom"
-},
-"Dayot Upamecano|Bayern de Munique": {
-"h": "xerife"
-},
-"Rúben Dias|Manchester City": {
+"Fernandão|Internacional|2006": {
 "h": "lider"
 },
-"Federico Dimarco|Inter": {
+"Bruno Henrique|Flamengo|2019": {
+"x": "Rei dos Clássicos",
+"xi": "🏟️",
+"h": "decisivo"
+},
+"Gilmar|Santos|1962": {
+"h": "paredao"
+},
+"Coutinho|Santos|1963": {
+"h": "artilheiro"
+},
+"Alberto Spencer|Peñarol|1966": {
+"x": "Cabeça mágica",
+"xi": "🧠",
+"h": "cabeceador"
+},
+"Roberto Perfumo|Racing|1967": {
+"h": "xerife"
+},
+"Nelinho|Cruzeiro|1976": {
 "h": "batedor"
 },
-"John Kennedy|Fluminense": {
-"x": "Tropa do Urso",
-"xi": "🐻"
+"Jairzinho|Cruzeiro|1976": {
+"x": "Furacão",
+"xi": "🌪️",
+"h": "velocista"
+},
+"Fernando Morena|Peñarol|1982": {
+"h": "artilheiro"
+},
+"Hugo de León|Grêmio|1983": {
+"h": "lider"
+},
+"Cafu|São Paulo|1993": {
+"x": "Pendolino",
+"xi": "🚄",
+"h": "velocista"
+},
+"Mário Jardel|Grêmio|1995": {
+"h": "cabeceador"
+},
+"Ariel Ortega|River Plate|1996": {
+"h": "driblador"
+},
+"Juninho Pernambucano|Vasco|1998": {
+"h": "batedor"
+},
+"Andrés D'Alessandro|Internacional|2010": {
+"h": "garcom"
+},
+"Paulo Henrique Ganso|Santos|2011": {
+"h": "garcom"
+},
+"Luan|Grêmio|2017": {
+"h": "decisivo"
+},
+"Gonzalo Martínez|River Plate|2018": {
+"h": "decisivo"
+},
+"Giorgian de Arrascaeta|Flamengo|2019": {
+"x": "Regente",
+"xi": "🎼",
+"h": "garcom"
+},
+"Giorgian de Arrascaeta|Flamengo|2022": {
+"x": "Regente",
+"xi": "🎼",
+"h": "garcom"
+},
+"Pedro|Flamengo|2022": {
+"x": "Queixada",
+"xi": "🐗",
+"h": "artilheiro"
+},
+"Luiz Henrique|Botafogo|2024": {
+"h": "driblador"
+},
+"Pepe|Santos|1962": {
+"h": "batedor"
+},
+"Zito|Santos|1962": {
+"h": "motor"
+},
+"Zito|Santos|1963": {
+"h": "motor"
+},
+"Gilmar|Santos|1963": {
+"h": "paredao"
+},
+"Ladislao Mazurkiewicz|Peñarol|1966": {
+"h": "paredao"
+},
+"Jorge Burruchaga|Independiente|1984": {
+"h": "decisivo"
+},
+"Oscar Ruggeri|River Plate|1986": {
+"h": "xerife"
+},
+"Zetti|São Paulo|1992": {
+"h": "paredao"
+},
+"Zetti|São Paulo|1993": {
+"h": "paredao"
+},
+"Walter Samuel|Boca Juniors|2000": {
+"h": "xerife"
+},
+"Óscar Córdoba|Boca Juniors|2001": {
+"h": "paredao"
+},
+"Diego Lugano|São Paulo|2005": {
+"h": "lider"
+},
+"Cássio|Corinthians|2012": {
+"h": "paredao"
+},
+"Paulinho|Corinthians|2012": {
+"h": "motor"
+},
+"Victor|Atlético-MG|2013": {
+"h": "paredao"
+},
+"Franco Armani|River Plate|2018": {
+"h": "paredao"
+},
+"Everton Ribeiro|Flamengo|2019": {
+"h": "garcom"
+},
+"Gustavo Gómez|Palmeiras|2021": {
+"x": "El Capitán",
+"xi": "🎖️",
+"h": "artilheiro"
+},
+"Germán Cano|Fluminense|2023": {
+"h": "artilheiro"
+},
+"Pepe|Santos|1963": {
+"h": "batedor"
+},
+"Luis Artime|Nacional|1971": {
+"h": "artilheiro"
+},
+"Nunes|Flamengo|1981": {
+"h": "decisivo"
+},
+"Cafu|São Paulo|1992": {
+"x": "Pendolino",
+"xi": "🚄",
+"h": "velocista"
+},
+"Francisco Arce|Grêmio|1995": {
+"h": "batedor"
+},
+"Dida|Cruzeiro|1997": {
+"h": "paredao"
+},
+"Francisco Arce|Palmeiras|1999": {
+"h": "batedor"
+},
+"Óscar Córdoba|Boca Juniors|2000": {
+"h": "paredao"
+},
+"Martín Palermo|Boca Juniors|2007": {
+"x": "Titã",
+"xi": "🏛️",
+"h": "artilheiro"
+},
+"Emerson Sheik|Corinthians|2012": {
+"h": "decisivo"
+},
+"Pedro Geromel|Grêmio|2017": {
+"h": "xerife"
+},
+"Juan Fernando Quintero|River Plate|2018": {
+"h": "batedor"
+},
+"Gerson|Flamengo|2019": {
+"x": "Coringa",
+"xi": "🃏",
+"h": "lider"
+},
+"Gustavo Gómez|Palmeiras|2020": {
+"x": "El Capitán",
+"xi": "🎖️",
+"h": "artilheiro"
+},
+"Raphael Veiga|Palmeiras|2021": {
+"h": "batedor"
+},
+"Gabriel Barbosa|Flamengo|2022": {
+"x": "Predestinado",
+"xi": "🔮",
+"h": "decisivo"
+},
+"Jhon Arias|Fluminense|2023": {
+"h": "driblador"
+},
+"Agustín Rossi|Flamengo|2025": {
+"h": "paredao"
+},
+"Hugo de León|Nacional|1980": {
+"h": "lider"
+},
+"Marcelo Grohe|Grêmio|2017": {
+"h": "paredao"
+},
+"Diego Alves|Flamengo|2019": {
+"h": "paredao"
+},
+"Paulo Henrique Ganso|Fluminense|2023": {
+"h": "garcom"
+},
+"Fábio|Fluminense|2023": {
+"h": "paredao"
+},
+"Pedro|Flamengo|2025": {
+"x": "Queixada",
+"xi": "🐗",
+"h": "artilheiro"
+},
+"Diego Aguirre|Peñarol|1987": {
+"h": "decisivo"
+},
+"Hugo de León|Nacional|1988": {
+"h": "lider"
+},
+"Franco Armani|Atlético Nacional|2016": {
+"h": "paredao"
+},
+"Raphael Veiga|Palmeiras|2020": {
+"h": "batedor"
+},
+"Rony|Palmeiras|2020": {
+"x": "Rústico",
+"xi": "🪓"
+},
+"Rony|Palmeiras|2021": {
+"x": "Rústico",
+"xi": "🪓"
+},
+"Everton Ribeiro|Flamengo|2022": {
+"h": "garcom"
+},
+"Jefferson Savarino|Botafogo|2024": {
+"h": "driblador"
+},
+"Léo Pereira|Flamengo|2025": {
+"h": "cabeceador"
+},
+"Léo Ortiz|Flamengo|2025": {
+"h": "garcom"
+},
+"Jorginho|Flamengo|2025": {
+"x": "Maestro",
+"xi": "🎻",
+"h": "garcom"
+},
+"Gustavo Scarpa|Palmeiras|2021": {
+"x": "Scarpinha",
+"xi": "🎨",
+"h": "batedor"
 },
 "John Kennedy|Fluminense|2023": {
 "x": "Tropa do Urso",
 "xi": "🐻"
+},
+"Alex Telles|Botafogo|2024": {
+"h": "batedor"
+},
+"Bruno Henrique|Flamengo|2025": {
+"x": "Rei dos Clássicos",
+"xi": "🏟️",
+"h": "decisivo"
+},
+"Alex Sandro|Flamengo|2025": {
+"h": "lider"
+},
+"Jorge Carrascal|Flamengo|2025": {
+"h": "driblador"
+},
+"Samuel Lino|Flamengo|2025": {
+"x": "Samu Liso",
+"xi": "⚡",
+"h": "velocista"
+},
+"Léo Pereira|Flamengo|2022": {
+"h": "cabeceador"
+},
+"Matheus Martinelli|Fluminense|2023": {
+"h": "motor"
 }
 }

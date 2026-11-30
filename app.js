@@ -657,7 +657,7 @@ function cardHTML(p, hide, scout) {
     <div class="pc-shirt">${jerseySVG(p.t, p.n)}</div>
     <div class="pc-name">${esc(p.n)}</div>
     ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
-    ${p.x || E.habOf(p) ? spBlock(p) : `<div class="pc-traits">${p.o < t1 ? '' : (p.k && p.k[0] ? `<span>${esc(p.k[0])}</span>` : '')}</div>`}
+    ${p.x || E.habOf(p) ? spBlock(p) : '<div class="pc-traits"></div>'}
     <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>${esc(MODES[state.settings.base].verLabel || 'Ano')}</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
   </div>`;
 }
