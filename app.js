@@ -228,6 +228,8 @@ function handleAction(a) {
     case 'scout': if (t) { const err = E.useScout(state, a.id, a.lotNo); if (err) note(a.id, err); publish(); } break;
     case 'lockin': if (t) { const err = E.useLock(state, a.id, +a.pid); if (err) note(a.id, err); publish(); } break;
     case 'lockcancel': if (t) { E.cancelLock(state, a.id); publish(); } break;
+    case 'cupcard': if (t) { const err = E.useCupCard(state, a.id, a.card, a.target); if (err) note(a.id, err); publish(); } break;
+    case 'cupcardcancel': if (t) { E.cancelCupCard(state, a.id); publish(); } break;
     case 'want': if (t && state.phase === 'trades') { E.setWant(state, a.id, a.want); publish(); } break;
     case 'sign': if (t && state.phase === 'trades') { const err = E.signFree(state, a.id, a.pid, a.release, now); if (err) note(a.id, err); publish(); } break;
   }
@@ -491,7 +493,7 @@ function renderHome() {
         <div class="field"><label>Overall no leilão</label>${seg('hide', [['0','Visível',miniCard('88')],['1','Escondido',miniCard('?')]], 'tiles')}</div>
       </div>
       <div class="field"><label>Janela de trocas</label>${seg('trades', [['0','Desligada',ICON.lock2,'Só o mercado de sobras depois do leilão'],['1','Ligada',ICON.swap,'Trocas entre técnicos e mercado de sobras']], 'tiles row')}</div>
-      <div class="field"><label>Cartas coringa</label>${seg('cards', [['1','Ligadas',ICON.card,'Olheiro no leilão (5×) e Lock In no campeonato (1×)'],['0','Desligadas',ICON.lock2,'Só o leilão e o campeonato']], 'tiles row')}</div>
+      <div class="field"><label>Cartas coringa</label>${seg('cards', [['1','Ligadas',ICON.card,'Olheiro no leilão (5×) e 4 cartas no campeonato: Lock In, Jogo da Temporada, Caldeirão e Marcação'],['0','Desligadas',ICON.lock2,'Só o leilão e o campeonato']], 'tiles row')}</div>
       <div class="field"><label>Fechamento</label>${seg('chem', [['0','Desligado',ICON.lock2,'Cada jogador rende só pelo que é'],['1','Ligado',ICON.link,'Jogadores do mesmo clube, seleção ou país se fortalecem juntos']], 'tiles row')}</div>
       <div class="field"><label>Sala</label>${seg('pub', [['1','Pública',ICON.pub,'Aparece em "Salas abertas"'],['0','Privada',ICON.priv,'Só entra quem tem o código']], 'tiles row')}</div>
       </details>
@@ -1101,9 +1103,36 @@ function showFormEditor(refresh) {
 }
 // Lock In: um titular joga a próxima rodada com +5 (1 vez por campeonato)
 function lockBtn() {
-  const cur = E.lockedPlayer(state, me.id), left = E.lockLeft(state, me.id);
-  if (cur != null) return `<button class="ghost lock-on" id="c-lock">🔒 Lock In: ${esc(dn(P(cur)))}</button>`;
-  return `<button class="ghost" id="c-lock" ${left <= 0 ? 'disabled' : ''}>${left > 0 ? '🔒 Lock In · ' + left : '🔒 Lock In usado'}</button>`;
+  const cur = E.roundCard(state, me.id), left = Object.keys(E.CUP_CARDS).filter(k => k === 'lock' ? E.lockLeft(state, me.id) > 0 : !E.cardUsed(state, me.id, k)).length;
+  if (cur) { const c = E.CUP_CARDS[cur]; return `<button class="ghost lock-on" id="c-lock">${c.i} ${esc(c.n)}${cur === 'lock' ? ': ' + esc(dn(P(E.lockedPlayer(state, me.id)))) : ''}</button>`; }
+  return `<button class="ghost" id="c-lock" ${left ? '' : 'disabled'}>🃏 Cartas · ${left}</button>`;
+}
+// as 4 cartas do campeonato: 1 uso cada por campeonato, no máximo 1 por rodada
+function showCards() {
+  const mt = myTeam(); if (!mt || !state.cup || state.cup.live) return;
+  const cur = E.roundCard(state, me.id), opp = teamById(E.opponentOf(state, me.id));
+  const used = k => k === 'lock' ? E.lockLeft(state, me.id) <= 0 && cur !== 'lock' : E.cardUsed(state, me.id, k) && cur !== k;
+  $('#modal').innerHTML = `<div class="modal" id="mbg"><div class="inner" style="max-width:560px"><div class="top"><h2>🃏 Cartas do campeonato</h2><button class="ghost" id="mclose">Fechar</button></div>
+    <div class="lead">Cada carta vale <b>1 vez por campeonato</b> e você usa no máximo <b>1 por rodada</b>. Dá para trocar ou cancelar até a rodada começar.${opp ? ` Próximo adversário: <b>${esc(opp.name)}</b>.` : ''}</div>
+    <div class="cup-cards">${Object.entries(E.CUP_CARDS).map(([k, c]) => `<div class="ccard ${cur === k ? 'on' : ''} ${used(k) ? 'used' : ''}"><div class="cc-ic">${c.i}</div><div class="cc-tx"><b>${esc(c.n)}</b><small>${esc(c.d)}</small></div>
+      <div class="cc-act">${cur === k ? `<span class="cc-st">Nesta rodada</span><button class="ghost small" data-cc-cancel="${k}">Cancelar</button>` : used(k) ? '<span class="cc-st">Usada</span>' : `<button class="gold small" data-cc="${k}" ${cur ? 'disabled' : ''}>Usar</button>`}</div></div>`).join('')}</div>
+    <div id="cc-pick"></div></div></div>`;
+  const close = () => { $('#modal').innerHTML = ''; };
+  $('#mclose').onclick = close; $('#mbg').onclick = e => { if (e.target.id === 'mbg') close(); };
+  $('#modal').querySelectorAll('[data-cc-cancel]').forEach(b => b.onclick = () => { act({ type: b.dataset.ccCancel === 'lock' ? 'lockcancel' : 'cupcardcancel' }); close(); });
+  $('#modal').querySelectorAll('[data-cc]').forEach(b => b.onclick = () => {
+    const k = b.dataset.cc;
+    if (k === 'lock') return showLockIn();
+    if (k === 'marcacao') {
+      if (!opp) return toast('Você não joga nesta rodada');
+      const sl = E.FORMATIONS[opp.formation];
+      const rows = opp.lineup.map((id, i) => ({ id, pos: sl[i].pos })).filter(x => x.id != null && x.pos !== 'GK').sort((a, b) => P(b.id).o - P(a.id).o);
+      $('#cc-pick').innerHTML = `<h3 class="lbl" style="margin:14px 0 8px">Quem você vai marcar no ${esc(opp.name)}?</h3><div class="lock-list">${rows.map(x => { const p = P(x.id), h = E.HAB[E.habOf(p)]; return `<button class="lock-row" data-mark="${x.id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[x.pos]}</span><span class="pn">${esc(dn(p))}${h ? ` <small>${h.i} ${esc(h.n)}</small>` : ''}</span></button>`; }).join('')}</div>`;
+      $('#cc-pick').querySelectorAll('[data-mark]').forEach(m => m.onclick = () => { act({ type: 'cupcard', card: 'marcacao', target: +m.dataset.mark }); toast('🎯 Marcação em ' + dn(P(+m.dataset.mark))); close(); });
+      return;
+    }
+    act({ type: 'cupcard', card: k }); toast(E.CUP_CARDS[k].i + ' ' + E.CUP_CARDS[k].n); close();
+  });
 }
 function showLockIn() {
   const mt = myTeam(); if (!mt || !state.cup || state.cup.live) return;
@@ -1120,9 +1149,16 @@ function showLockIn() {
 }
 function lockTags(m) {
   const L = m.played ? m.locks : (state.cup && state.cup.lock ? { h: state.cup.lock[m.h], a: state.cup.lock[m.a] } : null);
-  if (!L || (L.h == null && L.a == null)) return '';
-  const tag = id => id != null ? `<span class="tac-tag">🔒 ${esc(dn(P(id)))}</span>` : '<span></span>';
-  return `<div class="tacs">${tag(L.h)}<span>lock in</span>${tag(L.a)}</div>`;
+  const PL = m.played ? m.plays : (state.cup && state.cup.play ? { h: state.cup.play[m.h], a: state.cup.play[m.a] } : null);
+  const tag = side => {
+    const out = [];
+    if (L && L[side] != null) out.push(`🔒 ${esc(dn(P(L[side])))}`);
+    const p = PL && PL[side]; if (p) { const c = E.CUP_CARDS[p.card]; out.push(`${c.i} ${esc(c.n)}${p.target != null ? ': ' + esc(dn(P(p.target))) : ''}`); }
+    return out.length ? `<span class="tac-tag">${out.join(' · ')}</span>` : '<span></span>';
+  };
+  const ht = tag('h'), at = tag('a');
+  if (ht === '<span></span>' && at === '<span></span>') return '';
+  return `<div class="tacs">${ht}<span>cartas</span>${at}</div>`;
 }
 function sameSquad(a, b) { return !!a && a.length === b.length && a.slice().sort((x, y) => x - y).join() === b.slice().sort((x, y) => x - y).join(); }
 function sendDraft() { act({ type: 'lineup', formation: ui.draft.formation, lineup: ui.draft.lineup.slice() }); renderLineup(); }
@@ -1302,7 +1338,7 @@ function renderCup(force) {
     </div>
     <div class="side"><div class="box">${standingsHTML(90)}</div><div class="box" id="c-stats">${statsHTML(undefined, 3)}</div></div>
   </div>`;
-  $('#c-sq').onclick = showSquads; bindTactics(app); if ($('#c-mine')) $('#c-mine').onclick = showMySquad; if ($('#c-form')) $('#c-form').onclick = showFormEditor; if ($('#c-lock')) $('#c-lock').onclick = showLockIn;
+  $('#c-sq').onclick = showSquads; bindTactics(app); if ($('#c-mine')) $('#c-mine').onclick = showMySquad; if ($('#c-form')) $('#c-form').onclick = showFormEditor; if ($('#c-lock')) $('#c-lock').onclick = showCards;
   if (isHost && up.length) {
     app.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { ui.liveSpeed = +b.dataset.sp; app.querySelectorAll('[data-sp]').forEach(x => x.classList.toggle('on', x === b)); });
     $('#c-watch').onclick = () => { E.startRound(state, Date.now(), ui.liveSpeed || E.LIVE_DEFAULT); publish(); };

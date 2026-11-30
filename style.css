@@ -926,3 +926,15 @@ body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 .want-g{display:flex;flex-wrap:wrap;align-items:center;gap:5px;width:100%}
 .want-g .wg{font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);margin-right:2px}
 .want-g .want-tag{padding:3px 8px;font-size:12px}
+/* cartas do campeonato */
+.cup-cards{display:flex;flex-direction:column;gap:8px}
+.ccard{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:12px;border-radius:14px;border:1px solid var(--line2);background:var(--bg2)}
+.ccard.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.ccard.used{opacity:.45}
+.cc-ic{font-size:30px;text-align:center}
+.cc-tx b{display:block;font-family:Anton;font-weight:400;font-size:18px;text-transform:uppercase;letter-spacing:.4px}
+.cc-tx small{display:block;color:var(--muted);font-size:12.5px;line-height:1.4}
+.cc-act{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.cc-st{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+@media (max-width:640px){ .ccard{grid-template-columns:36px 1fr} .cc-act{grid-column:1/-1;flex-direction:row;justify-content:flex-end} }
+.ccard button:disabled{opacity:.35;cursor:not-allowed;filter:grayscale(1)}
