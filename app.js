@@ -2,7 +2,7 @@
 import * as E from './engine.js';
 import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf } from './db.js';
 import { openChannel, ONLINE, track } from './net.js';
-import { play, isMuted, setMuted, playAcabou } from './sound.js';
+import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js';
 import { resultImage } from './share.js';
 import { rulesHTML } from './rules.js';
 import { jerseySVG } from './kits.js';
@@ -347,8 +347,11 @@ function leaveRoom() {
 }
 
 /* ---------- render principal ---------- */
+// cor de destaque do tema atual (muda com o modo)
+const themeGold = () => { try { return getComputedStyle(document.body).getPropertyValue('--gold').trim() || '#ffc833'; } catch (e) { return '#ffc833'; } };
 function render() {
   updateBadge();
+  document.body.dataset.view = state ? state.phase : 'home';
   if (state) checkNote();
   setBase(state ? state.settings && state.settings.base : ui.settings.base);
   if (!state) return renderHome();
@@ -356,7 +359,7 @@ function render() {
   const mt0 = myTeam();
   if (mt0 && (state.phase === 'auction' || state.phase === 'lineup')) {
     const left = mt0.squad.length ? E.slots(mt0) : 11;
-    if (ui.lastSlots != null && ui.lastSlots > 0 && left === 0) { playAcabou(); setTimeout(() => toast('Elenco fechado! Acabou o dinheiro?'), 1300); }
+    if (ui.lastSlots != null && ui.lastSlots > 0 && left === 0) { playAcabou(); buzz([60, 40, 60]); confetti('small', [mt0.color, themeGold()]); setTimeout(() => toast('Elenco fechado! Acabou o dinheiro?'), 1300); }
     ui.lastSlots = left;
   } else ui.lastSlots = null;
   // mudou de fase (vale também para o anfitrião, inclusive na 2ª partida da mesma sala): rascunho de escalação novo
@@ -803,7 +806,7 @@ function renderAuction() {
       st.innerHTML = w ? `Vendido<small>${esc(w.name)} · ${fmt(lot.price)}</small>` : 'Sem lances<small>jogador fora do leilão</small>';
       st.className = 'stamp show' + (w ? (w.id === me.id ? ' mine' : '') : ' none');
       if (w) play('gavel');
-      if (w && w.id === me.id) toast(`${p.n} é seu por ${fmt(lot.price)}!`);
+      if (w && w.id === me.id) { buzz(80); toast(`${p.n} é seu por ${fmt(lot.price)}!`); }
     } else if (lot.status === 'open') st.className = 'stamp';
     checkBroke(lot, p, mt);
     const can = mt && lot.status === 'open' && !lot.auto && E.needFor(state, mt, p) && lot.leader !== mt.id;
@@ -1431,6 +1434,7 @@ function liveTick(force) {
     if (e.m > min || e.m <= prev) return;
     if (prev >= 0 && e.t === 'gol') toast((m === wm ? '⚽ ' : '⚽ ') + `${minTxt(e.m)} ${P(e.p).n} (${teamById(e.s === 'h' ? m.h : m.a).name})${e.kind !== 'jogada' ? ' ' + KIND[e.kind] : ''}`);
     if (prev >= 0 && e.t === 'penperdido') toast(`🧤 ${P(e.gk).n} pega pênalti!`);
+    if (prev >= 0 && e.t === 'gol' && myTeam() && teamById(e.s === 'h' ? m.h : m.a) === myTeam()) buzz([100, 60, 100, 60, 200]);
     if (prev >= 0 && m === wm) { if (e.t === 'gol') play('goal'); else if (e.t === 'penperdido' || e.t === 'defesa') play('ooh'); }
   }));
   $('#lv-mstats').innerHTML = statBars(wm, min);
@@ -1461,8 +1465,10 @@ function rankingsHTML(ps, minJ) {
     <div class="rk"><div class="sc-h"><span class="sc-ic">${ic}</span><b>${t}</b></div><ol>${list.slice(0, 5).map((r, i) => `<li class="${i === 0 ? 'first' : ''}"><span class="pos">${i + 1}</span><span class="who">${pn(r.id)}<small>${tnm(r)}</small></span><span class="v">${v(r)}</span></li>`).join('') || '<li class="none">—</li>'}</ol></div>`).join('')}</div></div>`;
 }
 function renderEnd() {
+  const arrived = view !== 'end';
   view = 'end';
   const order = state.cup.final, champ = teamById(order[0]), mt = myTeam();
+  if (arrived && champ) { const mine = mt && champ.id === mt.id; confetti(mine ? 'title' : 'burst', [champ.color, themeGold(), '#ffffff']); if (mine) buzz([120, 80, 120, 80, 300]); }
   const fmtName = state.cup.format;
   const myPos = mt ? order.indexOf(mt.id) + 1 : 0;
   const posTxt = n => fmtName === 'liga' ? n + 'º lugar' : n === 1 ? 'Campeão' : n === 2 ? 'Vice-campeão' : n <= 4 && !(fmtName === 'ligafinal' && state.teams.length < 4) ? 'Semifinalista' : fmtName === 'ligafinal' ? n + 'º lugar' : 'Eliminado antes da semi';
@@ -1621,6 +1627,25 @@ function showRules() {
   $('#mbg').onclick = e => { if (e.target.id === 'mbg') $('#modal').innerHTML = ''; };
 }
 $('#rules-btn').onclick = showRules;
+
+/* ---------- instalar como app (tela inicial do celular / computador) ---------- */
+(() => {
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const wrap = $('#install-wrap'), link = $('#install-link');
+  if (!wrap || standalone) return;
+  let deferred = null;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  // Android e Chrome/Edge no computador: o navegador avisa quando dá para instalar
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; wrap.hidden = false; });
+  window.addEventListener('appinstalled', () => { wrap.hidden = true; deferred = null; toast('Jogo instalado! Procure o ícone na tela inicial'); track('app_instalado', {}); });
+  // iPhone/iPad: não tem botão automático, então mostramos o passo a passo
+  if (ios) wrap.hidden = false;
+  link.onclick = async e => {
+    e.preventDefault();
+    if (deferred) { deferred.prompt(); try { await deferred.userChoice; } catch (err) {} deferred = null; wrap.hidden = true; return; }
+    if (ios) toast('No Safari: toque em Compartilhar (□↑) e depois em “Adicionar à Tela de Início”');
+  };
+})();
 $('#support-link').onclick = e => { e.preventDefault(); showSupport(); };
 /* ---------- tema e modo streamer (preferência de cada jogador, guardada no navegador) ---------- */
 function applyPrefs() {

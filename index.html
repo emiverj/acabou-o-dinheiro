@@ -13,6 +13,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Saira+Condensed:wght@700;800&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="logo.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#06140d">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Acabou?">
 </head>
 <body>
 <div class="wrap">
@@ -25,12 +32,13 @@
   </header>
   <main id="app"></main>
   <footer class="site-foot">
-    <div class="contact"><span>Contato, sugestões e patrocínio:</span> <a class="mail" href="#">e-mail</a> · <a href="https://x.com/emiverj" target="_blank" rel="noopener">@emiverj no X</a> · <a href="#" id="support-link">💚 Apoie o jogo (Pix)</a></div>
+    <div class="contact"><span>Contato, sugestões e patrocínio:</span> <a class="mail" href="#">e-mail</a> · <a href="https://x.com/emiverj" target="_blank" rel="noopener">@emiverj no X</a> · <a href="#" id="support-link">💚 Apoie o jogo (Pix)</a><span id="install-wrap" hidden> · <a href="#" id="install-link">📲 Instalar o jogo</a></span></div>
     <p class="legal"><b>Acabou o dinheiro?</b> é um projeto independente feito por fãs, sem fins oficiais e sem vínculo com clubes, ligas, federações, atletas ou desenvolvedoras de jogos. Nomes e avaliações de jogadores são usados apenas como referência para a brincadeira e pertencem aos seus respectivos titulares. Para estatísticas de uso, o site registra os apelidos e times digitados nas salas e os resultados das partidas.</p>
   </footer>
 </div>
 <div class="toast" id="toast"></div>
 <div id="modal"></div>
+<script type="module" src="errors.js"></script>
 <script type="module" src="app.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>

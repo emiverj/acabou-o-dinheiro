@@ -56,3 +56,34 @@ export function playFile(urls, vol = 0.5) {
 // deixa o grito de gol carregado para tocar na hora do gol
 try { const p = new Audio(); const u = GOL.find(x => p.canPlayType(x.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg')) || GOL[1]; p.preload = 'auto'; p.src = u; } catch (e) {}
 export const playAcabou = () => playFile(['sons/acabou-o-dinheiro.m4a', 'sons/acabou-o-dinheiro.mp3']);
+
+// Vibração do celular (segue o botão de som: mudo = sem vibrar). Ignorado onde não existe (iPhone, computador).
+export function buzz(pattern) { if (muted) return; try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {} }
+
+// Confete (canvas-confetti, em vendor/, carregado só na primeira vez que for usado).
+// Respeita quem pediu "reduzir movimento" no sistema.
+let confettiLib = null;
+async function loadConfetti() {
+  if (!confettiLib) confettiLib = import('./vendor/confetti.js').then(m => m.default).catch(() => null);
+  return confettiLib;
+}
+export async function confetti(kind, colors) {
+  try {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const fire = await loadConfetti(); if (!fire) return;
+    const base = { colors: colors && colors.length ? colors : undefined, zIndex: 9999, disableForReducedMotion: true };
+    if (kind === 'title') {
+      // título: duas rajadas das laterais por ~2,5 s
+      const end = Date.now() + 2500;
+      (function frame() {
+        fire({ ...base, particleCount: 6, angle: 60, spread: 60, origin: { x: 0, y: 0.75 } });
+        fire({ ...base, particleCount: 6, angle: 120, spread: 60, origin: { x: 1, y: 0.75 } });
+        if (Date.now() < end) requestAnimationFrame(frame);
+      })();
+    } else if (kind === 'small') {
+      fire({ ...base, particleCount: 70, spread: 75, startVelocity: 38, origin: { y: 0.7 } });
+    } else {
+      fire({ ...base, particleCount: 140, spread: 100, origin: { y: 0.6 } });
+    }
+  } catch (e) {}
+}
