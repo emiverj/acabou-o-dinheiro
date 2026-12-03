@@ -61,10 +61,20 @@ def main():
         if not linha:
             continue  # já liberado (ou fora da lista)
         try:
-            html = get(f'https://football-logos.cc/{pais}/{slug}/').decode('utf-8', 'replace')
-            m = re.search(r'https://assets\.football-logos\.cc/logos/%s/256x256/%s\.[0-9a-f]+\.png' % (re.escape(pais), re.escape(slug)), html)
+            req = urllib.request.Request(f'https://football-logos.cc/{pais}/{slug}/', headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                html, final = r.read().decode('utf-8', 'replace'), r.geturl()
+            slug2 = final.rstrip('/').split('/')[-1]  # a página pode redirecionar (ex.: Portugal)
+            m = None
+            for tam in ('256x256', '512x512', '700x700', '128x128'):  # prefere 256; o resto é reduzido depois
+                for sl in (slug, slug2):
+                    m = re.search(r'https://assets\.football-logos\.cc/logos/%s/%s/%s\.[0-9a-f]+\.png' % (re.escape(pais), tam, re.escape(sl)), html)
+                    if m:
+                        break
+                if m:
+                    break
             if not m:
-                raise RuntimeError('PNG 256x256 não achado na página')
+                raise RuntimeError('PNG do escudo não achado na página')
             png = get(m.group(0))
             if not png.startswith(b'\x89PNG'):
                 raise RuntimeError('o arquivo baixado não é PNG')

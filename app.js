@@ -1495,7 +1495,7 @@ function showCrestPicker() {
     <div class="top"><h2>Escolha seu escudo</h2><button class="ghost small" id="cr-close">Fechar</button></div>
     <div class="lead">Um escudo por técnico na sala. Quem chegar primeiro leva.</div>
     <div class="crest-tabs" id="cr-tabs"></div>
-    <input type="search" id="cr-q" placeholder="Buscar clube…" autocomplete="off">
+    <input type="search" id="cr-q" placeholder="${state.settings.base === 'copa' ? 'Buscar seleção…' : 'Buscar clube…'}" autocomplete="off">
     <div id="cr-grid"></div>
   </div></div>`;
   const close = () => { $('#modal').innerHTML = ''; };
