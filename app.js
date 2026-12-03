@@ -556,6 +556,8 @@ function renderLobby() {
         <div class="codebox"><div class="code-big" id="codebig" title="Clique para mostrar">${esc(code)}</div><button class="gold" id="copy">Copiar convite</button></div>
         <div class="streamer-note">Modo streamer: o código está escondido. Clique nele para mostrar só para você, ou use “Copiar convite”.</div>
         <div class="lead" style="margin-top:10px">Mande o código ou o link para os amigos. ${state.settings.pub ? 'A sala também aparece em "Salas abertas".' : 'Sala privada.'}</div>
+        <h3 class="lbl" style="margin:16px 0 8px">Modo</h3>
+        <div id="lobmode"></div>
         <h3 class="lbl" style="margin:16px 0 8px">Técnicos</h3>
         <div class="plist" id="plist"></div>
         <div class="ctrl" id="hostctrl"></div>
@@ -588,6 +590,17 @@ function renderLobby() {
       <span>${isHost && t.id !== state.hostId ? `<button class="x" data-kick="${esc(t.id)}" title="Remover">×</button>` : ''}</span>
     </div>`).join('');
   app.querySelectorAll('[data-kick]').forEach(b => b.onclick = () => { state.teams = state.teams.filter(t => t.id !== b.dataset.kick); publish(); });
+  // modo da sala: o anfitrião pode trocar enquanto o leilão não começa (no Desafio do dia o modo é fixo)
+  const canMode = isHost && !state.daily;
+  $('#lobmode').innerHTML = `<div class="lobmode ${canMode ? '' : 'ro'}">${Object.entries(MODES).filter(([k]) => canMode || k === s.base).map(([k, m]) =>
+    `<button data-mode="${k}" class="${k === s.base ? 'on' : ''}" ${canMode ? '' : 'disabled'}><img src="${m.icon}" alt="" width="26" height="26"><b>${esc(m.name)}</b></button>`).join('')}</div>
+    ${canMode ? '' : `<div class="lead" style="margin:6px 0 0">${state.daily ? 'O Desafio do dia tem modo fixo.' : 'Só o anfitrião troca o modo.'}</div>`}`;
+  if (canMode) app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
+    const v = b.dataset.mode; if (v === state.settings.base || !MODES[v] || state.phase !== 'lobby') return;
+    state.settings.base = v; setBase(v); publish(); renderLobby();
+    track('modo_trocado', { sala: code, base: v });
+    toast(`Modo trocado para ${MODES[v].name}`);
+  });
   const hc = $('#hostctrl');
   if (isHost) {
     const bots = state.teams.filter(t => t.bot).length;
