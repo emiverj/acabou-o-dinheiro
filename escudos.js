@@ -1,12 +1,11 @@
-// Escudos que os técnicos podem escolher para representar o time na sala.
-// Um clube por técnico em cada sala. Arquivos em escudos/<id>.<ext>.
-// Fontes: Europa — github.com/luukhopman/football-logos; Série A 2026 — pacote npm football-badges (MIT);
-// Série B — pacote npm react-brasileirao-logos (ISC), convertido para SVG.
-// Série B ainda sem arquivo (entram quando o Marcos mandar): Athletic, Botafogo-SP, CRB, Criciúma, Londrina,
-// Náutico, Novorizontino, Operário-PR, Ponte Preta, São Bernardo, Sport, Vila Nova.
+// Escudos que os técnicos escolhem para representar o time na sala (obrigatório: todo técnico humano tem um).
+// Um clube por técnico em cada sala. Cada modo tem os seus escudos (CREST_MODES). Arquivos em escudos/<id>.<ext>.
+// Fontes: Europa — github.com/luukhopman/football-logos; Série A 2026 e parte da América do Sul — pacote npm
+// football-badges (MIT); 8 da Série B — pacote npm react-brasileirao-logos (ISC), convertido para SVG;
+// os marcados com p:1 (pendentes) vêm de football-logos.cc pelo tools/escudos/baixar.py e só aparecem depois de baixados.
 // Para incluir um clube: coloque o arquivo em escudos/ e acrescente uma linha abaixo.
 
-const C = (n, g, ext, pais) => ({ n, g, ext, pais });
+const C = (n, g, ext, pais, p) => ({ n, g, ext, pais, p });
 export const CRESTS = {
   // Brasileirão Série A 2026
   'athletico-paranaense': C('Athletico-PR', 'a', 'svg'),
@@ -68,7 +67,74 @@ export const CRESTS = {
   'lyon': C('Lyon', 'eu', 'png', 'França'),
   'monaco': C('Monaco', 'eu', 'png', 'França'),
   'lille': C('Lille', 'eu', 'png', 'França'),
+  // Série B 2026 que faltam (football-logos.cc)
+  'athletic-mg': C('Athletic', 'b', 'png', null),
+  'botafogo-sp': C('Botafogo-SP', 'b', 'png', null),
+  'crb': C('CRB', 'b', 'png', null),
+  'criciuma': C('Criciúma', 'b', 'png', null),
+  'londrina': C('Londrina', 'b', 'png', null),
+  'nautico': C('Náutico', 'b', 'png', null),
+  'novorizontino': C('Novorizontino', 'b', 'png', null),
+  'operario-pr': C('Operário-PR', 'b', 'png', null),
+  'ponte-preta': C('Ponte Preta', 'b', 'png', null),
+  'sao-bernardo': C('São Bernardo', 'b', 'png', null),
+  'sport': C('Sport', 'b', 'png', null),
+  'vila-nova': C('Vila Nova', 'b', 'png', null),
+  // América do Sul: os grandes (modo Libertadores)
+  'boca-juniors': C('Boca Juniors', 'sa', 'svg', 'Argentina'),
+  'river-plate': C('River Plate', 'sa', 'png', 'Argentina'),
+  'racing': C('Racing', 'sa', 'png', 'Argentina'),
+  'independiente': C('Independiente', 'sa', 'png', 'Argentina'),
+  'san-lorenzo': C('San Lorenzo', 'sa', 'png', 'Argentina'),
+  'estudiantes': C('Estudiantes', 'sa', 'svg', 'Argentina'),
+  'velez': C('Vélez Sarsfield', 'sa', 'png', 'Argentina'),
+  'penarol': C('Peñarol', 'sa', 'svg', 'Uruguai'),
+  'nacional-uru': C('Nacional', 'sa', 'svg', 'Uruguai'),
+  'olimpia': C('Olimpia', 'sa', 'png', 'Paraguai'),
+  'cerro-porteno': C('Cerro Porteño', 'sa', 'svg', 'Paraguai'),
+  'colo-colo': C('Colo-Colo', 'sa', 'png', 'Chile'),
+  'universidad-de-chile': C('Universidad de Chile', 'sa', 'png', 'Chile'),
+  'atletico-nacional': C('Atlético Nacional', 'sa', 'png', 'Colômbia'),
+  'millonarios': C('Millonarios', 'sa', 'png', 'Colômbia'),
+  'ldu-quito': C('LDU', 'sa', 'svg', 'Equador'),
+  'barcelona-sc': C('Barcelona de Guayaquil', 'sa', 'svg', 'Equador'),
+  'independiente-del-valle': C('Independiente del Valle', 'sa', 'svg', 'Equador'),
+  'universitario': C('Universitario', 'sa', 'svg', 'Peru'),
+  'alianza-lima': C('Alianza Lima', 'sa', 'png', 'Peru'),
+  'bolivar': C('Bolívar', 'sa', 'svg', 'Bolívia'),
+  // Seleções (modo Copa do Mundo): as 8 campeãs do mundo + top 25 do ranking da FIFA (nov/2026)
+  'sel-espanha': C('Espanha', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-argentina': C('Argentina', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-franca': C('França', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-inglaterra': C('Inglaterra', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-marrocos': C('Marrocos', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-portugal': C('Portugal', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-brasil': C('Brasil', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-belgica': C('Bélgica', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-holanda': C('Holanda', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-colombia': C('Colômbia', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-alemanha': C('Alemanha', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-suica': C('Suíça', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-mexico': C('México', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-italia': C('Itália', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-croacia': C('Croácia', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-estados-unidos': C('Estados Unidos', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-japao': C('Japão', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-senegal': C('Senegal', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-noruega': C('Noruega', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-uruguai': C('Uruguai', 'sel', 'png', 'Campeãs do mundo'),
+  'sel-dinamarca': C('Dinamarca', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-austria': C('Áustria', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-ira': C('Irã', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-equador': C('Equador', 'sel', 'png', 'Top 25 do ranking'),
+  'sel-canada': C('Canadá', 'sel', 'png', 'Top 25 do ranking'),
 };
-export const CREST_GROUPS = [['a', 'Série A'], ['b', 'Série B'], ['eu', 'Europa']];
+export const CREST_GROUPS = { a: 'Série A', b: 'Série B', eu: 'Europa', sa: 'América do Sul', sel: 'Seleções' };
+// escudos de cada modo de jogo (abas do seletor, na ordem)
+export const CREST_MODES = { europa: ['eu'], brasileirao: ['a', 'b'], libertadores: ['a', 'b', 'sa'], copa: ['sel'] };
 export const crestSrc = id => CRESTS[id] ? `escudos/${id}.${CRESTS[id].ext}` : '';
-export const validCrest = id => (typeof id === 'string' && CRESTS[id]) ? id : null;
+const groupsOf = base => CREST_MODES[base] || CREST_MODES.europa;
+export const crestGroupsFor = groupsOf;
+// escudos disponíveis no modo (sem os pendentes)
+export const crestsFor = base => Object.keys(CRESTS).filter(id => !CRESTS[id].p && groupsOf(base).includes(CRESTS[id].g));
+export const validCrest = (id, base) => (typeof id === 'string' && CRESTS[id] && !CRESTS[id].p && (!base || groupsOf(base).includes(CRESTS[id].g))) ? id : null;
