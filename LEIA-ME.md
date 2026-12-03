@@ -11,6 +11,9 @@ Base: 339 jogadores masculinos com OVR 81+ das 5 grandes ligas e dos clubes da C
 - `players.js`: base de jogadores · `kits.js`: camisas ilustradas por clube
 - `net.js` / `config.js`: conexão em tempo real (Supabase)
 - `logo.png`, `marcio.jpg`: arte do jogo
+- `sound.js`: sons, vibração do celular e confete (`vendor/confetti.js`, biblioteca canvas-confetti, licença ISC)
+- `errors.js`: registra erros do navegador dos jogadores na tabela `eventos` (consultas 5 e 6 em `tools/supabase_eventos.sql`)
+- `manifest.webmanifest` + `img/app-*.png`: deixam instalar o jogo como app na tela inicial
 
 ## Regra de manutenção
 Toda mudança de regra em `engine.js` precisa ser refletida no livro de regras (`rules.js`).

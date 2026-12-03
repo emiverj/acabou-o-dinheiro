@@ -28,3 +28,24 @@ select date(coalesce(created_at, (dados->>'em')::timestamptz) at time zone 'Amer
        sum((dados->>'humanos')::int) filter (where tipo = 'leilao_iniciado') as tecnicos_humanos
 from public.eventos
 group by 1 order by 1 desc nulls last;
+
+-- 5) Erros que aconteceram no navegador dos jogadores (os mais recentes primeiro)
+select coalesce(created_at, (dados->>'em')::timestamptz) at time zone 'America/Sao_Paulo' as quando,
+       sala, dados->>'tela' as tela, dados->>'msg' as erro,
+       dados->>'arquivo' || ':' || coalesce(dados->>'linha', '?') as onde,
+       dados->>'navegador' as navegador, dados->>'app' as pelo_app
+from public.eventos
+where tipo = 'erro'
+order by quando desc nulls last
+limit 100;
+
+-- 6) Erros agrupados: quais mais se repetem (corrigir primeiro os do topo)
+select dados->>'msg' as erro, dados->>'arquivo' || ':' || coalesce(dados->>'linha', '?') as onde,
+       count(*) as vezes, count(distinct sala) as salas,
+       max(coalesce(created_at, (dados->>'em')::timestamptz)) at time zone 'America/Sao_Paulo' as ultima_vez
+from public.eventos
+where tipo = 'erro'
+group by 1, 2 order by vezes desc;
+
+-- 7) Quantos instalaram o jogo como app
+select count(*) as instalacoes from public.eventos where tipo = 'app_instalado';
