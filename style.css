@@ -946,3 +946,27 @@ body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 .lobmode button.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 .lobmode button:not(.on):hover{border-color:var(--gold)}
 .lobmode.ro button{cursor:default;opacity:1}
+
+/* ---------- escudos dos técnicos ---------- */
+img.crest{display:inline-block;flex:none;object-fit:contain;vertical-align:middle;background:rgba(255,255,255,.92);border-radius:6px;padding:1px}
+.crest-pick{display:flex;align-items:center;gap:12px;background:var(--bg2);border:1px solid var(--line2);border-radius:14px;padding:10px 12px;margin-bottom:18px}
+.crest-pick>div{flex:1;min-width:0}
+.crest-pick b{display:block;font-family:Archivo;font-size:16px}
+.crest-pick small{color:var(--muted);font-size:12.5px}
+.crest-pick img{object-fit:contain;background:rgba(255,255,255,.92);border-radius:10px;padding:3px}
+.crest-empty{width:44px;height:44px;border-radius:10px;border:1.5px dashed var(--line2);display:grid;place-items:center;color:var(--muted);font-weight:700;font-size:18px;flex:none}
+.crest-tabs{display:flex;gap:6px;margin:12px 0 10px}
+.crest-tabs button{flex:1;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:9px 10px;font-weight:700;font-size:14px}
+.crest-tabs button.on{border-color:var(--gold);color:var(--gold)}
+#cr-q{width:100%;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;color:var(--chalk);font-size:15px;outline:none;margin-bottom:6px}
+.crest-pais{margin:14px 0 6px}
+.crest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:8px}
+.crest-cell{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 6px;font-size:12.5px;font-weight:600;line-height:1.2;text-align:center}
+.crest-cell img{object-fit:contain;background:rgba(255,255,255,.92);border-radius:10px;padding:3px}
+.crest-cell:hover:not(:disabled){border-color:var(--gold)}
+.crest-cell.mine{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.crest-cell.taken{opacity:.4;cursor:not-allowed}
+.crest-cell small{color:var(--muted);font-weight:500;font-size:11px}
+.crest-foot{display:flex;justify-content:flex-end;margin-top:14px}
+.champ-crest{display:block;margin:6px auto 4px;object-fit:contain;background:rgba(255,255,255,.92);border-radius:14px;padding:5px}
+.tn img.crest,.trow img.crest{margin-right:2px}

@@ -8,6 +8,7 @@ import { rulesHTML } from './rules.js';
 import { jerseySVG } from './kits.js';
 import { specialIcon } from './traits.js';
 import { createViewer } from './match.js';
+import { CRESTS, CREST_GROUPS, crestSrc, validCrest } from './escudos.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -19,10 +20,10 @@ function loadMe() {
   let id = null; try { id = sessionStorage.getItem('acabou-id'); } catch (e) {}
   if (!id) { id = Math.random().toString(36).slice(2, 10); try { sessionStorage.setItem('acabou-id', id); } catch (e) {} }
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('acabou-me') || '{}'); } catch (e) {}
-  return { id, name: saved.name || '', team: saved.team || '' };
+  return { id, name: saved.name || '', team: saved.team || '', crest: validCrest(saved.crest) };
 }
 const me = loadMe();
-const saveMe = () => { try { localStorage.setItem('acabou-me', JSON.stringify({ name: me.name, team: me.team })); } catch (e) {} };
+const saveMe = () => { try { localStorage.setItem('acabou-me', JSON.stringify({ name: me.name, team: me.team, crest: me.crest })); } catch (e) {} };
 
 /* ---------- estado global ---------- */
 let ch = null, state = null, isHost = false, offset = 0, lastSeen = 0, code = null;
@@ -39,7 +40,9 @@ const hostNow = () => Date.now() + offset;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), 2200); }
 function strip(s) { return JSON.parse(JSON.stringify(s, (k, v) => k === '_ai' ? undefined : v)); }
 function genCode() { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let c = ''; for (let i = 0; i < 5; i++) c += a[Math.floor(Math.random() * a.length)]; return c; }
-const tn = id => { const t = teamById(id); return t ? `<span style="color:${t.color}">●</span> ${esc(t.name)}` : '<span style="color:var(--muted)">folga</span>'; };
+const tn = id => { const t = teamById(id); return t ? `${t.crest ? mark(t) : `<span style="color:${t.color}">●</span>`} ${esc(t.name)}` : '<span style="color:var(--muted)">folga</span>'; };
+// escudo do clube escolhido pelo técnico (ou a bolinha da cor do time, se não escolheu)
+const mark = (t, px = 16) => t && t.crest && CRESTS[t.crest] ? `<img class="crest" src="${crestSrc(t.crest)}" width="${px}" height="${px}" alt="${esc(CRESTS[t.crest].n)}" title="${esc(CRESTS[t.crest].n)}" loading="lazy">` : `<i class="dot" style="background:${t ? t.color : 'var(--muted)'}${px > 16 ? `;width:${px - 8}px;height:${px - 8}px` : ''}"></i>`;
 const posLabel = p => E.POS_PT[p.p] || p.p;
 function statusTag(t) {
   if (t.bot) return '';
@@ -113,7 +116,7 @@ function onMsg(ev, p) {
 function stepDown(p) {
   isHost = false; stopHostLoops(); quietUntil = 0;
   state = p; setBase(p.settings && p.settings.base); offset = p.hostNow - Date.now(); lastSeen = Date.now();
-  if (ch) ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team });
+  if (ch) ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, crest: me.crest });
   toast('Outro técnico está conduzindo a sala'); render();
 }
 // O criador da sala voltou e está conectado há 8 s: o anfitrião substituto devolve a sala num momento seguro
@@ -176,6 +179,13 @@ setInterval(() => {
   if (humans.length > 1 && Date.now() - othersSeenAt > 9000) return;
   if (silent > wait + rank * 6000) takeOver();
 }, 1000);
+// escudo: um clube por técnico na sala; devolve a mensagem de erro, se houver
+function takeCrest(t, id) {
+  id = validCrest(id); if (!id) return 'Escudo inválido';
+  const dono = state.teams.find(x => x !== t && x.crest === id);
+  if (dono) return `${CRESTS[id].n} já é de ${dono.coach}`;
+  t.crest = id; return null;
+}
 function note(id, msg) { state.notes = state.notes || {}; state.notes[id] = { m: msg, at: Date.now() }; }
 let lastNoteAt = 0;
 function checkNote() { const n = state && state.notes && state.notes[me.id]; if (n && n.at !== lastNoteAt) { lastNoteAt = n.at; toast(n.m); } }
@@ -209,9 +219,13 @@ function handleAction(a) {
         const used = state.teams.map(x => x.color); const idx = E.COLORS.findIndex(c => !used.includes(c));
         const nt = E.mkTeam(a.id, String(a.name || 'Técnico').slice(0, 18), String(a.team || '').slice(0, 22), false, Math.max(0, idx));
         nt.via = ['lista', 'codigo', 'link'].includes(a.via) ? a.via : 'codigo';
-        state.teams.push(nt); state.seen[a.id] = now;
-      } else if (state.phase === 'lobby') { t.coach = String(a.name || t.coach).slice(0, 18); if (a.team) t.name = String(a.team).slice(0, 22); }
+        state.teams.push(nt); state.seen[a.id] = now; takeCrest(nt, a.crest);
+      } else if (state.phase === 'lobby') { t.coach = String(a.name || t.coach).slice(0, 18); if (a.team) t.name = String(a.team).slice(0, 22); if (!t.crest) takeCrest(t, a.crest); }
       publish(); break;
+    }
+    case 'crest': if (t && state.phase === 'lobby') {
+      if (!a.crest) { delete t.crest; publish(); break; }
+      const err = takeCrest(t, a.crest); if (err) note(a.id, err); publish(); break;
     }
     case 'leave': if (t && state.phase === 'lobby' && a.id !== state.hostId) { state.teams = state.teams.filter(x => x !== t); publish(); } break;
     case 'tactic': if (t && E.TACTICS[a.tactic] && !(state.cup && state.cup.live)) { t.tactic = a.tactic; publish(); } break;
@@ -304,7 +318,7 @@ async function createRoom() {
   const s = ui.settings;
   const settings = { budget: +s.budget, max: +s.max, format: s.format, speed: s.speed, hideOvr: s.hide === '1', pub: s.pub === '1', base: s.base, order: s.order, trades: s.trades === '1', chem: s.chem === '1', cards: s.cards === '1' };
   setBase(settings.base);
-  state = E.newRoomState(code, me, settings); state.creatorId = me.id; isHost = true;
+  state = E.newRoomState(code, me, settings); state.creatorId = me.id; isHost = true; takeCrest(state.teams[0], me.crest);
   try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); state = null; isHost = false; return; }
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
   try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {}
@@ -328,7 +342,7 @@ async function joinRoom(c, auto, via) {
     pendingResume = saved; isHost = false; state = null; renderConnecting();
     setTimeout(() => {
       const sv = pendingResume; pendingResume = null;
-      if (state) { ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team }); toast('A sala continuou com outro anfitrião'); return; }
+      if (state) { ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, crest: me.crest }); toast('A sala continuou com outro anfitrião'); return; }
       state = sv; setBase(sv.settings && sv.settings.base); isHost = true; const n = Date.now(); state.seen = {}; state.teams.forEach(t => state.seen[t.id] = n);
       try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {} startHostLoops(); publish();
     }, 2500);
@@ -337,7 +351,7 @@ async function joinRoom(c, auto, via) {
   isHost = false; state = null; renderConnecting();
   if (!me.name) { me.name = 'Técnico ' + me.id.slice(0, 3); }
   const claim = member && member !== me.id ? member : null;
-  const send = () => ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, claim, via: ui.via });
+  const send = () => ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, crest: me.crest, claim, via: ui.via });
   send(); clearInterval(joinIv); joinIv = setInterval(send, 1500);
   setTimeout(() => { if (!state && code === c) { clearInterval(joinIv); joinIv = null; renderNotFound(); } }, 12000);
 }
@@ -353,6 +367,7 @@ function render() {
   updateBadge();
   document.body.dataset.view = state ? state.phase : 'home';
   if (state) checkNote();
+  if ($('#cr-grid')) { if (state && state.phase === 'lobby') fillCrests(); else $('#modal').innerHTML = ''; }
   setBase(state ? state.settings && state.settings.base : ui.settings.base);
   if (!state) return renderHome();
   // elenco fechado (vale também quando a última compra encerra o leilão)
@@ -434,7 +449,7 @@ async function startSolo(daily) {
     : { budget: 100, max: SOLO_BOTS + 1, format: 'liga', speed: 'rapido', hideOvr: false, pub: false, base: s.base, order: 'livre', trades: false, chem: false, cards: true };
   code = genCode(); setBase(settings.base);
   state = E.newRoomState(code, { id: me.id, name: me.name || 'Você', team: me.team || (me.name ? '' : 'Meu Time FC') }, settings);
-  state.creatorId = me.id; state.solo = true; isHost = true;
+  state.creatorId = me.id; state.solo = true; isHost = true; takeCrest(state.teams[0], me.crest);
   if (daily) { state.daily = day; state.rs = E.seedOf('acabou-o-dinheiro-' + day); }
   E.withSeed(state, () => {
     E.shuffle(E.BOT_NAMES.slice()).slice(0, SOLO_BOTS).forEach(([team, coach], i) =>
@@ -566,6 +581,7 @@ function renderLobby() {
         <div class="ctrl" id="hostctrl"></div>
       </div>
       <div class="panel">
+        <div id="mycrest"></div>
         <h2>Sua formação inicial</h2>
         <div class="lead">Serve de norte no leilão. Depois do leilão você pode trocar.</div>
         <div class="field" id="fsel"></div>
@@ -587,7 +603,7 @@ function renderLobby() {
   const nT = state.teams.length, poolEst = E.buildPool(nT, s.order === 'setor').length;
   $('#rules').innerHTML = `<b>Pote desta partida:</b> ${poolEst} jogadores sorteados para ${nT * 11} vagas.<br><b>Regras da sala:</b> base ${BASE_NAMES[s.base] || 'Europa'} · orçamento ${fmt(s.budget)} · ${{ liga:'pontos corridos', ligafinal:'pontos corridos + finais', mata:'mata-mata', grupos:'grupos + mata-mata' }[s.format]} · ${s.trades ? 'com janela de trocas · ' : ''}${s.chem ? 'com fechamento · ' : ''}${s.cards ? 'com cartas coringa · ' : ''}leilão ${s.order === 'setor' ? 'por setor, ' : ''}${s.speed === 'rapido' ? 'rápido' : 'normal'} · overall ${s.hideOvr ? 'escondido' : 'visível'} · até ${s.max} técnicos`;
   $('#plist').innerHTML = state.teams.map(t => `<div class="prow2">
-      <span class="dot" style="background:${t.color};width:14px;height:14px"></span>
+      ${mark(t, 22)}
       <div><div class="nm">${esc(t.name)}${t.id === me.id ? ' (você)' : ''}</div><small>${esc(t.coach)} · ${esc(t.formation)}${t.bot ? ' · ' + esc(t.pers.n) : ''}${statusTag(t)}</small></div>
       <span>${t.id === state.hostId ? '<span class="tag host">anfitrião</span>' : t.bot ? '<span class="tag bot">bot</span>' : '<span class="tag ok">pronto</span>'}</span>
       <span>${isHost && t.id !== state.hostId ? `<button class="x" data-kick="${esc(t.id)}" title="Remover">×</button>` : ''}</span>
@@ -618,10 +634,15 @@ function renderLobby() {
     $('#startA').onclick = () => { if (state.teams.length < 2) return; E.startAuction(state); publish(); track('leilao_iniciado', { sala: code, base: state.settings.base, tecnicos: state.teams.length, humanos: state.teams.filter(t => !t.bot).length, quem: whoPlays() }); };
   } else hc.innerHTML = `<span class="lead" style="margin:0">Aguardando o anfitrião começar o leilão…</span>`;
   if (mt) {
+    const cr = mt.crest && CRESTS[mt.crest];
+    setHTML($('#mycrest'), `<div class="crest-pick">${cr ? `<img src="${crestSrc(mt.crest)}" width="44" height="44" alt="">` : '<span class="crest-empty">?</span>'}
+      <div><b>${cr ? esc(cr.n) : 'Escolha seu escudo'}</b><small>${cr ? 'O clube que representa você nesta sala' : 'Represente um clube da Série A, da Série B ou um grande da Europa'}</small></div>
+      <button class="ghost small" id="crest-btn">${cr ? 'Trocar' : 'Escolher'}</button></div>`);
+    $('#crest-btn').onclick = showCrestPicker;
     if (!$('#fsel select')) { $('#fsel').innerHTML = formationSelect('form', mt.formation); $('#form').onchange = e => act({ type: 'formation', formation: e.target.value }); }
     if ($('#form').value !== mt.formation) $('#form').value = mt.formation;
     $('#fprev').innerHTML = pitchHTML(E.FORMATIONS[mt.formation].map(() => null), mt.formation, {});
-  } else { $('#fsel').innerHTML = '<div class="lead">Você está assistindo esta sala.</div>'; $('#fprev').innerHTML = ''; }
+  } else { setHTML($('#mycrest'), ''); $('#fsel').innerHTML = '<div class="lead">Você está assistindo esta sala.</div>'; $('#fprev').innerHTML = ''; }
 }
 
 /* ---------- campo ---------- */
@@ -795,7 +816,7 @@ function renderAuction() {
       if (on) { const left = E.scoutLeft(state, me.id); b.textContent = sc ? '🕵️ Relatório aberto' : `🕵️ Olheiro · ${left}`; b.disabled = sc || left <= 0 || lot.status !== 'open'; b.classList.toggle('used', sc); } }
     $('#l-price').textContent = fmt(lot.leader ? lot.price : 0);
     const L = lot.leader && teamById(lot.leader);
-    $('#l-leader').innerHTML = L ? `<i class="dot" style="background:${L.color}"></i>${esc(L.name)}${L.id === me.id ? ' (você)' : ''}` : '<span style="color:var(--muted)">Ninguém ainda</span>';
+    $('#l-leader').innerHTML = L ? `${mark(L)}${esc(L.name)}${L.id === me.id ? ' (você)' : ''}` : '<span style="color:var(--muted)">Ninguém ainda</span>';
     const bk = lot.no + ':' + lot.price + ':' + lot.leader;
     if (lot.leader && lot.status === 'open' && bk !== ui.lastBidKey) play('bid');
     ui.lastBidKey = bk;
@@ -829,7 +850,7 @@ function renderAuction() {
   }
   $('#ffbar').classList.toggle('on', isHost && state.teams.every(t => t.bot || E.slots(t) === 0));
   $('#tlist').innerHTML = state.teams.map(t => `<div class="trow ${lot && lot.status === 'open' && lot.leader === t.id ? 'lead' : ''} ${t.id === me.id ? 'me' : ''}">
-      <div class="tn"><i class="dot" style="background:${t.color}"></i><span>${esc(t.name)}</span></div>
+      <div class="tn">${mark(t)}<span>${esc(t.name)}</span></div>
       <div class="tb">${fmt(t.budget)}</div>
       <div class="tsub">${t.bot ? esc(t.coach) + ' · bot' : esc(t.coach)} · ${esc(t.formation)}${statusTag(t)}</div>
       <div class="tcount">${t.squad.length}/11 ${E.hasGK(state, t) ? '🧤' : ''}</div></div>`).join('');
@@ -849,7 +870,7 @@ function renderAuction() {
     };
   } else $('#mypitch').innerHTML = '';
   const hist = state.history || [];
-  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `<i class="dot" style="background:${t.color}"></i> ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
+  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `${mark(t)} ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
   const top = hist.filter(h => h.team).sort((a, b) => b.price - a.price || a.no - b.no).slice(0, 10);
   $('#top10').innerHTML = top.length ? top.map(row).join('') : '<li class="empty">Nenhuma venda ainda</li>';
   const last = hist.slice(-5).reverse();
@@ -977,7 +998,7 @@ function renderTrades() {
     <button class="${mt.ready ? 'ghost' : 'gold'}" id="tr-ready">${mt.ready ? 'Pronto ✓' : 'Pronto'}</button><button class="ghost small" id="tr-attr">📋 Atributos</button>
     ${isHost ? '<button class="ghost small" id="tr-go">Encerrar janela</button>' : ''}${waiting ? `<span class="tr-wait">${waiting} ${waiting > 1 ? 'técnicos' : 'técnico'} decidindo</span>` : ''}` : '');
   setHTML($('#tr-wants'), mt ? `<div class="wants-me"><span class="lbl">Seu time procura</span>${E.GROUPS.map(g => `<button class="chip ${(mt.want || []).includes(g) ? 'on' : ''}" data-want="${g}">${g}</button>`).join('')}<small>até 2 setores · todo mundo vê</small></div>
-    <div class="wants-all">${E.GROUPS.map(g => { const ts = others.filter(t => (t.want || []).includes(g)); return ts.length ? `<div class="want-g"><b class="wg">Procuram ${g}</b>${ts.map(t => `<span class="want-tag" data-wto="${t.id}"><i class="dot" style="background:${t.color}"></i>${esc(t.name)}</span>`).join('')}</div>` : ''; }).join('') || '<span class="empty">Ninguém declarou interesse ainda</span>'}</div>` : '');
+    <div class="wants-all">${E.GROUPS.map(g => { const ts = others.filter(t => (t.want || []).includes(g)); return ts.length ? `<div class="want-g"><b class="wg">Procuram ${g}</b>${ts.map(t => `<span class="want-tag" data-wto="${t.id}">${mark(t)}${esc(t.name)}</span>`).join('')}</div>` : ''; }).join('') || '<span class="empty">Ninguém declarou interesse ainda</span>'}</div>` : '');
   setHTML($('#tr-to'), others.map(t => `<option value="${t.id}" ${t.id === ui.tr.to ? 'selected' : ''}>${esc(t.name)}${E.botLike(t) ? ' (bot)' : ''} · ${fmt(t.budget)}${(t.want || []).length ? ' · procura ' + t.want.join('/') : ''}</option>`).join(''));
   // quem procura o setor deste jogador (nos meus: outros times; nos do outro time: eu)
   const wantedBy = (id, side) => { const g = E.POS_GROUP[P(id).p]; return side === 'give' ? others.filter(t => (t.want || []).includes(g)) : (mt && (mt.want || []).includes(g) ? [mt] : []); };
@@ -1090,7 +1111,7 @@ function renderLineup() {
     $('#lu-ready').textContent = mt.ready ? 'Pronto ✓ (desfazer)' : 'Estou pronto';
     refreshFit($('#lu-ctrl'), { formation: ui.draft.formation, lineup: ui.draft.lineup });
   }
-  $('#lu-teams').innerHTML = state.teams.map(t => `<div class="prow2" style="grid-template-columns:auto 1fr auto"><span class="dot" style="background:${t.color}"></span><div><div class="nm">${esc(t.name)}</div><small>${esc(t.formation)}</small></div>${t.ready ? '<span class="tag ok">pronto</span>' : '<span class="tag">escalando</span>'}</div>`).join('');
+  $('#lu-teams').innerHTML = state.teams.map(t => `<div class="prow2" style="grid-template-columns:auto 1fr auto">${mark(t, 18)}<div><div class="nm">${esc(t.name)}</div><small>${esc(t.formation)}</small></div>${t.ready ? '<span class="tag ok">pronto</span>' : '<span class="tag">escalando</span>'}</div>`).join('');
   $('#lu-host').innerHTML = isHost ? `<button class="gold" id="lu-go">Começar o campeonato agora</button>` : '';
   if (isHost) $('#lu-go').onclick = () => { E.startCup(state); publish(); };
 }
@@ -1445,12 +1466,57 @@ function liveTick(force) {
   $('#lv-stats').innerHTML = statsHTML(min, 3);
 }
 
+/* ---------- ESCUDOS ---------- */
+const semAcento = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function showCrestPicker() {
+  ui.crestTab = ui.crestTab || (state.settings.base === 'europa' ? 'eu' : 'a'); ui.crestQ = '';
+  $('#modal').innerHTML = `<div class="modal" id="crest-modal"><div class="inner" style="max-width:640px">
+    <div class="top"><h2>Escolha seu escudo</h2><button class="ghost small" id="cr-close">Fechar</button></div>
+    <div class="lead">Um clube por técnico na sala. Quem chegar primeiro leva.</div>
+    <div class="crest-tabs" id="cr-tabs"></div>
+    <input type="search" id="cr-q" placeholder="Buscar clube…" autocomplete="off">
+    <div id="cr-grid"></div>
+    <div class="crest-foot"><button class="ghost small" id="cr-none">Ficar sem escudo</button></div>
+  </div></div>`;
+  const close = () => { $('#modal').innerHTML = ''; };
+  $('#cr-close').onclick = close;
+  $('#crest-modal').onclick = e => { if (e.target.id === 'crest-modal') close(); };
+  $('#cr-none').onclick = () => { me.crest = null; saveMe(); act({ type: 'crest', crest: null }); close(); };
+  $('#cr-q').oninput = e => { ui.crestQ = e.target.value; fillCrests(); };
+  fillCrests();
+}
+function fillCrests() {
+  if (!$('#cr-grid') || !state) return;
+  const q = semAcento(ui.crestQ || '').trim();
+  $('#cr-tabs').innerHTML = CREST_GROUPS.map(([g, n]) => `<button data-g="${g}" class="${!q && g === ui.crestTab ? 'on' : ''}">${n}</button>`).join('');
+  $('#cr-tabs').querySelectorAll('[data-g]').forEach(b => b.onclick = () => { ui.crestTab = b.dataset.g; ui.crestQ = ''; $('#cr-q').value = ''; fillCrests(); });
+  const dono = id => state.teams.find(t => t.crest === id);
+  const mt = myTeam();
+  const list = Object.entries(CRESTS).filter(([, c]) => q ? semAcento(c.n).includes(q) : c.g === ui.crestTab);
+  const cell = ([id, c]) => { const d = dono(id), mine = d && mt && d.id === mt.id, taken = d && !mine;
+    return `<button class="crest-cell ${mine ? 'mine' : ''} ${taken ? 'taken' : ''}" data-cr="${id}" ${taken ? 'disabled' : ''}>
+      <img src="${crestSrc(id)}" width="48" height="48" alt="" loading="lazy"><span>${esc(c.n)}</span>${taken ? `<small>de ${esc(d.coach)}</small>` : mine ? '<small>seu</small>' : ''}</button>`; };
+  let html;
+  if (!q && ui.crestTab === 'eu') {
+    const paises = [...new Set(list.map(([, c]) => c.pais))];
+    html = paises.map(p => `<h3 class="lbl crest-pais">${p}</h3><div class="crest-grid">${list.filter(([, c]) => c.pais === p).map(cell).join('')}</div>`).join('');
+  } else {
+    list.sort((a, b) => a[1].n.localeCompare(b[1].n, 'pt'));
+    html = list.length ? `<div class="crest-grid">${list.map(cell).join('')}</div>` : '<div class="lead" style="margin-top:12px">Nenhum clube encontrado.</div>';
+  }
+  $('#cr-grid').innerHTML = html;
+  $('#cr-grid').querySelectorAll('[data-cr]').forEach(b => b.onclick = () => {
+    me.crest = b.dataset.cr; saveMe(); act({ type: 'crest', crest: me.crest });
+    $('#modal').innerHTML = ''; toast(`Escudo escolhido: ${CRESTS[me.crest].n}`);
+  });
+}
+
 /* ---------- FIM ---------- */
 function recordHTML() {
   const rec = state.record; if (!rec || !Object.keys(rec).length) return '';
   const rows = Object.entries(rec).map(([id, r]) => ({ id, ...r })).map(r => ({ ...r, pts: r.v * 3 + r.e })).sort((a, b) => b.tit - a.tit || b.vice - a.vice || b.pts - a.pts || (b.gp - b.gc) - (a.gp - a.gc));
   return `<div class="panel" style="margin-top:18px"><h2>Histórico da sala</h2><div class="lead">Somando todas as partidas jogadas nesta sala.</div>
-    <table class="std"><tr><th>#</th><th>Time</th><th>🏆</th><th>Vice</th><th>Pts</th><th>J</th><th>V</th><th>E</th><th>D</th><th>SG</th></tr>${rows.map((r, i) => `<tr class="${r.id === me.id ? 'me' : ''}"><td>${i + 1}</td><td style="font-family:Archivo;font-weight:700">${esc(r.name)} <small style="color:var(--muted);font-weight:500">${esc(r.coach)}</small></td><td class="pts">${r.tit}</td><td>${r.vice}</td><td class="pts">${r.pts}</td><td>${r.j}</td><td>${r.v}</td><td>${r.e}</td><td>${r.d}</td><td>${r.gp - r.gc}</td></tr>`).join('')}</table></div>`;
+    <table class="std"><tr><th>#</th><th>Time</th><th>🏆</th><th>Vice</th><th>Pts</th><th>J</th><th>V</th><th>E</th><th>D</th><th>SG</th></tr>${rows.map((r, i) => `<tr class="${r.id === me.id ? 'me' : ''}"><td>${i + 1}</td><td style="font-family:Archivo;font-weight:700">${(teamById(r.id) || {}).crest ? mark(teamById(r.id)) + ' ' : ''}${esc(r.name)} <small style="color:var(--muted);font-weight:500">${esc(r.coach)}</small></td><td class="pts">${r.tit}</td><td>${r.vice}</td><td class="pts">${r.pts}</td><td>${r.j}</td><td>${r.v}</td><td>${r.e}</td><td>${r.d}</td><td>${r.gp - r.gc}</td></tr>`).join('')}</table></div>`;
 }
 // ranking final: top 5 de artilheiro, garçom, melhor jogador e paredão
 function rankingsHTML(ps, minJ) {
@@ -1487,6 +1553,7 @@ function renderEnd() {
   <div class="champ">
     <svg viewBox="0 0 64 64" fill="none"><path d="M18 8h28v12c0 9-6 16-14 16S18 29 18 20V8z" fill="#ffc833"/><path d="M18 12H9c0 8 4 13 10 14M46 12h9c0 8-4 13-10 14" stroke="#ffc833" stroke-width="3" fill="none"/><rect x="29" y="35" width="6" height="11" fill="#e0a91e"/><rect x="21" y="46" width="22" height="6" rx="1" fill="#ffc833"/><rect x="17" y="52" width="30" height="5" rx="1" fill="#f3ecd8"/></svg>
     <div class="kicker k">Campeão</div>
+    ${champ.crest && CRESTS[champ.crest] ? `<img class="champ-crest" src="${crestSrc(champ.crest)}" width="72" height="72" alt="${esc(CRESTS[champ.crest].n)}">` : ''}
     <h1 style="color:${champ.color}">${esc(champ.name)}</h1>
     <p>${champ.id === me.id ? 'É CAMPEÃO! Seu leilão foi cirúrgico.' : `Técnico: ${esc(champ.coach)}${mt ? ` · Você: ${posTxt(myPos)}` : ''}`}</p>
   </div>
