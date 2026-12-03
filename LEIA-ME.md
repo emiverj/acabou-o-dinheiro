@@ -9,6 +9,7 @@ Base: 339 jogadores masculinos com OVR 81+ das 5 grandes ligas e dos clubes da C
 - `engine.js`: regras do leilão, formações, simulação dos jogos e campeonato
 - `rules.js`: **livro de regras** exibido no jogo
 - `players.js`: base de jogadores · `kits.js`: camisas ilustradas por clube
+- `escudos.js` + `escudos/`: escudos que os técnicos escolhem na sala (um clube por técnico); para incluir um clube, ponha o arquivo na pasta e acrescente uma linha no `escudos.js`
 - `net.js` / `config.js`: conexão em tempo real (Supabase)
 - `logo.png`, `marcio.jpg`: arte do jogo
 - `sound.js`: sons, vibração do celular e confete (`vendor/confetti.js`, biblioteca canvas-confetti, licença ISC)
