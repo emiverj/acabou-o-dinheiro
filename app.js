@@ -474,7 +474,7 @@ async function startSolo() {
 }
 function renderHome() {
   view = 'home';
-  const modeSeg = seg('base', Object.entries(MODES).map(([k, m]) => [k, m.name, `<img src="${m.icon}" alt="" width="46" height="46">`, m.desc]), 'tiles modes');
+  const modeSeg = seg('base', Object.entries(MODES).map(([k, m]) => [k, m.name, `<img class="mlogo" src="${m.icon}" alt="" width="46" height="46">`, m.desc]), 'tiles modes');
   app.innerHTML = `
   <div class="hero">
     <div>
@@ -611,7 +611,7 @@ function renderLobby() {
   // modo da sala: o anfitrião pode trocar enquanto o leilão não começa (no Desafio do dia o modo é fixo)
   const canMode = isHost;
   $('#lobmode').innerHTML = `<div class="lobmode ${canMode ? '' : 'ro'}">${Object.entries(MODES).filter(([k]) => canMode || k === s.base).map(([k, m]) =>
-    `<button data-mode="${k}" class="${k === s.base ? 'on' : ''}" ${canMode ? '' : 'disabled'}><img src="${m.icon}" alt="" width="26" height="26"><b>${esc(m.name)}</b></button>`).join('')}</div>
+    `<button data-mode="${k}" class="${k === s.base ? 'on' : ''}" ${canMode ? '' : 'disabled'}><img class="mlogo" src="${m.icon}" alt="" width="26" height="26"><b>${esc(m.name)}</b></button>`).join('')}</div>
     ${canMode ? '' : '<div class="lead" style="margin:6px 0 0">Só o anfitrião troca o modo.</div>'}`;
   if (canMode) app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
     const v = b.dataset.mode; if (v === state.settings.base || !MODES[v] || state.phase !== 'lobby') return;

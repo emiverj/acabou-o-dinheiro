@@ -1,5 +1,6 @@
 // Bases de jogadores (modos). O modo Europa e o modo Brasileirão têm réguas de overall independentes.
-// Regra: todo modo/região novo precisa de um ícone próprio em icons/<id>.svg e de um tema (data-mode no <body>).
+// Regra: todo modo novo precisa da logo da competição em icons/logo-<id>.png (mostrada num selo branco, classe .mlogo) e de um tema (data-mode no <body>).
+// Os ícones genéricos antigos (icons/<id>.svg) ficam guardados como reserva.
 // Cada base é baixada só quando o modo é usado (loadBase), para o site abrir rápido no celular.
 const LOAD = {
   europa: () => import('./players.js').then(m => m.PLAYERS),
@@ -9,10 +10,10 @@ const LOAD = {
 };
 
 export const MODES = {
-  europa: { name: 'Europa', icon: 'icons/europa.svg', list: null, tiers: [84, 91], special: 88, desc: 'Cinco grandes ligas, Champions e Liga Europa' },
-  brasileirao: { name: 'Brasileirão', icon: 'icons/brasileirao.svg', list: null, tiers: [82, 87], special: 85, desc: 'Os 20 clubes da Série A 2026' },
-  copa: { name: 'Copa do Mundo', icon: 'icons/copa.svg', list: null, tiers: [91, 95], special: 91, desc: 'Lendas de todas as Copas, de 1930 a 2026', versions: true, verLabel: 'Copa do Mundo' },
-  libertadores: { name: 'Libertadores', icon: 'icons/libertadores.svg', list: null, tiers: [87, 90], special: 90, desc: 'Campeões da América, de 1960 a 2025', versions: true, verLabel: 'Libertadores' },
+  europa: { name: 'Europa', icon: 'icons/logo-europa.png', list: null, tiers: [84, 91], special: 88, desc: 'Cinco grandes ligas, Champions e Liga Europa' },
+  brasileirao: { name: 'Brasileirão', icon: 'icons/logo-brasileirao.png', list: null, tiers: [82, 87], special: 85, desc: 'Os 20 clubes da Série A 2026' },
+  copa: { name: 'Copa do Mundo', icon: 'icons/logo-copa.png', list: null, tiers: [91, 95], special: 91, desc: 'Lendas de todas as Copas, de 1930 a 2026', versions: true, verLabel: 'Copa do Mundo' },
+  libertadores: { name: 'Libertadores', icon: 'icons/logo-libertadores.png', list: null, tiers: [87, 90], special: 90, desc: 'Campeões da América, de 1960 a 2025', versions: true, verLabel: 'Libertadores' },
 };
 export const BASES = {};
 export const BASE_NAMES = Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, m.name]));
