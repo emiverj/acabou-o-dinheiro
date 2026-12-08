@@ -5,7 +5,8 @@
 # versão histórica prefere foto perto do ano da carta. Sem foto boa: o jogador fica sem foto (melhor que foto ruim).
 # Saída: tools/fotos/escolhidas.json {QID: {"f": arquivo da Commons, "s": nota}}. Cache das miniaturas em tools/fotos/cache/ (fora do git).
 # O recorte (512 px) fica em tools/fotos/cache/cortes/<QID>.png; o fundo é tirado depois por tools/fotos/fundo.py.
-# Uso: python3 tools/fotos/recorte.py [--refazer QID ...]
+# Uso: python3 tools/fotos/recorte.py [--sem-galeria] [--refazer QID ...]
+#   --sem-galeria: só a foto principal (rápido); quem ficar sem foto é marcado para a passada com galeria.
 import json, os, re, sys, time, urllib.parse, urllib.request
 import cv2, numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -15,6 +16,7 @@ os.makedirs(CORTES, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 UA = {'User-Agent': 'AcabouODinheiroData/1.0 (https://github.com/emiverj/acabou-o-dinheiro)'}
 I = json.load(open(os.path.join(HERE, 'ident.json'), encoding='utf-8'))
 FE = os.path.join(HERE, 'escolhidas.json'); ESC = json.load(open(FE, encoding='utf-8')) if os.path.exists(FE) else {}
+SEM_GAL = '--sem-galeria' in sys.argv
 REFAZER = set(sys.argv[sys.argv.index('--refazer') + 1:]) if '--refazer' in sys.argv else set()
 FACE = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
 FACE2 = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_alt2.xml')
@@ -111,10 +113,11 @@ for k, v in I.items():
     d = P.setdefault(v['q'], {'img': v['img'], 'cat': v['cat'], 'ano': ano, 'nasc': v['y']}); d['ano'] = max(d['ano'], ano)
 feitos = 0
 for n, (q, d) in enumerate(sorted(P.items())):
-    if q in ESC and q not in REFAZER and (ESC[q] is None or os.path.exists(os.path.join(CORTES, q + '.png'))): continue
+    if q in ESC and q not in REFAZER and ((ESC[q] is None and (SEM_GAL or ESC.get('_g_' + q))) or ESC[q] is not None and os.path.exists(os.path.join(CORTES, q + '.png'))): continue
     principal = [d['img']] if d['img'] and not RUIM.search(d['img']) else []
     melhor = escolhe(principal, d, None)
-    if (not melhor or melhor[0] < 80) and d['cat']:
+    if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
+        ESC['_g_' + q] = 1
         extra = [f for f in categoria(d['cat']) if f not in principal and not RUIM.search(f)][:12]
         melhor = escolhe(extra, d, melhor)
     if melhor and melhor[0] >= 45:
