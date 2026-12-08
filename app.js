@@ -6,6 +6,7 @@ import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js'
 import { resultImage } from './share.js';
 import { rulesHTML } from './rules.js';
 import { jerseySVG } from './kits.js';
+import { STADIUMS } from './estadios.js';
 import { specialIcon } from './traits.js';
 import { createViewer } from './match.js';
 import { CRESTS, CREST_GROUPS, crestSrc, validCrest, crestsFor, crestGroupsFor } from './escudos.js';
@@ -189,7 +190,7 @@ function takeCrest(t, id) {
   t.crest = id; t.prefs = { ...(t.prefs || {}), [state.settings.base]: id }; nameFromCrest(t); return null;
 }
 // o time se chama como o clube (ou a seleção) que ele representa
-function nameFromCrest(t) { t.name = t.crest && CRESTS[t.crest] ? CRESTS[t.crest].n : 'Time de ' + t.coach; }
+function nameFromCrest(t) { t.name = t.crest && CRESTS[t.crest] ? CRESTS[t.crest].n : 'Time de ' + t.coach; if (t.bot) t.pers = E.clubPersona(t.crest, CRESTS[t.crest], t.pers); }
 // todo técnico humano tem escudo: o preferido dele neste modo, se estiver livre; senão, um livre sorteado
 const prefOf = (t, base) => { const pr = t.prefs || {}; return validCrest(pr[base], base) || (base === 'libertadores' ? validCrest(pr.brasileirao, base) : null); };
 function giveCrest(t) {
@@ -664,7 +665,7 @@ function pitchHTML(lineup, formation, o) {
     const p = P(id); const lv = E.fitLevel(p, s.pos);
     const sub = o.prices ? (o.prices[id] != null ? fmt(o.prices[id]) : '') : '';
     return `<div class="fslot ${lv} ${o.click ? 'click' : ''} ${o.sel === i ? 'sel' : ''}" data-i="${i}" style="left:${s.x}%;bottom:${s.y}%">
-      <div class="sp">${E.POS_PT[s.pos]}${p.p !== s.pos ? ' · ' + posLabel(p) : ''}${o.ovr ? ' · ' + p.o : ''}</div><div class="sn">${esc(dn(p))}</div>${sub ? `<div class="sv">${sub}</div>` : ''}${p.pen ? '<div class="sv pen">fora de ritmo</div>' : ''}${ch && ch.bonus[i] ? `<div class="chb">🔗+${ch.bonus[i]}</div>` : ''}</div>`;
+      <span class="sft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><div class="sp">${E.POS_PT[s.pos]}${p.p !== s.pos ? ' · ' + posLabel(p) : ''}${o.ovr ? ' · ' + p.o : ''}</div><div class="sn">${esc(dn(p))}</div>${sub ? `<div class="sv">${sub}</div>` : ''}${p.pen ? '<div class="sv pen">fora de ritmo</div>' : ''}${ch && ch.bonus[i] ? `<div class="chb">🔗+${ch.bonus[i]}</div>` : ''}</div>`;
   }).join('')}</div>`;
 }
 function previewAssign(team) {
@@ -686,7 +687,7 @@ function cardHTML(p, hide, scout) {
   const rep = scout ? `<div class="pc-scout"><b>🕵️ Relatório do olheiro</b>${p.p === 'GK' ? '<span>Goleiro: o overall é o que conta</span>' : `<div class="ps-grid">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i>${p.s[i]}</span>`).join('')}</div>`}</div>` : '';
   return `<div class="pcard ${tier}">${rep}
     <div class="pc-head"><div><div class="pc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="pc-pos">${posLabel(p)}</div></div><div class="pc-nat">${flagImg(p)}<span>${esc(p.c)}</span></div></div>
-    <div class="pc-shirt">${jerseySVG(p.t, p.n)}</div>
+    <div class="pc-shirt${p.ft ? ' has-ft' : ''}" data-ft>${jerseySVG(p.t, p.n)}${p.ft ? `<div class="pc-photo">${fotoImg(p, 330, '')}</div>` : ''}</div>
     <div class="pc-name">${esc(p.n)}</div>
     ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
     ${p.x || E.habOf(p) ? spBlock(p) : '<div class="pc-traits"></div>'}
@@ -728,6 +729,10 @@ function fitCard(root) {
 }
 let lastCardNo = -1;
 const flagImg = p => p.f ? `<img class="flag" src="flags/${p.f}.svg" alt="" width="28" height="21">` : '';
+// foto do jogador (Wikimedia Commons, licença livre; créditos em creditos.html). Se não carregar, some e fica a camisa/iniciais.
+const fotoURL = (p, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.ft)}?width=${w}`;
+const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
+const ini = p => esc(dn(p).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase());
 function renderAuction() {
   if (view !== 'auction') {
     view = 'auction'; lastStampKey = ''; lastCardNo = -1; ui.asel = null;
@@ -1022,7 +1027,7 @@ function renderTrades() {
 function mkCard(id, mt) {
   const p = P(id), pr = E.freePrice(state, id), [t1, t2] = tiersOf(state.settings.base), tier = p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
   const h = E.HAB[E.habOf(p)], sp = p.x ? `${p.xi} ${esc(p.x)}` : h ? `${h.i} ${esc(h.n)}` : '';
-  return `<div class="mcard ${tier}"><div class="mc-top"><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
+  return `<div class="mcard ${tier}"><div class="mc-top"><span class="mc-ft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
     <div class="mc-name">${esc(dn(p))}</div><div class="mc-club">${esc(p.t)}</div>${sp ? `<div class="mc-sp">${sp}</div>` : '<div class="mc-sp none"></div>'}
     <div class="mc-foot"><span class="mc-price">${fmt(pr)}</span>${mt ? `<button class="gold" data-sign="${id}" ${mt.budget < pr ? 'disabled' : ''}>Contratar</button>` : ''}</div></div>`;
 }
@@ -1395,7 +1400,7 @@ function renderLive(force) {
       <div>
         <div class="panel live-panel">
           <div class="sboard"><div class="sb-team" id="sb-h"></div><div class="sb-mid"><div class="sb-score" id="sb-score">0 × 0</div><div class="sb-clock" id="sb-clock">0'</div></div><div class="sb-team" id="sb-a"></div></div>
-          <canvas id="pitch2d" class="pitch2d"></canvas>
+          <div class="sb-venue" id="sb-venue"></div><canvas id="pitch2d" class="pitch2d"></canvas>
           <div class="pens-live" id="pens-live"></div>
           <div class="chips-m" id="lv-matches"></div>
           ${reactBar()}
@@ -1419,7 +1424,7 @@ function renderLive(force) {
   app.querySelectorAll('[data-sp]').forEach(b => b.classList.toggle('on', +b.dataset.sp === cup.live.speed));
   if ($('#lv-speed')) $('#lv-speed').textContent = 'Ritmo: ' + (E.LIVE_LABEL[cup.live.speed] || cup.live.speed + 'x');
   const wm = ms.find(m => m.h + '|' + m.a === ui.watch) || ms[0];
-  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); }
+  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); const est = STADIUMS[(teamById(wm.h) || {}).crest]; $('#sb-venue').textContent = est ? '🏟️ ' + est : ''; }
   liveTick(true);
 }
 // chamado a cada quadro durante a rodada ao vivo

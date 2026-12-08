@@ -6,11 +6,17 @@
 # Homônimos no mesmo clube/ano levam a altura no fim da chave ("Danilo|Botafogo|h177").
 # Chave: "Nome|Clube" (Europa/Brasileirão), "Nome|Seleção|Ano" (Copa) ou "Nome|Clube|Ano" (Libertadores), sempre com o nome original da carta.
 # As antigas características (k) não existem mais: são apagadas aqui.
+#  3. tools/fotos/fotos.json — foto do jogador ("ft" = arquivo da Wikimedia Commons), gerada por tools/fotos/fotos.py.
+#     Versões da mesma pessoa (Copa/Libertadores, campo id) sem foto própria herdam a foto de outra versão.
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESP = json.load(open(os.path.join(ROOT, 'tools', 'especiais.json'), encoding='utf-8'))
 FAJ = os.path.join(ROOT, 'tools', 'ajustes_marcos.json')
 AJ = json.load(open(FAJ, encoding='utf-8')) if os.path.exists(FAJ) else {}
+FFT = os.path.join(ROOT, 'tools', 'fotos', 'fotos.json')
+FT = json.load(open(FFT, encoding='utf-8')) if os.path.exists(FFT) else {}
+def fkey(modo, d):  # chave da foto: Europa/Brasileirão Nome|Clube, Copa Nome|Ano, Libertadores Nome|Clube|Ano
+    return modo + '|' + d['n'] + '|' + (str(d['y']) if modo == 'copa' else d['t'] + (f"|{d['y']}" if modo == 'libertadores' else ''))
 BASES = (('players.js', 'PLAYERS = ', 0, 'europa'), ('players_br.js', 'PLAYERS_BR = ', 0, 'brasileirao'),
          ('players_copa.js', 'PLAYERS_COPA = ', 1, 'copa'), ('players_liberta.js', 'PLAYERS_LIBERTA = ', 1, 'libertadores'))
 
@@ -45,7 +51,16 @@ def run(only=None):
             if e and e.get('h'): d['hb'] = e['h']
             else: d.pop('hb', None)
             out.append(d)
+        for d in out:
+            ft = FT.get(fkey(modo, d))
+            if ft: d['ft'] = ft['f']
+            else: d.pop('ft', None)
+        por = {}
+        for d in out:
+            if d.get('ft') and d.get('id') is not None: por.setdefault(d['id'], d['ft'])
+        for d in out:
+            if not d.get('ft') and d.get('id') in por: d['ft'] = por[d['id']]
         open(p, 'w', encoding='utf-8').write(s[:i] + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + s[j:])
-        print(f, len(out), 'cartas ·', n, 'com apelido ·', sum(1 for d in out if d.get('hb')), 'com habilidade ·', na, 'ajustes do Marcos')
+        print(f, len(out), 'cartas ·', n, 'com apelido ·', sum(1 for d in out if d.get('hb')), 'com habilidade ·', na, 'ajustes do Marcos ·', sum(1 for d in out if d.get('ft')), 'com foto')
 
 if __name__ == '__main__': run()

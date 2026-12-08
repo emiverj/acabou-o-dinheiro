@@ -831,6 +831,19 @@ export function newRoomState(code, host, settings) {
 export function mkTeam(id, coach, name, bot, idx) {
   return { id, coach, name: name || ('FC ' + coach), bot, color: COLORS[idx % COLORS.length], budget: 100, squad: [], formation: '4-3-3', tactic: 'equilibrado', lineup: null, ready: false, paid: {}, pers: bot ? botPersona() : null };
 }
+// bot com escudo: personalidade do clube. Os gigantes vão atrás de craques (Galáctico); os outros mantêm o jeito sorteado
+// e todos pagam mais pela prata da casa: quem joga (ou jogou) no clube do escudo, ou é do país do clube/seleção.
+export const BIG_CLUBS = ['real-madrid', 'psg', 'manchester-city', 'flamengo', 'palmeiras', 'river-plate', 'boca-juniors', 'sel-brasil', 'sel-argentina', 'sel-franca'];
+const CLUB_ALIAS = { barcelona: ['FC Barcelona'], 'athletic-bilbao': ['Athletic Club'], napoli: ['SSC Napoli'], roma: ['AS Roma'], lazio: ['SS Lazio'], monaco: ['AS Monaco'],
+  'rb-bragantino': ['Bragantino'], 'ldu-quito': ['LDU Quito'], 'olympique-de-marseille': ['Marseille'], sevilla: ['Sevilla FC'], valencia: ['Valencia CF'], schalke: ['FC Schalke 04'], lille: ['LOSC Lille'] };
+export function clubPersona(id, crest, old) {
+  const orig = (old && (old.orig || (!old.club && old))) || botPersona(); // o jeito sorteado do bot fica guardado para outro escudo
+  const base = BIG_CLUBS.includes(id) ? { n: 'Galáctico', k: 1.1, star: true } : orig;
+  if (!crest) return { ...base, orig };
+  const club = [crest.n, ...(CLUB_ALIAS[id] || [])], pais = crest.g === 'sel' ? crest.n : crest.pais || null;
+  return { n: base.n, k: base.k, star: base.star, wild: base.wild, orig, club, pais };
+}
+export const casaOf = (t, p) => !!(t.pers && t.pers.club && (t.pers.club.includes(p.t) || (t.pers.pais && p.c === t.pers.pais)));
 function botPersona() { return pick([{ n:'Gastador', k:1.3 }, { n:'Pão-duro', k:0.78 }, { n:'Equilibrado', k:1 }, { n:'Caçador de craques', k:0, star:true }, { n:'Apostador', k:0, wild:true }]); }
 
 // Pote da partida: ~25% a mais de jogadores de linha do que as vagas e goleiros de sobra,
@@ -886,6 +899,7 @@ function botMax(state, t, p) {
   if (per > avg) v += (per - avg) * (0.2 + r * 0.6) * (s <= 3 ? 1.1 : 0.5);
   let k = Math.min(1.15, t.pers.k || 1); if (t.pers.star) k = r >= .6 ? 1.25 : .75; if (t.pers.wild) k = rnd(.7, 1.2);
   v *= k * rnd(.82, 1.2);
+  if (casaOf(t, p)) v *= 1.2; // prata da casa
   // encaixe na formação do bot
   const slotsF = FORMATIONS[t.formation].map(s => s.pos);
   const bestFit = Math.max(...slotsF.map(sp => fit(p, sp)));

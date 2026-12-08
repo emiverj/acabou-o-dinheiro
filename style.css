@@ -973,3 +973,21 @@ img.mlogo{object-fit:contain;background:#fff;border-radius:10px;padding:3px;box-
 .panel.play .seg.tiles.modes img.mlogo{width:52px;height:52px;padding:4px}
 .seg.tiles.modes img.mlogo{width:52px;height:52px}
 @media (max-width:640px){ .panel.play .seg.tiles.modes img.mlogo{width:46px;height:46px} }
+/* fotos dos jogadores (Wikimedia Commons) */
+.pc-shirt{position:relative}
+.pc-shirt.has-ft .jersey{visibility:hidden}
+.pc-shirt.has-ft.noft .jersey{visibility:visible}
+.pc-photo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:132px;height:160px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(0,0,0,.35));border:3px solid rgba(255,255,255,.85);box-shadow:0 10px 22px rgba(0,0,0,.45);rotate:-2deg}
+.pc-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.pc-shirt.noft .pc-photo{display:none}
+.pcard.elite .pc-photo{border-color:#c9a7ff}
+.pcard.gold .pc-photo{border-color:#ffc833}
+.mc-ft,.sft{position:relative;flex:none;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);display:inline-grid;place-items:center}
+.mc-ft{width:34px;height:34px}
+.mc-ft img,.sft img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.mc-ft i,.sft i{font-style:normal;font-family:Anton;font-size:13px;color:#f6f1e2;opacity:.85}
+.mc-ft:not(.noft) i,.sft:not(.noft) i{visibility:hidden}
+.sft{width:30px;height:30px;margin:-20px auto 2px;display:grid;background:#24302a}
+.fslot.empty .sft{display:none}
+@media (max-width:900px){ .sft{width:24px;height:24px;margin-top:-16px} .sft i{font-size:10px} .pc-photo{width:112px;height:136px} }
+.sb-venue{text-align:center;font-size:12px;font-weight:700;letter-spacing:.3px;color:var(--muted);margin:-2px 0 8px;min-height:1em}
