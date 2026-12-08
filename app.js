@@ -882,7 +882,7 @@ function renderAuction() {
     };
   } else $('#mypitch').innerHTML = '';
   const hist = state.history || [];
-  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `${mark(t)} ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
+  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="sft tl-ft${PLAYERS[h.pid].ft ? '' : ' noft'}" data-ft>${fotoImg(PLAYERS[h.pid], 64, '')}<i>${ini(PLAYERS[h.pid])}</i></span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `${mark(t)} ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
   const top = hist.filter(h => h.team).sort((a, b) => b.price - a.price || a.no - b.no).slice(0, 10);
   $('#top10').innerHTML = top.length ? top.map(row).join('') : '<li class="empty">Nenhuma venda ainda</li>';
   const last = hist.slice(-5).reverse();

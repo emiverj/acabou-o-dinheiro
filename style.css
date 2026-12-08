@@ -297,7 +297,7 @@ a.logo{color:inherit;text-decoration:none}
 .custom .pass{min-width:100px}
 /* linhas do tempo */
 .tline{list-style:none}
-.tline li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;padding:7px 2px;border-bottom:1px dashed var(--line)}
+.tline li{display:grid;grid-template-columns:22px auto 1fr auto;gap:8px;align-items:center;padding:7px 2px;border-bottom:1px dashed var(--line)}
 .tline li:last-child{border-bottom:0}
 .tline .n{font-family:Anton;color:var(--muted)}
 .tline .who b{display:block;font-size:14px}
@@ -849,15 +849,17 @@ img.mlogo{object-fit:contain;background:#fff;border-radius:10px;padding:3px;box-
 .panel.play .seg.tiles.modes img.mlogo{width:52px;height:52px;padding:4px}
 .seg.tiles.modes img.mlogo{width:52px;height:52px}
 @media (max-width:640px){ .panel.play .seg.tiles.modes img.mlogo{width:46px;height:46px} }
-/* fotos dos jogadores (Wikimedia Commons) */
+/* fotos dos jogadores (recortes sem fundo de fotos livres da Wikimedia Commons) */
 .mc-ft,.sft{position:relative;flex:none;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);display:inline-grid;place-items:center}
 .mc-ft{width:34px;height:34px}
 .mc-ft img,.sft img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .mc-ft i,.sft i{font-style:normal;font-family:Anton;font-size:13px;color:#f6f1e2;opacity:.85}
 .mc-ft:not(.noft) i,.sft:not(.noft) i{visibility:hidden}
-.sft{width:30px;height:30px;margin:-20px auto 2px;display:grid;background:#24302a}
+.sft{width:40px;height:40px;margin:-26px auto 2px;display:grid;background:radial-gradient(circle at 50% 35%,#3c4a43,#1b241f)}
+.tl-ft{width:32px;height:32px;margin:0;display:inline-grid}
+.tl-ft i{font-size:11px}
 .fslot.empty .sft{display:none}
-@media (max-width:900px){ .sft{width:24px;height:24px;margin-top:-16px} .sft i{font-size:10px} }
+@media (max-width:900px){ .sft{width:28px;height:28px;margin-top:-18px} .sft i{font-size:10px} .tl-ft{width:28px;height:28px;margin:0} }
 .sb-venue{text-align:center;font-size:12px;font-weight:700;letter-spacing:.3px;color:var(--muted);margin:-2px 0 8px;min-height:1em}
 
 /* ===== Carta v2 (leilão): foto recortada sem fundo à direita, nota e posições à esquerda, nome, faixa do meio e especial na base.
