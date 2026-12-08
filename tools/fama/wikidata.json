@@ -2866,7 +2866,15 @@
 "sl": 16
 },
 "brasileirao|Luis Benedetti|Palmeiras": {
-"q": null
+"aw": 0,
+"b": 2006,
+"cap": null,
+"gol": null,
+"nat": [
+"Brasil"
+],
+"q": "Q132173087",
+"sl": 7
 },
 "brasileirao|Luis Osorio|São Paulo": {
 "aw": 0,
@@ -11419,6 +11427,17 @@
 "q": "Q104762954",
 "sl": 43
 },
+"europa|Emiliano Martínez": {
+"aw": 0,
+"b": 1992,
+"cap": 5,
+"gol": 0,
+"nat": [
+"Argentina"
+],
+"q": "Q3275904",
+"sl": 63
+},
 "europa|Emre Can": {
 "aw": 0,
 "b": 1994,
@@ -15756,6 +15775,17 @@
 "q": "Q2352258",
 "sl": 12
 },
+"libertadores|Jorge Seré|Uruguai": {
+"aw": 0,
+"b": 1961,
+"cap": null,
+"gol": null,
+"nat": [
+"Uruguai"
+],
+"q": "Q1984552",
+"sl": 12
+},
 "libertadores|Jorge Wagner|Brasil": {
 "aw": 0,
 "b": 1978,
@@ -15967,6 +15997,17 @@
 ],
 "q": "Q46502",
 "sl": 56
+},
+"libertadores|Julio César Cáceres|Paraguai": {
+"aw": 0,
+"b": 1979,
+"cap": null,
+"gol": null,
+"nat": [
+"Paraguai"
+],
+"q": "Q316728",
+"sl": 29
 },
 "libertadores|Juninho Pernambucano|Brasil": {
 "aw": 0,
@@ -16496,6 +16537,17 @@
 ],
 "q": "Q321321",
 "sl": 41
+},
+"libertadores|Mario Rodríguez|Argentina": {
+"aw": 0,
+"b": 1937,
+"cap": null,
+"gol": null,
+"nat": [
+"Argentina"
+],
+"q": "Q10326478",
+"sl": 10
 },
 "libertadores|Marlon Freitas|Brasil": {
 "aw": 0,
@@ -17172,6 +17224,28 @@
 "q": "Q312895",
 "sl": 41
 },
+"libertadores|Raúl Bernao|Argentina": {
+"aw": 0,
+"b": 1941,
+"cap": null,
+"gol": null,
+"nat": [
+"Argentina"
+],
+"q": "Q610064",
+"sl": 12
+},
+"libertadores|Raúl Savoy|Argentina": {
+"aw": 0,
+"b": 1940,
+"cap": null,
+"gol": null,
+"nat": [
+"Argentina"
+],
+"q": "Q6101038",
+"sl": 8
+},
 "libertadores|Raúl Vicente Amarilla|Paraguai": {
 "aw": 0,
 "b": 1960,
@@ -17260,6 +17334,28 @@
 ],
 "q": "Q781385",
 "sl": 23
+},
+"libertadores|Ricardo Tavarelli|Paraguai": {
+"aw": 0,
+"b": 1970,
+"cap": null,
+"gol": null,
+"nat": [
+"Paraguai"
+],
+"q": "Q999718",
+"sl": 18
+},
+"libertadores|Richart Báez|Paraguai": {
+"aw": 0,
+"b": 1973,
+"cap": null,
+"gol": null,
+"nat": [
+"Paraguai"
+],
+"q": "Q530286",
+"sl": 44
 },
 "libertadores|Roberto Abbondanzieri|Argentina": {
 "aw": 0,
@@ -17495,6 +17591,17 @@
 "q": "Q59255",
 "sl": 29
 },
+"libertadores|Santiago Ostolaza|Uruguai": {
+"aw": 1,
+"b": 1962,
+"cap": 6,
+"gol": 0,
+"nat": [
+"Uruguai"
+],
+"q": "Q1366132",
+"sl": 17
+},
 "libertadores|Santos|Brasil": {
 "aw": 0,
 "b": null,
@@ -17538,6 +17645,18 @@
 ],
 "q": "Q318195",
 "sl": 37
+},
+"libertadores|Sergio Órteman|Uruguai": {
+"aw": 0,
+"b": 1978,
+"cap": null,
+"gol": null,
+"nat": [
+"Paraguai",
+"Uruguai"
+],
+"q": "Q1751471",
+"sl": 10
 },
 "libertadores|Tarciso|Brasil": {
 "aw": 0,
@@ -17605,6 +17724,17 @@
 "q": "Q1353800",
 "sl": 41
 },
+"libertadores|Tomás Rolan|Uruguai": {
+"aw": 0,
+"b": 1936,
+"cap": null,
+"gol": null,
+"nat": [
+"Uruguai"
+],
+"q": "Q10383124",
+"sl": 4
+},
 "libertadores|Toninho Cerezo|Brasil": {
 "aw": 0,
 "b": 1955,
@@ -17615,6 +17745,17 @@
 ],
 "q": "Q552917",
 "sl": 46
+},
+"libertadores|Venancio Ramos|Uruguai": {
+"aw": 0,
+"b": 1959,
+"cap": 7,
+"gol": 2,
+"nat": [
+"Uruguai"
+],
+"q": "Q977220",
+"sl": 16
 },
 "libertadores|Vicente Pernía|Argentina": {
 "aw": 0,

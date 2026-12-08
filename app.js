@@ -1,11 +1,12 @@
 // Acabou o dinheiro? — interface e sincronização
 import * as E from './engine.js';
-import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf } from './db.js';
+import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf, loadBase, baseReady, onBaseLoaded } from './db.js';
 import { openChannel, ONLINE, track } from './net.js';
 import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js';
 import { resultImage } from './share.js';
 import { rulesHTML } from './rules.js';
-import { jerseySVG } from './kits.js';
+import { jerseySVG, crestColors } from './kits.js';
+import { STADIUMS } from './estadios.js';
 import { specialIcon } from './traits.js';
 import { createViewer } from './match.js';
 import { CRESTS, CREST_GROUPS, crestSrc, validCrest, crestsFor, crestGroupsFor } from './escudos.js';
@@ -42,6 +43,8 @@ const hostNow = () => Date.now() + offset;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), 2200); }
 function strip(s) { return JSON.parse(JSON.stringify(s, (k, v) => k === '_ai' ? undefined : v)); }
 function genCode() { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let c = ''; for (let i = 0; i < 5; i++) c += a[Math.floor(Math.random() * a.length)]; return c; }
+// cores do clube do escudo ({p, s}) ou null
+const kitOf = t => t && t.crest && CRESTS[t.crest] ? crestColors(t.crest, CRESTS[t.crest].n) : null;
 const tn = id => { const t = teamById(id); return t ? `${t.crest ? mark(t) : `<span style="color:${t.color}">●</span>`} ${esc(t.name)}` : '<span style="color:var(--muted)">folga</span>'; };
 // escudo do clube escolhido pelo técnico (ou a bolinha da cor do time, se não escolheu)
 const mark = (t, px = 16) => t && t.crest && CRESTS[t.crest] ? `<img class="crest" src="${crestSrc(t.crest)}" width="${px}" height="${px}" alt="${esc(CRESTS[t.crest].n)}" title="${esc(CRESTS[t.crest].n)}" loading="lazy">` : `<i class="dot" style="background:${t ? t.color : 'var(--muted)'}${px > 16 ? `;width:${px - 8}px;height:${px - 8}px` : ''}"></i>`;
@@ -186,27 +189,37 @@ function takeCrest(t, id) {
   id = validCrest(id, state.settings.base); if (!id) return 'Esse escudo não é deste modo';
   const dono = state.teams.find(x => x !== t && x.crest === id);
   if (dono) return `${CRESTS[id].n} já é de ${dono.coach}`;
-  t.crest = id; t.prefs = { ...(t.prefs || {}), [state.settings.base]: id }; return null;
+  t.crest = id; t.prefs = { ...(t.prefs || {}), [state.settings.base]: id }; nameFromCrest(t); return null;
 }
+// o time se chama como o clube (ou a seleção) que ele representa
+function nameFromCrest(t) { t.name = t.crest && CRESTS[t.crest] ? CRESTS[t.crest].n : 'Time de ' + t.coach; if (t.bot) t.pers = E.clubPersona(t.crest, CRESTS[t.crest], t.pers); }
 // todo técnico humano tem escudo: o preferido dele neste modo, se estiver livre; senão, um livre sorteado
 const prefOf = (t, base) => { const pr = t.prefs || {}; return validCrest(pr[base], base) || (base === 'libertadores' ? validCrest(pr.brasileirao, base) : null); };
 function giveCrest(t) {
-  if (t.bot) return;
-  const base = state.settings.base, pref = prefOf(t, base);
+  const base = state.settings.base, pref = t.bot ? null : prefOf(t, base);
   const livre = id => !state.teams.some(x => x !== t && x.crest === id);
-  if (t.crest && validCrest(t.crest, base) && livre(t.crest)) return;
-  if (pref && validCrest(pref, base) && livre(pref)) { t.crest = pref; return; }
+  if (t.crest && validCrest(t.crest, base) && livre(t.crest)) return nameFromCrest(t);
+  if (pref && validCrest(pref, base) && livre(pref)) { t.crest = pref; return nameFromCrest(t); }
   const op = crestsFor(base).filter(livre);
   if (op.length) t.crest = op[Math.floor(Math.random() * op.length)]; else delete t.crest;
+  nameFromCrest(t);
 }
 // troca de modo na sala: refaz os escudos (preferidos primeiro, sorteio para quem ficou sem)
 function regiveCrests() {
   const base = state.settings.base, hum = state.teams.filter(t => !t.bot), antes = new Map(hum.map(t => [t, t.crest]));
-  hum.forEach(t => delete t.crest);
+  state.teams.forEach(t => delete t.crest);
   // 1) o favorito do modo; 2) o escudo atual, se também vale no modo novo; 3) sorteio
   hum.forEach(t => { const pref = prefOf(t, base); if (pref && !state.teams.some(x => x.crest === pref)) t.crest = pref; });
   hum.forEach(t => { const c = antes.get(t); if (!t.crest && validCrest(c, base) && !state.teams.some(x => x.crest === c)) t.crest = c; });
   hum.forEach(giveCrest);
+  state.teams.filter(t => t.bot).forEach(giveCrest); // bots pegam os clubes que sobraram
+}
+// bot novo: técnico com nome de bot e um clube real livre deste modo
+function addBot() {
+  const usados = state.teams.map(t => t.coach), opt = E.BOT_NAMES.find(([, c]) => !usados.includes(c)); if (!opt) return null;
+  const used = state.teams.map(x => x.color), idx = E.COLORS.findIndex(c => !used.includes(c));
+  const t = E.mkTeam('bot-' + Math.random().toString(36).slice(2, 7), opt[1], '', true, Math.max(0, idx));
+  state.teams.push(t); giveCrest(t); return t;
 }
 function note(id, msg) { state.notes = state.notes || {}; state.notes[id] = { m: msg, at: Date.now() }; }
 let lastNoteAt = 0;
@@ -239,10 +252,10 @@ function handleAction(a) {
       if (!t) {
         if (state.phase !== 'lobby' || state.teams.length >= state.settings.max) { heartbeat(); return; }
         const used = state.teams.map(x => x.color); const idx = E.COLORS.findIndex(c => !used.includes(c));
-        const nt = E.mkTeam(a.id, String(a.name || 'Técnico').slice(0, 18), String(a.team || '').slice(0, 22), false, Math.max(0, idx));
+        const nt = E.mkTeam(a.id, String(a.name || 'Técnico').slice(0, 18), '', false, Math.max(0, idx));
         nt.via = ['lista', 'codigo', 'link'].includes(a.via) ? a.via : 'codigo';
         nt.prefs = cleanPrefs(a.crests); state.teams.push(nt); state.seen[a.id] = now; giveCrest(nt);
-      } else if (state.phase === 'lobby') { t.coach = String(a.name || t.coach).slice(0, 18); if (a.team) t.name = String(a.team).slice(0, 22); t.prefs = { ...cleanPrefs(a.crests), ...(t.prefs || {}) }; giveCrest(t); }
+      } else if (state.phase === 'lobby') { t.coach = String(a.name || t.coach).slice(0, 18); t.prefs = { ...cleanPrefs(a.crests), ...(t.prefs || {}) }; giveCrest(t); }
       publish(); break;
     }
     case 'crest': if (t && state.phase === 'lobby') {
@@ -329,7 +342,7 @@ async function ensureLobby() {
 /* ---------- criar / entrar ---------- */
 function readNames() {
   const n = ($('#f-name') || {}).value, t = ($('#f-team') || {}).value;
-  me.name = (n || '').trim().slice(0, 18); me.team = (t || '').trim().slice(0, 22); saveMe();
+  me.name = (n || '').trim().slice(0, 18); saveMe();
   if (!me.name) { toast('Digite seu nome'); $('#f-name') && $('#f-name').focus(); return false; }
   return true;
 }
@@ -338,7 +351,7 @@ async function createRoom() {
   code = genCode();
   const s = ui.settings;
   const settings = { budget: +s.budget, max: +s.max, format: s.format, speed: s.speed, hideOvr: s.hide === '1', pub: s.pub === '1', base: s.base, order: s.order, trades: s.trades === '1', chem: s.chem === '1', cards: s.cards === '1' };
-  setBase(settings.base);
+  setBase(settings.base); await loadBase(settings.base);
   state = E.newRoomState(code, me, settings); state.creatorId = me.id; isHost = true; state.teams[0].prefs = { ...me.crests }; giveCrest(state.teams[0]);
   try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); state = null; isHost = false; return; }
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
@@ -365,7 +378,8 @@ async function joinRoom(c, auto, via) {
       const sv = pendingResume; pendingResume = null;
       if (state) { ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, crests: me.crests }); toast('A sala continuou com outro anfitrião'); return; }
       state = sv; setBase(sv.settings && sv.settings.base); isHost = true; const n = Date.now(); state.seen = {}; state.teams.forEach(t => state.seen[t.id] = n);
-      try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {} startHostLoops(); publish();
+      try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {}
+      loadBase(sv.settings && sv.settings.base).then(() => { startHostLoops(); publish(); });
     }, 2500);
     return;
   }
@@ -384,13 +398,21 @@ function leaveRoom() {
 /* ---------- render principal ---------- */
 // cor de destaque do tema atual (muda com o modo)
 const themeGold = () => { try { return getComputedStyle(document.body).getPropertyValue('--gold').trim() || '#ffc833'; } catch (e) { return '#ffc833'; } };
+// destaque discreto da tela do técnico nas cores do clube dele (faixa no topo); nunca usado para indicar estado
+function clubAccent() {
+  const k = state && me ? kitOf(state.teams.find(t => t.id === me.id)) : null;
+  if (k) { document.body.style.setProperty('--club', k.p); document.body.style.setProperty('--club2', k.s); document.body.classList.add('has-club'); }
+  else document.body.classList.remove('has-club');
+}
 function render() {
+  clubAccent();
   updateBadge();
   document.body.dataset.view = state ? state.phase : 'home';
   if (state) checkNote();
   if ($('#cr-grid')) { if (state && state.phase === 'lobby') fillCrests(); else $('#modal').innerHTML = ''; }
   setBase(state ? state.settings && state.settings.base : ui.settings.base);
   if (!state) return renderHome();
+  if (!baseReady(state.settings.base)) { if (view !== 'loading') { view = 'loading'; app.innerHTML = '<div class="panel" style="margin-top:30px;text-align:center"><h2>Carregando jogadores…</h2></div>'; } return; }
   // elenco fechado (vale também quando a última compra encerra o leilão)
   const mt0 = myTeam();
   if (mt0 && (state.phase === 'auction' || state.phase === 'lineup')) {
@@ -429,23 +451,7 @@ const ICON = {
   book: SVG('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h5"/>'),
 };
 const miniCard = t => `<span class="mini-card">${t}</span>`;
-/* ---------- jogo solo e desafio do dia ---------- */
-const DAILY_MODES = ['copa', 'europa', 'brasileirao', 'libertadores'];
-// dia no horário de Brasília (o desafio vira à meia-noite para todo mundo)
-function dayKey(off = 0) { const d = new Date(Date.now() - 3 * 3600e3 + off * 86400e3); return d.toISOString().slice(0, 10); }
-const dayNo = k => Math.round(Date.parse(k + 'T00:00:00Z') / 86400e3);
-const dailyMode = k => DAILY_MODES[dayNo(k) % DAILY_MODES.length];
-const dailyNo = k => dayNo(k) - dayNo('2026-11-28') + 1;
-function dailyRec() { let r = null; try { r = JSON.parse(localStorage.getItem('acabou-diario') || 'null'); } catch (e) {} return r || { streak: 0, best: 0, last: null, wins: 0, days: {} }; }
-function saveDaily(res) {
-  const r = dailyRec(); if (r.days[res.day]) return r.days[res.day];
-  r.days[res.day] = res;
-  r.streak = r.last === dayKey(-1) || r.last === res.day ? r.streak + (r.last === res.day ? 0 : 1) : 1;
-  r.last = res.day; r.best = Math.max(r.best, r.streak); if (res.pos === 1) r.wins++;
-  const keys = Object.keys(r.days).sort(); while (keys.length > 60) delete r.days[keys.shift()];
-  try { localStorage.setItem('acabou-diario', JSON.stringify(r)); } catch (e) {}
-  return res;
-}
+/* ---------- jogo solo ---------- */
 const SOLO_BOTS = 7;
 function soloRec() { let r = null; try { r = JSON.parse(localStorage.getItem('acabou-solo') || 'null'); } catch (e) {} return r || { rooms: [], modes: {} }; }
 function saveSolo(room, mode, pos) {
@@ -459,41 +465,26 @@ function soloLine(mode) {
   const m = soloRec().modes[mode]; if (!m) return 'Primeira vez? O leilão é rápido: cada lote tem poucos segundos. Lance com coragem!';
   return `Seu recorde em ${MODES[mode].name}: ${m.tit} ${m.tit === 1 ? 'título' : 'títulos'} em ${m.j} ${m.j === 1 ? 'partida' : 'partidas'}${m.tit ? '' : ` · melhor posição: ${m.best}º`}`;
 }
-function untilMidnight() { const ms = 86400e3 - ((Date.now() - 3 * 3600e3) % 86400e3); const h = Math.floor(ms / 3600e3), mi = Math.floor(ms % 3600e3 / 60e3); return h ? `${h}h ${mi}min` : `${mi}min`; }
-async function startSolo(daily) {
-  const nm = ($('#f-name') || {}).value, tm = ($('#f-team') || {}).value;
-  if (nm != null) { me.name = nm.trim().slice(0, 18); me.team = (tm || '').trim().slice(0, 22); saveMe(); }
-  const day = dayKey();
+async function startSolo() {
+  const nm = ($('#f-name') || {}).value;
+  if (nm != null) { me.name = nm.trim().slice(0, 18); saveMe(); }
   const s = ui.settings;
-  const settings = daily
-    ? { budget: 100, max: SOLO_BOTS + 1, format: 'liga', speed: 'rapido', hideOvr: false, pub: false, base: dailyMode(day), order: 'livre', trades: false, chem: false, cards: true }
-    : { budget: 100, max: SOLO_BOTS + 1, format: 'liga', speed: 'rapido', hideOvr: false, pub: false, base: s.base, order: 'livre', trades: false, chem: false, cards: true };
-  code = genCode(); setBase(settings.base);
-  state = E.newRoomState(code, { id: me.id, name: me.name || 'Você', team: me.team || (me.name ? '' : 'Meu Time FC') }, settings);
+  const settings = { budget: 100, max: SOLO_BOTS + 1, format: 'liga', speed: 'rapido', hideOvr: false, pub: false, base: s.base, order: 'livre', trades: false, chem: false, cards: true };
+  code = genCode(); setBase(settings.base); await loadBase(settings.base);
+  state = E.newRoomState(code, { id: me.id, name: me.name || 'Você', team: '' }, settings);
   state.creatorId = me.id; state.solo = true; isHost = true; state.teams[0].prefs = { ...me.crests }; giveCrest(state.teams[0]);
-  if (daily) { state.daily = day; state.rs = E.seedOf('acabou-o-dinheiro-' + day); }
-  E.withSeed(state, () => {
-    E.shuffle(E.BOT_NAMES.slice()).slice(0, SOLO_BOTS).forEach(([team, coach], i) =>
-      state.teams.push(E.mkTeam('bot-' + Math.random().toString(36).slice(2, 7), coach, team, true, i + 1)));
-  });
+  for (let i = 0; i < SOLO_BOTS; i++) addBot();
   try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); state = null; isHost = false; return; }
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
   try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {}
   if (!guideSeen()) await new Promise(res => showGuide(res));
   E.startAuction(state); window.scrollTo(0, 0);
   startHostLoops(); publish();
-  track(daily ? 'desafio_iniciado' : 'solo_iniciado', { sala: code, base: settings.base, dia: daily ? day : null, anfitriao: me.name });
+  track('solo_iniciado', { sala: code, base: settings.base, anfitriao: me.name });
 }
-function dailyCardHTML() {
-  const k = dayKey(), m = MODES[dailyMode(k)], r = dailyRec(), done = r.days[k];
-  const streak = r.last === k || r.last === dayKey(-1) ? r.streak : 0;
-  const sub = done ? `${done.grid ? done.grid + '<br>' : ''}${done.posTxt} · ${done.w}V ${done.e}E ${done.d}D · próximo em ${untilMidnight()}` : `${m.name}: mesmo pote e mesmos rivais para todo mundo hoje`;
-  return `<button class="daily ${done ? 'done' : ''}" id="daily"><img src="${m.icon}" alt="" width="44" height="44"><span class="tx"><b>Desafio do dia #${dailyNo(k)}</b><small>${sub}</small></span><span class="streak" title="Dias seguidos jogando o desafio">🔥 ${streak}</span></button>`;
-}
-
 function renderHome() {
   view = 'home';
-  const modeSeg = seg('base', Object.entries(MODES).map(([k, m]) => [k, m.name, `<img src="${m.icon}" alt="" width="46" height="46">`, m.desc]), 'tiles modes');
+  const modeSeg = seg('base', Object.entries(MODES).map(([k, m]) => [k, m.name, `<img class="mlogo" src="${m.icon}" alt="" width="46" height="46">`, m.desc]), 'tiles modes');
   app.innerHTML = `
   <div class="hero">
     <div>
@@ -507,7 +498,6 @@ function renderHome() {
       <div class="field">${modeSeg}</div>
       <button class="cta" id="solo">Jogar agora</button>
       <div class="solo-rec" id="solo-rec">${soloLine(ui.settings.base)}</div>
-      ${dailyCardHTML()}
     </div>
   </div>
   <div class="setup">
@@ -516,7 +506,6 @@ function renderHome() {
       <div class="lead">Crie uma sala e mande o código. Você vira o anfitrião: deixe esta aba aberta até o fim da partida.</div>
       <div class="grid2">
         <div class="field"><label>Seu nome</label><input type="text" id="f-name" maxlength="18" placeholder="Ex.: Marcos" value="${esc(me.name)}"></div>
-        <div class="field"><label>Nome do time</label><input type="text" id="f-team" maxlength="22" placeholder="Ex.: Belford Roxo FC" value="${esc(me.team)}"></div>
       </div>
       ${!ONLINE ? `<div class="banner-info">Modo local: o servidor ainda não foi configurado, então a sala só funciona entre abas deste navegador. Dá para testar contra bots normalmente.</div>` : ''}
       <div class="field"><label>Modo</label>${modeSeg}</div>
@@ -558,8 +547,7 @@ function renderHome() {
     if (k === 'base') { setBase(b.dataset.v); $('#solo-rec').textContent = soloLine(b.dataset.v); }
   }));
   $('#f-max').onchange = e => ui.settings.max = e.target.value;
-  $('#solo').onclick = () => startSolo(false);
-  $('#daily').onclick = () => startSolo(true);
+  $('#solo').onclick = () => startSolo();
   $('#create').onclick = createRoom;
   $('#join').onclick = () => joinRoom($('#f-code').value, false, 'codigo');
   $('#f-code').addEventListener('keydown', e => { if (e.key === 'Enter') joinRoom($('#f-code').value, false, 'codigo'); });
@@ -631,10 +619,10 @@ function renderLobby() {
     </div>`).join('');
   app.querySelectorAll('[data-kick]').forEach(b => b.onclick = () => { state.teams = state.teams.filter(t => t.id !== b.dataset.kick); publish(); });
   // modo da sala: o anfitrião pode trocar enquanto o leilão não começa (no Desafio do dia o modo é fixo)
-  const canMode = isHost && !state.daily;
+  const canMode = isHost;
   $('#lobmode').innerHTML = `<div class="lobmode ${canMode ? '' : 'ro'}">${Object.entries(MODES).filter(([k]) => canMode || k === s.base).map(([k, m]) =>
-    `<button data-mode="${k}" class="${k === s.base ? 'on' : ''}" ${canMode ? '' : 'disabled'}><img src="${m.icon}" alt="" width="26" height="26"><b>${esc(m.name)}</b></button>`).join('')}</div>
-    ${canMode ? '' : `<div class="lead" style="margin:6px 0 0">${state.daily ? 'O Desafio do dia tem modo fixo.' : 'Só o anfitrião troca o modo.'}</div>`}`;
+    `<button data-mode="${k}" class="${k === s.base ? 'on' : ''}" ${canMode ? '' : 'disabled'}><img class="mlogo" src="${m.icon}" alt="" width="26" height="26"><b>${esc(m.name)}</b></button>`).join('')}</div>
+    ${canMode ? '' : '<div class="lead" style="margin:6px 0 0">Só o anfitrião troca o modo.</div>'}`;
   if (canMode) app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
     const v = b.dataset.mode; if (v === state.settings.base || !MODES[v] || state.phase !== 'lobby') return;
     state.settings.base = v; setBase(v); regiveCrests(); publish(); renderLobby();
@@ -647,12 +635,8 @@ function renderLobby() {
     hc.innerHTML = `<button class="ghost" id="addbot" ${state.teams.length >= s.max || bots >= 8 ? 'disabled' : ''}>+ Adicionar bot</button>
       <button class="gold" id="startA" ${state.teams.length < 2 ? 'disabled' : ''}>Começar o leilão</button>
       ${state.teams.length < 2 ? '<span class="lead" style="margin:0;align-self:center">Precisa de pelo menos 2 técnicos (pode ser bot).</span>' : ''}`;
-    $('#addbot').onclick = () => {
-      const usedN = state.teams.map(t => t.name); const opt = E.BOT_NAMES.find(([n]) => !usedN.includes(n)); if (!opt) return;
-      const used = state.teams.map(x => x.color); const idx = E.COLORS.findIndex(c => !used.includes(c));
-      state.teams.push(E.mkTeam('bot-' + Math.random().toString(36).slice(2, 7), opt[1], opt[0], true, idx)); publish();
-    };
-    $('#startA').onclick = () => { if (state.teams.length < 2) return; E.startAuction(state); publish(); track('leilao_iniciado', { sala: code, base: state.settings.base, tecnicos: state.teams.length, humanos: state.teams.filter(t => !t.bot).length, quem: whoPlays() }); };
+    $('#addbot').onclick = () => { if (addBot()) publish(); };
+    $('#startA').onclick = async () => { if (state.teams.length < 2) return; await loadBase(state.settings.base); E.startAuction(state); publish(); track('leilao_iniciado', { sala: code, base: state.settings.base, tecnicos: state.teams.length, humanos: state.teams.filter(t => !t.bot).length, quem: whoPlays() }); };
   } else hc.innerHTML = `<span class="lead" style="margin:0">Aguardando o anfitrião começar o leilão…</span>`;
   if (mt) {
     const cr = mt.crest && CRESTS[mt.crest], sel = s.base === 'copa';
@@ -690,7 +674,7 @@ function pitchHTML(lineup, formation, o) {
     const p = P(id); const lv = E.fitLevel(p, s.pos);
     const sub = o.prices ? (o.prices[id] != null ? fmt(o.prices[id]) : '') : '';
     return `<div class="fslot ${lv} ${o.click ? 'click' : ''} ${o.sel === i ? 'sel' : ''}" data-i="${i}" style="left:${s.x}%;bottom:${s.y}%">
-      <div class="sp">${E.POS_PT[s.pos]}${p.p !== s.pos ? ' · ' + posLabel(p) : ''}${o.ovr ? ' · ' + p.o : ''}</div><div class="sn">${esc(dn(p))}</div>${sub ? `<div class="sv">${sub}</div>` : ''}${p.pen ? '<div class="sv pen">fora de ritmo</div>' : ''}${ch && ch.bonus[i] ? `<div class="chb">🔗+${ch.bonus[i]}</div>` : ''}</div>`;
+      <span class="sft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><div class="sp">${E.POS_PT[s.pos]}${p.p !== s.pos ? ' · ' + posLabel(p) : ''}${o.ovr ? ' · ' + p.o : ''}</div><div class="sn">${esc(dn(p))}</div>${sub ? `<div class="sv">${sub}</div>` : ''}${p.pen ? '<div class="sv pen">fora de ritmo</div>' : ''}${ch && ch.bonus[i] ? `<div class="chb">🔗+${ch.bonus[i]}</div>` : ''}</div>`;
   }).join('')}</div>`;
 }
 function previewAssign(team) {
@@ -712,7 +696,7 @@ function cardHTML(p, hide, scout) {
   const rep = scout ? `<div class="pc-scout"><b>🕵️ Relatório do olheiro</b>${p.p === 'GK' ? '<span>Goleiro: o overall é o que conta</span>' : `<div class="ps-grid">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i>${p.s[i]}</span>`).join('')}</div>`}</div>` : '';
   return `<div class="pcard ${tier}">${rep}
     <div class="pc-head"><div><div class="pc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="pc-pos">${posLabel(p)}</div></div><div class="pc-nat">${flagImg(p)}<span>${esc(p.c)}</span></div></div>
-    <div class="pc-shirt">${jerseySVG(p.t, p.n)}</div>
+    <div class="pc-shirt${p.ft ? ' has-ft' : ''}" data-ft>${jerseySVG(p.t, p.n)}${p.ft ? `<div class="pc-photo">${fotoImg(p, 330, '')}</div>` : ''}</div>
     <div class="pc-name">${esc(p.n)}</div>
     ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
     ${p.x || E.habOf(p) ? spBlock(p) : '<div class="pc-traits"></div>'}
@@ -754,6 +738,10 @@ function fitCard(root) {
 }
 let lastCardNo = -1;
 const flagImg = p => p.f ? `<img class="flag" src="flags/${p.f}.svg" alt="" width="28" height="21">` : '';
+// foto do jogador (Wikimedia Commons, licença livre; créditos em creditos.html). Se não carregar, some e fica a camisa/iniciais.
+const fotoURL = (p, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.ft)}?width=${w}`;
+const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
+const ini = p => esc(dn(p).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase());
 function renderAuction() {
   if (view !== 'auction') {
     view = 'auction'; lastStampKey = ''; lastCardNo = -1; ui.asel = null;
@@ -1048,7 +1036,7 @@ function renderTrades() {
 function mkCard(id, mt) {
   const p = P(id), pr = E.freePrice(state, id), [t1, t2] = tiersOf(state.settings.base), tier = p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
   const h = E.HAB[E.habOf(p)], sp = p.x ? `${p.xi} ${esc(p.x)}` : h ? `${h.i} ${esc(h.n)}` : '';
-  return `<div class="mcard ${tier}"><div class="mc-top"><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
+  return `<div class="mcard ${tier}"><div class="mc-top"><span class="mc-ft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
     <div class="mc-name">${esc(dn(p))}</div><div class="mc-club">${esc(p.t)}</div>${sp ? `<div class="mc-sp">${sp}</div>` : '<div class="mc-sp none"></div>'}
     <div class="mc-foot"><span class="mc-price">${fmt(pr)}</span>${mt ? `<button class="gold" data-sign="${id}" ${mt.budget < pr ? 'disabled' : ''}>Contratar</button>` : ''}</div></div>`;
 }
@@ -1421,7 +1409,7 @@ function renderLive(force) {
       <div>
         <div class="panel live-panel">
           <div class="sboard"><div class="sb-team" id="sb-h"></div><div class="sb-mid"><div class="sb-score" id="sb-score">0 × 0</div><div class="sb-clock" id="sb-clock">0'</div></div><div class="sb-team" id="sb-a"></div></div>
-          <canvas id="pitch2d" class="pitch2d"></canvas>
+          <div class="sb-venue" id="sb-venue"></div><div class="tv-wrap"><canvas id="pitch2d" class="pitch2d"></canvas><div class="plantao" id="lv-plantao" hidden></div></div>
           <div class="pens-live" id="pens-live"></div>
           <div class="chips-m" id="lv-matches"></div>
           ${reactBar()}
@@ -1445,10 +1433,20 @@ function renderLive(force) {
   app.querySelectorAll('[data-sp]').forEach(b => b.classList.toggle('on', +b.dataset.sp === cup.live.speed));
   if ($('#lv-speed')) $('#lv-speed').textContent = 'Ritmo: ' + (E.LIVE_LABEL[cup.live.speed] || cup.live.speed + 'x');
   const wm = ms.find(m => m.h + '|' + m.a === ui.watch) || ms[0];
-  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); }
+  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state, { h: kitOf(teamById(wm.h)), a: kitOf(teamById(wm.a)) }); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); [['#sb-h', wm.h], ['#sb-a', wm.a]].forEach(([sel, id]) => { const k = kitOf(teamById(id)); $(sel).style.cssText = k ? `--tc:${k.p};--ts:${k.s}` : ''; }); const est = STADIUMS[(teamById(wm.h) || {}).crest]; $('#sb-venue').textContent = est ? '🏟️ ' + est : ''; }
   liveTick(true);
 }
 // chamado a cada quadro durante a rodada ao vivo
+// plantão de TV: gol em outro jogo aparece numa tarja por cima da transmissão
+let plantaoT = 0;
+function plantao(m, e, min) {
+  const el = $('#lv-plantao'); if (!el) return;
+  const [a, b] = scoreAt(m, min), t = teamById(e.s === 'h' ? m.h : m.a), k = kitOf(t);
+  el.style.cssText = k ? `--tc:${k.p};--ts:${k.s}` : '';
+  el.innerHTML = `<b class="pl-tag">🚨 Plantão</b><span class="pl-txt">${minTxt(e.m)} Gol do <b>${esc(t.name)}</b>: ${esc(P(e.p).n)} · ${tn(m.h)} <b>${a} × ${b}</b> ${tn(m.a)}</span>`;
+  el.hidden = false; el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
+  clearTimeout(plantaoT); plantaoT = setTimeout(() => { el.hidden = true; }, 4500);
+}
 function liveTick(force) {
   if (view !== 'live' || !state.cup || !state.cup.live) return;
   const l = state.cup.live, now = hostNow(), min = E.liveMinute(l, now), ht = E.isHalftime(l, now);
@@ -1474,6 +1472,7 @@ function liveTick(force) {
   const prev = lastNotif < 0 ? -1 : lastNotif / 4; lastNotif = step;
   ms.forEach(m => m.ev.forEach(e => {
     if (e.m > min || e.m <= prev) return;
+    if (prev >= 0 && e.t === 'gol' && m !== wm) plantao(m, e, min);
     if (prev >= 0 && e.t === 'gol') toast((m === wm ? '⚽ ' : '⚽ ') + `${minTxt(e.m)} ${P(e.p).n} (${teamById(e.s === 'h' ? m.h : m.a).name})${e.kind !== 'jogada' ? ' ' + KIND[e.kind] : ''}`);
     if (prev >= 0 && e.t === 'penperdido') toast(`🧤 ${P(e.gk).n} pega pênalti!`);
     if (prev >= 0 && e.t === 'gol' && myTeam() && teamById(e.s === 'h' ? m.h : m.a) === myTeam()) buzz([100, 60, 100, 60, 200]);
@@ -1604,13 +1603,11 @@ function renderEnd() {
   const link = location.origin + location.pathname;
   let txt;
   if (state.solo && mt) {
-    const daily = state.daily ? saveDaily({ day: state.daily, pos: myPos, posTxt: posTxt(myPos), w: W, e: D, d: L, grid, ovr: +E.teamOvr(state, mt).toFixed(1) }) : null;
     saveSolo(code, state.settings.base, myPos);
-    const r = dailyRec(); const bst = mt.squad.filter(id => !P(id).base).sort((a, b) => mt.paid[b] - mt.paid[a])[0];
-    txt = (state.daily ? `💸 Acabou o dinheiro? · Desafio #${dailyNo(state.daily)} (${BASE_NAMES[state.settings.base]})\n` : `💸 Acabou o dinheiro? · ${BASE_NAMES[state.settings.base]}\n`)
+    const bst = mt.squad.filter(id => !P(id).base).sort((a, b) => mt.paid[b] - mt.paid[a])[0];
+    txt = `💸 Acabou o dinheiro? · ${BASE_NAMES[state.settings.base]} · ${mt.name}\n`
       + `${myPos === 1 ? '🏆 CAMPEÃO' : myPos <= 3 ? ['🥈', '🥉'][myPos - 2] + ' ' + posTxt(myPos) : '📉 ' + posTxt(myPos)} · ${W}V ${D}E ${L}D\n${grid}\n`
       + `OVR ${E.teamOvr(state, mt).toFixed(1)} · ${mt.formation}${bst != null ? ' · 💰 ' + dn(P(bst)) + ' por R$ ' + mt.paid[bst] : ''}\n`
-      + (state.daily && daily && daily.day === state.daily && r.streak > 1 ? `🔥 ${r.streak} dias seguidos\n` : '')
       + `Consegue melhor? ${link}`;
     $('#e-share').value = txt;
   } else {
@@ -1750,21 +1747,21 @@ $('#mute-btn').onclick = () => { setMuted(!isMuted()); syncMute(); if (!isMuted(
 syncMute();
 function askName(cb) {
   $('#modal').innerHTML = `<div class="modal"><div class="inner" style="max-width:480px">
-    <h2 style="margin-bottom:6px">Bem-vindo à sala</h2><div class="lead">Como você quer aparecer para os outros técnicos?</div>
+    <h2 style="margin-bottom:6px">Bem-vindo à sala</h2><div class="lead">Diga seu nome de técnico. Na sala, você escolhe o clube que vai representar.</div>
     <div class="field"><label>Seu nome</label><input type="text" id="m-name" maxlength="18" placeholder="Ex.: Marcos" value="${esc(me.name)}"></div>
-    <div class="field"><label>Nome do time</label><input type="text" id="m-team" maxlength="22" placeholder="Ex.: Belford Roxo FC" value="${esc(me.team)}"></div>
     <button class="cta" id="m-go">Entrar na sala</button></div></div>`;
-  const go = () => { const n = $('#m-name').value.trim(); if (!n) { toast('Digite seu nome'); return; } me.name = n.slice(0, 18); me.team = $('#m-team').value.trim().slice(0, 22); saveMe(); $('#modal').innerHTML = ''; cb(); };
+  const go = () => { const n = $('#m-name').value.trim(); if (!n) { toast('Digite seu nome'); return; } me.name = n.slice(0, 18); saveMe(); $('#modal').innerHTML = ''; cb(); };
   $('#m-go').onclick = go; $('#m-name').focus();
   $('#modal').querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') go(); }));
 }
 fillMail();
+onBaseLoaded(() => { if (state) render(); });
 
 /* ---------- início ---------- */
 const q = new URLSearchParams(location.search).get('sala');
 let resumeHost = false; try { const sv = JSON.parse(localStorage.getItem('acabou-host-' + String(q || '').toUpperCase()) || 'null'); resumeHost = !!(sv && sv.hostId === me.id); } catch (e) {}
 const qPlay = new URLSearchParams(location.search).get('jogar');
-if (!q && qPlay != null) { if (MODES[qPlay]) ui.settings.base = qPlay; try { history.replaceState(null, '', location.pathname); } catch (e) {} render(); startSolo(qPlay === 'diario'); }
+if (!q && qPlay != null) { if (MODES[qPlay]) ui.settings.base = qPlay; try { history.replaceState(null, '', location.pathname); } catch (e) {} render(); startSolo(); }
 else if (q && resumeHost) joinRoom(q, true);
 else if (q) { render(); askName(() => joinRoom(q, true)); }
 else render();

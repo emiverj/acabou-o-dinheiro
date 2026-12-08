@@ -6,11 +6,14 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
 const shortName = n => { const p = String(n).split(' '); return p.length > 1 ? p.slice(-1)[0] : n; };
 
+function rgb(hex) { const n = parseInt(String(hex).slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+const dist = (a, b) => { const x = rgb(a), y = rgb(b); return Math.hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]); };
+const ink = hex => light(hex) > 0.6 ? '#111' : '#fff';
 function light(hex) { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16 & 255) + 0.587 * (n >> 8 & 255) + 0.114 * (n & 255)) / 255; }
 
 export function createViewer(canvas) {
   const ctx = canvas.getContext('2d');
-  let M = null, st = null, H = null, A = null, seed = 1, dpr = 1, W = 0, Hh = 0;
+  let M = null, st = null, H = null, A = null, seed = 1, dpr = 1, W = 0, Hh = 0, KH = null, KA = null, trail = [], lastMin = -1;
 
   function resize() {
     dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -24,7 +27,7 @@ export function createViewer(canvas) {
       const depth = s.y / 100, lat = s.x / 100;
       const x = side === 'h' ? 0.045 + 0.47 * depth : 0.955 - 0.47 * depth;
       const y = side === 'h' ? lat : 1 - lat;
-      return { id: team.lineup[i], pos: s.pos, x, y };
+      return { id: team.lineup[i], pos: s.pos, x, y, n: i + 1 };
     });
   }
   // quem está com a bola em cada trecho de ~0,5 minuto
@@ -94,13 +97,14 @@ export function createViewer(canvas) {
     }
     const hp = teamPlayers('h', min, ball, atk === 'h'), ap = teamPlayers('a', min, ball, atk === 'a');
     const r = Math.max(5, Hh * 0.026);
-    const sameColor = Math.abs(light(H.color) - light(A.color)) < 0.12;
-    const drawTeam = (list, team, alt) => list.forEach(p => {
-      g.beginPath(); g.arc(px(p.x), py(p.y), p.pos === 'GK' ? r * 1.05 : r, 0, Math.PI * 2);
-      g.fillStyle = p.pos === 'GK' ? '#e8e8e8' : (alt ? '#ffffff' : team.color); g.fill();
-      g.lineWidth = 2 * dpr; g.strokeStyle = alt ? team.color : 'rgba(0,0,0,.55)'; g.stroke();
+    // camisas: cor principal do clube com a secundária no contorno e o número; goleiro de cinza-claro
+    const drawTeam = (list, k) => list.forEach(p => {
+      const gk = p.pos === 'GK', fill = gk ? '#e8e8e8' : k.p, rr = gk ? r * 1.05 : r;
+      g.beginPath(); g.arc(px(p.x), py(p.y), rr, 0, Math.PI * 2); g.fillStyle = fill; g.fill();
+      g.lineWidth = 2.2 * dpr; g.strokeStyle = gk ? k.p : (dist(k.s, k.p) < 60 ? 'rgba(0,0,0,.55)' : k.s); g.stroke();
+      if (r >= 7) { g.font = `800 ${Math.round(rr * 0.95)}px Archivo, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = gk ? '#111' : ink(fill); g.fillText(String(p.n), px(p.x), py(p.y) + rr * 0.06); g.textBaseline = 'alphabetic'; }
     });
-    drawTeam(hp, H, false); drawTeam(ap, A, sameColor);
+    drawTeam(hp, KH); drawTeam(ap, KA);
     // nome de quem conduz o lance
     if (ph.ev && !ht) {
       const list = atk === 'h' ? hp : ap; const who = list.find(p => p.id === ph.ev.p);
@@ -111,19 +115,40 @@ export function createViewer(canvas) {
       const list = e.s === 'h' ? hp : ap; const who = list.find(p => p.id === e.p); if (!who) return;
       g.fillStyle = e.t === 'amarelo' ? '#ffd400' : '#e0261b'; g.fillRect(px(who.x) + r * .6, py(who.y) - r * 2.2, r * .9, r * 1.25);
     });
+    // rastro da bola
+    if (ht || min < lastMin || min - lastMin > 1) trail = [];
+    if (min !== lastMin) { const L = trail[trail.length - 1]; if (L && Math.hypot(L.x - ball.x, L.y - ball.y) > 0.12) trail = []; trail.push({ x: ball.x, y: ball.y }); if (trail.length > 7) trail.shift(); lastMin = min; }
+    for (let i = 1; i < trail.length; i++) { g.beginPath(); g.moveTo(px(trail[i - 1].x), py(trail[i - 1].y)); g.lineTo(px(trail[i].x), py(trail[i].y)); g.strokeStyle = `rgba(255,255,255,${(i / trail.length * 0.45).toFixed(2)})`; g.lineWidth = r * 0.5 * (i / trail.length); g.lineCap = 'round'; g.stroke(); }
     // bola
     g.beginPath(); g.arc(px(ball.x), py(ball.y), r * 0.55, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 1.5 * dpr; g.strokeStyle = '#111'; g.stroke();
     // faixa de gol
     const goal = !ht && M.ev.find(e => e.t === 'gol' && min >= e.m && min < e.m + 0.6);
     if (goal) {
-      g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(0, py(.4), W, py(.2));
-      g.font = `400 ${Math.round(Hh * 0.11)}px Anton, Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffc833';
-      g.fillText('GOOOL!', px(.5), py(.5)); g.textBaseline = 'alphabetic';
+      // comemoração: confete nas cores do clube e faixa com o nome de quem marcou
+      const k = goal.s === 'h' ? KH : KA, tt = (min - goal.m) / 0.6;
+      for (let i = 0; i < 46; i++) {
+        const x0 = hash(seed, goal.m, i, 7), sp = 0.55 + hash(seed, goal.m, i, 8) * 0.8, y = -0.05 + tt * sp * 1.3 + hash(seed, i, 9) * 0.2 - 0.2;
+        if (y < -0.02 || y > 1.02) continue;
+        g.save(); g.translate(px(x0 + Math.sin(tt * 9 + i) * 0.015), py(y)); g.rotate(tt * 8 + i);
+        g.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? k.p : k.s; g.fillRect(-r * .35, -r * .18, r * .7, r * .36); g.restore();
+      }
+      g.globalAlpha = 0.88; g.fillStyle = k.p; g.fillRect(0, py(.38), W, py(.24)); g.globalAlpha = 1;
+      g.fillStyle = k.s; g.fillRect(0, py(.38), W, Math.max(2, py(.012))); g.fillRect(0, py(.62) - Math.max(2, py(.012)), W, Math.max(2, py(.012)));
+      g.font = `400 ${Math.round(Hh * 0.11)}px Anton, Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = ink(k.p);
+      g.fillText('GOOOL!', px(.5), py(.47));
+      const q = goal.p != null && getP(st, goal.p);
+      if (q) { g.font = `800 ${Math.round(Hh * 0.045)}px Archivo, sans-serif`; g.fillText(String(q.n).toUpperCase(), px(.5), py(.565)); }
+      g.textBaseline = 'alphabetic';
     }
     if (ht) { g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, py(.42), W, py(.16)); g.font = `400 ${Math.round(Hh * 0.08)}px Anton, Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText('INTERVALO', px(.5), py(.5)); g.textBaseline = 'alphabetic'; }
   }
   return {
-    setMatch(match, home, away, state) { M = match; H = home; A = away; st = state; seed = (String(home.id) + String(away.id)).split('').reduce((s, c) => s + c.charCodeAt(0), 0) % 997; },
+    // kits = { h: {p, s}, a: {p, s} } (cores dos escudos); sem escudo, a cor do time. Se as camisas forem parecidas, o visitante joga com a segunda cor.
+    setMatch(match, home, away, state, kits) {
+      if (M !== match) { trail = []; lastMin = -1; }
+      KH = (kits && kits.h) || { p: home.color, s: '#ffffff' }; KA = (kits && kits.a) || { p: away.color, s: '#ffffff' };
+      if (dist(KH.p, KA.p) < 90) KA = dist(KA.s, KH.p) >= 90 ? { p: KA.s, s: KA.p } : { p: light(KH.p) > 0.6 ? '#1b1b1b' : '#ffffff', s: KA.p };
+      M = match; H = home; A = away; st = state; seed = (String(home.id) + String(away.id)).split('').reduce((s, c) => s + c.charCodeAt(0), 0) % 997; },
     draw,
   };
 }
