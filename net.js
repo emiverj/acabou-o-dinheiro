@@ -5,13 +5,21 @@ export const ONLINE = !!(SUPABASE_URL && SUPABASE_ANON_KEY) && !new URLSearchPar
 let client = null;
 async function getClient() {
   if (client) return client;
-  const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/+esm');
   client = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { realtime: { params: { eventsPerSecond: 20 } } });
   return client;
 }
 
+function localChannel(name, onMsg) {
+  if (typeof BroadcastChannel === 'undefined') return { send: () => {}, close: () => {} };
+  const bc = new BroadcastChannel('acabou-' + name);
+  bc.onmessage = e => onMsg(e.data.event, e.data.payload);
+  return { send: (event, payload) => bc.postMessage({ event, payload }), close: () => bc.close(), local: true };
+}
 // Abre um canal. onMsg(event, payload). Devolve { send(event, payload), close() }
-export async function openChannel(name, onMsg) {
+// offline: true (partida solo) — se o servidor falhar, segue no canal local, porque ninguém mais precisa entrar na sala
+export async function openChannel(name, onMsg, opts = {}) {
+  if (opts.offline) { try { return await openChannel(name, onMsg); } catch (e) { console.warn('sem servidor, partida solo no modo local:', e.message); return localChannel(name, onMsg); } }
   if (!ONLINE) {
     if (typeof BroadcastChannel === 'undefined') return { send: () => {}, close: () => {} };
     const bc = new BroadcastChannel('acabou-' + name);

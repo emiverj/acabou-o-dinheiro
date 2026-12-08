@@ -353,7 +353,7 @@ async function createRoom() {
   const settings = { budget: +s.budget, max: +s.max, format: s.format, speed: s.speed, hideOvr: s.hide === '1', pub: s.pub === '1', base: s.base, order: s.order, trades: s.trades === '1', chem: s.chem === '1', cards: s.cards === '1' };
   setBase(settings.base); await loadBase(settings.base);
   state = E.newRoomState(code, me, settings); state.creatorId = me.id; isHost = true; state.teams[0].prefs = { ...me.crests }; giveCrest(state.teams[0]);
-  try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); state = null; isHost = false; return; }
+  try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast('Não deu para conectar ao servidor das salas (' + e.message + '). Tente de novo; o Jogar agora funciona mesmo assim.'); state = null; isHost = false; return; }
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
   try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {}
   startHostLoops(); publish();
@@ -366,7 +366,7 @@ async function joinRoom(c, auto, via) {
   if (!auto && !readNames()) return;
   code = c;
   let saved = null; try { saved = JSON.parse(localStorage.getItem('acabou-host-' + code) || 'null'); } catch (e) { saved = null; }
-  try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); code = null; return; }
+  try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast('Não deu para conectar ao servidor das salas (' + e.message + '). Tente de novo em instantes.'); code = null; return; }
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
   let member = null, alive = 0;
   try { member = localStorage.getItem('acabou-member-' + code); alive = +(localStorage.getItem('acabou-alive-' + code) || 0); } catch (e) {}
@@ -474,7 +474,7 @@ async function startSolo() {
   state = E.newRoomState(code, { id: me.id, name: me.name || 'Você', team: '' }, settings);
   state.creatorId = me.id; state.solo = true; isHost = true; state.teams[0].prefs = { ...me.crests }; giveCrest(state.teams[0]);
   for (let i = 0; i < SOLO_BOTS; i++) addBot();
-  try { ch = await openChannel('room-' + code, onMsg); } catch (e) { toast(e.message); state = null; isHost = false; return; }
+  ch = await openChannel('room-' + code, onMsg, { offline: true }); // solo não depende do servidor
   try { history.replaceState(null, '', '?sala=' + code); } catch (e) {}
   try { localStorage.setItem('acabou-member-' + code, me.id); } catch (e) {}
   if (!guideSeen()) await new Promise(res => showGuide(res));
