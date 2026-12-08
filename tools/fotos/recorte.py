@@ -17,6 +17,8 @@ UA = {'User-Agent': 'AcabouODinheiroData/1.0 (https://github.com/emiverj/acabou-
 I = json.load(open(os.path.join(HERE, 'ident.json'), encoding='utf-8'))
 FE = os.path.join(HERE, 'escolhidas.json'); ESC = json.load(open(FE, encoding='utf-8')) if os.path.exists(FE) else {}
 SEM_GAL = '--sem-galeria' in sys.argv
+# fotos reprovadas na revisão visual (pessoa errada, rosto cortado, foto ruim): {QID: [arquivos]}; com --refazer, escolhe outra
+FREJ = os.path.join(HERE, 'rejeitadas.json'); REJ = json.load(open(FREJ, encoding='utf-8')) if os.path.exists(FREJ) else {}
 REFAZER = set(sys.argv[sys.argv.index('--refazer') + 1:]) if '--refazer' in sys.argv else set()
 FACE = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
 FACE2 = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_alt2.xml')
@@ -117,11 +119,12 @@ feitos = 0
 for n, (q, d) in enumerate(sorted(P.items())):
     if q in ESC and q not in REFAZER and ((ESC[q] is None and (SEM_GAL or ESC.get('_g_' + q))) or ESC[q] is not None and os.path.exists(os.path.join(CORTES, q + '.png'))): continue
     FALHAS.clear()
-    principal = [d['img']] if d['img'] and not RUIM.search(d['img']) else []
+    rej = set(REJ.get(q, []))
+    principal = [d['img']] if d['img'] and not RUIM.search(d['img']) and d['img'] not in rej else []
     melhor = escolhe(principal, d, None)
     if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
         ESC['_g_' + q] = 1
-        extra = [f for f in categoria(d['cat']) if f not in principal and not RUIM.search(f)][:12]
+        extra = [f for f in categoria(d['cat']) if f not in principal and f not in rej and not RUIM.search(f)][:12]
         melhor = escolhe(extra, d, melhor)
     if melhor and melhor[0] >= 45:
         cv2.imwrite(os.path.join(CORTES, q + '.png'), melhor[2]); ESC[q] = {'f': melhor[1], 's': round(melhor[0], 1)}
