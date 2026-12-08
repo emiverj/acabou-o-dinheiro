@@ -22,13 +22,14 @@ FACE = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_de
 FACE2 = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_alt2.xml')
 EYE = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_eye.xml')
 RUIM = re.compile(r'logo|signature|assinatura|autograph|stadium|estadio|estádio|team|squad|equipe|selecao|seleção|trophy|taça|map|flag|bandeira|kit|jersey|statue|estatua|grave|tumulo|plaque|placa|mural|grafit|card|stamp|selo|\.svg$|\.gif$|\.pdf$|\.ogv|\.webm', re.I)
-def get(url, binary=False, tries=4):
+def get(url, binary=False, tries=6):
     for t in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r: return r.read() if binary else json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (400, 404): return None
-            time.sleep(20 + 30 * t)
+            ra = e.headers.get('Retry-After') if e.headers else None  # a Wikimedia diz quanto esperar
+            time.sleep(int(ra) + 2 if ra and ra.isdigit() else 30 + 30 * t)
         except Exception: time.sleep(5 + 10 * t)
     return None
 # informação das imagens pela API da Wikipédia (enxerga os arquivos da Commons); a lista da categoria só existe na Commons,
@@ -46,12 +47,13 @@ def thumbs(files, w):
         n = f.replace(' ', '_'); h = hashlib.md5(n.encode()).hexdigest(); q = urllib.parse.quote(n)
         out[f] = {'thumburl': f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{w}px-{q}' + ('.png' if n.lower().endswith(('.tif', '.tiff')) else ''), 'width': 99999}
     return out
+FALHAS = []  # downloads barrados (limite da Wikimedia): a pessoa fica para a próxima rodada, não vira 'sem foto'
 def baixa(url):
     fn = os.path.join(CACHE, re.sub(r'[^A-Za-z0-9._-]', '_', url.rsplit('/', 1)[1])[-150:])
     if not os.path.exists(fn):
         b = get(url, binary=True)
-        if not b: return None
-        open(fn, 'wb').write(b); time.sleep(0.6)
+        if not b: FALHAS.append(url); return None
+        open(fn, 'wb').write(b); time.sleep(1.5)
     return cv2.imread(fn)
 def ano_do_arquivo(f, ts):
     m = re.findall(r'(?<!\d)(19[3-9]\d|20[0-2]\d)(?!\d)', f)
@@ -114,6 +116,7 @@ for k, v in I.items():
 feitos = 0
 for n, (q, d) in enumerate(sorted(P.items())):
     if q in ESC and q not in REFAZER and ((ESC[q] is None and (SEM_GAL or ESC.get('_g_' + q))) or ESC[q] is not None and os.path.exists(os.path.join(CORTES, q + '.png'))): continue
+    FALHAS.clear()
     principal = [d['img']] if d['img'] and not RUIM.search(d['img']) else []
     melhor = escolhe(principal, d, None)
     if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
@@ -122,9 +125,9 @@ for n, (q, d) in enumerate(sorted(P.items())):
         melhor = escolhe(extra, d, melhor)
     if melhor and melhor[0] >= 45:
         cv2.imwrite(os.path.join(CORTES, q + '.png'), melhor[2]); ESC[q] = {'f': melhor[1], 's': round(melhor[0], 1)}
-    else: ESC[q] = None
+    elif not FALHAS: ESC[q] = None
     feitos += 1
-    if feitos % 25 == 0:
+    if feitos % 5 == 0:
         json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
         print(n + 1, '/', len(P), '· com foto', sum(1 for v in ESC.values() if v), flush=True)
 json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)

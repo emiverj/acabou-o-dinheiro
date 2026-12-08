@@ -1,4 +1,5 @@
-# Créditos das fotos: busca autor e licença de cada arquivo da Wikimedia Commons usado nas bases (campo "ft")
+# Créditos das fotos: busca autor e licença de cada arquivo da Wikimedia Commons usado nas bases (campo "ft" = QID;
+# o arquivo de origem de cada QID está em tools/fotos/escolhidas.json)
 # e gera creditos.html (página linkada no rodapé). Cache em tools/fotos/creditos.json.
 # Uso: python3 tools/fotos/creditos.py  (rode depois de tools/apply_especiais.py)
 import html, json, os, re, time, urllib.parse, urllib.request
@@ -8,10 +9,12 @@ UA = {'User-Agent': 'AcabouODinheiroData/1.0 (https://github.com/emiverj/acabou-
 def load(f, var):
     s = open(os.path.join(ROOT, f), encoding='utf-8').read(); i = s.index(var + ' = ') + len(var) + 3
     return json.loads(s[i:s.rindex(']') + 1])
+ESC = json.load(open(os.path.join(ROOT, 'tools', 'fotos', 'escolhidas.json'), encoding='utf-8'))  # QID -> arquivo da Commons
 usos = {}
 for f, v, modo in (('players.js', 'PLAYERS', 'Europa'), ('players_br.js', 'PLAYERS_BR', 'Brasileirão'), ('players_copa.js', 'PLAYERS_COPA', 'Copa do Mundo'), ('players_liberta.js', 'PLAYERS_LIBERTA', 'Libertadores')):
     for p in load(f, v):
-        if p.get('ft'): usos.setdefault(p['ft'], {}).setdefault(p['n'], set()).add(modo)
+        arq = (ESC.get(p.get('ft')) or {}).get('f') if p.get('ft') else None
+        if arq: usos.setdefault(arq, {}).setdefault(p['n'], set()).add(modo)
 C = json.load(open(FC, encoding='utf-8')) if os.path.exists(FC) else {}
 falta = [f for f in usos if f not in C]
 txt = lambda h: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h or ''))).strip()
@@ -43,7 +46,7 @@ open(os.path.join(ROOT, 'creditos.html'), 'w', encoding='utf-8').write(f'''<!doc
 <style>:root{{color-scheme:light dark}}body{{font:15px/1.5 system-ui,sans-serif;max-width:900px;margin:0 auto;padding:24px 16px;background:#0f1512;color:#eae6d8}}
 a{{color:#8fd8ff}}li{{margin:4px 0;overflow-wrap:anywhere}}h1{{font-size:24px}}@media (prefers-color-scheme:light){{body{{background:#fbfaf5;color:#1b1f1c}}a{{color:#1f57d6}}}}</style></head>
 <body><p><a href="/">← Voltar ao jogo</a></p><h1>Créditos das fotos</h1>
-<p>As fotos dos jogadores vêm da <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, ligadas a cada jogador pela Wikidata, e são usadas conforme a licença de cada arquivo (autor e licença abaixo). Clique no nome do arquivo para ver a página original. As fotos são exibidas recortadas. {len(usos)} arquivos.</p>
+<p>As fotos dos jogadores vêm da <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, ligadas a cada jogador pela Wikidata, e são usadas conforme a licença de cada arquivo (autor e licença abaixo). Clique no nome do arquivo para ver a página original. As fotos são exibidas recortadas (cabeça e ombros) e sem o fundo; as versões recortadas seguem a mesma licença do original. {len(usos)} arquivos.</p>
 <ul>
 {chr(10).join(linhas)}
 </ul></body></html>

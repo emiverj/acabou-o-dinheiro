@@ -691,16 +691,20 @@ function previewAssign(team) {
 /* ---------- LEILÃO ---------- */
 function cardHTML(p, hide, scout) {
   const [t1, t2] = tiersOf(state.settings.base); const tier = hide ? 'neutral' : p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
-  const alt = p.a.length ? p.a.map(a => E.POS_PT[a] || a).join(' · ') : 'só ' + posLabel(p);
   const hw = p.h ? `${(p.h / 100).toFixed(2).replace('.', ',')} m${p.w ? ` · ${p.w} kg` : ''}` : '—';
-  const rep = scout ? `<div class="pc-scout"><b>🕵️ Relatório do olheiro</b>${p.p === 'GK' ? '<span>Goleiro: o overall é o que conta</span>' : `<div class="ps-grid">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i>${p.s[i]}</span>`).join('')}</div>`}</div>` : '';
-  return `<div class="pcard ${tier}">${rep}
-    <div class="pc-head"><div><div class="pc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="pc-pos">${posLabel(p)}</div></div><div class="pc-nat">${flagImg(p)}<span>${esc(p.c)}</span></div></div>
-    <div class="pc-shirt${p.ft ? ' has-ft' : ''}" data-ft>${jerseySVG(p.t, p.n)}${p.ft ? `<div class="pc-photo">${fotoImg(p, 330, '')}</div>` : ''}</div>
-    <div class="pc-name">${esc(p.n)}</div>
-    ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
-    ${p.x || E.habOf(p) ? spBlock(p) : '<div class="pc-traits"></div>'}
-    <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>${esc(MODES[state.settings.base].verLabel || 'Ano')}</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
+  // atributos só com o Olheiro; sem ele, a faixa do meio mostra seleção/país e altura (ou o ano da versão)
+  const mid = scout
+    ? (p.p === 'GK' ? `<div class="fc-mid scout"><b>🕵️ Goleiro: o overall é o que conta</b></div>`
+      : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
+    : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
+  const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
+  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${p.x || E.habOf(p) ? '' : ' nosp'}" data-ft>
+    <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
+    <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>${flagImg(p)}
+      ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? '<div class="fc-ic" title="Cobrador oficial de pênaltis">🎯</div>' : ''}${p.l ? '<div class="fc-ic" title="Lenda: jogador histórico">👑</div>' : ''}</div>
+    <div class="fc-id"><div class="fc-name">${esc(p.n)}</div><div class="fc-club">${club}</div></div>
+    ${mid}
+    ${p.x || E.habOf(p) ? spBlock(p) : ''}
   </div>`;
 }
 // faixa compacta do meu elenco no leilão: vagas por setor da formação e se o jogador do lote encaixa
@@ -732,14 +736,13 @@ function spBlock(p) {
 function shrinkToFit(el, min) { if (!el) return; let fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 1 && fs > min) { fs -= 1; el.style.fontSize = fs + 'px'; } }
 function fitCard(root) {
   if (!root) return;
-  shrinkToFit(root.querySelector('.pc-name'), 15); shrinkToFit(root.querySelector('.pc-club'), 10); shrinkToFit(root.querySelector('.pc-nat span'), 8);
-  const tr = root.querySelector('.pc-traits'); if (tr) { let fs = 11; while (tr.scrollWidth > tr.clientWidth + 1 && fs > 7) { fs -= 0.5; tr.querySelectorAll('span').forEach(s => { s.style.fontSize = fs + 'px'; s.style.padding = '3px 6px'; }); } }
-  root.querySelectorAll('.pc-foot b').forEach(b => shrinkToFit(b, 9));
+  shrinkToFit(root.querySelector('.fc-name'), 15); shrinkToFit(root.querySelector('.fc-club'), 10);
+  root.querySelectorAll('.fc-mid b').forEach(b => shrinkToFit(b, 9));
 }
 let lastCardNo = -1;
 const flagImg = p => p.f ? `<img class="flag" src="flags/${p.f}.svg" alt="" width="28" height="21">` : '';
-// foto do jogador (Wikimedia Commons, licença livre; créditos em creditos.html). Se não carregar, some e fica a camisa/iniciais.
-const fotoURL = (p, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.ft)}?width=${w}`;
+// foto do jogador: recorte sem fundo (img/fotos/<QID>.webp) de uma foto livre da Wikimedia Commons; créditos em creditos.html.\n// Se não carregar, some e fica a camisa/iniciais.
+const fotoURL = p => `img/fotos/${p.ft}.webp`;
 const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
 const ini = p => esc(dn(p).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase());
 function renderAuction() {
