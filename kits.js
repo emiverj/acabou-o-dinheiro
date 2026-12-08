@@ -213,3 +213,24 @@ export function jerseySVG(club, name) {
       fill="${fill}" stroke="${edge}" stroke-width="${busy ? 4 : 1.6}" stroke-linejoin="round" paint-order="stroke">${escx(label)}</text>
   </svg>`;
 }
+
+// Cores de cada escudo da sala (transmissão do jogo, placar e destaque da tela do técnico): a camisa do clube quando existe,
+// senão as duas cores principais abaixo. Escudo novo sem camisa ilustrada precisa entrar aqui.
+const CREST_ALIAS = { barcelona: 'FC Barcelona', 'athletic-bilbao': 'Athletic Club', napoli: 'SSC Napoli', roma: 'AS Roma' };
+const CREST_COLORS = {
+  'rb-bragantino': ['#ffffff', '#d6001c'], 'america-mg': ['#007a3d', '#111111'], 'atletico-go': ['#d8232a', '#111111'], avai: ['#0057a8', '#ffffff'],
+  ceara: ['#111111', '#ffffff'], cuiaba: ['#ffd400', '#007a3d'], fortaleza: ['#0b3f91', '#e30613'], goias: ['#00843d', '#ffffff'], juventude: ['#008a3e', '#ffffff'],
+  sevilla: ['#ffffff', '#d7182a'], valencia: ['#ffffff', '#111111'], lazio: ['#87cefa', '#ffffff'], schalke: ['#004d9d', '#ffffff'],
+  'olympique-de-marseille': ['#ffffff', '#2faee0'], monaco: ['#e30613', '#ffffff'], lille: ['#e01e13', '#1c2b5a'], 'athletic-mg': ['#111111', '#ffffff'],
+  'botafogo-sp': ['#e30613', '#ffffff'], crb: ['#e30613', '#ffffff'], criciuma: ['#ffd400', '#111111'], londrina: ['#2aa3dd', '#ffffff'], nautico: ['#e30613', '#ffffff'],
+  novorizontino: ['#ffd400', '#111111'], 'operario-pr': ['#111111', '#ffffff'], 'ponte-preta': ['#ffffff', '#111111'], 'sao-bernardo': ['#ffd400', '#111111'],
+  sport: ['#e30613', '#111111'], 'vila-nova': ['#e30613', '#ffffff'], 'cerro-porteno': ['#c8102e', '#0033a0'], 'universidad-de-chile': ['#0033a0', '#e30613'],
+  millonarios: ['#0033a0', '#ffffff'], 'ldu-quito': ['#ffffff', '#c8102e'], 'barcelona-sc': ['#ffd400', '#e30613'], 'independiente-del-valle': ['#111111', '#ffffff'],
+  universitario: ['#f5f0dc', '#8a1538'], 'alianza-lima': ['#0b2a6f', '#ffffff'], bolivar: ['#5bc2e7', '#ffffff'],
+};
+// { p: cor principal, s: secundária } do escudo, ou null
+export function crestColors(id, name) {
+  const k = KITS[CREST_ALIAS[id]] || KITS[name];
+  if (k) return { p: k.p, s: k.pat === 'solid' && k.o && k.o.col ? k.o.col : k.s };
+  const c = CREST_COLORS[id]; return c ? { p: c[0], s: c[1] } : null;
+}

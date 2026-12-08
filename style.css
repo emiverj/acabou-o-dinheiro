@@ -478,32 +478,6 @@ body{transition:background-color .5s ease}
 .rules-link em{font-style:normal;font-weight:800;font-size:13px;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:5px 12px}
 .logo-img{border-color:var(--gold)}
 
-/* tema Europa: azul-escuro de noite de Champions */
-body[data-mode=europa]:not(.light){
-  --bg:#040a1f; --bg2:#0a1434; --card:#0c1a42; --card2:#11235a; --line:rgba(214,226,255,.12); --line2:rgba(214,226,255,.24);
-  --chalk:#eef3ff; --muted:#93a3cf; --gold:#5ad2ff;
-  background-color:#040a1f;
-  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(70,120,255,.30),transparent 70%),radial-gradient(ellipse 40% 30% at 85% 10%,rgba(160,90,255,.12),transparent 70%),
-    repeating-linear-gradient(90deg,rgba(255,255,255,.014) 0 90px,transparent 90px 180px)}
-body[data-mode=europa]:not(.light) .lot{background:linear-gradient(165deg,#173276,#0a1638 70%)}
-body[data-mode=europa]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#020719}
-body[data-mode=europa]:not(.light) .price{text-shadow:0 0 22px rgba(90,210,255,.4)}
-body[data-mode=europa]:not(.light) :is(.fslot,.slot,.pitch-h span){background:rgba(4,10,32,.86)}
-body[data-mode=europa]:not(.light) .fslot.empty{background:rgba(4,10,32,.38)}
-body[data-mode=europa]:not(.light) .pcard.neutral{background:linear-gradient(160deg,#1c3577,#0a1638 72%)}
-body[data-mode=europa]:not(.light) .stamp{background:rgba(4,10,31,.85)}
-body[data-mode=europa]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){color:#04122e}
-body[data-mode=europa]:not(.light) :is(.trow.lead){background:rgba(90,210,255,.1);border-color:rgba(90,210,255,.45)}
-body[data-mode=europa]:not(.light) :is(.tcard.me,.match.me){border-color:rgba(90,210,255,.6)}
-body[data-mode=europa]:not(.light) :is(.banner-info,.ffbar){background:rgba(90,210,255,.08);border-color:rgba(90,210,255,.35)}
-body[data-mode=europa]:not(.light) .sponsor{border-color:rgba(90,210,255,.55);background:linear-gradient(90deg,rgba(90,210,255,.10),rgba(90,210,255,.02))}
-body[data-mode=europa]:not(.light) .netbadge.warn{color:var(--gold);border-color:rgba(90,210,255,.45)}
-body[data-mode=europa]:not(.light) .rulebook{color:#d8e1fb}
-/* tema claro no modo Europa: destaque azul */
-body.light[data-mode=europa]{--gold:#1f57d6}
-body.light[data-mode=europa] :is(.bid.max,.gold,.cta,.seg button.on,.stabs button.on,.tag.host,.sp-tag){background:#1f57d6;color:#fff}
-body.light[data-mode=europa] :is(.board,.score,.sb-score,.code-big){background:#0b1a3d;color:#8fd8ff}
-body.light[data-mode=europa] :is(.hero h1 em,.logo b,.logo .q){color:#1f57d6}
 .seg.tiles button.on,body.light .seg.tiles button.on,body.light[data-mode=europa] .seg.tiles button.on,body[data-mode=europa]:not(.light) .seg.tiles button.on{
   background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 .seg.tiles button.on .ic{color:var(--gold)}
@@ -712,21 +686,6 @@ table.sq-stats{width:100%;border-collapse:collapse;font-size:13px;min-width:520p
 .legend i.lg-ok{background:var(--ok)} .legend i.lg-near{background:var(--warn)} .legend i.lg-bad{background:var(--bad)}
 body.light{--ok:#1f9d5a;--warn:#d99a00;--bad:#d8392b}
 
-/* tema Copa do Mundo: verde-esmeralda escuro com dourado metálico */
-body[data-mode=copa]:not(.light){
-  --bg:#03170f; --bg2:#072619; --card:#0a2e1f; --card2:#0f3a27; --line:rgba(240,222,170,.13); --line2:rgba(240,222,170,.26);
-  --chalk:#f6efd9; --muted:#a9b89c; --gold:#e6b84a;
-  background-color:#03170f;
-  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(230,184,74,.22),transparent 70%),radial-gradient(ellipse 50% 35% at 10% 0%,rgba(28,107,69,.35),transparent 70%),
-    repeating-linear-gradient(90deg,rgba(255,240,200,.016) 0 90px,transparent 90px 180px)}
-body[data-mode=copa]:not(.light) .lot{background:linear-gradient(165deg,#13492f,#06231a 70%);border-color:rgba(230,184,74,.45)}
-body[data-mode=copa]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#021009}
-body[data-mode=copa]:not(.light) .price{color:#ffd77a;text-shadow:0 0 22px rgba(230,184,74,.45)}
-body[data-mode=copa]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#ffe7a1,#d9a63a);color:#2a1c02;border-color:#e6b84a}
-body[data-mode=copa]:not(.light) .panel h2,body[data-mode=copa]:not(.light) .ah h2{color:#f3dc9b}
-body[data-mode=copa]:not(.light) .logo .q,body[data-mode=copa]:not(.light) .hero h1 em{color:#e6b84a}
-body.light[data-mode=copa]{--gold:#a8780f}
-body[data-mode=copa]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
 /* trocas enxutas */
 .tr-tabs{margin-bottom:14px;max-width:420px}
 .tr-tabs button{flex:1}
@@ -775,8 +734,6 @@ body[data-mode=copa]:not(.light) .seg.tiles button.on{background:color-mix(in sr
 #l-call{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* tema claro: o campinho continua verde-escuro, então o texto dele fica claro (antes ficava escuro sobre escuro) */
 body.light :is(.field-pitch,.pitch){--chalk:#f3ecd8;--muted:#b4c3b8;--gold:#ffd36b;color:#f3ecd8}
-body.light[data-mode=europa] :is(.field-pitch,.pitch){--gold:#8fd8ff}
-body.light[data-mode=copa] :is(.field-pitch,.pitch){--gold:#ffe08a}
 body.light .fslot .sn{color:#f6f1e2}
 body.light .bid small{color:#b4c3b8}
 /* Fechamento (química) */
@@ -840,22 +797,6 @@ details.more[open]{padding-bottom:4px}
   .panel.play .seg.tiles.modes img{width:34px;height:34px}
 }
 .solo-rec{font-size:12.5px;color:var(--muted);text-align:center;margin-top:8px}
-/* tema Libertadores: noite roxa de estádio com laranja de sinalizador */
-body[data-mode=libertadores]:not(.light){
-  --bg:#0e0620; --bg2:#170a31; --card:#1c0d3b; --card2:#251249; --line:rgba(255,190,130,.13); --line2:rgba(255,190,130,.26);
-  --chalk:#f7efe6; --muted:#b5a6c9; --gold:#ff9a3c;
-  background-color:#0e0620;
-  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(255,122,40,.22),transparent 70%),radial-gradient(ellipse 50% 35% at 90% 0%,rgba(120,60,200,.35),transparent 70%),
-    repeating-linear-gradient(90deg,rgba(255,230,210,.016) 0 90px,transparent 90px 180px)}
-body[data-mode=libertadores]:not(.light) .lot{background:linear-gradient(165deg,#3a1a6b,#140829 70%);border-color:rgba(255,154,60,.45)}
-body[data-mode=libertadores]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#08031a}
-body[data-mode=libertadores]:not(.light) .price{color:#ffc27a;text-shadow:0 0 22px rgba(255,154,60,.45)}
-body[data-mode=libertadores]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#ffc27a,#f07a1f);color:#2a1002;border-color:#ff9a3c}
-body[data-mode=libertadores]:not(.light) .panel h2,body[data-mode=libertadores]:not(.light) .ah h2{color:#ffd9b0}
-body[data-mode=libertadores]:not(.light) .logo .q,body[data-mode=libertadores]:not(.light) .hero h1 em{color:#ff9a3c}
-body.light[data-mode=libertadores]{--gold:#c2560a}
-body[data-mode=libertadores]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
-body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#ffc27a}
 @media (max-width:640px){ .panel.play .seg.tiles.modes{grid-auto-flow:row;grid-template-columns:1fr 1fr} }
 /* especial na carta: apelido em destaque + habilidade de jogo */
 .pc-sp{display:flex;align-items:center;gap:10px;margin:8px auto 0;max-width:94%;padding:6px 12px 6px 6px;border-radius:14px;background:rgba(0,0,0,.32);border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),0 6px 18px rgba(0,0,0,.25)}
@@ -991,3 +932,114 @@ img.mlogo{object-fit:contain;background:#fff;border-radius:10px;padding:3px;box-
 .fslot.empty .sft{display:none}
 @media (max-width:900px){ .sft{width:24px;height:24px;margin-top:-16px} .sft i{font-size:10px} .pc-photo{width:112px;height:136px} }
 .sb-venue{text-align:center;font-size:12px;font-weight:700;letter-spacing:.3px;color:var(--muted);margin:-2px 0 8px;min-height:1em}
+
+/* ===== Temas dos modos (cores tiradas das logos das competições). --gold é o destaque do tema; nunca indica estado. ===== */
+/* tema Europa: noite de Champions, azul-marinho com prata e o vermelho da logo */
+body[data-mode=europa]:not(.light){
+  --bg:#030a22; --bg2:#08143a; --card:#0b1a48; --card2:#102360; --line:rgba(214,226,255,.12); --line2:rgba(214,226,255,.24);
+  --chalk:#eef3ff; --muted:#97a6cf; --gold:#dfe6f5;
+  background-color:#030a22;
+  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(60,110,255,.30),transparent 70%),radial-gradient(ellipse 45% 32% at 88% 0%,rgba(216,48,24,.20),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.014) 0 90px,transparent 90px 180px)}
+body[data-mode=europa]:not(.light) .lot{background:linear-gradient(165deg,#14307a,#081538 70%);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
+body[data-mode=europa]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#020719}
+body[data-mode=europa]:not(.light) .price{color:#ffffff;text-shadow:0 0 22px rgba(216,48,24,.45)}
+body[data-mode=europa]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#ffffff,#b8c2d8);color:#061233;border-color:#dfe6f5}
+body[data-mode=europa]:not(.light) :is(.panel h2,.ah h2){color:#ffffff}
+body[data-mode=europa]:not(.light) :is(.logo .q,.logo b,.hero h1 em){color:#ff4b3a}
+body[data-mode=europa]:not(.light) :is(.fslot,.slot,.pitch-h span){background:rgba(3,10,34,.86)}
+body[data-mode=europa]:not(.light) .pcard.neutral{background:linear-gradient(160deg,#1c3577,#0a1638 72%)}
+body[data-mode=europa]:not(.light) :is(.trow.lead){background:color-mix(in srgb,var(--gold) 10%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+body[data-mode=europa]:not(.light) :is(.tcard.me,.match.me){border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+body[data-mode=europa]:not(.light) :is(.banner-info,.ffbar){background:color-mix(in srgb,var(--gold) 8%,transparent);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+body[data-mode=europa]:not(.light) .sponsor{border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 10%,transparent),transparent)}
+body[data-mode=europa]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+body.light[data-mode=europa]{--gold:#12307a}
+body.light[data-mode=europa] :is(.bid.max,.gold,.cta,.seg button.on,.stabs button.on,.tag.host,.sp-tag){background:#12307a;color:#fff}
+body.light[data-mode=europa] :is(.hero h1 em,.logo b,.logo .q){color:#12307a}
+body.light[data-mode=europa] :is(.field-pitch,.pitch){--gold:#e8eefc}
+/* tema Brasileirão: azul-marinho com o verde-limão da logo */
+body[data-mode=brasileirao]:not(.light){
+  --bg:#050b1c; --bg2:#0a1430; --card:#0d1a3a; --card2:#122247; --line:rgba(220,240,190,.12); --line2:rgba(220,240,190,.24);
+  --chalk:#f1f5e6; --muted:#9fb0c4; --gold:#c6f000;
+  background-color:#050b1c;
+  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(40,90,200,.28),transparent 70%),radial-gradient(ellipse 45% 32% at 88% 0%,rgba(198,240,0,.16),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.014) 0 90px,transparent 90px 180px)}
+body[data-mode=brasileirao]:not(.light) .lot{background:linear-gradient(165deg,#16346a,#0a1430 70%);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
+body[data-mode=brasileirao]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#030817}
+body[data-mode=brasileirao]:not(.light) .price{color:#d8ff3a;text-shadow:0 0 22px rgba(198,240,0,.40)}
+body[data-mode=brasileirao]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#dcff4a,#a8d400);color:#08101f;border-color:#c6f000}
+body[data-mode=brasileirao]:not(.light) :is(.panel h2,.ah h2){color:#e9ffb0}
+body[data-mode=brasileirao]:not(.light) :is(.logo .q,.logo b,.hero h1 em){color:#c6f000}
+body[data-mode=brasileirao]:not(.light) :is(.fslot,.slot,.pitch-h span){background:rgba(5,11,28,.86)}
+body[data-mode=brasileirao]:not(.light) .pcard.neutral{background:linear-gradient(160deg,#1a3a6e,#0a1430 72%)}
+body[data-mode=brasileirao]:not(.light) :is(.trow.lead){background:color-mix(in srgb,var(--gold) 10%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+body[data-mode=brasileirao]:not(.light) :is(.tcard.me,.match.me){border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+body[data-mode=brasileirao]:not(.light) :is(.banner-info,.ffbar){background:color-mix(in srgb,var(--gold) 8%,transparent);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+body[data-mode=brasileirao]:not(.light) .sponsor{border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 10%,transparent),transparent)}
+body[data-mode=brasileirao]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+body.light[data-mode=brasileirao]{--gold:#4f7300}
+body.light[data-mode=brasileirao] :is(.bid.max,.gold,.cta,.seg button.on,.stabs button.on,.tag.host,.sp-tag){background:#0b1a3d;color:#fff}
+body.light[data-mode=brasileirao] :is(.hero h1 em,.logo b,.logo .q){color:#4f7300}
+body.light[data-mode=brasileirao] :is(.field-pitch,.pitch){--gold:#d8ff4a}
+/* tema Copa do Mundo: preto com o dourado da taça */
+body[data-mode=copa]:not(.light){
+  --bg:#0a0907; --bg2:#14120d; --card:#1a1711; --card2:#232017; --line:rgba(240,222,170,.12); --line2:rgba(240,222,170,.24);
+  --chalk:#f7f0dc; --muted:#b3a88f; --gold:#e3b54f;
+  background-color:#0a0907;
+  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(160,120,40,.18),transparent 70%),radial-gradient(ellipse 45% 32% at 88% 0%,rgba(227,181,79,.22),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.014) 0 90px,transparent 90px 180px)}
+body[data-mode=copa]:not(.light) .lot{background:linear-gradient(165deg,#2e2617,#0f0d09 70%);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
+body[data-mode=copa]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#050403}
+body[data-mode=copa]:not(.light) .price{color:#ffd77a;text-shadow:0 0 22px rgba(227,181,79,.45)}
+body[data-mode=copa]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#ffe39a,#c8902c);color:#241802;border-color:#e3b54f}
+body[data-mode=copa]:not(.light) :is(.panel h2,.ah h2){color:#f3dc9b}
+body[data-mode=copa]:not(.light) :is(.logo .q,.logo b,.hero h1 em){color:#e3b54f}
+body[data-mode=copa]:not(.light) :is(.fslot,.slot,.pitch-h span){background:rgba(10,9,7,.86)}
+body[data-mode=copa]:not(.light) .pcard.neutral{background:linear-gradient(160deg,#3a3020,#12100b 72%)}
+body[data-mode=copa]:not(.light) :is(.trow.lead){background:color-mix(in srgb,var(--gold) 10%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+body[data-mode=copa]:not(.light) :is(.tcard.me,.match.me){border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+body[data-mode=copa]:not(.light) :is(.banner-info,.ffbar){background:color-mix(in srgb,var(--gold) 8%,transparent);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+body[data-mode=copa]:not(.light) .sponsor{border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 10%,transparent),transparent)}
+body[data-mode=copa]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+body.light[data-mode=copa]{--gold:#946510}
+body.light[data-mode=copa] :is(.bid.max,.gold,.cta,.seg button.on,.stabs button.on,.tag.host,.sp-tag){background:#946510;color:#fff}
+body.light[data-mode=copa] :is(.hero h1 em,.logo b,.logo .q){color:#946510}
+body.light[data-mode=copa] :is(.field-pitch,.pitch){--gold:#ffe08a}
+/* tema Libertadores: bronze da taça sobre o preto */
+body[data-mode=libertadores]:not(.light){
+  --bg:#0c0805; --bg2:#170f09; --card:#1e140c; --card2:#281a10; --line:rgba(255,210,170,.12); --line2:rgba(255,210,170,.24);
+  --chalk:#f6ece0; --muted:#b6a28c; --gold:#d4914a;
+  background-color:#0c0805;
+  background-image:radial-gradient(ellipse 80% 55% at 50% -10%,rgba(120,70,30,.25),transparent 70%),radial-gradient(ellipse 45% 32% at 88% 0%,rgba(212,145,74,.24),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.014) 0 90px,transparent 90px 180px)}
+body[data-mode=libertadores]:not(.light) .lot{background:linear-gradient(165deg,#3a2414,#140c07 70%);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
+body[data-mode=libertadores]:not(.light) :is(.board,.score,.sb-score,.code-big){background:#070402}
+body[data-mode=libertadores]:not(.light) .price{color:#f5bf80;text-shadow:0 0 22px rgba(212,145,74,.45)}
+body[data-mode=libertadores]:not(.light) :is(.seg button.on,.cta,.gold,.bid.max,.tag.host,.stabs button.on,.sp-tag){background:linear-gradient(180deg,#f3c08a,#b46a2a);color:#2a1406;border-color:#d4914a}
+body[data-mode=libertadores]:not(.light) :is(.panel h2,.ah h2){color:#f6d3ad}
+body[data-mode=libertadores]:not(.light) :is(.logo .q,.logo b,.hero h1 em){color:#d4914a}
+body[data-mode=libertadores]:not(.light) :is(.fslot,.slot,.pitch-h span){background:rgba(12,8,5,.86)}
+body[data-mode=libertadores]:not(.light) .pcard.neutral{background:linear-gradient(160deg,#3e2817,#140c07 72%)}
+body[data-mode=libertadores]:not(.light) :is(.trow.lead){background:color-mix(in srgb,var(--gold) 10%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+body[data-mode=libertadores]:not(.light) :is(.tcard.me,.match.me){border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+body[data-mode=libertadores]:not(.light) :is(.banner-info,.ffbar){background:color-mix(in srgb,var(--gold) 8%,transparent);border-color:color-mix(in srgb,var(--gold) 35%,transparent)}
+body[data-mode=libertadores]:not(.light) .sponsor{border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 10%,transparent),transparent)}
+body[data-mode=libertadores]:not(.light) .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 16%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+body.light[data-mode=libertadores]{--gold:#9a5016}
+body.light[data-mode=libertadores] :is(.bid.max,.gold,.cta,.seg button.on,.stabs button.on,.tag.host,.sp-tag){background:#9a5016;color:#fff}
+body.light[data-mode=libertadores] :is(.hero h1 em,.logo b,.logo .q){color:#9a5016}
+body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#f3c08a}
+/* placar ao vivo com as cores dos clubes */
+.sb-team{border-bottom:4px solid var(--tc,transparent);padding-bottom:6px;box-shadow:0 6px 0 -2px var(--ts,transparent)}
+/* faixa do clube do técnico no topo da tela (só decoração) */
+body.has-club::before{content:'';position:fixed;top:0;left:0;right:0;height:4px;z-index:50;background:linear-gradient(90deg,var(--club) 0 70%,var(--club2) 70% 100%);pointer-events:none}
+/* transmissão: tarja de plantão por cima do campinho */
+.tv-wrap{position:relative}
+.plantao{position:absolute;left:8px;right:8px;bottom:10px;display:flex;align-items:stretch;border-radius:8px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.5);font-size:13px;color:#fff;background:rgba(8,10,14,.92);border-left:6px solid var(--tc,#e0261b)}
+.plantao.in{animation:plantao-in .35s ease-out}
+.plantao .pl-tag{flex:none;display:flex;align-items:center;padding:6px 10px;background:#e0261b;font-family:Anton,sans-serif;font-weight:400;letter-spacing:1px;text-transform:uppercase}
+.plantao .pl-txt{padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.plantao .crest{vertical-align:-3px}
+@keyframes plantao-in{from{transform:translateY(120%);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:640px){ .plantao{font-size:11.5px;left:4px;right:4px;bottom:6px} .plantao .pl-tag{padding:4px 7px} }

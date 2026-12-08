@@ -5,7 +5,7 @@ import { openChannel, ONLINE, track } from './net.js';
 import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js';
 import { resultImage } from './share.js';
 import { rulesHTML } from './rules.js';
-import { jerseySVG } from './kits.js';
+import { jerseySVG, crestColors } from './kits.js';
 import { STADIUMS } from './estadios.js';
 import { specialIcon } from './traits.js';
 import { createViewer } from './match.js';
@@ -43,6 +43,8 @@ const hostNow = () => Date.now() + offset;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), 2200); }
 function strip(s) { return JSON.parse(JSON.stringify(s, (k, v) => k === '_ai' ? undefined : v)); }
 function genCode() { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let c = ''; for (let i = 0; i < 5; i++) c += a[Math.floor(Math.random() * a.length)]; return c; }
+// cores do clube do escudo ({p, s}) ou null
+const kitOf = t => t && t.crest && CRESTS[t.crest] ? crestColors(t.crest, CRESTS[t.crest].n) : null;
 const tn = id => { const t = teamById(id); return t ? `${t.crest ? mark(t) : `<span style="color:${t.color}">●</span>`} ${esc(t.name)}` : '<span style="color:var(--muted)">folga</span>'; };
 // escudo do clube escolhido pelo técnico (ou a bolinha da cor do time, se não escolheu)
 const mark = (t, px = 16) => t && t.crest && CRESTS[t.crest] ? `<img class="crest" src="${crestSrc(t.crest)}" width="${px}" height="${px}" alt="${esc(CRESTS[t.crest].n)}" title="${esc(CRESTS[t.crest].n)}" loading="lazy">` : `<i class="dot" style="background:${t ? t.color : 'var(--muted)'}${px > 16 ? `;width:${px - 8}px;height:${px - 8}px` : ''}"></i>`;
@@ -396,7 +398,14 @@ function leaveRoom() {
 /* ---------- render principal ---------- */
 // cor de destaque do tema atual (muda com o modo)
 const themeGold = () => { try { return getComputedStyle(document.body).getPropertyValue('--gold').trim() || '#ffc833'; } catch (e) { return '#ffc833'; } };
+// destaque discreto da tela do técnico nas cores do clube dele (faixa no topo); nunca usado para indicar estado
+function clubAccent() {
+  const k = state && me ? kitOf(state.teams.find(t => t.id === me.id)) : null;
+  if (k) { document.body.style.setProperty('--club', k.p); document.body.style.setProperty('--club2', k.s); document.body.classList.add('has-club'); }
+  else document.body.classList.remove('has-club');
+}
 function render() {
+  clubAccent();
   updateBadge();
   document.body.dataset.view = state ? state.phase : 'home';
   if (state) checkNote();
@@ -1400,7 +1409,7 @@ function renderLive(force) {
       <div>
         <div class="panel live-panel">
           <div class="sboard"><div class="sb-team" id="sb-h"></div><div class="sb-mid"><div class="sb-score" id="sb-score">0 × 0</div><div class="sb-clock" id="sb-clock">0'</div></div><div class="sb-team" id="sb-a"></div></div>
-          <div class="sb-venue" id="sb-venue"></div><canvas id="pitch2d" class="pitch2d"></canvas>
+          <div class="sb-venue" id="sb-venue"></div><div class="tv-wrap"><canvas id="pitch2d" class="pitch2d"></canvas><div class="plantao" id="lv-plantao" hidden></div></div>
           <div class="pens-live" id="pens-live"></div>
           <div class="chips-m" id="lv-matches"></div>
           ${reactBar()}
@@ -1424,10 +1433,20 @@ function renderLive(force) {
   app.querySelectorAll('[data-sp]').forEach(b => b.classList.toggle('on', +b.dataset.sp === cup.live.speed));
   if ($('#lv-speed')) $('#lv-speed').textContent = 'Ritmo: ' + (E.LIVE_LABEL[cup.live.speed] || cup.live.speed + 'x');
   const wm = ms.find(m => m.h + '|' + m.a === ui.watch) || ms[0];
-  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); const est = STADIUMS[(teamById(wm.h) || {}).crest]; $('#sb-venue').textContent = est ? '🏟️ ' + est : ''; }
+  if (wm) { viewer.setMatch(wm, teamById(wm.h), teamById(wm.a), state, { h: kitOf(teamById(wm.h)), a: kitOf(teamById(wm.a)) }); $('#sb-h').innerHTML = tn(wm.h); $('#sb-a').innerHTML = tn(wm.a); [['#sb-h', wm.h], ['#sb-a', wm.a]].forEach(([sel, id]) => { const k = kitOf(teamById(id)); $(sel).style.cssText = k ? `--tc:${k.p};--ts:${k.s}` : ''; }); const est = STADIUMS[(teamById(wm.h) || {}).crest]; $('#sb-venue').textContent = est ? '🏟️ ' + est : ''; }
   liveTick(true);
 }
 // chamado a cada quadro durante a rodada ao vivo
+// plantão de TV: gol em outro jogo aparece numa tarja por cima da transmissão
+let plantaoT = 0;
+function plantao(m, e, min) {
+  const el = $('#lv-plantao'); if (!el) return;
+  const [a, b] = scoreAt(m, min), t = teamById(e.s === 'h' ? m.h : m.a), k = kitOf(t);
+  el.style.cssText = k ? `--tc:${k.p};--ts:${k.s}` : '';
+  el.innerHTML = `<b class="pl-tag">🚨 Plantão</b><span class="pl-txt">${minTxt(e.m)} Gol do <b>${esc(t.name)}</b>: ${esc(P(e.p).n)} · ${tn(m.h)} <b>${a} × ${b}</b> ${tn(m.a)}</span>`;
+  el.hidden = false; el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
+  clearTimeout(plantaoT); plantaoT = setTimeout(() => { el.hidden = true; }, 4500);
+}
 function liveTick(force) {
   if (view !== 'live' || !state.cup || !state.cup.live) return;
   const l = state.cup.live, now = hostNow(), min = E.liveMinute(l, now), ht = E.isHalftime(l, now);
@@ -1453,6 +1472,7 @@ function liveTick(force) {
   const prev = lastNotif < 0 ? -1 : lastNotif / 4; lastNotif = step;
   ms.forEach(m => m.ev.forEach(e => {
     if (e.m > min || e.m <= prev) return;
+    if (prev >= 0 && e.t === 'gol' && m !== wm) plantao(m, e, min);
     if (prev >= 0 && e.t === 'gol') toast((m === wm ? '⚽ ' : '⚽ ') + `${minTxt(e.m)} ${P(e.p).n} (${teamById(e.s === 'h' ? m.h : m.a).name})${e.kind !== 'jogada' ? ' ' + KIND[e.kind] : ''}`);
     if (prev >= 0 && e.t === 'penperdido') toast(`🧤 ${P(e.gk).n} pega pênalti!`);
     if (prev >= 0 && e.t === 'gol' && myTeam() && teamById(e.s === 'h' ? m.h : m.a) === myTeam()) buzz([100, 60, 100, 60, 200]);
