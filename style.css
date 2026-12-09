@@ -741,7 +741,6 @@ details.more[open]{padding-bottom:4px}
 .pc-sp .sp-tx{min-width:0;display:flex;flex-direction:column;text-align:left}
 .pc-sp .sp-tx b{font-family:'Saira Condensed',Anton,sans-serif;font-weight:800;font-size:18px;line-height:1.05;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pc-sp .sp-tx small{font-size:11.5px;font-weight:700;opacity:.82;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pc-sp .sp-lenda{flex:none;margin-left:auto;font-size:16px;filter:drop-shadow(0 0 6px rgba(255,215,90,.7))}
 /* leilão: faixa compacta do meu time ao lado dos lances */
 .my-needs{margin:12px 0 0;font-size:12.5px}
 .my-needs:empty{display:none}
@@ -907,13 +906,43 @@ img.retro{filter:url(#retro)}
 .fc-mid.scout:not(.fc-stats) b{font-size:4cqw;white-space:normal}
 .fc-mid.scout::before{content:"🕵️";position:absolute;right:0;top:-3.4cqw;font-size:4.4cqw;line-height:1}
 .fc-stats::before{content:none}
-.fc .pc-sp{position:absolute;left:4cqw;right:4cqw;bottom:4cqw;margin:0;max-width:none;padding:1.8cqw 3.4cqw 1.8cqw 2cqw;gap:3cqw;border-radius:3.6cqw;background:rgba(0,0,0,.34)}
-.fc .pc-sp .sp-ic{width:10cqw;height:10cqw;font-size:5.6cqw}
-.fc .pc-sp .sp-tx b{font-size:5.4cqw}
-.fc .pc-sp .sp-tx small{font-size:3.6cqw}
-.fc.gold .pc-sp,.fc.silver .pc-sp{background:rgba(20,12,0,.82);border-color:rgba(0,0,0,.4);color:#fff3d0}
-.fc.silver .pc-sp{background:rgba(12,20,32,.82);color:#e8eef8}
-.fc.elite .pc-sp{background:rgba(255,255,255,.12);border-color:rgba(201,167,255,.6)}
+/* ícones próprios (icones.js) */
+.ico{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ico .f{fill:currentColor;stroke:none}
+.hab-i,.apl-in{display:inline-block;vertical-align:-.18em}
+.hab-i{width:1.15em;height:1.15em;margin-left:.3em;color:var(--gold)}
+.apl-in{font-family:'Permanent Marker',cursive;font-style:normal;font-size:.92em;color:var(--gold);margin-left:.35em;vertical-align:0}
+.pc-sp small .ico,.mc-sp .ico,.lock-row small .ico{width:1.15em;height:1.15em;vertical-align:-.2em}
+.fc-left .fc-ic{width:6.4cqw;height:6.4cqw;margin-top:1.5cqw;color:var(--gold)}
+.fc.icon .fc-left .fc-ic{color:#8a5a12}
+.fc.gold .fc-left .fc-ic,.fc.silver .fc-left .fc-ic{color:inherit;opacity:.75}
+/* habilidade: patch bordado redondo, solto no pé da carta */
+.fc .pc-sp{position:absolute;left:4cqw;right:4cqw;bottom:3cqw;margin:0;max-width:none;padding:0;gap:3cqw;border:none;background:none;box-shadow:none}
+.fc .pc-sp .sp-ic{position:relative;width:13cqw;height:13cqw;color:#fff;background:radial-gradient(circle at 40% 35%,color-mix(in srgb,var(--gold) 80%,#000),color-mix(in srgb,var(--gold) 45%,#000));box-shadow:0 0 0 .7cqw color-mix(in srgb,var(--gold) 70%,#fff),0 1cqw 2.5cqw rgba(0,0,0,.45)}
+.fc .pc-sp .sp-ic::after{content:"";position:absolute;inset:1.1cqw;border-radius:50%;border:.45cqw dashed rgba(255,255,255,.75)}
+.fc .pc-sp .sp-ic svg{width:55%;height:55%;filter:drop-shadow(0 .3cqw 0 rgba(0,0,0,.35))}
+.fc .pc-sp .sp-tx b{font-size:6.2cqw;letter-spacing:.06em;text-shadow:0 .4cqw 1.2cqw rgba(0,0,0,.45)}
+.fc .pc-sp .sp-tx small{margin-top:.3cqw;font-size:3.5cqw}
+.fc.gold .pc-sp,.fc.silver .pc-sp{color:#141414}
+.fc.gold .pc-sp .sp-tx b,.fc.silver .pc-sp .sp-tx b{text-shadow:none}
+.fc.gold .pc-sp .sp-ic,.fc.silver .pc-sp .sp-ic{color:var(--gold);background:radial-gradient(circle at 40% 35%,#3a3a3a,#111);box-shadow:0 0 0 .7cqw rgba(0,0,0,.55),0 1cqw 2.5cqw rgba(0,0,0,.35)}
+.fc.gold .pc-sp .sp-ic::after,.fc.silver .pc-sp .sp-ic::after{border-color:color-mix(in srgb,var(--gold) 80%,transparent)}
+.fc.icon .pc-sp{color:#3a2a10}
+.fc.icon .pc-sp .sp-ic{color:#fff8e6;background:radial-gradient(circle at 40% 35%,#c9974a,#7a5216);box-shadow:0 0 0 .7cqw #5e3e0e,0 1cqw 2.5cqw rgba(60,40,10,.35)}
+/* apelido: autógrafo entre aspas sobre a foto, em tinta metálica com um traço embaixo */
+.fc-apl{position:absolute;z-index:3;right:4cqw;top:59cqw;max-width:78cqw;transform:rotate(-7deg);transform-origin:right center;pointer-events:none;text-align:right;filter:drop-shadow(0 .5cqw 1.2cqw rgba(0,0,0,.55))}
+.fc-apl span{display:block;white-space:nowrap;overflow:hidden;font:400 8.6cqw/1.15 'Permanent Marker',cursive;padding:0 .6cqw;
+  background:linear-gradient(105deg,#fff 0%,#fff 30%,color-mix(in srgb,var(--gold) 55%,#fff) 45%,#fff 55%,color-mix(in srgb,var(--gold) 35%,#fff) 75%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:apl-brilho 6s ease-in-out infinite}
+.fc-apl .swash{display:block;margin:-.6cqw 0 0 auto;width:70%;height:2.4cqw;overflow:visible}
+.fc-apl .swash path{fill:none;stroke:color-mix(in srgb,var(--gold) 70%,#fff);stroke-width:2.2;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.fc.gold .fc-apl,.fc.silver .fc-apl{filter:drop-shadow(0 0 1.6cqw rgba(255,255,255,.6))}
+.fc.gold .fc-apl span,.fc.silver .fc-apl span{background-image:linear-gradient(105deg,#111 0%,#111 35%,#555 48%,#111 60%,#111 100%)}
+.fc.gold .fc-apl .swash path,.fc.silver .fc-apl .swash path{stroke:#141414}
+.fc.icon .fc-apl{filter:drop-shadow(0 0 1.8cqw rgba(255,240,200,.85))}
+.fc.icon .fc-apl span{background-image:linear-gradient(105deg,#3a2508 0%,#3a2508 35%,#9a6a1e 48%,#3a2508 60%,#3a2508 100%)}
+.fc.icon .fc-apl .swash path{stroke:#8a5a12}
+@keyframes apl-brilho{0%,70%{background-position:100% 0}100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.fc-apl span{animation:none}}
 @media (min-width:901px){ .lot-body{grid-template-columns:300px 1fr} }
 .fc-mid.one{grid-template-columns:1fr}
 .fc.nosp .fc-art{width:82cqw;height:82cqw}
