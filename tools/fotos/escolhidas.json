@@ -1949,6 +1949,7 @@
 },
 "Q311035": null,
 "Q311393": {
+"era": 1,
 "f": "Rob Rensenbrink (1978).jpg",
 "s": 99.0
 },
@@ -1962,6 +1963,7 @@
 "s": 46.7
 },
 "Q311424": {
+"era": 1,
 "f": "Leovegildo lins da gama júnior.JPG",
 "s": 66.8
 },
@@ -1971,6 +1973,7 @@
 },
 "Q311511": null,
 "Q311739": {
+"era": 1,
 "f": "Leonidas dasilva.jpg",
 "s": 49.8
 },
@@ -1984,8 +1987,10 @@
 "s": 94.0
 },
 "Q312164": {
-"f": "Jose nasazzi urug.jpg",
-"s": 84.1
+"antes": "Jose nasazzi urug.jpg",
+"era": 1,
+"f": "José Nasazzi, Los Sports, 1928-06-08 (274).jpg",
+"s": 81.3
 },
 "Q312170": {
 "f": "Morocco vs Gabon, Alain Giresse, March 28 2009.jpg",
@@ -3605,6 +3610,10 @@
 "_era_Q298190": 1,
 "_era_Q299693": 1,
 "_era_Q310981": 1,
+"_era_Q311407": 1,
+"_era_Q311410": 1,
+"_era_Q311445": 1,
+"_era_Q312170": 1,
 "_g_Q100602910": 1,
 "_g_Q102027": 1,
 "_g_Q102331": 1,
