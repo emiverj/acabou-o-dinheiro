@@ -872,6 +872,9 @@ img.mlogo{object-fit:contain;background:#fff;border-radius:10px;padding:3px;box-
 .fc.elite{background:radial-gradient(ellipse at 80% 10%,#5ee0ff 0%,rgba(94,224,255,0) 45%),linear-gradient(160deg,#4a2aa8 0%,#1d0b52 55%,#0b0424 100%);box-shadow:0 20px 40px rgba(60,20,140,.45),0 0 0 2px rgba(201,167,255,.75) inset;color:#f3ecff}
 .fc-art{position:absolute;top:4cqw;right:0;width:76cqw;height:76cqw}
 .fc-ph{width:100%;height:100%;object-fit:cover;display:block;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%);mask-image:linear-gradient(180deg,#000 72%,transparent 98%);filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+/* lendas: foto com tom de época (filtro #retro no index.html) */
+img.retro{filter:url(#retro)}
+.fc-ph.retro{filter:url(#retro) drop-shadow(0 6px 10px rgba(0,0,0,.25))}
 .fc-art .jersey{display:none;position:absolute;left:8cqw;top:6cqw;width:58cqw;height:58cqw;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
 .fc.noft .fc-art .jersey{display:block}
 .fc-left{position:absolute;left:4cqw;top:4cqw;width:21cqw;display:flex;flex-direction:column;align-items:center;gap:1.4cqw;text-align:center;z-index:1}

@@ -1,4 +1,5 @@
 {
+"Q100602910": null,
 "Q101053044": {
 "f": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
 "s": 88.7
@@ -58,6 +59,7 @@
 "f": "John McGinn Scotland v Bolivia 6 June 2026-3.jpg",
 "s": 92.7
 },
+"Q105487213": null,
 "Q105714192": null,
 "Q105956269": {
 "f": "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg",
@@ -196,6 +198,10 @@
 "f": "Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg",
 "s": 96.7
 },
+"Q114703020": {
+"f": "Bukayo Saka England v Ghana 23 June 2026-057.jpg",
+"s": 83.8
+},
 "Q114924158": null,
 "Q115162374": {
 "f": "Luka Vuskovic Croatia v Portugal 2 July 2026-020.jpg",
@@ -279,6 +285,7 @@
 "f": "Alan Saldivia Everton v Colo-Colo 20230806 02.jpg",
 "s": 50.8
 },
+"Q120668096": null,
 "Q121068701": {
 "f": "Aleksandar Pavlovic Ecuador v Germany 25 June 2026-036.jpg",
 "s": 72.2
@@ -3431,15 +3438,20 @@
 "s": 69.8
 },
 "Q999718": null,
+"_g_Q100602910": 1,
 "_g_Q102027": 1,
+"_g_Q102331": 1,
 "_g_Q10326478": 1,
 "_g_Q10394490": 1,
 "_g_Q104454": 1,
+"_g_Q105487213": 1,
 "_g_Q106267810": 1,
 "_g_Q106625792": 1,
 "_g_Q106766554": 1,
+"_g_Q108159340": 1,
 "_g_Q110943061": 1,
 "_g_Q113184832": 1,
+"_g_Q114703020": 1,
 "_g_Q114924158": 1,
 "_g_Q115453": 1,
 "_g_Q11576": 1,

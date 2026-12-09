@@ -113,30 +113,34 @@ def escolhe(cands, d, melhor):
         if not melhor or s > melhor[0]: melhor = (s, f, c)
         if i == 0 and s >= 80: break  # a foto principal já é ótima
     return melhor
-# pessoas: uma foto por QID; ano de referência = o mais recente entre as cartas dela (atual: 2026)
-P = {}
-for k, v in I.items():
-    modo = k.split('|')[0]; ano = 2026 if modo in ('europa', 'brasileirao') else int(k.rsplit('|', 1)[1])
-    d = P.setdefault(v['q'], {'img': v['img'], 'cat': v['cat'], 'ano': ano, 'nasc': v['y']}); d['ano'] = max(d['ano'], ano)
-feitos = 0
-for n, (q, d) in enumerate(sorted(P.items())):
-    if q in ESC and q not in REFAZER and ((ESC[q] is None and (SEM_GAL or ESC.get('_g_' + q))) or ESC[q] is not None and os.path.exists(os.path.join(CORTES, q + '.png'))): continue
-    FALHAS.clear()
-    rej = set(REJ.get(q, []))
-    principal = [d['img']] if d['img'] and not RUIM.search(d['img']) and d['img'] not in rej else []
-    PRINC.clear(); PRINC.update(principal)
-    melhor = escolhe(principal, d, None)
-    if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
-        ESC['_g_' + q] = 1
-        extra = [f for f in categoria(d['cat']) if f not in principal and f not in rej and not RUIM.search(f)][:12]
-        melhor = escolhe(extra, d, melhor)
-    if melhor and melhor[0] >= 45:
-        cv2.imwrite(os.path.join(CORTES, q + '.png'), melhor[2]); ESC[q] = {'f': melhor[1], 's': round(melhor[0], 1)}
-    elif not FALHAS: ESC[q] = None
-    feitos += 1
-    if feitos % 5 == 0:
-        json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
-        print(n + 1, '/', len(P), '· com foto', sum(1 for v in ESC.values() if v), flush=True)
-json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
-print('fim:', len(P), 'pessoas ·', sum(1 for v in ESC.values() if v), 'com foto')
+def main():
+    global P
+    # pessoas: uma foto por QID; ano de referência = o mais recente entre as cartas dela (atual: 2026)
+    P = {}
+    for k, v in I.items():
+        modo = k.split('|')[0]; ano = 2026 if modo in ('europa', 'brasileirao') else int(k.rsplit('|', 1)[1])
+        d = P.setdefault(v['q'], {'img': v['img'], 'cat': v['cat'], 'ano': ano, 'nasc': v['y']}); d['ano'] = max(d['ano'], ano)
+    feitos = 0
+    for n, (q, d) in enumerate(sorted(P.items())):
+        if q in ESC and q not in REFAZER and ((ESC[q] is None and (SEM_GAL or ESC.get('_g_' + q))) or ESC[q] is not None and os.path.exists(os.path.join(CORTES, q + '.png'))): continue
+        FALHAS.clear()
+        rej = set(REJ.get(q, []))
+        principal = [d['img']] if d['img'] and not RUIM.search(d['img']) and d['img'] not in rej else []
+        PRINC.clear(); PRINC.update(principal)
+        melhor = escolhe(principal, d, None)
+        if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
+            ESC['_g_' + q] = 1
+            extra = [f for f in categoria(d['cat']) if f not in principal and f not in rej and not RUIM.search(f)][:12]
+            melhor = escolhe(extra, d, melhor)
+        if melhor and melhor[0] >= 45:
+            cv2.imwrite(os.path.join(CORTES, q + '.png'), melhor[2]); ESC[q] = {'f': melhor[1], 's': round(melhor[0], 1)}
+        elif not FALHAS: ESC[q] = None
+        feitos += 1
+        if feitos % 5 == 0:
+            json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+            print(n + 1, '/', len(P), '· com foto', sum(1 for v in ESC.values() if v), flush=True)
+    json.dump(ESC, open(FE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+    print('fim:', len(P), 'pessoas ·', sum(1 for v in ESC.values() if v), 'com foto')
 
+
+if __name__ == '__main__': main()

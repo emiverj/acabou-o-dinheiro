@@ -743,7 +743,7 @@ let lastCardNo = -1;
 const flagImg = p => p.f ? `<img class="flag" src="flags/${p.f}.svg" alt="" width="28" height="21">` : '';
 // foto do jogador: recorte sem fundo (img/fotos/<QID>.webp) de uma foto livre da Wikimedia Commons; créditos em creditos.html.\n// Se não carregar, some e fica a camisa/iniciais.
 const fotoURL = p => `img/fotos/${p.ft}.webp`;
-const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
+const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}${p.rt ? ' retro' : ''}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
 const ini = p => esc(dn(p).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase());
 function renderAuction() {
   if (view !== 'auction') {

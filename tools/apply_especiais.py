@@ -18,6 +18,11 @@ AJ = json.load(open(FAJ, encoding='utf-8')) if os.path.exists(FAJ) else {}
 _F = os.path.join(ROOT, 'tools', 'fotos')
 _ID = json.load(open(os.path.join(_F, 'ident.json'), encoding='utf-8')) if os.path.exists(os.path.join(_F, 'ident.json')) else {}
 FT = {k: v['q'] for k, v in _ID.items() if os.path.exists(os.path.join(ROOT, 'img', 'fotos', v['q'] + '.webp'))}
+# lendas (todas as cartas da pessoa são de 2014 para trás): foto com tom retrô na carta (rt:1)
+_ANO = {}
+for _k, _v in _ID.items():
+    _m = _k.split('|')[0]; _ANO[_v['q']] = max(_ANO.get(_v['q'], 0), 2026 if _m in ('europa', 'brasileirao') else int(_k.rsplit('|', 1)[1]))
+RETRO = {q for q, a in _ANO.items() if a <= 2014}
 def fkey(modo, d):  # chave da foto: Europa/Brasileirão Nome|Clube, Copa Nome|Ano, Libertadores Nome|Clube|Ano
     return modo + '|' + d['n'] + '|' + (str(d['y']) if modo == 'copa' else d['t'] + (f"|{d['y']}" if modo == 'libertadores' else ''))
 BASES = (('players.js', 'PLAYERS = ', 0, 'europa'), ('players_br.js', 'PLAYERS_BR = ', 0, 'brasileirao'),
@@ -58,6 +63,8 @@ def run(only=None):
             ft = FT.get(fkey(modo, d))
             if ft: d['ft'] = ft
             else: d.pop('ft', None)
+            if ft and ft in RETRO: d['rt'] = 1
+            else: d.pop('rt', None)
         por = {}
         for d in out:
             if d.get('ft') and d.get('id') is not None: por.setdefault(d['id'], d['ft'])
