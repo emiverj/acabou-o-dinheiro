@@ -609,6 +609,7 @@
 "s": 76.3
 },
 "Q160206": {
+"era": 1,
 "f": "Hernán Crespo - 07FEB2007 - Francia - presidencia-govar.jpg",
 "s": 76.8
 },
@@ -661,6 +662,7 @@
 },
 "Q1640486": null,
 "Q164546": {
+"era": 1,
 "f": "Di stefano argentina (cropped).jpg",
 "s": 72.3
 },
@@ -670,6 +672,7 @@
 },
 "Q16595441": null,
 "Q166035": {
+"era": 1,
 "f": "Hidegkuti 1953 (cropped).jpg",
 "s": 76.4
 },
@@ -695,6 +698,7 @@
 "s": 75.0
 },
 "Q169098": {
+"era": 1,
 "f": "Ajax selectie seizoen 1981 1982 nr. 140a E. Ophof speler, nr. 15a F. Rijka, Bestanddeelnr 253-8568.jpg",
 "s": 71.8
 },
@@ -716,8 +720,10 @@
 "s": 64.4
 },
 "Q170452": {
-"f": "Adriano 2009 (cropped).jpg",
-"s": 72.6
+"antes": "Adriano 2009 (cropped).jpg",
+"era": 1,
+"f": "Adriano Leite Ribeiro 2006.jpg",
+"s": 69.0
 },
 "Q17074511": {
 "f": "Ederson Moraes 31 Fenerbahçe 20260805 (7) (cropped).JPG",
@@ -726,18 +732,24 @@
 "Q17086753": null,
 "Q1709700": null,
 "Q171295": {
+"era": 1,
 "f": "Pavel Nedvěd.jpg",
 "s": 73.5
 },
 "Q17158": {
-"f": "Premios Goya 2020 - Carles Pujol.jpg",
-"s": 70.3
+"antes": "Premios Goya 2020 - Carles Pujol.jpg",
+"era": 1,
+"f": "Carles Puyol 2011.jpg",
+"s": 83.5
 },
 "Q171583": {
-"f": "Bobby Charlton en 1966 160.jpg",
-"s": 64.1
+"antes": "Bobby Charlton en 1966 160.jpg",
+"era": 1,
+"f": "Bobby Charlton (Inglaterra) - El Gráfico 2229.jpg",
+"s": 74.6
 },
 "Q17163": {
+"era": 1,
 "f": "Johan Cruyff in trainingspak Nederlands Elftal , kop.jpg",
 "s": 74.8
 },
@@ -747,8 +759,10 @@
 },
 "Q17381650": null,
 "Q173972": {
-"f": "25th Laureus World Sports Awards - Ruud Gullit - 240422 131911 (cropped).jpg",
-"s": 100.0
+"antes": "25th Laureus World Sports Awards - Ruud Gullit - 240422 131911 (cropped).jpg",
+"era": 1,
+"f": "Ruud Gullit 1983 (cropped).jpg",
+"s": 80.0
 },
 "Q174926": {
 "f": "Rafinha 2016.jpg",
@@ -771,8 +785,10 @@
 },
 "Q17619350": null,
 "Q178628": {
-"f": "Paolo Rossi Vicenza (cropped).jpg",
-"s": 71.1
+"antes": "Paolo Rossi Vicenza (cropped).jpg",
+"era": 1,
+"f": "Paolo rossi elgrafico 1982 (cropped).jpg",
+"s": 81.1
 },
 "Q178649": {
 "f": "Senadores da 57ª Legislatura (52689451805).jpg",
@@ -788,12 +804,14 @@
 "s": 66.2
 },
 "Q180553": {
+"era": 1,
 "f": "Alexis Sanchez Arsenal Vs Burnley (24736448805) (cropped) (cropped).jpg",
 "s": 55.5
 },
 "Q180642": null,
 "Q180649": null,
 "Q180661": {
+"era": 1,
 "f": "Dino Zoff - 1972 - Juventus FC (cropped).jpg",
 "s": 50.1
 },
@@ -839,8 +857,10 @@
 "Q18468006": null,
 "Q185115": null,
 "Q185389": {
-"f": "Dennis Bergkamp 2014 (cropped).jpg",
-"s": 76.3
+"antes": "Dennis Bergkamp 2014 (cropped).jpg",
+"era": 1,
+"f": "Dennis Bergkamp - FC Inter - Coppa UEFA 1993-94.jpg",
+"s": 43.8
 },
 "Q185650": null,
 "Q18600395": null,
@@ -880,8 +900,10 @@
 },
 "Q187198": null,
 "Q187238": {
-"f": "Tim Cahill, New York Red Bulls vs CD FAS 2014.jpg",
-"s": 53.9
+"antes": "Tim Cahill, New York Red Bulls vs CD FAS 2014.jpg",
+"era": 1,
+"f": "Tim Cahill-31.03.09.jpg",
+"s": 76.1
 },
 "Q188544": null,
 "Q188696": null,
@@ -922,8 +944,10 @@
 },
 "Q189984": null,
 "Q190142": {
-"f": "2021 - Press conferences SM7 0168 (51649502936) (cropped).jpg",
-"s": 88.0
+"antes": "2021 - Press conferences SM7 0168 (51649502936) (cropped).jpg",
+"era": 1,
+"f": "Gilberto Silva NorthLondon.jpg",
+"s": 62.1
 },
 "Q190608": {
 "f": "Rui Costa 2019.png",
@@ -3471,6 +3495,28 @@
 "_era_Q1526974": 1,
 "_era_Q152871": 1,
 "_era_Q155911": 1,
+"_era_Q159045": 1,
+"_era_Q159622": 1,
+"_era_Q161039": 1,
+"_era_Q161571": 1,
+"_era_Q162043": 1,
+"_era_Q167828": 1,
+"_era_Q170376": 1,
+"_era_Q178649": 1,
+"_era_Q179334": 1,
+"_era_Q180326": 1,
+"_era_Q1835": 1,
+"_era_Q1839": 1,
+"_era_Q186330": 1,
+"_era_Q186478": 1,
+"_era_Q187125": 1,
+"_era_Q189217": 1,
+"_era_Q189686": 1,
+"_era_Q189892": 1,
+"_era_Q190608": 1,
+"_era_Q190929": 1,
+"_era_Q191139": 1,
+"_era_Q1912": 1,
 "_g_Q100602910": 1,
 "_g_Q102027": 1,
 "_g_Q102331": 1,
