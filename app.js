@@ -698,7 +698,7 @@ function cardHTML(p, hide, scout) {
       : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
     : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
   const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
-  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${p.x || E.habOf(p) ? '' : ' nosp'}" data-ft>
+  return `<div class="fc ${tier}${p.rt && !hide ? ' icon' : ''}${p.ft ? '' : ' noft'}${p.x || E.habOf(p) ? '' : ' nosp'}" data-ft>
     <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
     <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>${flagImg(p)}
       ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? '<div class="fc-ic" title="Cobrador oficial de pênaltis">🎯</div>' : ''}${p.l ? '<div class="fc-ic" title="Lenda: jogador histórico">👑</div>' : ''}</div>
