@@ -979,6 +979,7 @@
 },
 "Q191471": null,
 "Q191492": {
+"era": 1,
 "f": "Bobby moore elgrafico 1970.jpg",
 "s": 50.4
 },
@@ -988,14 +989,17 @@
 },
 "Q192035": null,
 "Q192131": {
+"era": 1,
 "f": "Giuseppe Meazza 1935.jpg",
 "s": 80.6
 },
 "Q192671": {
+"era": 1,
 "f": "Chile VS. Australia (13) 2017-6-25 Arturo Vidal.jpg",
 "s": 88.6
 },
 "Q192749": {
+"era": 1,
 "f": "Just Fontaine en 1958.jpg",
 "s": 100.0
 },
@@ -1014,6 +1018,7 @@
 "s": 67.5
 },
 "Q19364": {
+"era": 1,
 "f": "Andrés Guardado1 (cropped).jpg",
 "s": 84.2
 },
@@ -1055,6 +1060,7 @@
 "Q197578": null,
 "Q19818652": null,
 "Q1984552": {
+"era": 1,
 "f": "Jorge sere 1988.jpg",
 "s": 53.7
 },
@@ -1117,8 +1123,10 @@
 "s": 71.0
 },
 "Q202237": {
-"f": "WikiLando (cropped).jpg",
-"s": 48.7
+"antes": "WikiLando (cropped).jpg",
+"era": 1,
+"f": "Landon Donovan 2004 MLS All-Star (cropped1).jpg",
+"s": 52.4
 },
 "Q202429": null,
 "Q2025900": {
@@ -1187,6 +1195,7 @@
 "s": 49.0
 },
 "Q207407": {
+"era": 1,
 "f": "Elano blumer.jpg",
 "s": 63.4
 },
@@ -1201,6 +1210,7 @@
 "Q208104": null,
 "Q20830808": null,
 "Q208436": {
+"era": 1,
 "f": "Martin palermo fkm08.jpg",
 "s": 64.5
 },
@@ -1234,6 +1244,7 @@
 },
 "Q210083": null,
 "Q210102": {
+"era": 1,
 "f": "Jairzinho 1970s.jpg",
 "s": 50.4
 },
@@ -1251,8 +1262,10 @@
 "s": 96.2
 },
 "Q212738": {
-"f": "Geoff Hurst (2).jpg",
-"s": 56.7
+"antes": "Geoff Hurst (2).jpg",
+"era": 1,
+"f": "Geoff Hurst México 70.png",
+"s": 58.8
 },
 "Q212854": {
 "f": "Brian-Laudrup-Darren-Laver-Lars-Hogh (cropped).jpg",
@@ -1299,20 +1312,24 @@
 "s": 80.7
 },
 "Q216312": {
+"era": 1,
 "f": "Chilavert sanlorenzo.jpg",
 "s": 49.0
 },
 "Q218611": null,
 "Q218915": {
+"era": 1,
 "f": "Czibor Zoltán Fortepan 261528.jpg",
 "s": 89.6
 },
 "Q219390": {
+"era": 1,
 "f": "1966–67 Inter Milan - Giacinto Facchetti.jpg",
 "s": 46.1
 },
 "Q22004248": null,
 "Q220283": {
+"era": 1,
 "f": "Rivelino brasil figurita.jpg",
 "s": 83.0
 },
@@ -1328,6 +1345,7 @@
 "Q221432": null,
 "Q221798": null,
 "Q222746": {
+"era": 1,
 "f": "Asamoah Gyan (2014).jpg",
 "s": 92.5
 },
@@ -1343,8 +1361,10 @@
 "s": 60.4
 },
 "Q227892": {
-"f": "Alessandro Nesta as Miami FC Manager.jpg",
-"s": 80.3
+"antes": "Alessandro Nesta as Miami FC Manager.jpg",
+"era": 1,
+"f": "Alessandro Nesta 06052007.jpg",
+"s": 67.9
 },
 "Q22951255": {
 "f": "Marcus Rashford England v Panama 27 June 26-047.jpg",
@@ -1355,6 +1375,7 @@
 "s": 71.3
 },
 "Q230046": {
+"era": 1,
 "f": "Gianni Rivera - AC Milan (San Siro, January 1971).jpg",
 "s": 73.6
 },
@@ -1363,12 +1384,15 @@
 "s": 100.0
 },
 "Q230529": {
-"f": "Fabio Grosso - Frosinone Calcio - DSC 2731 AF (cropped).jpg",
-"s": 91.9
+"antes": "Fabio Grosso - Frosinone Calcio - DSC 2731 AF (cropped).jpg",
+"era": 1,
+"f": "Fabio Grosso 2008.jpg",
+"s": 90.0
 },
 "Q2312052": null,
 "Q2314727": null,
 "Q2316179": {
+"era": 1,
 "f": "Fábio Santos vs Chelsea 2012 FIFA Club World Cup (cropped).jpg",
 "s": 86.7
 },
@@ -1378,10 +1402,12 @@
 },
 "Q2330436": null,
 "Q233819": {
+"era": 1,
 "f": "Johan Neeskens 1974.jpg",
 "s": 89.4
 },
 "Q2339": {
+"era": 1,
 "f": "Loco-Fener (10).jpg",
 "s": 92.5
 },
@@ -1468,6 +1494,7 @@
 "Q2448647": null,
 "Q2448967": null,
 "Q2449583": {
+"era": 1,
 "f": "Antônio Lima dos Santos (1963).png",
 "s": 80.0
 },
@@ -1475,6 +1502,7 @@
 "Q2457820": null,
 "Q2459785": null,
 "Q2460408": {
+"era": 1,
 "f": "Funes river plate.jpg",
 "s": 54.9
 },
@@ -1547,6 +1575,7 @@
 "s": 98.5
 },
 "Q2617906": {
+"era": 1,
 "f": "Mario Agustín Arco.jpg",
 "s": 54.2
 },
@@ -1595,6 +1624,7 @@
 "s": 45.0
 },
 "Q26924469": {
+"era": 1,
 "f": "Alberto Poletti-EstudiantesLP.jpg",
 "s": 73.6
 },
@@ -1625,8 +1655,10 @@
 },
 "Q270890": null,
 "Q271557": {
-"f": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
-"s": 82.7
+"antes": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
+"era": 1,
+"f": "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928 (Lato cropped).jpg",
+"s": 71.2
 },
 "Q2722553": null,
 "Q2723797": null,
@@ -1637,6 +1669,7 @@
 "Q2731629": null,
 "Q2734022": null,
 "Q2735135": {
+"era": 1,
 "f": "Alessandro (cropped) 2012 FIFA Club World Cup.jpg",
 "s": 69.8
 },
@@ -1656,6 +1689,7 @@
 "s": 74.0
 },
 "Q276026": {
+"era": 1,
 "f": "Gigi Riva, Italia, 1968 (cropped).JPG",
 "s": 71.8
 },
@@ -1676,6 +1710,7 @@
 "Q27889974": null,
 "Q28012403": null,
 "Q280306": {
+"era": 1,
 "f": "Gérson 1970 (cropped).jpg",
 "s": 99.8
 },
@@ -1769,16 +1804,21 @@
 "Q29169290": null,
 "Q293267": null,
 "Q294214": {
-"f": "Dirk Kuyt Fenerbahçe 20261103 (2).JPG",
-"s": 82.7
+"antes": "Dirk Kuyt Fenerbahçe 20261103 (2).JPG",
+"era": 1,
+"f": "Dirk Kuyt Liverpool vs Bolton 2011 (cropped).jpg",
+"s": 41.1
 },
 "Q294444": null,
 "Q29477702": null,
 "Q295262": {
-"f": "Carlos alberto cosmos.jpg",
-"s": 80.2
+"antes": "Carlos alberto cosmos.jpg",
+"era": 1,
+"f": "Carlos Alberto México 70.jpg",
+"s": 78.4
 },
 "Q295265": {
+"era": 1,
 "f": "Kocsis Sándor Fortepan 261526.jpg",
 "s": 91.3
 },
@@ -1797,14 +1837,17 @@
 "s": 49.4
 },
 "Q296058": {
-"f": "Edmílson - 001.jpg",
-"s": 52.2
+"antes": "Edmílson - 001.jpg",
+"era": 1,
+"f": "Edmílson 2004.jpg",
+"s": 76.9
 },
 "Q29624459": {
 "f": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
 "s": 70.9
 },
 "Q296276": {
+"era": 1,
 "f": "Silvio Piola (Pro Vercelli).jpg",
 "s": 56.6
 },
@@ -3517,6 +3560,43 @@
 "_era_Q190929": 1,
 "_era_Q191139": 1,
 "_era_Q1912": 1,
+"_era_Q1913": 1,
+"_era_Q1918": 1,
+"_era_Q193625": 1,
+"_era_Q1937": 1,
+"_era_Q19392": 1,
+"_era_Q195426": 1,
+"_era_Q2002761": 1,
+"_era_Q2006606": 1,
+"_era_Q20110": 1,
+"_era_Q201534": 1,
+"_era_Q203451": 1,
+"_era_Q203657": 1,
+"_era_Q203749": 1,
+"_era_Q204089": 1,
+"_era_Q204555": 1,
+"_era_Q207085": 1,
+"_era_Q2092969": 1,
+"_era_Q212854": 1,
+"_era_Q214886": 1,
+"_era_Q215890": 1,
+"_era_Q22717": 1,
+"_era_Q2322197": 1,
+"_era_Q237494": 1,
+"_era_Q237964": 1,
+"_era_Q2383612": 1,
+"_era_Q244799": 1,
+"_era_Q2525342": 1,
+"_era_Q257548": 1,
+"_era_Q2579383": 1,
+"_era_Q261534": 1,
+"_era_Q266507": 1,
+"_era_Q269883": 1,
+"_era_Q270075": 1,
+"_era_Q295307": 1,
+"_era_Q295746": 1,
+"_era_Q295891": 1,
+"_era_Q296961": 1,
 "_g_Q100602910": 1,
 "_g_Q102027": 1,
 "_g_Q102331": 1,
