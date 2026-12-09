@@ -70,7 +70,7 @@ for n, q in enumerate(ALVO):
         cand.append((-(2 * bool(BOM.search(f)) + bool(BOM.search(desc))), f, y))
     cand.sort()
     achou = []
-    for _, f, y in cand[:6]:
+    for _, f, y in cand[:3]:
         img = R.baixa(R.thumbs([f], 500)[f]['thumburl'])
         if img is None: continue
         a = R.avalia(img)
