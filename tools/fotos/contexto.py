@@ -4,7 +4,7 @@
 # 3 subcategorias, ordena pelo nome do arquivo (partida, "vs", competição, treino) e descarta evento, entrevista,
 # prêmio etc.; lendas (cartas só até 2014) só com foto datada da época de jogador. Grava até 4 recortes por pessoa
 # em cache/contexto/<QID>_<n>.png e a lista em contexto.json. A escolha final é visual (escolhe.py do revisor).
-# Uso: python3 tools/fotos/contexto.py lista.json   (lista de QIDs; retoma de onde parou)
+# Uso: python3 tools/fotos/contexto.py lista.json [--exportar]   (lista de QIDs; retoma de onde parou)
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import recorte as R
@@ -46,6 +46,9 @@ def membros(cat, tipo):
     d = R.api(host='commons.wikimedia.org', action='query', list='categorymembers', cmtitle='Category:' + cat, cmtype=tipo, cmlimit=80)
     return [m['title'].split(':', 1)[1] for m in (d or {}).get('query', {}).get('categorymembers', [])]
 OUTD = os.path.join(R.CACHE, 'contexto'); os.makedirs(OUTD, exist_ok=True)
+# --exportar: grava também uma cópia JPEG versionada (contexto_cortes/) para a revisão em outra máquina
+EXP = os.path.join(R.HERE, 'contexto_cortes') if '--exportar' in sys.argv else None
+if EXP: os.makedirs(EXP, exist_ok=True)
 FO = os.path.join(R.HERE, 'contexto.json'); OUT = json.load(open(FO, encoding='utf-8')) if os.path.exists(FO) else {}
 ALVO = json.load(open(sys.argv[1], encoding='utf-8'))
 for n, q in enumerate(ALVO):
@@ -81,6 +84,7 @@ for n, q in enumerate(ALVO):
         c = R.recorta(img, a)
         if c is None: continue
         k = len(achou); R.cv2.imwrite(os.path.join(OUTD, f'{q}_{k}.png'), c)
+        if EXP: R.cv2.imwrite(os.path.join(EXP, f'{q}_{k}.jpg'), c, [R.cv2.IMWRITE_JPEG_QUALITY, 88])
         achou.append({'f': f, 'y': y, 's': round(min(a['box'][2], 260) / 260 * 50 + min(a['nit'], 400) / 400 * 15 + (25 if a['olhos'] >= 2 else 8 if a['olhos'] else 0), 1)})
         if len(achou) == 4: break
     OUT[q] = achou
