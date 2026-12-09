@@ -84,6 +84,8 @@ def recorta(img, a, lado=512):
     x0 = min(max(0, cx - S / 2), W - S); y0 = min(max(0, top), H - S)
     c = img[int(y0):int(y0 + S), int(x0):int(x0 + S)]
     return cv2.resize(c, (lado, lado), interpolation=cv2.INTER_AREA if c.shape[0] >= lado else cv2.INTER_CUBIC)
+PRINC = set()
+def principal_ok(f): return f in PRINC
 def escolhe(cands, d, melhor):
     info = thumbs(cands, 500) if cands else {}
     for i, f in enumerate(cands):
@@ -101,6 +103,7 @@ def escolhe(cands, d, melhor):
             a2 = avalia(img2) if img2 is not None else None
             if a2: img, a = img2, a2; x, y, w, h = a['box']
         if w < 85 or a['nit'] < 40: continue
+        if not principal_ok(f) and a['olhos'] < 1: continue  # foto da galeria: exige olho visível (evita perna, torcida, estampa)
         ano = ano_do_arquivo(f, None)
         s = min(w, 260) / 260 * 50 + min(a['nit'], 400) / 400 * 15 + (25 if a['olhos'] >= 2 else 8 if a['olhos'] == 1 else 0) + (10 if i == 0 else 0)
         if ano: s -= min(20, abs(d['ano'] - ano) * (1.5 if d['ano'] >= 2020 else 0.8))
@@ -121,6 +124,7 @@ for n, (q, d) in enumerate(sorted(P.items())):
     FALHAS.clear()
     rej = set(REJ.get(q, []))
     principal = [d['img']] if d['img'] and not RUIM.search(d['img']) and d['img'] not in rej else []
+    PRINC.clear(); PRINC.update(principal)
     melhor = escolhe(principal, d, None)
     if (not melhor or melhor[0] < 80) and d['cat'] and not SEM_GAL:
         ESC['_g_' + q] = 1
