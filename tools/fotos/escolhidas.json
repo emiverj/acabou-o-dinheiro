@@ -78,8 +78,10 @@
 "Q107011960": null,
 "Q107013015": null,
 "Q107076": {
-"f": "Torsten Frings – Tag der Legenden 2016 04.jpg",
-"s": 87.0
+"antes": "Torsten Frings – Tag der Legenden 2016 04.jpg",
+"era": 1,
+"f": "Torsten Frings - SV Werder Bremen (1).jpg",
+"s": 90.0
 },
 "Q107365": {
 "f": "Manuel Neuer Ecuador v Germany 25 June 2026-148.jpg",
@@ -183,6 +185,7 @@
 "s": 72.4
 },
 "Q1132464": {
+"era": 1,
 "f": "Clemer.jpg",
 "s": 51.1
 },
@@ -220,12 +223,16 @@
 "s": 91.0
 },
 "Q11576": {
-"f": "25th Laureus World Sports Awards - Raúl - 240422 132916-2 (cropped).jpg",
-"s": 90.0
+"antes": "25th Laureus World Sports Awards - Raúl - 240422 132916-2 (cropped).jpg",
+"era": 1,
+"f": "Raul Gonzalez 10mar2007 (cropped).jpg",
+"s": 45.5
 },
 "Q11584": {
-"f": "Iker Casillas 2.jpg",
-"s": 80.0
+"antes": "Iker Casillas 2.jpg",
+"era": 1,
+"f": "Iker Casillas (2007).JPG",
+"s": 61.3
 },
 "Q116054089": null,
 "Q116215934": {
@@ -234,8 +241,10 @@
 },
 "Q116223348": null,
 "Q116650": {
-"f": "Hugo gatti en 1987.jpg",
-"s": 51.1
+"antes": "Hugo gatti en 1987.jpg",
+"era": 1,
+"f": "Hugo Gatti 2.jpg",
+"s": 76.2
 },
 "Q116753805": {
 "f": "Ousmane Diomandé Cote D'Ivoire v Ecuador 14 June 2026-58.jpg",
@@ -244,8 +253,10 @@
 "Q116753846": null,
 "Q116783462": null,
 "Q116980": {
-"f": "2013 friendly match, Persepolis Legends v AC Milan Glorie (51).jpg",
-"s": 50.3
+"antes": "2013 friendly match, Persepolis Legends v AC Milan Glorie (51).jpg",
+"era": 1,
+"f": "Italy vs France - FIFA World Cup 2006 final - Gennaro Gattuso.jpg",
+"s": 44.0
 },
 "Q116985588": null,
 "Q117194591": null,
@@ -319,6 +330,7 @@
 },
 "Q1248192": null,
 "Q1249859": {
+"era": 1,
 "f": "Rogério Ceni.jpg",
 "s": 67.6
 },
@@ -336,14 +348,17 @@
 "s": 87.9
 },
 "Q128829": {
-"f": "Michael Owen.jpg",
-"s": 94.2
+"antes": "Michael Owen.jpg",
+"era": 1,
+"f": "Michael Owen 072007.jpg",
+"s": 72.7
 },
 "Q128840": {
 "f": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3693 by Stepro.jpg",
 "s": 65.2
 },
 "Q12897": {
+"era": 1,
 "f": "Pele con brasil (cropped).jpg",
 "s": 82.7
 },
@@ -409,6 +424,7 @@
 "s": 50.4
 },
 "Q1345108": {
+"era": 1,
 "f": "Víctor Espárrago (1972).png",
 "s": 72.2
 },
@@ -438,6 +454,7 @@
 "Q136118161": null,
 "Q136310743": null,
 "Q1363213": {
+"era": 1,
 "f": "Rever Internacional 2015.jpg",
 "s": 78.4
 },
@@ -481,6 +498,7 @@
 "Q139771767": null,
 "Q139806664": null,
 "Q140319": {
+"era": 1,
 "f": "Fillol river.jpg",
 "s": 56.1
 },
@@ -567,8 +585,10 @@
 "s": 92.5
 },
 "Q156822": {
-"f": "Lucio 2019 (cropped).jpg",
-"s": 75.8
+"antes": "Lucio 2019 (cropped).jpg",
+"era": 1,
+"f": "By Carlos Barretta stk 001926 (11015032084).jpg",
+"s": 90.0
 },
 "Q15696665": {
 "f": "Dsc 4650 42558797500 o (50121450516) (cropped).jpg",
@@ -3438,6 +3458,19 @@
 "s": 69.8
 },
 "Q999718": null,
+"_era_Q102027": 1,
+"_era_Q10520": 1,
+"_era_Q11948": 1,
+"_era_Q11958": 1,
+"_era_Q1220376": 1,
+"_era_Q128725": 1,
+"_era_Q131261": 1,
+"_era_Q131529": 1,
+"_era_Q1345763": 1,
+"_era_Q1355593": 1,
+"_era_Q1526974": 1,
+"_era_Q152871": 1,
+"_era_Q155911": 1,
 "_g_Q100602910": 1,
 "_g_Q102027": 1,
 "_g_Q102331": 1,
