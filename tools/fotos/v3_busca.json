@@ -1476,6 +1476,17 @@
 "nome": "Tomás Pérez",
 "sem": []
 },
+"Q128829": {
+"c": [],
+"modo": "copa",
+"nome": "Michael Owen",
+"sem": [
+"cabeça inclinada (26°)",
+"rosto pequeno (40 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (48 px)"
+]
+},
 "Q12897": {
 "c": [],
 "modo": "copa",
@@ -1611,6 +1622,12 @@
 "nome": "Gabriel Delfim",
 "sem": []
 },
+"Q131529": {
+"c": [],
+"modo": "copa",
+"nome": "Hans Krankl",
+"sem": []
+},
 "Q131910304": {
 "c": [],
 "modo": "brasileirao",
@@ -1698,6 +1715,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Gui Negão",
+"sem": []
+},
+"Q134976": {
+"c": [],
+"modo": "copa",
+"nome": "Lukas Podolski",
 "sem": []
 },
 "Q1354960": {
@@ -2044,6 +2067,20 @@
 "nome": "De Gea",
 "sem": []
 },
+"Q151269": {
+"c": [
+{
+"f": "Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg",
+"giro": 0.061,
+"nota": 94.4,
+"tam": 470,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Robert Lewandowski",
+"sem": []
+},
 "Q15131398": {
 "c": [
 {
@@ -2267,6 +2304,19 @@
 "rosto pequeno (25 px)"
 ]
 },
+"Q161571": {
+"c": [],
+"modo": "copa",
+"nome": "Javier Mascherano",
+"sem": [
+"foto borrada (26)",
+"outra pessoa ao lado",
+"rosto pequeno (19 px)",
+"rosto pequeno (75 px)",
+"rosto pequeno (84 px)",
+"rosto pequeno (97 px)"
+]
+},
 "Q162043": {
 "c": [],
 "modo": "copa",
@@ -2443,6 +2493,17 @@
 "modo": "europa",
 "nome": "N'Golo Kanté",
 "sem": []
+},
+"Q167790": {
+"c": [],
+"modo": "copa",
+"nome": "Edinson Cavani",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (34 px)",
+"rosto pequeno (75 px)",
+"sem rosto"
+]
 },
 "Q167828": {
 "c": [
@@ -2686,6 +2747,20 @@
 "nome": "Ante Budimir",
 "sem": []
 },
+"Q17507": {
+"c": [
+{
+"f": "Piqué menjant braves.jpg",
+"giro": 0.055,
+"nota": 79.4,
+"tam": 278,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Gerard Piqué",
+"sem": []
+},
 "Q17515": {
 "c": [
 {
@@ -2787,11 +2862,32 @@
 "nome": "Cafu",
 "sem": []
 },
+"Q179334": {
+"c": [],
+"modo": "copa",
+"nome": "Henrik Larsson",
+"sem": [
+"rosto incerto"
+]
+},
 "Q180326": {
 "c": [],
 "modo": "copa",
 "nome": "Lilian Thuram",
 "sem": []
+},
+"Q180553": {
+"c": [],
+"modo": "copa",
+"nome": "Alexis Sánchez",
+"sem": [
+"rosto pequeno (20 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (69 px)",
+"rosto virado (0.26)",
+"rosto virado (0.31)"
+]
 },
 "Q180642": {
 "c": [],
@@ -3165,6 +3261,27 @@
 "c": [],
 "modo": "copa",
 "nome": "Franco Baresi",
+"sem": []
+},
+"Q1907": {
+"c": [
+{
+"f": "Hugo Lloris NYCFC v LAFC 17 October 2026-053 (cropped).jpg",
+"giro": 0.065,
+"nota": 91.7,
+"tam": 450,
+"y": 2026
+},
+{
+"f": "Hugo Lloris NYCFC v LAFC 17 October 2026-053.jpg",
+"giro": 0.138,
+"nota": 82.0,
+"tam": 390,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Hugo Lloris",
 "sem": []
 },
 "Q191139": {
@@ -3851,6 +3968,19 @@
 "nome": "Rodri",
 "sem": []
 },
+"Q209942": {
+"c": [],
+"modo": "copa",
+"nome": "Sadio Mané",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (107 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (68 px)"
+]
+},
 "Q210083": {
 "c": [],
 "modo": "copa",
@@ -4229,6 +4359,12 @@
 "rosto pequeno (57 px)"
 ]
 },
+"Q221432": {
+"c": [],
+"modo": "copa",
+"nome": "Enzo Scifo",
+"sem": []
+},
 "Q22279773": {
 "c": [
 {
@@ -4275,6 +4411,19 @@
 "rosto pequeno (42 px)",
 "rosto pequeno (45 px)",
 "rosto pequeno (49 px)"
+]
+},
+"Q22717": {
+"c": [],
+"modo": "copa",
+"nome": "Fritz Walter",
+"sem": [
+"rosto pequeno (20 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (60 px)"
 ]
 },
 "Q227892": {
@@ -6211,6 +6360,18 @@
 "nome": "Claudio Gentile",
 "sem": []
 },
+"Q316205": {
+"c": [],
+"modo": "copa",
+"nome": "Sergio Goycochea",
+"sem": []
+},
+"Q318172": {
+"c": [],
+"modo": "copa",
+"nome": "Héctor Scarone",
+"sem": []
+},
 "Q32187582": {
 "c": [
 {
@@ -6571,6 +6732,20 @@
 "rosto pequeno (91 px)"
 ]
 },
+"Q38136": {
+"c": [
+{
+"f": "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019) 43.jpg",
+"giro": 0.125,
+"nota": 44.0,
+"tam": 170,
+"y": 2019
+}
+],
+"modo": "copa",
+"nome": "Marcelo",
+"sem": []
+},
 "Q38245742": {
 "c": [],
 "modo": "europa",
@@ -6705,6 +6880,12 @@
 "rosto virado (0.24)"
 ]
 },
+"Q41533": {
+"c": [],
+"modo": "copa",
+"nome": "Frank Lampard",
+"sem": []
+},
 "Q41800131": {
 "c": [
 {
@@ -6762,6 +6943,12 @@
 ],
 "modo": "europa",
 "nome": "Rodrygo",
+"sem": []
+},
+"Q42731": {
+"c": [],
+"modo": "copa",
+"nome": "Fernando Torres",
 "sem": []
 },
 "Q429039": {
@@ -6935,6 +7122,20 @@
 "c": [],
 "modo": "copa",
 "nome": "Andrea Pirlo",
+"sem": []
+},
+"Q439722": {
+"c": [
+{
+"f": "Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg",
+"giro": 0.047,
+"nota": 94.8,
+"tam": 432,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Heung-min Son",
 "sem": []
 },
 "Q44080929": {
@@ -7114,6 +7315,12 @@
 "rosto pequeno (53 px)"
 ]
 },
+"Q454934": {
+"c": [],
+"modo": "copa",
+"nome": "Amarildo",
+"sem": []
+},
 "Q455462": {
 "c": [
 {
@@ -7166,6 +7373,12 @@
 "rosto virado (1.22)",
 "sem rosto"
 ]
+},
+"Q464419": {
+"c": [],
+"modo": "copa",
+"nome": "Clodoaldo",
+"sem": []
 },
 "Q46696898": {
 "c": [],
@@ -7430,6 +7643,19 @@
 "nome": "Luka Modrić",
 "sem": []
 },
+"Q483846": {
+"c": [],
+"modo": "copa",
+"nome": "Gonzalo Higuaín",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (13 px)",
+"rosto pequeno (27 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (49 px)"
+]
+},
 "Q484772": {
 "c": [],
 "modo": "brasileirao",
@@ -7484,6 +7710,20 @@
 "nome": "Bryan Mbeumo",
 "sem": []
 },
+"Q49704": {
+"c": [
+{
+"f": "Sergio Busquets NYCFC Miami 24 Sep 2025-020 (cropped).jpg",
+"giro": 0.076,
+"nota": 92.3,
+"tam": 505,
+"y": 2025
+}
+],
+"modo": "copa",
+"nome": "Sergio Busquets",
+"sem": []
+},
 "Q4979117": {
 "c": [],
 "modo": "brasileirao",
@@ -7523,6 +7763,19 @@
 "modo": "europa",
 "nome": "Andrej Kramarić",
 "sem": []
+},
+"Q50600": {
+"c": [],
+"modo": "copa",
+"nome": "Carlos Tevez",
+"sem": [
+"rosto pequeno (15 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (59 px)"
+]
 },
 "Q50622134": {
 "c": [],
@@ -8488,6 +8741,19 @@
 "modo": "europa",
 "nome": "Felix Nmecha",
 "sem": []
+},
+"Q6110670": {
+"c": [],
+"modo": "copa",
+"nome": "Rodrigo De Paul",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (60 px)",
+"rosto virado (0.31)",
+"rosto virado (0.42)",
+"rosto virado (0.44)",
+"rosto virado (0.49)"
+]
 },
 "Q615": {
 "c": [
@@ -9526,6 +9792,19 @@
 "modo": "europa",
 "nome": "Isco",
 "sem": []
+},
+"Q828203": {
+"c": [],
+"modo": "copa",
+"nome": "Berti Vogts",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (33 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (67 px)"
+]
 },
 "Q83006": {
 "c": [
