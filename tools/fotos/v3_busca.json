@@ -57,6 +57,19 @@
 "nome": "Breno Lopes",
 "sem": []
 },
+"Q10312199": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Schmidt",
+"sem": [
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (46 px)"
+]
+},
 "Q1033783": {
 "c": [
 {
@@ -204,6 +217,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Matheus Martins",
+"sem": []
+},
+"Q106144407": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Tiago Cóser",
 "sem": []
 },
 "Q106267810": {
@@ -1245,6 +1264,12 @@
 "rosto virado (0.88)"
 ]
 },
+"Q129652289": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ruan Pablo",
+"sem": []
+},
 "Q13014035": {
 "c": [],
 "modo": "europa",
@@ -1284,6 +1309,12 @@
 "nome": "Néiser Villarreal",
 "sem": []
 },
+"Q131300410": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kaique Kenji",
+"sem": []
+},
 "Q131390321": {
 "c": [],
 "modo": "brasileirao",
@@ -1297,6 +1328,12 @@
 "sem": [
 "rosto pequeno (50 px)"
 ]
+},
+"Q132173087": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luis Benedetti",
+"sem": []
 },
 "Q132213617": {
 "c": [],
@@ -1359,6 +1396,18 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Gui Negão",
+"sem": []
+},
+"Q135971677": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Huguinho",
+"sem": []
+},
+"Q136310743": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kauã Moraes",
 "sem": []
 },
 "Q13634114": {
@@ -1425,6 +1474,12 @@
 "nome": "Alexander Sørloth",
 "sem": []
 },
+"Q137926908": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Léo Derik",
+"sem": []
+},
 "Q138027366": {
 "c": [],
 "modo": "brasileirao",
@@ -1432,6 +1487,12 @@
 "sem": [
 "rosto virado (0.33)"
 ]
+},
+"Q138072811": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Mamady Cissé",
+"sem": []
 },
 "Q13865408": {
 "c": [
@@ -1583,6 +1644,20 @@
 ],
 "modo": "europa",
 "nome": "De Gea",
+"sem": []
+},
+"Q15131398": {
+"c": [
+{
+"f": "Wendell.jpg",
+"giro": 0.04,
+"nota": 95.0,
+"tam": 461,
+"y": 2014
+}
+],
+"modo": "brasileirao",
+"nome": "Wendell",
 "sem": []
 },
 "Q15214940": {
@@ -1793,6 +1868,20 @@
 "rosto pequeno (8 px)",
 "sem rosto"
 ]
+},
+"Q16297591": {
+"c": [
+{
+"f": "Fabian Balbuena France v Paraguay 4 July 2026-016.jpg",
+"giro": 0.018,
+"nota": 94.7,
+"tam": 375,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Fabián Balbuena",
+"sem": []
 },
 "Q16298050": {
 "c": [
@@ -2098,6 +2187,26 @@
 "nome": "Natanael",
 "sem": []
 },
+"Q18394141": {
+"c": [
+{
+"f": "Lance da partida Santos 0 x 1 Sport Recife, válida pela 10ª rodada do Brasileirão 2017 (34705495023) (cropped).jpg",
+"giro": 0.034,
+"nota": 55.1,
+"tam": 220,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Thiago Maia",
+"sem": []
+},
+"Q18468006": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Zé Welison",
+"sem": []
+},
 "Q18600395": {
 "c": [],
 "modo": "europa",
@@ -2341,6 +2450,20 @@
 "nome": "Dani Olmo",
 "sem": []
 },
+"Q19594158": {
+"c": [
+{
+"f": "Filip Krovinovic 2018.png",
+"giro": 0.152,
+"nota": 63.0,
+"tam": 301,
+"y": 2018
+}
+],
+"modo": "brasileirao",
+"nome": "Filip Krovinovic",
+"sem": []
+},
 "Q196219": {
 "c": [
 {
@@ -2522,6 +2645,12 @@
 "nome": "Mateo Cassierra",
 "sem": []
 },
+"Q20048828": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodinei",
+"sem": []
+},
 "Q20090180": {
 "c": [
 {
@@ -2583,6 +2712,19 @@
 "nome": "John Stones",
 "sem": []
 },
+"Q2035459": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Willian Arão",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (46 px)"
+]
+},
 "Q20492591": {
 "c": [],
 "modo": "europa",
@@ -2629,6 +2771,19 @@
 "modo": "europa",
 "nome": "Nicolas Pépé",
 "sem": []
+},
+"Q20641619": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Vitor Bueno",
+"sem": [
+"rosto pequeno (104 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (58 px)"
+]
 },
 "Q20719582": {
 "c": [],
@@ -3029,6 +3184,12 @@
 "nome": "Christian Pulisic",
 "sem": []
 },
+"Q22279980": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Renato Kayzer",
+"sem": []
+},
 "Q22703917": {
 "c": [],
 "modo": "brasileirao",
@@ -3262,6 +3423,27 @@
 "rosto pequeno (46 px)",
 "rosto pequeno (92 px)"
 ]
+},
+"Q24049261": {
+"c": [
+{
+"f": "Tchê Tchê, meia do Palmeiras (34929158070).jpg",
+"giro": 0.018,
+"nota": 78.5,
+"tam": 253,
+"y": 2017
+},
+{
+"f": "Tche-tche-wikipedia.jpg",
+"giro": 0.053,
+"nota": 75.7,
+"tam": 260,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Tchê Tchê",
+"sem": []
 },
 "Q24084301": {
 "c": [
@@ -3799,6 +3981,19 @@
 "nome": "Moise Kean",
 "sem": []
 },
+"Q28012403": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gonzalo Escobar",
+"sem": [
+"rosto pequeno (27 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (87 px)",
+"sem rosto"
+]
+},
 "Q28058687": {
 "c": [
 {
@@ -4187,6 +4382,12 @@
 "nome": "Rafael Leão",
 "sem": []
 },
+"Q30061398": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Antonio Galeano",
+"sem": []
+},
 "Q30089624": {
 "c": [],
 "modo": "brasileirao",
@@ -4372,6 +4573,20 @@
 ],
 "modo": "europa",
 "nome": "Emiliano Martínez",
+"sem": []
+},
+"Q329451": {
+"c": [
+{
+"f": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 42.jpg",
+"giro": 0.039,
+"nota": 41.1,
+"tam": 137,
+"y": 2018
+}
+],
+"modo": "brasileirao",
+"nome": "Luiz Gustavo",
 "sem": []
 },
 "Q33297140": {
@@ -4995,6 +5210,18 @@
 "rosto virado (1.63)"
 ]
 },
+"Q4754058": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kanu",
+"sem": []
+},
+"Q47540889": {
+"c": [],
+"modo": "brasileirao",
+"nome": "André Luis",
+"sem": []
+},
 "Q483837": {
 "c": [
 {
@@ -5171,6 +5398,19 @@
 "modo": "brasileirao",
 "nome": "Eduardo",
 "sem": []
+},
+"Q5340762": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Eduardo Sasha",
+"sem": [
+"rosto pequeno (16 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (43 px)"
+]
 },
 "Q5373286": {
 "c": [],
@@ -5537,6 +5777,27 @@
 "c": [],
 "modo": "europa",
 "nome": "Maximiliano Araújo",
+"sem": []
+},
+"Q58011469": {
+"c": [
+{
+"f": "Felipe-Jonatan-Santos-Corinthians-jul-2022-6.jpg",
+"giro": 0.065,
+"nota": 40.3,
+"tam": 132,
+"y": 2022
+},
+{
+"f": "Felipe-Jonatan-Santos-Corinthians-jul-2022-2.jpg",
+"giro": 0.086,
+"nota": 56.8,
+"tam": 111,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Felipe Jonatan",
 "sem": []
 },
 "Q58303243": {
@@ -5923,6 +6184,14 @@
 "nome": "Lionel Messi",
 "sem": []
 },
+"Q61596074": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Melo",
+"sem": [
+"rosto pequeno (42 px)"
+]
+},
 "Q61598452": {
 "c": [
 {
@@ -6298,6 +6567,14 @@
 "nome": "Khellven",
 "sem": []
 },
+"Q65745176": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Reinaldo",
+"sem": [
+"rosto virado (0.58)"
+]
+},
 "Q65925174": {
 "c": [
 {
@@ -6339,6 +6616,14 @@
 "modo": "europa",
 "nome": "Jude Bellingham",
 "sem": []
+},
+"Q66372460": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Caio Paulista",
+"sem": [
+"outra pessoa ao lado"
+]
 },
 "Q66466886": {
 "c": [],
