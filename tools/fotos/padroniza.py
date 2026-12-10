@@ -29,9 +29,16 @@ def luz(rgba, r):
 
 def padroniza(rgba, r, alvo, retro):
     L = V.LADO; x, y, w, h = r['box']
-    s = 0.31 * L / w
-    if not 0.55 <= s <= 2.6: return None, f'escala {s:.2f}'
+    H, W = rgba.shape[:2]; al = rgba[..., 3] > 128
+    if al.mean() > 0.97: return None, 'foto com fundo'
     olhos = ((r['od'][0] + r['oe'][0]) / 2, (r['od'][1] + r['oe'][1]) / 2); cx = x + w / 2
+    s = 0.31 * L / w
+    # onde o corpo encosta na borda da foto, ele tem que continuar encostando na borda da carta (sem corte reto à mostra)
+    if al[-2:].mean() > 0.15: s = max(s, 0.62 * L / max(H - olhos[1], 1))
+    if al[:, :2].mean() > 0.15: s = max(s, 0.5 * L / max(cx, 1))
+    if al[:, -2:].mean() > 0.15: s = max(s, 0.5 * L / max(W - cx, 1))
+    if not 0.55 <= s <= 2.6: return None, f'escala {s:.2f}'
+    if abs(s * W / L - 1) < 0.04 and abs(L / 2 - s * cx) < 6 and abs(0.38 * L - s * olhos[1]) < 6: return None, 'já está no padrão'
     M = np.float32([[s, 0, L / 2 - s * cx], [0, s, 0.38 * L - s * olhos[1]]])
     out = cv2.warpAffine(rgba, M, (L, L), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
     if (out[:int(.5 * L), :, 3] > 0).mean() < 0.05: return None, 'cabeça sumiu'
