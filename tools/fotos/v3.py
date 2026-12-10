@@ -99,7 +99,8 @@ def membros(R, cat, tipo, n):
     time.sleep(2)
     d = R.api(host='commons.wikimedia.org', action='query', list='categorymembers', cmtitle='Category:' + cat, cmtype=tipo, cmlimit=n,
               **({'cmsort': 'timestamp', 'cmdir': 'desc'} if tipo == 'file' else {}))
-    return [m['title'].split(':', 1)[-1] for m in (d or {}).get('query', {}).get('categorymembers', [])]
+    ns = 6 if tipo == 'file' else 14
+    return [m['title'].split(':', 1)[-1] for m in (d or {}).get('query', {}).get('categorymembers', []) if m.get('ns') == ns]
 def info(R, fs):
     out = {}
     for i in range(0, len(fs), 50):
@@ -118,6 +119,8 @@ def candidatas(R, d):
         fs += membros(R, d['cat'], 'file', 200)
         subs = [s for s in membros(R, d['cat'], 'subcat', 100) if not MAU.search(s)]
         anos = lambda s: max([int(a) for a in ANO.findall(s)] or [0])
+        for s in [s for s in subs if not anos(s) and re.search(r'by (year|season|date)|per year', s, re.I)][:2]:
+            subs += [t for t in membros(R, s, 'subcat', 100) if not MAU.search(t)]   # "X by year" → "X in 2025"
         subs.sort(key=lambda s: (-anos(s), -bool(BOM.search(s))))
         for s in subs[:4]: fs += membros(R, s, 'file', 60)
     fs = [f for f in dict.fromkeys(fs) if f and not MAU.search(f)]
