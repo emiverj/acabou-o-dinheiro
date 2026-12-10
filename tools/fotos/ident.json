@@ -1,4 +1,10 @@
 {
+"brasileirao|Ademir|Bahia": {
+"cat": null,
+"img": null,
+"q": "Q20916829",
+"y": 1995
+},
 "brasileirao|Agustín Canobbio|Fluminense": {
 "cat": "Agustín Canobbio",
 "img": "Agustín Canobbio 2018.jpg",
@@ -53,6 +59,24 @@
 "q": "Q120434440",
 "y": 2002
 },
+"brasileirao|Alejo Veliz|Bahia": {
+"cat": "Alejo Véliz",
+"img": "Entrenamiento Argentina Sub20 previo al mundial - BugWarp (41) (cropped).jpg",
+"q": "Q112877211",
+"y": 2003
+},
+"brasileirao|Alerrandro|Internacional": {
+"cat": "Alerrandro",
+"img": "Série A1 Bragantino 1x0 Corinthians (52632604066).jpg",
+"q": "Q55081204",
+"y": 2000
+},
+"brasileirao|Alesson|Mirassol": {
+"cat": "Alesson",
+"img": "Alesson-Cuiaba-Palmeiras-jul-2022.jpg",
+"q": "Q59114305",
+"y": 1999
+},
 "brasileirao|Alex Sandro|Flamengo": {
 "cat": "Alex Sandro Lobo Silva",
 "img": "Alex Sandro Brazil V Morocco 13 June 2026-68.jpg",
@@ -64,6 +88,12 @@
 "img": "Alex Telles 2018.jpg",
 "q": "Q15214940",
 "y": 1992
+},
+"brasileirao|Alexander Barboza|Palmeiras": {
+"cat": null,
+"img": null,
+"q": "Q20872721",
+"y": 1995
 },
 "brasileirao|Alexandro Bernabei|Internacional": {
 "cat": null,
@@ -77,6 +107,18 @@
 "q": "Q2470512",
 "y": 1991
 },
+"brasileirao|Allan|Corinthians": {
+"cat": "Allan Marques Loureiro",
+"img": "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 04.jpg",
+"q": "Q2470512",
+"y": 1991
+},
+"brasileirao|Anderson|Chapecoense": {
+"cat": "Anderson (footballer born 1988)",
+"img": "Anderson 2013.jpg",
+"q": "Q484772",
+"y": 1988
+},
 "brasileirao|Andreas Pereira|Palmeiras": {
 "cat": "Andreas Pereira",
 "img": "Manchester United v Brentford, 28 July 2021 (01).jpg",
@@ -88,6 +130,12 @@
 "img": "CSKA Sporting (3) (cropped).jpg",
 "q": "Q1155889",
 "y": 1991
+},
+"brasileirao|André Luis|Mirassol": {
+"cat": null,
+"img": "Brasileirão 2022 Corinthians 2x0 Cuiabá (52660521212) - André Luis.jpg",
+"q": "Q47540889",
+"y": 1997
 },
 "brasileirao|André Ramalho|Corinthians": {
 "cat": "Andre Ramalho Silva",
@@ -154,6 +202,12 @@
 "img": "Ayrton Lucas (SPA-KHI21).jpg",
 "q": "Q23638974",
 "y": 1997
+},
+"brasileirao|Baralhas|Vitória": {
+"cat": null,
+"img": "Botafogo-SP x Atlético-GO - 2023 - Gabriel Baralhas.jpg",
+"q": "Q47537608",
+"y": 1998
 },
 "brasileirao|Benjamín Rollheiser|Santos": {
 "cat": "Benjamín Rollheiser",
@@ -239,6 +293,12 @@
 "q": "Q4979391",
 "y": 1983
 },
+"brasileirao|Bruno Zapelli|Athletico-PR": {
+"cat": null,
+"img": null,
+"q": "Q107585758",
+"y": 2002
+},
 "brasileirao|Caio Alexandre|Bahia": {
 "cat": null,
 "img": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554974219) (cropped).jpg",
@@ -250,6 +310,12 @@
 "img": "Caio-PaulistaPalmeiras-Sao-Paulo-ago24.jpg",
 "q": "Q66372460",
 "y": 1998
+},
+"brasileirao|Camutanga|Vitória": {
+"cat": null,
+"img": null,
+"q": "Q113169020",
+"y": 1993
 },
 "brasileirao|Carlos Cuesta|Vasco": {
 "cat": "Carlos Cuesta",
@@ -281,11 +347,23 @@
 "q": "Q116985588",
 "y": 2004
 },
+"brasileirao|Cauly|São Paulo": {
+"cat": null,
+"img": null,
+"q": "Q19965665",
+"y": 1995
+},
 "brasileirao|Christian Oliva|Santos": {
 "cat": null,
 "img": "Christian Oliva 2021.png",
 "q": "Q50807612",
 "y": 1996
+},
+"brasileirao|Claudinho|Athletico-PR": {
+"cat": null,
+"img": null,
+"q": "Q5129312",
+"y": 1982
 },
 "brasileirao|Claudio Spinelli|Vasco": {
 "cat": null,
@@ -311,17 +389,41 @@
 "q": "Q16553648",
 "y": 1996
 },
+"brasileirao|Cuiabano|Vasco": {
+"cat": null,
+"img": null,
+"q": "Q118592236",
+"y": 2003
+},
 "brasileirao|Damián Bobadilla|São Paulo": {
 "cat": null,
 "img": null,
 "q": "Q116223348",
 "y": 2001
 },
+"brasileirao|Danilo|Botafogo": {
+"cat": "Danilo Luiz da Silva",
+"img": "Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg",
+"q": "Q437329",
+"y": 1991
+},
 "brasileirao|Danilo|Flamengo": {
 "cat": "Danilo Luiz da Silva",
 "img": "Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg",
 "q": "Q437329",
 "y": 1991
+},
+"brasileirao|Dantas|Athletico-PR": {
+"cat": null,
+"img": null,
+"q": "Q135741903",
+"y": 2004
+},
+"brasileirao|David Braga|Remo": {
+"cat": null,
+"img": null,
+"q": "Q139198167",
+"y": 2001
 },
 "brasileirao|David Duarte|Bahia": {
 "cat": null,
@@ -419,11 +521,29 @@
 "q": "Q56070722",
 "y": 1997
 },
+"brasileirao|Everson|Atlético-MG": {
+"cat": "Éverson Felipe Marques Pires",
+"img": "16 11 2019 Partida de futebol Santos e São Paulo Everson.jpg",
+"q": "Q8078540",
+"y": 1990
+},
 "brasileirao|Everton Ribeiro|Bahia": {
 "cat": "Éverton Ribeiro",
 "img": "EvertonRibeiroFlamengo2018.jpg",
 "q": "Q4025436",
 "y": 1989
+},
+"brasileirao|Everton|Chapecoense": {
+"cat": null,
+"img": null,
+"q": "Q140596527",
+"y": 2007
+},
+"brasileirao|Everton|Santos": {
+"cat": null,
+"img": null,
+"q": "Q140596527",
+"y": 2007
 },
 "brasileirao|Evertton Araújo|Flamengo": {
 "cat": null,
@@ -479,11 +599,29 @@
 "q": "Q5442074",
 "y": 1992
 },
+"brasileirao|Ferreirinha|São Paulo": {
+"cat": null,
+"img": null,
+"q": "Q77896856",
+"y": 1997
+},
+"brasileirao|Filip Krovinovic|Grêmio": {
+"cat": "Filip Krovinović",
+"img": "Filip Krovinovic 2018.png",
+"q": "Q19594158",
+"y": 1995
+},
 "brasileirao|Flaco López|Palmeiras": {
 "cat": "José Manuel López",
 "img": "Jose Manuel Lopez Argentina v Spain 19 July 2026-272.jpg",
 "q": "Q104903216",
 "y": 2000
+},
+"brasileirao|Francis Amuzu|Grêmio": {
+"cat": null,
+"img": "FRAncis AmuZU 1 (cropped).jpg",
+"q": "Q46696898",
+"y": 1999
 },
 "brasileirao|Fred|Atlético-MG": {
 "cat": "Fred (footballer, born 1983)",
@@ -611,6 +749,12 @@
 "q": "Q60842120",
 "y": 2000
 },
+"brasileirao|Guga|Fluminense": {
+"cat": null,
+"img": null,
+"q": "Q122839902",
+"y": 2003
+},
 "brasileirao|Gui Negão|Corinthians": {
 "cat": null,
 "img": "Gui-negao-entrevista-2025 (cropped).png",
@@ -659,6 +803,12 @@
 "q": "Q107011960",
 "y": 2002
 },
+"brasileirao|Gustavo Neves|Bragantino": {
+"cat": null,
+"img": null,
+"q": "Q117031970",
+"y": 2004
+},
 "brasileirao|Gustavo Scarpa|Atlético-MG": {
 "cat": "Gustavo Scarpa",
 "img": "Gustavo-Scarpa-Fluminense-2014.jpg",
@@ -683,17 +833,35 @@
 "q": "Q64577950",
 "y": 1999
 },
+"brasileirao|Huguinho|Botafogo": {
+"cat": null,
+"img": null,
+"q": "Q135971677",
+"y": 2007
+},
 "brasileirao|Hulk|Fluminense": {
 "cat": "Hulk (footballer)",
 "img": "Bayer-04 - Zenit (14).jpg",
 "q": "Q62786",
 "y": 1986
 },
+"brasileirao|Iago|São Paulo": {
+"cat": null,
+"img": null,
+"q": "Q132213617",
+"y": 2005
+},
 "brasileirao|Ignacio Sosa|Bragantino": {
 "cat": null,
 "img": "Uruguay 1 Italia 0 a Italia - Uruguay campeón Mundial Sub 20 2023 230611-4563-jikatu (52989626106) (Ignacio Sosa).jpg",
 "q": "Q109224572",
 "y": 2003
+},
+"brasileirao|Igor Formiga|Mirassol": {
+"cat": null,
+"img": null,
+"q": "Q118903038",
+"y": 1999
 },
 "brasileirao|Igor Gomes|Atlético-MG": {
 "cat": "Igor Gomes",
@@ -713,6 +881,12 @@
 "q": "Q99096411",
 "y": 1999
 },
+"brasileirao|Jajá|Remo": {
+"cat": null,
+"img": null,
+"q": "Q1573563",
+"y": 1986
+},
 "brasileirao|Jean Lucas|Bahia": {
 "cat": "Jean Lucas (footballer)",
 "img": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0019-2.jpg",
@@ -724,6 +898,12 @@
 "img": "USAvVEN 2019-06-09 - Jefferson Savarino (51169633652) (cropped).jpg",
 "q": "Q20735677",
 "y": 1996
+},
+"brasileirao|Jemmes|Fluminense": {
+"cat": null,
+"img": "Jogo-treino Assembleia Sindicato- União Suzano x Velo Clube - Jemmes.jpg",
+"q": "Q130731192",
+"y": 2000
 },
 "brasileirao|Jesse Lingard|Corinthians": {
 "cat": "Jesse Lingard",
@@ -790,6 +970,12 @@
 "img": "2021 FIFA Club World Cup Final - 01 (Jorginho com a medalha do Mundial de Clubes).jpg",
 "q": "Q3810078",
 "y": 1991
+},
+"brasileirao|Josué|Coritiba": {
+"cat": null,
+"img": null,
+"q": "Q123399120",
+"y": 2005
 },
 "brasileirao|José Andrés Hurtado|Bragantino": {
 "cat": "José Andrés Hurtado Cheme",
@@ -917,6 +1103,18 @@
 "q": "Q131300410",
 "y": 2006
 },
+"brasileirao|Kanu|Bahia": {
+"cat": null,
+"img": "Anderson Dos Santos.jpg",
+"q": "Q4754058",
+"y": 1985
+},
+"brasileirao|Kauan Toledo|Botafogo": {
+"cat": null,
+"img": null,
+"q": "Q137299841",
+"y": 2006
+},
 "brasileirao|Kauã Moraes|Cruzeiro": {
 "cat": null,
 "img": null,
@@ -964,6 +1162,12 @@
 "img": "Kevinviveros.jpg",
 "q": "Q44398304",
 "y": 2000
+},
+"brasileirao|Khellven|Palmeiras": {
+"cat": "Khellven Douglas Silva Oliveira",
+"img": "16 02 2020 Jogo Flamengo x Atlético PR (49542617928) - Khellven.jpg",
+"q": "Q65718617",
+"y": 2001
 },
 "brasileirao|Leonel Picco|Remo": {
 "cat": null,
@@ -1031,6 +1235,12 @@
 "q": "Q30089624",
 "y": 1997
 },
+"brasileirao|Lucas Piton|Vasco": {
+"cat": "Lucas Piton",
+"img": "Lucas Piton Crivellaro.webp",
+"q": "Q66678685",
+"y": 2000
+},
 "brasileirao|Lucas Ramon|São Paulo": {
 "cat": null,
 "img": "08-05-2024 - Mirassol vs Botafogo-SP - Lucas Ramon (cropped).jpg",
@@ -1072,6 +1282,12 @@
 "img": null,
 "q": "Q5981950",
 "y": 1994
+},
+"brasileirao|Lucca|São Paulo": {
+"cat": null,
+"img": null,
+"q": "Q134149734",
+"y": 2007
 },
 "brasileirao|Lucho Acosta|Fluminense": {
 "cat": "Luciano Acosta",
@@ -1121,6 +1337,12 @@
 "q": "Q329451",
 "y": 1987
 },
+"brasileirao|Lyanco|Atlético-MG": {
+"cat": "Lyanco",
+"img": "Lyanco Evangelista Silveira Neves Vojnović 2017.jpg",
+"q": "Q21066551",
+"y": 1997
+},
 "brasileirao|Léo Derik|Athletico-PR": {
 "cat": null,
 "img": null,
@@ -1151,6 +1373,12 @@
 "q": "Q18199184",
 "y": 1996
 },
+"brasileirao|Mamady Cissé|Atlético-MG": {
+"cat": null,
+"img": null,
+"q": "Q138072811",
+"y": 2007
+},
 "brasileirao|Marcelo Rangel|Remo": {
 "cat": null,
 "img": "Marcelo Rangel.jpg",
@@ -1175,11 +1403,29 @@
 "q": "Q106766381",
 "y": 2002
 },
+"brasileirao|Marllon|Remo": {
+"cat": "Marllon",
+"img": "Marllon - Série A - Palmeiras 1 x 0 Cuiabá - 52227241649.jpg",
+"q": "Q6771886",
+"y": 1992
+},
 "brasileirao|Marlon Freitas|Palmeiras": {
 "cat": null,
 "img": "MarlonFreitasPeñarolxBotafogo2024.jpg",
 "q": "Q19866008",
 "y": 1995
+},
+"brasileirao|Marlon|Grêmio": {
+"cat": null,
+"img": null,
+"q": "Q124830380",
+"y": 2005
+},
+"brasileirao|Marlon|Remo": {
+"cat": null,
+"img": null,
+"q": "Q124830380",
+"y": 2005
 },
 "brasileirao|Martin Braithwaite|Grêmio": {
 "cat": "Martin Braithwaite",
@@ -1198,6 +1444,12 @@
 "img": "Uruguay 1 Italia 0 a Italia - Uruguay campeón Mundial Sub 20 2023 230611-4563-jikatu (52989626106) (cropped).jpg",
 "q": "Q105714192",
 "y": 2003
+},
+"brasileirao|Matheus Bahia|Internacional": {
+"cat": null,
+"img": null,
+"q": "Q99228245",
+"y": 1999
 },
 "brasileirao|Matheus Bidu|Corinthians": {
 "cat": null,
@@ -1259,11 +1511,23 @@
 "q": "Q1894",
 "y": 1994
 },
+"brasileirao|Mycael|Athletico-PR": {
+"cat": null,
+"img": null,
+"q": "Q116780485",
+"y": 2004
+},
 "brasileirao|Nahuel Ferraresi|Botafogo": {
 "cat": null,
 "img": null,
 "q": "Q30301948",
 "y": 1998
+},
+"brasileirao|Natanael|Atlético-MG": {
+"cat": null,
+"img": "Natanael Batista Pimenta.jpg",
+"q": "Q18278581",
+"y": 1990
 },
 "brasileirao|Nathan Mendes|Vitória": {
 "cat": null,
@@ -1319,6 +1583,12 @@
 "q": "Q110914598",
 "y": 2002
 },
+"brasileirao|Paulo Henrique|Vasco": {
+"cat": null,
+"img": null,
+"q": "Q16229965",
+"y": 1996
+},
 "brasileirao|Pedro Gabriel|Grêmio": {
 "cat": null,
 "img": null,
@@ -1361,6 +1631,12 @@
 "q": "Q3928977",
 "y": 1990
 },
+"brasileirao|Rafael|São Paulo": {
+"cat": "Rafael da Silva",
+"img": "Rafael Man Utd 2011.jpg",
+"q": "Q189184",
+"y": 1990
+},
 "brasileirao|Ramon Rique|Vasco": {
 "cat": null,
 "img": null,
@@ -1372,6 +1648,18 @@
 "img": "Ramon Sosa France v Paraguay 4 July 2026-049.jpg",
 "q": "Q110160871",
 "y": 1999
+},
+"brasileirao|Raniele|Corinthians": {
+"cat": null,
+"img": "Raniele 2020.png",
+"q": "Q106714098",
+"y": 1996
+},
+"brasileirao|Reinaldo|Mirassol": {
+"cat": null,
+"img": "Reinaldo Nascimento Satorno.jpg",
+"q": "Q65745176",
+"y": 2001
 },
 "brasileirao|Reinier|Atlético-MG": {
 "cat": "Reinier",
@@ -1451,11 +1739,29 @@
 "q": "Q130452980",
 "y": 2004
 },
+"brasileirao|Ronaldo|Bahia": {
+"cat": "Cristiano Ronaldo",
+"img": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+"q": "Q11571",
+"y": 1985
+},
+"brasileirao|Ronaldo|Internacional": {
+"cat": "Cristiano Ronaldo",
+"img": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+"q": "Q11571",
+"y": 1985
+},
 "brasileirao|Ruan Pablo|Bahia": {
 "cat": null,
 "img": null,
 "q": "Q129652289",
 "y": 2008
+},
+"brasileirao|Ryan Augusto|Bragantino": {
+"cat": null,
+"img": null,
+"q": "Q138711292",
+"y": 2007
 },
 "brasileirao|Ryan Francisco|São Paulo": {
 "cat": null,
@@ -1493,6 +1799,12 @@
 "q": "Q17086753",
 "y": 1993
 },
+"brasileirao|Shaylon|Mirassol": {
+"cat": "Shaylon",
+"img": "Shaylon atuando pelo São Paulo em 2017 (35660138772) (cropped).jpg",
+"q": "Q28777441",
+"y": 1997
+},
 "brasileirao|Stiven Mendoza|Athletico-PR": {
 "cat": "Stiven Mendoza",
 "img": "Steven Mendoza-7379 (cropped).jpg",
@@ -1510,6 +1822,12 @@
 "img": "Tetê in 2021.jpg",
 "q": "Q60842153",
 "y": 2000
+},
+"brasileirao|Thaciano|Santos": {
+"cat": "Thaciano",
+"img": "Thaciano 13-02-2025.png",
+"q": "Q24062447",
+"y": 1995
 },
 "brasileirao|Thiago Borbas|Atlético-MG": {
 "cat": null,
@@ -1565,6 +1883,12 @@
 "q": "Q128406895",
 "y": 2005
 },
+"brasileirao|Vanderlan|Bragantino": {
+"cat": null,
+"img": "Vanderlan-Palmeiras-Liverpool-abr24.jpg",
+"q": "Q112082231",
+"y": 2002
+},
 "brasileirao|Victor Gabriel|Internacional": {
 "cat": null,
 "img": null,
@@ -1582,6 +1906,12 @@
 "img": null,
 "q": "Q107013015",
 "y": 2001
+},
+"brasileirao|Vinicinho|Bragantino": {
+"cat": null,
+"img": null,
+"q": "Q126734112",
+"y": 2004
 },
 "brasileirao|Vinicius Lira|Santos": {
 "cat": null,
@@ -1661,11 +1991,23 @@
 "q": "Q130646709",
 "y": 1996
 },
+"brasileirao|Yago Felipe|Chapecoense": {
+"cat": null,
+"img": "YagoVitoria2018.jpg",
+"q": "Q19884219",
+"y": 1995
+},
 "brasileirao|Yago Pikachu|Remo": {
 "cat": "Yago Pikachu",
 "img": "Yago Pikachu.jpg",
 "q": "Q10394490",
 "y": 1992
+},
+"brasileirao|Yannick Bolasie|Chapecoense": {
+"cat": "Yannick Bolasie",
+"img": "Yannick Bolasie2.jpg",
+"q": "Q4022527",
+"y": 1989
 },
 "brasileirao|Yeferson Soteldo|Fluminense": {
 "cat": "Yeferson Soteldo",
@@ -6755,6 +7097,12 @@
 "q": "Q251683",
 "y": 1988
 },
+"europa|Abde|Real Betis": {
+"cat": "Abde Ezzalzouli",
+"img": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38.jpg",
+"q": "Q109327842",
+"y": 2001
+},
 "europa|Abdukodir Khusanov|Manchester City": {
 "cat": "Abdukodir Khusanov",
 "img": "Abdukodir Khusanov (cropped).jpg",
@@ -6893,6 +7241,12 @@
 "q": "Q68676722",
 "y": 2001
 },
+"europa|Anguissa|SSC Napoli": {
+"cat": "Frank Anguissa",
+"img": "André-Frank Zambo Anguissa.jpg",
+"q": "Q21039587",
+"y": 1995
+},
 "europa|Ante Budimir|CA Osasuna": {
 "cat": "Ante Budimir",
 "img": "Ante Budimir Croatia v Portugal 2 July 2026-034.jpg",
@@ -6940,6 +7294,12 @@
 "img": "Aymeric Laporte France v Spain 7.24.26-033 (cropped).jpg",
 "q": "Q3855340",
 "y": 1994
+},
+"europa|Balde|FC Barcelona": {
+"cat": "Alejandro Balde",
+"img": "Esapana-inglaterra-74 (48899354493).jpg",
+"q": "Q105681392",
+"y": 2003
 },
 "europa|Bart Verbruggen|Brighton": {
 "cat": "Bart Verbruggen",
@@ -7223,6 +7583,12 @@
 "q": "Q23762815",
 "y": 2000
 },
+"europa|Dávid Hancko|Atlético de Madrid": {
+"cat": "Dávid Hancko",
+"img": "Dávid Hancko.jpg",
+"q": "Q23771427",
+"y": 1997
+},
 "europa|Désiré Doué|PSG": {
 "cat": "Désiré Doué",
 "img": "Desire Doue France v Norway 26 June 26-032.jpg",
@@ -7289,6 +7655,18 @@
 "q": "Q28967995",
 "y": 2000
 },
+"europa|Estéban Lepaul|Stade Rennais FC": {
+"cat": null,
+"img": null,
+"q": "Q124357777",
+"y": 2000
+},
+"europa|Evan Ndicka|AS Roma": {
+"cat": "Evan N’Dicka",
+"img": "Evan Ndicka Cote D'Ivoire v Ecuador 14 June 2026-59.jpg",
+"q": "Q28971436",
+"y": 1999
+},
 "europa|Exequiel Palacios|Ipswich Town": {
 "cat": "Exequiel Palacios",
 "img": "Exequiel Palacios Argentina v Spain 19 July 2026-022.jpg",
@@ -7319,11 +7697,23 @@
 "q": "Q20204829",
 "y": 1997
 },
+"europa|Federico Valverde|Real Madrid": {
+"cat": "Federico Valverde",
+"img": "Federico Valverde 2021 (cropped).jpg",
+"q": "Q19509544",
+"y": 1998
+},
 "europa|Felix Nmecha|Borussia Dortmund": {
 "cat": "Felix Nmecha",
 "img": "Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg",
 "q": "Q60889488",
 "y": 2000
+},
+"europa|Fermín|FC Barcelona": {
+"cat": "Fermín López",
+"img": "Fermín López.jpg",
+"q": "Q117312887",
+"y": 2003
 },
 "europa|Ferran Torres|PSG": {
 "cat": "Ferran Torres",
@@ -7342,6 +7732,12 @@
 "img": "Florian Wirtz Ecuador v Germany 25 June 2026-181 (cropped).jpg",
 "q": "Q94699949",
 "y": 2003
+},
+"europa|Fornals|Real Betis": {
+"cat": "Pablo Fornals",
+"img": "Pablo Fornals.jpg",
+"q": "Q21027331",
+"y": 1996
 },
 "europa|Fredrik Aursnes|SL Benfica": {
 "cat": "Fredrik Aursnes",
@@ -7397,6 +7793,12 @@
 "q": "Q14831282",
 "y": 1993
 },
+"europa|Giuliano|Atlético de Madrid": {
+"cat": "Giuliano Simeone",
+"img": "Giuliano Simeone Argentina v Spain 19 July 2026-268.jpg",
+"q": "Q111672750",
+"y": 2002
+},
 "europa|Granit Xhaka|Sunderland": {
 "cat": "Granit Xhaka",
 "img": "Granit Xhaka (cropped).jpg",
@@ -7408,6 +7810,12 @@
 "img": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–090.jpg",
 "q": "Q36184031",
 "y": 1997
+},
+"europa|Grimaldo|Atlético de Madrid": {
+"cat": "Àlex Grimaldo",
+"img": "Alex Grimaldo Argentina v Spain 19 July 2026-314.jpg",
+"q": "Q921324",
+"y": 1995
 },
 "europa|Hakan Çalhanoğlu|Inter": {
 "cat": "Hakan Çalhanoğlu",
@@ -7425,6 +7833,12 @@
 "cat": "Harry Kane",
 "img": "Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg",
 "q": "Q969725",
+"y": 1993
+},
+"europa|Harry Maguire|Manchester United": {
+"cat": "Harry Maguire",
+"img": "Harry Maguire 2023 (cropped).jpg",
+"q": "Q165772",
 "y": 1993
 },
 "europa|Harry Wilson|Leeds United": {
@@ -7738,6 +8152,12 @@
 "img": "Kiernan Dewsbury-Hall FIFA Club World Cup final extraction.jpg",
 "q": "Q83632882",
 "y": 1998
+},
+"europa|Kim Min Jae|Bayern de Munique": {
+"cat": "Kim Min-jae (footballer)",
+"img": "FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 26.jpg",
+"q": "Q28699707",
+"y": 1996
 },
 "europa|Kobbie Mainoo|Manchester United": {
 "cat": "Kobbie Mainoo",
@@ -8123,6 +8543,12 @@
 "q": "Q87715532",
 "y": 2001
 },
+"europa|Moleiro|Villarreal CF": {
+"cat": null,
+"img": null,
+"q": "Q108108918",
+"y": 2003
+},
 "europa|Morgan Gibbs-White|Nottingham Forest": {
 "cat": "Morgan Gibbs-White",
 "img": "Morgan Gibbs-White - Nottingham Forest - 2025.jpg",
@@ -8261,11 +8687,23 @@
 "q": "Q116753805",
 "y": 2003
 },
+"europa|Oyarzabal|Real Sociedad": {
+"cat": "Mikel Oyarzabal",
+"img": "Mikel Oyarzabal France v Spain 7.24.26-161 (cropped).jpg",
+"q": "Q21195147",
+"y": 1997
+},
 "europa|Pablo Barrios|Atlético de Madrid": {
 "cat": "Pablo Barrios (footballer)",
 "img": null,
 "q": "Q114924158",
 "y": 2003
+},
+"europa|Palhinha|SL Benfica": {
+"cat": "João Palhinha",
+"img": "Joaopalhinha.jpg",
+"q": "Q16236952",
+"y": 1995
 },
 "europa|Patrik Schick|Bayer Leverkusen": {
 "cat": "Patrik Schick",
@@ -8339,6 +8777,12 @@
 "q": "Q7197034",
 "y": 1994
 },
+"europa|Pubill|Atlético de Madrid": {
+"cat": "Marc Pubill",
+"img": "Marc Pubill Argentina v Spain 19 July 2026-312.jpg",
+"q": "Q110220404",
+"y": 2003
+},
 "europa|Péter Gulácsi|Villarreal CF": {
 "cat": "Péter Gulácsi",
 "img": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3666 by Stepro.jpg",
@@ -8356,6 +8800,12 @@
 "img": "Raphinha Brazil V Morocco 13 June 2026-133 (cropped).jpg",
 "q": "Q28861547",
 "y": 1996
+},
+"europa|Rayan Aït-Nouri|Manchester City": {
+"cat": "Rayan Aït-Nouri",
+"img": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+"q": "Q50825738",
+"y": 2001
 },
 "europa|Rayan Cherki|Manchester City": {
 "cat": "Rayan Cherki",
@@ -8531,6 +8981,12 @@
 "q": "Q15620192",
 "y": 1994
 },
+"europa|Victor Froholdt|FC Porto": {
+"cat": null,
+"img": "FC Salzburg gegen FC Porto (2025-09-25 UEFA Euro League ) 87 (Victor Froholdt).jpg",
+"q": "Q123349034",
+"y": 2006
+},
 "europa|Victor Osimhen|Galatasaray": {
 "cat": "Victor Osimhen",
 "img": "Victor-osimhen-nigeria-2024-3-4.jpg",
@@ -8560,6 +9016,12 @@
 "img": "Vitinha Croatia v Portugal 2 July 2026-183.jpg",
 "q": "Q66818509",
 "y": 2000
+},
+"europa|Vivian|Athletic Club": {
+"cat": null,
+"img": null,
+"q": "Q63368196",
+"y": 1999
 },
 "europa|Waldemar Anton|Borussia Dortmund": {
 "cat": "Waldemar Anton",
@@ -8626,6 +9088,12 @@
 "img": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
 "q": "Q14327453",
 "y": 1997
+},
+"europa|Zubimendi|Arsenal": {
+"cat": "Martín Zubimendi",
+"img": "Martin Zubimendi Argentina v Spain 19 July 2026-012.jpg",
+"q": "Q63384759",
+"y": 1999
 },
 "europa|Álex Baena|Atlético de Madrid": {
 "cat": "Álex Baena",

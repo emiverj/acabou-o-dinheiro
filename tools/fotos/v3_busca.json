@@ -1,0 +1,421 @@
+{
+"Q113551733": {
+"c": [
+{
+"f": "Joao Neves Croatia v Portugal 2 July 2026-223.jpg",
+"giro": 0.038,
+"nota": 72.1,
+"tam": 180,
+"y": 2026
+},
+{
+"f": "Joao Neves Croatia v Portugal 2 July 2026-102.jpg",
+"giro": 0.219,
+"nota": 67.1,
+"tam": 277,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "João Neves",
+"sem": []
+},
+"Q113704154": {
+"c": [
+{
+"f": "Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg",
+"giro": 0.118,
+"nota": 85.1,
+"tam": 437,
+"y": 2026
+},
+{
+"f": "Lamine Yamal Argentina v Spain 19 July 2026-214 (cropped 3).jpg",
+"giro": 0.066,
+"nota": 77.9,
+"tam": 284,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Lamine Yamal",
+"sem": []
+},
+"Q13865408": {
+"c": [
+{
+"f": "Joshua Kimmich Ecuador v Germany 25 June 2026-149.jpg",
+"giro": 0.024,
+"nota": 92.0,
+"tam": 346,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Joshua Kimmich",
+"sem": []
+},
+"Q19665907": {
+"c": [
+{
+"f": "David Raya Argentina v Spain 19 July 2026-003 (cropped).jpg",
+"giro": 0.075,
+"nota": 89.6,
+"tam": 434,
+"y": 2026
+},
+{
+"f": "David Raya Argentina v Spain 19 July 2026-003.jpg",
+"giro": 0.202,
+"nota": 69.1,
+"tam": 318,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "David Raya",
+"sem": []
+},
+"Q20830808": {
+"c": [
+{
+"f": "Norway Italy - June 2025 A 17 (cropped).jpg",
+"giro": 0.19,
+"nota": 71.2,
+"tam": 286,
+"y": 2025
+}
+],
+"modo": "europa",
+"nome": "Gianluigi Donnarumma",
+"sem": []
+},
+"Q20851003": {
+"c": [
+{
+"f": "Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg",
+"giro": 0.174,
+"nota": 82.0,
+"tam": 382,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ousmane Dembélé",
+"sem": []
+},
+"Q20994118": {
+"c": [
+{
+"f": "Pau Cubarsi Rodri Unai Simon Argentina v Spain 19 July 2026-299 (cropped).jpg",
+"giro": 0.171,
+"nota": 79.4,
+"tam": 401,
+"y": 2026
+},
+{
+"f": "Pau Cubarsi Rodri Unai Simon Argentina v Spain 19 July 2026-298.jpg",
+"giro": 0.097,
+"nota": 50.5,
+"tam": 112,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Rodri",
+"sem": []
+},
+"Q21621995": {
+"c": [
+{
+"f": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg",
+"giro": 0.075,
+"nota": 90.5,
+"tam": 381,
+"y": 2026
+},
+{
+"f": "Kylian Mbappe France v Senegal 16 June 2026-391.jpg",
+"giro": 0.138,
+"nota": 72.4,
+"tam": 256,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Kylian Mbappé",
+"sem": []
+},
+"Q25175970": {
+"c": [
+{
+"f": "Achraf Hakimi Brazil V Morocco 13 June 2026-155.jpg",
+"giro": 0.168,
+"nota": 46.8,
+"tam": 151,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Gabriel",
+"sem": []
+},
+"Q26932598": {
+"c": [
+{
+"f": "Achraf Hakimi Jean-Philippe Mateta France v Morocco 9 July 2026-215.jpg",
+"giro": 0.119,
+"nota": 58.2,
+"tam": 163,
+"y": 2026
+},
+{
+"f": "Achraf Hakimi France v Morocco 9 July 2026-145.jpg",
+"giro": 0.216,
+"nota": 55.3,
+"tam": 173,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Achraf Hakimi",
+"sem": []
+},
+"Q28861547": {
+"c": [],
+"modo": "europa",
+"nome": "Raphinha",
+"sem": [
+"rosto pequeno (102 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (64 px)",
+"rosto virado (0.27)",
+"rosto virado (0.45)"
+]
+},
+"Q28967995": {
+"c": [],
+"modo": "europa",
+"nome": "Erling Haaland",
+"sem": [
+"rosto pequeno (51 px)",
+"rosto virado (0.22)"
+]
+},
+"Q28973866": {
+"c": [
+{
+"f": "Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg",
+"giro": 0.15,
+"nota": 82.2,
+"tam": 371,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Vini Jr.",
+"sem": []
+},
+"Q30007142": {
+"c": [
+{
+"f": "Declan Rice England v Ghana 23 June 2026-150 (cropped).jpg",
+"giro": 0.024,
+"nota": 97.8,
+"tam": 445,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Declan Rice",
+"sem": []
+},
+"Q4979316": {
+"c": [
+{
+"f": "Bruno Fernandes USMNT v Portugal Mar 31 2026-27 (cropped).jpg",
+"giro": 0.199,
+"nota": 78.7,
+"tam": 449,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Bruno Fernandes",
+"sem": []
+},
+"Q56868118": {
+"c": [
+{
+"f": "William Saliba France v Paraguay 4 July 2026-183.jpg",
+"giro": 0.093,
+"nota": 87.6,
+"tam": 383,
+"y": 2026
+},
+{
+"f": "Adrien Rabiot France v Sweden 6.30.26-197.jpg",
+"giro": 0.178,
+"nota": 39.0,
+"tam": 128,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "William Saliba",
+"sem": []
+},
+"Q615": {
+"c": [
+{
+"f": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg",
+"giro": 0.074,
+"nota": 91.2,
+"tam": 403,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Lionel Messi",
+"sem": []
+},
+"Q61780902": {
+"c": [],
+"modo": "europa",
+"nome": "Khvicha Kvaratskhelia",
+"sem": [
+"rosto incerto",
+"rosto pequeno (13 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (15 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (18 px)"
+]
+},
+"Q62050484": {
+"c": [
+{
+"f": "Michael Olise France v Senegal 16 June 2026-307 (cropped).jpg",
+"giro": 0.142,
+"nota": 85.6,
+"tam": 413,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Michael Olise",
+"sem": []
+},
+"Q66241169": {
+"c": [
+{
+"f": "Jude Bellingham England v Ghana 23 June 2026-061 (second cropped).jpg",
+"giro": 0.152,
+"nota": 83.9,
+"tam": 482,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Jude Bellingham",
+"sem": []
+},
+"Q66606355": {
+"c": [
+{
+"f": "Pedri France v Spain 7.24.26-245.jpg",
+"giro": 0.174,
+"nota": 77.0,
+"tam": 380,
+"y": 2026
+},
+{
+"f": "Pedri Yeremy Pino Argentina v Spain 19 July 2026-255.jpg",
+"giro": 0.184,
+"nota": 34.1,
+"tam": 114,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Pedri",
+"sem": []
+},
+"Q66818509": {
+"c": [
+{
+"f": "Vitinha Croatia v Portugal 2 July 2026-183.jpg",
+"giro": 0.175,
+"nota": 76.7,
+"tam": 360,
+"y": 2026
+},
+{
+"f": "Vitinha USMNT v Portugal Mar 31 2026-50 (cropped).jpg",
+"giro": 0.009,
+"nota": 98.0,
+"tam": 460,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Vitinha",
+"sem": []
+},
+"Q73360": {
+"c": [
+{
+"f": "Thibaut Courtois Belgium v USA 6 July 2026-076 (cropped).jpg",
+"giro": 0.123,
+"nota": 79.2,
+"tam": 361,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Thibaut Courtois",
+"sem": []
+},
+"Q87767569": {
+"c": [
+{
+"f": "Willian Pacho Ecuador v Germany 25 June 2026-228.jpg",
+"giro": 0.005,
+"nota": 80.8,
+"tam": 221,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Willian Pacho",
+"sem": []
+},
+"Q96396963": {
+"c": [],
+"modo": "europa",
+"nome": "Nuno Mendes",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (53 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (69 px)",
+"rosto pequeno (93 px)",
+"rosto virado (0.23)"
+]
+},
+"Q969725": {
+"c": [
+{
+"f": "Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg",
+"giro": 0.1,
+"nota": 88.6,
+"tam": 403,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Harry Kane",
+"sem": []
+}
+}
