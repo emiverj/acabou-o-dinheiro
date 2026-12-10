@@ -13,6 +13,7 @@
 #   python3 tools/fotos/v3.py fundo           (nuvem) tira o fundo dos recortes (BiRefNet-portrait), confere a máscara,
 #       grava img/fotos/<QID>.webp (384 px) e escolhidas.json, e monta folhas de revisão em cache/v3_revisao/.
 #       Quem fica sem foto boa perde a foto antiga (carta com camisa) e vai para v3_sem_foto.json.
+#   Foto antiga só sai sem substituta quando o Marcos a reprovou (v3_reprovadas.json); nos outros casos fica a antiga.
 #   Fotos aprovadas pelo Marcos (tools/fotos/v3_aprovadas.json) ficam como estão: busca e fundo pulam essas pessoas.
 import json, os, re, sys, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -27,6 +28,7 @@ def jload(f, d): return json.load(open(f, encoding='utf-8')) if os.path.exists(f
 def jsave(o, f): json.dump(o, open(f + '.tmp', 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True); os.replace(f + '.tmp', f)
 def chave(m, p): return f"{m}|{p['n']}|{p['t']}" if m in ('europa', 'brasileirao') else (f"copa|{p['n']}|{p['y']}" if m == 'copa' else f"libertadores|{p['n']}|{p['t']}|{p['y']}")
 def aprovadas(): return set(jload(os.path.join(HERE, 'v3_aprovadas.json'), {}).get('q', []))  # o Marcos aprovou: não mexer
+def reprovadas(): return set(jload(os.path.join(HERE, 'v3_reprovadas.json'), []))  # foto antiga reprovada pelo Marcos: sai mesmo sem substituta
 def pessoas(modos):
     """QID → dados da pessoa (categoria, foto principal, nascimento, primeira e última carta, se é lenda), na ordem dos modos."""
     I = jload(os.path.join(HERE, 'ident.json'), {}); P = {}
@@ -180,7 +182,7 @@ def fundo():
     B = jload(FB, {}); FE = os.path.join(HERE, 'escolhidas.json'); E = jload(FE, {})
     FS = os.path.join(HERE, 'v3_sem_foto.json'); SEM = jload(FS, {})
     OUT = os.path.join(ROOT, 'img', 'fotos'); REV = os.path.join(HERE, 'cache', 'v3_revisao'); os.makedirs(REV, exist_ok=True)
-    feitos = []; A = aprovadas()
+    feitos = []; A = aprovadas(); RP = reprovadas()
     for n, (q, b) in enumerate(sorted(B.items(), key=lambda kv: (MODOS.index(kv[1]['modo']), kv[1]['nome']))):
         if (E.get(q) or {}).get('v3') or q in SEM or q in A: continue
         ok = None; mot = list(b['sem'])
@@ -197,7 +199,7 @@ def fundo():
         if ok:
             c, rgba = ok; V.grava(rgba, os.path.join(OUT, q + '.webp'))
             E[q] = {'f': c['f'], 's': c['nota'], 'y': c['y'], 'v3': 1}; SEM.pop(q, None); feitos.append(q)
-        else:
+        elif q in RP or not os.path.exists(os.path.join(OUT, q + '.webp')):
             if os.path.exists(os.path.join(OUT, q + '.webp')): os.remove(os.path.join(OUT, q + '.webp'))
             E[q] = None; SEM[q] = {'nome': b['nome'], 'modo': b['modo'], 'motivos': sorted(set(mot))}
         if (n + 1) % 20 == 0: jsave(E, FE); jsave(SEM, FS); print(n + 1, '/', len(B), flush=True)
