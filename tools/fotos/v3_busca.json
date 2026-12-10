@@ -72,6 +72,14 @@
 "nome": "John McGinn",
 "sem": []
 },
+"Q108111889": {
+"c": [],
+"modo": "europa",
+"nome": "Gavi",
+"sem": [
+"outra pessoa ao lado"
+]
+},
 "Q110258306": {
 "c": [
 {
@@ -91,6 +99,33 @@
 ],
 "modo": "europa",
 "nome": "Joan García",
+"sem": []
+},
+"Q110487162": {
+"c": [],
+"modo": "europa",
+"nome": "Lewis Hall",
+"sem": [
+"rosto pequeno (26 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (44 px)"
+]
+},
+"Q111280241": {
+"c": [
+{
+"f": "Achraf Hakimi Jean-Philippe Mateta France v Morocco 9 July 2026-215.jpg",
+"giro": 0.119,
+"nota": 58.2,
+"tam": 163,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Warren Zaïre-Emery",
 "sem": []
 },
 "Q111336539": {
@@ -175,6 +210,14 @@
 "nome": "Lamine Yamal",
 "sem": []
 },
+"Q114924158": {
+"c": [],
+"modo": "europa",
+"nome": "Pablo Barrios",
+"sem": [
+"sem rosto"
+]
+},
 "Q11571": {
 "c": [
 {
@@ -215,6 +258,48 @@
 ],
 "modo": "europa",
 "nome": "Pau Cubarsí",
+"sem": []
+},
+"Q118645253": {
+"c": [
+{
+"f": "Nico O'Reilly England v Ghana 23 June 2026-043 (cropped).jpg",
+"giro": 0.142,
+"nota": 84.1,
+"tam": 379,
+"y": 2026
+},
+{
+"f": "Nico O'Reilly England v Panama 27 June 26-071.jpg",
+"giro": 0.208,
+"nota": 26.6,
+"tam": 125,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Nico O'Reilly",
+"sem": []
+},
+"Q121068701": {
+"c": [
+{
+"f": "Aleksandar Pavlovic Ecuador v Germany 25 June 2026-036.jpg",
+"giro": 0.017,
+"nota": 92.9,
+"tam": 358,
+"y": 2026
+},
+{
+"f": "Aleksandar Pavlovic Ecuador v Germany 25 June 2026-003.jpg",
+"giro": 0.154,
+"nota": 81.1,
+"tam": 364,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Aleksandar Pavlović",
 "sem": []
 },
 "Q129116": {
@@ -325,6 +410,20 @@
 "nome": "Jonathan Tah",
 "sem": []
 },
+"Q150268": {
+"c": [
+{
+"f": "Moise Kean and David De Gea 25072026 (1).jpg",
+"giro": 0.033,
+"nota": 44.5,
+"tam": 137,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "De Gea",
+"sem": []
+},
 "Q15521306": {
 "c": [
 {
@@ -352,6 +451,20 @@
 "rosto pequeno (75 px)"
 ]
 },
+"Q16665941": {
+"c": [
+{
+"f": "N'Golo Kante France v Senegal 16 June 2026-397.jpg",
+"giro": 0.014,
+"nota": 96.5,
+"tam": 377,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "N'Golo Kanté",
+"sem": []
+},
 "Q16902219": {
 "c": [
 {
@@ -373,6 +486,19 @@
 "nome": "Martin Ødegaard",
 "sem": []
 },
+"Q16911979": {
+"c": [],
+"modo": "europa",
+"nome": "Ollie Watkins",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (14 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (49 px)"
+]
+},
 "Q17274709": {
 "c": [],
 "modo": "europa",
@@ -386,6 +512,27 @@
 "rosto pequeno (67 px)"
 ]
 },
+"Q17612631": {
+"c": [
+{
+"f": "Mikel Merino France v Spain 7.24.26-241 (cropped).jpg",
+"giro": 0.096,
+"nota": 90.5,
+"tam": 429,
+"y": 2026
+},
+{
+"f": "Mikel Merino France v Spain 7.24.26-281.jpg",
+"giro": 0.161,
+"nota": 74.6,
+"tam": 325,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Mikel Merino",
+"sem": []
+},
 "Q18237361": {
 "c": [],
 "modo": "europa",
@@ -393,6 +540,12 @@
 "sem": [
 "rosto virado (0.46)"
 ]
+},
+"Q18600395": {
+"c": [],
+"modo": "europa",
+"nome": "Ivan Provedel",
+"sem": []
 },
 "Q18637429": {
 "c": [
@@ -463,6 +616,17 @@
 "nome": "Adrien Rabiot",
 "sem": []
 },
+"Q19345715": {
+"c": [],
+"modo": "europa",
+"nome": "Exequiel Palacios",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (55 px)",
+"rosto virado (0.26)",
+"rosto virado (0.54)"
+]
+},
 "Q19509544": {
 "c": [],
 "modo": "europa",
@@ -510,6 +674,19 @@
 "modo": "europa",
 "nome": "David Raya",
 "sem": []
+},
+"Q19882816": {
+"c": [],
+"modo": "europa",
+"nome": "Denzel Dumfries",
+"sem": [
+"rosto pequeno (33 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (62 px)"
+]
 },
 "Q19898898": {
 "c": [
@@ -788,6 +965,41 @@
 "nome": "Cucurella",
 "sem": []
 },
+"Q22279773": {
+"c": [
+{
+"f": "Christian Pulisic USMNT v Belgium Mar 28 2026-73 (cropped).jpg",
+"giro": 0.074,
+"nota": 89.2,
+"tam": 424,
+"y": 2026
+},
+{
+"f": "Christian Pulisic Belgium v USA 6 July 2026-120.jpg",
+"giro": 0.053,
+"nota": 75.7,
+"tam": 223,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Christian Pulisic",
+"sem": []
+},
+"Q22998602": {
+"c": [
+{
+"f": "Hertha BSC vs. West Ham United 20190731 (074).jpg",
+"giro": 0.042,
+"nota": 95.1,
+"tam": 556,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Maximilian Mittelstädt",
+"sem": []
+},
 "Q23559699": {
 "c": [
 {
@@ -815,6 +1027,15 @@
 "modo": "europa",
 "nome": "Alexander Isak",
 "sem": []
+},
+"Q23771427": {
+"c": [],
+"modo": "europa",
+"nome": "Dávid Hancko",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (66 px)"
+]
 },
 "Q23899393": {
 "c": [],
@@ -939,6 +1160,19 @@
 "nome": "Trent Alexander-Arnold",
 "sem": []
 },
+"Q28147578": {
+"c": [],
+"modo": "europa",
+"nome": "Morgan Gibbs-White",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (20 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (25 px)"
+]
+},
 "Q28445512": {
 "c": [
 {
@@ -972,6 +1206,20 @@
 "rosto pequeno (61 px)",
 "rosto pequeno (85 px)"
 ]
+},
+"Q28540571": {
+"c": [
+{
+"f": "David Raum Ecuador v Germany 25 June 2026-117.jpg",
+"giro": 0.182,
+"nota": 80.2,
+"tam": 416,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "David Raum",
+"sem": []
 },
 "Q28561068": {
 "c": [
@@ -1133,6 +1381,15 @@
 "nome": "Phil Foden",
 "sem": []
 },
+"Q313822": {
+"c": [],
+"modo": "europa",
+"nome": "Konstantinos Fortounis",
+"sem": [
+"rosto pequeno (63 px)",
+"rosto pequeno (80 px)"
+]
+},
 "Q3275904": {
 "c": [
 {
@@ -1223,6 +1480,19 @@
 "nome": "Gregor Kobel",
 "sem": []
 },
+"Q36371294": {
+"c": [],
+"modo": "europa",
+"nome": "Matvey Safonov",
+"sem": [
+"rosto incerto",
+"rosto pequeno (13 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (15 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (8 px)"
+]
+},
 "Q38245742": {
 "c": [],
 "modo": "europa",
@@ -1307,6 +1577,27 @@
 "rosto pequeno (31 px)",
 "rosto pequeno (52 px)"
 ]
+},
+"Q44080929": {
+"c": [
+{
+"f": "Pedro Porro Argentina v Spain 19 July 2026-177 (cropped).jpg",
+"giro": 0.059,
+"nota": 88.6,
+"tam": 459,
+"y": 2026
+},
+{
+"f": "Pedro Porro France v Spain 7.24.26-108 (cropped)1.jpg",
+"giro": 0.051,
+"nota": 92.5,
+"tam": 411,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Pedro Porro",
+"sem": []
 },
 "Q44297797": {
 "c": [
@@ -1464,6 +1755,27 @@
 ],
 "modo": "europa",
 "nome": "Jurriën Timber",
+"sem": []
+},
+"Q55761514": {
+"c": [
+{
+"f": "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (046).jpg",
+"giro": 0.14,
+"nota": 34.8,
+"tam": 138,
+"y": 2018
+},
+{
+"f": "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (018).jpg",
+"giro": 0.213,
+"nota": 54.5,
+"tam": 154,
+"y": 2018
+}
+],
+"modo": "europa",
+"nome": "Morten Hjulmand",
 "sem": []
 },
 "Q55955918": {
@@ -1887,6 +2199,20 @@
 "nome": "Joško Gvardiol",
 "sem": []
 },
+"Q7599020": {
+"c": [
+{
+"f": "Stanislav Lobotka 2021.jpg",
+"giro": 0.188,
+"nota": 31.8,
+"tam": 118,
+"y": 2021
+}
+],
+"modo": "europa",
+"nome": "Stanislav Lobotka",
+"sem": []
+},
 "Q763465": {
 "c": [
 {
@@ -1999,6 +2325,19 @@
 "nome": "Enzo Fernández",
 "sem": []
 },
+"Q96211488": {
+"c": [],
+"modo": "europa",
+"nome": "Matheus Nunes",
+"sem": [
+"rosto pequeno (19 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (64 px)"
+]
+},
 "Q96396963": {
 "c": [],
 "modo": "europa",
@@ -2025,6 +2364,53 @@
 "modo": "europa",
 "nome": "Harry Kane",
 "sem": []
+},
+"Q97404267": {
+"c": [
+{
+"f": "Alex Baena France v Spain 7.24.26-024.jpg",
+"giro": 0.001,
+"nota": 97.0,
+"tam": 372,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Álex Baena",
+"sem": []
+},
+"Q98784065": {
+"c": [
+{
+"f": "Ismael Saibari France v Morocco 9 July 2026-040.jpg",
+"giro": 0.105,
+"nota": 58.2,
+"tam": 111,
+"y": 2026
+},
+{
+"f": "Ismael Saibari France v Morocco 9 July 2026-039.jpg",
+"giro": 0.017,
+"nota": 79.6,
+"tam": 220,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ismael Saibari",
+"sem": []
+},
+"Q99529077": {
+"c": [],
+"modo": "europa",
+"nome": "Giorgi Mamardashvili",
+"sem": [
+"cabeça inclinada (15°)",
+"rosto pequeno (107 px)",
+"rosto pequeno (63 px)",
+"rosto virado (0.36)",
+"rosto virado (0.64)"
+]
 },
 "Q99670930": {
 "c": [
