@@ -254,10 +254,10 @@
 "s": 45.5
 },
 "Q11584": {
-"antes": "Iker Casillas 2.jpg",
-"era": 1,
-"f": "Iker Casillas (2007).JPG",
-"s": 61.3
+"f": "Iker Casillas (19810406491).jpg",
+"s": 53.1,
+"v3": 1,
+"y": 2015
 },
 "Q116054089": {
 "f": "Alan Minda Cote D'Ivoire v Ecuador 14 June 2026-186.jpg",
@@ -283,10 +283,10 @@
 "Q116753846": null,
 "Q116783462": null,
 "Q116980": {
-"antes": "2013 friendly match, Persepolis Legends v AC Milan Glorie (51).jpg",
-"era": 1,
-"f": "Italy vs France - FIFA World Cup 2006 final - Gennaro Gattuso.jpg",
-"s": 44.0
+"f": "Gennaro Gattuso Audi Cup 2009.jpg",
+"s": 44.9,
+"v3": 1,
+"y": 2009
 },
 "Q116985588": null,
 "Q117194591": null,
@@ -878,8 +878,10 @@
 "s": 85.2
 },
 "Q17507": {
-"f": "GerardPique.jpg",
-"s": 92.5
+"f": "Piqué menjant braves.jpg",
+"s": 79.4,
+"v3": 1,
+"y": 2026
 },
 "Q1751471": null,
 "Q17515": null,
@@ -921,9 +923,10 @@
 "Q180642": null,
 "Q180649": null,
 "Q180661": {
-"era": 1,
-"f": "Dino Zoff - 1972 - Juventus FC (cropped).jpg",
-"s": 50.1
+"f": "Juventus FC - 1975 - Dino Zoff & Massimo Piloni.jpg",
+"s": 49.1,
+"v3": 1,
+"y": 1975
 },
 "Q180889": null,
 "Q18199184": {
@@ -1084,7 +1087,9 @@
 },
 "Q1907": {
 "f": "Hugo Lloris NYCFC v LAFC 17 October 2026-053 (cropped).jpg",
-"s": 88.2
+"s": 91.7,
+"v3": 1,
+"y": 2026
 },
 "Q190929": {
 "f": "Suisse vs Argentine - Maximiliano Rodriguez (cropped2).jpg",
@@ -1117,14 +1122,17 @@
 "y": 1970
 },
 "Q1918": {
-"f": "Franck Ribery 2019 (cropped).jpg",
-"s": 73.8
+"f": "Franck Ribéry 2637.jpg",
+"s": 90.2,
+"v3": 1,
+"y": 2013
 },
 "Q192035": null,
 "Q192131": {
-"era": 1,
-"f": "Giuseppe Meazza 1935.jpg",
-"s": 80.6
+"f": "Giuseppe Meazza - AS Ambrosiana 1930-31.jpg",
+"s": 56.0,
+"v3": 1,
+"y": 1930
 },
 "Q192671": {
 "era": 1,
@@ -1420,9 +1428,10 @@
 },
 "Q210083": null,
 "Q210102": {
-"era": 1,
-"f": "Jairzinho 1970s.jpg",
-"s": 50.4
+"f": "Jairzinho Botafogo 1973.jpg",
+"s": 67.2,
+"v3": 1,
+"y": 1973
 },
 "Q21020124": null,
 "Q21027331": null,
@@ -1469,7 +1478,12 @@
 "v3": 1,
 "y": 2020
 },
-"Q213879": null,
+"Q213879": {
+"f": "Gordon Banks México 70.jpg",
+"s": 77.4,
+"v3": 1,
+"y": 1970
+},
 "Q214204": null,
 "Q21484126": {
 "f": "Lautaro Martinez Argentina v Spain 19 July 2026-049 (cropped).jpg",
@@ -1899,10 +1913,10 @@
 "y": 1988
 },
 "Q271557": {
-"antes": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
-"era": 1,
 "f": "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928 (Lato cropped).jpg",
-"s": 71.2
+"s": 74.3,
+"v3": 1,
+"y": 1979
 },
 "Q2722553": null,
 "Q2723797": null,
@@ -1930,9 +1944,10 @@
 },
 "Q27569376": null,
 "Q276026": {
-"era": 1,
-"f": "Gigi Riva, Italia, 1968 (cropped).JPG",
-"s": 71.8
+"f": "Gigi Riva - Cagliari.jpg",
+"s": 70.3,
+"v3": 1,
+"y": 1975
 },
 "Q276091": {
 "f": "Koke 2019.jpg",
@@ -1948,9 +1963,10 @@
 "Q27889974": null,
 "Q28012403": null,
 "Q280306": {
-"era": 1,
 "f": "Gérson 1970 (cropped).jpg",
-"s": 99.8
+"s": 77.6,
+"v3": 1,
+"y": 1970
 },
 "Q28058687": {
 "f": "Cristian Romero Argentina v Egypt 7 July 2026-108.jpg",
@@ -1984,7 +2000,9 @@
 },
 "Q2843080": {
 "f": "Enner Valencia Cote D'Ivoire v Ecuador 14 June 2026-95.jpg",
-"s": 90.7
+"s": 93.4,
+"v3": 1,
+"y": 2026
 },
 "Q28445512": {
 "f": "Eberechi Eze England v Ghana 23 June 2026-039.jpg",
@@ -2113,9 +2131,10 @@
 "s": 62.3
 },
 "Q297357": {
-"era": 1,
 "f": "Dragan Džajić.jpg",
-"s": 74.6
+"s": 68.5,
+"v3": 1,
+"y": 1970
 },
 "Q297721": {
 "f": "Aldair.jpg",
@@ -2730,7 +2749,9 @@
 },
 "Q433193": {
 "f": "Dominique Rocheteau.jpg",
-"s": 57.4
+"s": 81.6,
+"v3": 1,
+"y": 1979
 },
 "Q43384100": {
 "antes": "Pau Torres April 2026 (cropped).jpg",
@@ -2770,7 +2791,9 @@
 "Q43926": null,
 "Q439722": {
 "f": "Son Heung-min NYCFC v LAFC 17 October 2026-057.jpg",
-"s": 73.2
+"s": 94.8,
+"v3": 1,
+"y": 2026
 },
 "Q44073": {
 "f": "Bixente Lizarazu (cropped).jpg",
@@ -2818,7 +2841,9 @@
 "Q44470": null,
 "Q4457": {
 "f": "Franz Beckenbauer (1975).jpg",
-"s": 71.6
+"s": 63.2,
+"v3": 1,
+"y": 1975
 },
 "Q44688": {
 "f": "Wolfgang Overath 1974.jpg",
@@ -3351,7 +3376,9 @@
 },
 "Q60621615": {
 "f": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-32 (cropped).jpg",
-"s": 88.6
+"s": 90.2,
+"v3": 1,
+"y": 2026
 },
 "Q60691": {
 "antes": "Helmut Rahn.jpg",
@@ -3645,7 +3672,9 @@
 },
 "Q697373": {
 "f": "Ernst Ocwirk 1953.jpg",
-"s": 70.7
+"s": 74.7,
+"v3": 1,
+"y": 1953
 },
 "Q69812902": {
 "f": "Micky Van De Ven pre-match training (cropped).jpg",
