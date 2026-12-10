@@ -1866,6 +1866,12 @@
 "nome": "Lukas Podolski",
 "sem": []
 },
+"Q1353800": {
+"c": [],
+"modo": "libertadores",
+"nome": "Tita",
+"sem": []
+},
 "Q1354960": {
 "c": [
 {
@@ -2574,6 +2580,12 @@
 "rosto pequeno (84 px)",
 "rosto pequeno (97 px)"
 ]
+},
+"Q1616952": {
+"c": [],
+"modo": "libertadores",
+"nome": "Raul Plassmann",
+"sem": []
 },
 "Q1617994": {
 "c": [],
@@ -3578,6 +3590,12 @@
 "rosto pequeno (40 px)"
 ]
 },
+"Q188544": {
+"c": [],
+"modo": "libertadores",
+"nome": "Dida",
+"sem": []
+},
 "Q188696": {
 "c": [],
 "modo": "copa",
@@ -4380,6 +4398,12 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q204555": {
+"c": [],
+"modo": "libertadores",
+"nome": "Zinho",
+"sem": []
+},
 "Q204825": {
 "c": [],
 "modo": "copa",
@@ -4610,6 +4634,20 @@
 "nome": "Ademir",
 "sem": []
 },
+"Q2092409": {
+"c": [
+{
+"f": "Juan Quintero Piverdière 16 mars 2016.jpg",
+"giro": 0.076,
+"nota": 78.9,
+"tam": 326,
+"y": 2016
+}
+],
+"modo": "libertadores",
+"nome": "Juan Fernando Quintero",
+"sem": []
+},
 "Q20976280": {
 "c": [
 {
@@ -4736,6 +4774,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Thiago Silva",
+"sem": []
+},
+"Q210616": {
+"c": [],
+"modo": "libertadores",
+"nome": "Andrés Escobar",
 "sem": []
 },
 "Q21066260": {
@@ -5032,6 +5076,12 @@
 "nome": "Rivellino",
 "sem": []
 },
+"Q220746": {
+"c": [],
+"modo": "libertadores",
+"nome": "Juan Pablo Sorín",
+"sem": []
+},
 "Q22082505": {
 "c": [
 {
@@ -5070,6 +5120,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Enzo Scifo",
+"sem": []
+},
+"Q221798": {
+"c": [],
+"modo": "libertadores",
+"nome": "Cicinho",
 "sem": []
 },
 "Q222746": {
@@ -5210,6 +5266,12 @@
 "sem": [
 "rosto pequeno (26 px)"
 ]
+},
+"Q2322197": {
+"c": [],
+"modo": "libertadores",
+"nome": "José Francisco Cevallos",
+"sem": []
 },
 "Q233819": {
 "c": [
@@ -5736,6 +5798,18 @@
 "rosto pequeno (71 px)"
 ]
 },
+"Q2579383": {
+"c": [],
+"modo": "libertadores",
+"nome": "Felipe",
+"sem": []
+},
+"Q2583266": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jorge Bermúdez",
+"sem": []
+},
 "Q261534": {
 "c": [],
 "modo": "copa",
@@ -5822,6 +5896,12 @@
 "nome": "Iago Aspas",
 "sem": []
 },
+"Q264228": {
+"c": [],
+"modo": "libertadores",
+"nome": "Francisco Arce",
+"sem": []
+},
 "Q26517": {
 "c": [
 {
@@ -5836,10 +5916,29 @@
 "nome": "Luis Suárez",
 "sem": []
 },
+"Q266410": {
+"c": [],
+"modo": "libertadores",
+"nome": "Pedro Geromel",
+"sem": [
+"foto borrada (53)",
+"outra pessoa ao lado",
+"rosto pequeno (107 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (55 px)"
+]
+},
 "Q266489": {
 "c": [],
 "modo": "copa",
 "nome": "Oldřich Nejedlý",
+"sem": []
+},
+"Q266507": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Gallardo",
 "sem": []
 },
 "Q266613": {
@@ -6049,6 +6148,31 @@
 "modo": "europa",
 "nome": "Kai Havertz",
 "sem": []
+},
+"Q2731629": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ever Hugo Almeida",
+"sem": []
+},
+"Q2734022": {
+"c": [],
+"modo": "libertadores",
+"nome": "Paulo Nunes",
+"sem": []
+},
+"Q27443365": {
+"c": [],
+"modo": "libertadores",
+"nome": "Raphael Veiga",
+"sem": [
+"rosto pequeno (21 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (86 px)",
+"rosto virado (0.31)",
+"sem rosto"
+]
 },
 "Q27469970": {
 "c": [],
@@ -6719,6 +6843,12 @@
 "sem rosto"
 ]
 },
+"Q296961": {
+"c": [],
+"modo": "libertadores",
+"nome": "Roberto Abbondanzieri",
+"sem": []
+},
 "Q296965": {
 "c": [],
 "modo": "libertadores",
@@ -7040,6 +7170,12 @@
 "c": [],
 "modo": "libertadores",
 "nome": "Amoroso",
+"sem": []
+},
+"Q310635": {
+"c": [],
+"modo": "libertadores",
+"nome": "Rodrigo Palacio",
 "sem": []
 },
 "Q310981": {
@@ -7508,6 +7644,15 @@
 "nome": "Héctor Scarone",
 "sem": []
 },
+"Q318195": {
+"c": [],
+"modo": "libertadores",
+"nome": "Sergio Batista",
+"sem": [
+"rosto pequeno (64 px)",
+"rosto pequeno (66 px)"
+]
+},
 "Q318304": {
 "c": [],
 "modo": "libertadores",
@@ -7701,6 +7846,30 @@
 "rosto virado (0.64)"
 ]
 },
+"Q350493": {
+"c": [],
+"modo": "libertadores",
+"nome": "Rafael Sóbis",
+"sem": [
+"rosto incerto",
+"rosto pequeno (61 px)",
+"rosto pequeno (66 px)"
+]
+},
+"Q350547": {
+"c": [
+{
+"f": "Filipe Luís.jpg",
+"giro": 0.196,
+"nota": 77.0,
+"tam": 431,
+"y": 2026
+}
+],
+"modo": "libertadores",
+"nome": "Filipe Luís",
+"sem": []
+},
 "Q35066458": {
 "c": [
 {
@@ -7720,6 +7889,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Joaquín Piquerez",
+"sem": []
+},
+"Q350756": {
+"c": [],
+"modo": "libertadores",
+"nome": "Luizão",
 "sem": []
 },
 "Q351827": {
@@ -7865,6 +8040,12 @@
 "sem": [
 "rosto virado (0.32)"
 ]
+},
+"Q359494": {
+"c": [],
+"modo": "libertadores",
+"nome": "Matías Almeyda",
+"sem": []
 },
 "Q3612361": {
 "c": [],
@@ -8586,6 +8767,12 @@
 "outra pessoa ao lado"
 ]
 },
+"Q443423": {
+"c": [],
+"modo": "libertadores",
+"nome": "Rodolfo Rodríguez",
+"sem": []
+},
 "Q44395063": {
 "c": [],
 "modo": "europa",
@@ -8880,6 +9067,18 @@
 "nome": "Leonardo",
 "sem": []
 },
+"Q467967": {
+"c": [],
+"modo": "libertadores",
+"nome": "Antonio Alzamendi",
+"sem": [
+"foto borrada (37)",
+"rosto pequeno (22 px)",
+"rosto pequeno (30 px)",
+"rosto pequeno (36 px)",
+"rosto virado (0.23)"
+]
+},
 "Q46896": {
 "c": [],
 "modo": "copa",
@@ -9050,6 +9249,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "André Luis",
+"sem": []
+},
+"Q47731": {
+"c": [],
+"modo": "libertadores",
+"nome": "Raúl Vicente Amarilla",
 "sem": []
 },
 "Q47778": {
@@ -9376,6 +9581,12 @@
 "nome": "Arthur Cabral",
 "sem": []
 },
+"Q507163": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Delgado",
+"sem": []
+},
 "Q507815": {
 "c": [],
 "modo": "libertadores",
@@ -9431,6 +9642,12 @@
 "sem": [
 "rosto pequeno (73 px)"
 ]
+},
+"Q509165": {
+"c": [],
+"modo": "libertadores",
+"nome": "Guillermo Barros Schelotto",
+"sem": []
 },
 "Q509491": {
 "c": [],
@@ -9721,6 +9938,14 @@
 "nome": "Alex Sandro",
 "sem": []
 },
+"Q552917": {
+"c": [],
+"modo": "libertadores",
+"nome": "Toninho Cerezo",
+"sem": [
+"sem rosto"
+]
+},
 "Q5550103": {
 "c": [
 {
@@ -9831,6 +10056,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Erick",
+"sem": []
+},
+"Q561087": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mauro Boselli",
 "sem": []
 },
 "Q5616198": {
@@ -10079,6 +10310,16 @@
 "modo": "copa",
 "nome": "Thomas Berthold",
 "sem": []
+},
+"Q577910": {
+"c": [],
+"modo": "libertadores",
+"nome": "Miguel Ángel Santoro",
+"sem": [
+"rosto pequeno (56 px)",
+"rosto pequeno (96 px)",
+"rosto virado (0.30)"
+]
 },
 "Q58011167": {
 "c": [],
@@ -10353,6 +10594,19 @@
 "modo": "brasileirao",
 "nome": "Lucas Villalba",
 "sem": []
+},
+"Q59870": {
+"c": [],
+"modo": "libertadores",
+"nome": "Emerson Sheik",
+"sem": [
+"rosto pequeno (24 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (97 px)"
+]
 },
 "Q59914139": {
 "c": [],
@@ -11608,6 +11862,12 @@
 "nome": "Chris Wood",
 "sem": []
 },
+"Q755895": {
+"c": [],
+"modo": "libertadores",
+"nome": "Atilio Ancheta",
+"sem": []
+},
 "Q7599020": {
 "c": [
 {
@@ -11658,6 +11918,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Tiago Volpi",
+"sem": []
+},
+"Q781385": {
+"c": [
+{
+"f": "Training van Independiente voor wedstrijd tegen Ajax, aanvoerder Pavoni geeft ha, Bestanddeelnr 925-9087.jpg",
+"giro": 0.023,
+"nota": 57.2,
+"tam": 127,
+"y": 1972
+}
+],
+"modo": "libertadores",
+"nome": "Ricardo Pavoni",
 "sem": []
 },
 "Q794628": {
@@ -11917,6 +12191,12 @@
 "c": [],
 "modo": "europa",
 "nome": "Álvaro García",
+"sem": []
+},
+"Q905206": {
+"c": [],
+"modo": "libertadores",
+"nome": "Diego Tardelli",
 "sem": []
 },
 "Q918388": {
@@ -12189,6 +12469,14 @@
 "nome": "Waldemar Victorino",
 "sem": [
 "rosto pequeno (21 px)"
+]
+},
+"Q979528": {
+"c": [],
+"modo": "libertadores",
+"nome": "Palhinha",
+"sem": [
+"outra pessoa ao lado"
 ]
 },
 "Q97999586": {
