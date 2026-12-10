@@ -1248,6 +1248,16 @@
 "nome": "Pau Cubarsí",
 "sem": []
 },
+"Q1185500": {
+"c": [],
+"modo": "libertadores",
+"nome": "Durval",
+"sem": [
+"rosto incerto",
+"rosto pequeno (22 px)",
+"rosto pequeno (34 px)"
+]
+},
 "Q118592236": {
 "c": [],
 "modo": "brasileirao",
@@ -3243,6 +3253,12 @@
 "nome": "Gerard Piqué",
 "sem": []
 },
+"Q1751471": {
+"c": [],
+"modo": "libertadores",
+"nome": "Sergio Órteman",
+"sem": []
+},
 "Q17515": {
 "c": [
 {
@@ -4465,6 +4481,18 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Mateo Cassierra",
+"sem": []
+},
+"Q2001995": {
+"c": [],
+"modo": "libertadores",
+"nome": "Leonel Vangioni",
+"sem": []
+},
+"Q2002761": {
+"c": [],
+"modo": "libertadores",
+"nome": "Alecsandro",
 "sem": []
 },
 "Q20048828": {
@@ -5730,6 +5758,19 @@
 "nome": "Chicão",
 "sem": []
 },
+"Q2352258": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jorge Henrique",
+"sem": [
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (44 px)"
+]
+},
 "Q23540953": {
 "c": [
 {
@@ -5962,6 +6003,12 @@
 "nome": "Donyell Malen",
 "sem": []
 },
+"Q2420778": {
+"c": [],
+"modo": "libertadores",
+"nome": "Juan Mercier",
+"sem": []
+},
 "Q24231840": {
 "c": [],
 "modo": "europa",
@@ -6147,6 +6194,22 @@
 "nome": "Harry Wilson",
 "sem": []
 },
+"Q2476736": {
+"c": [],
+"modo": "libertadores",
+"nome": "Bruno Cortez",
+"sem": [
+"rosto pequeno (45 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (74 px)"
+]
+},
+"Q2499195": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jhon Viáfara",
+"sem": []
+},
 "Q251683": {
 "c": [],
 "modo": "copa",
@@ -6244,6 +6307,18 @@
 ],
 "modo": "europa",
 "nome": "Victor Osimhen",
+"sem": []
+},
+"Q2525342": {
+"c": [],
+"modo": "libertadores",
+"nome": "Norberto Araujo",
+"sem": []
+},
+"Q2539014": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mauricio Caranta",
 "sem": []
 },
 "Q2551098": {
@@ -6356,6 +6431,27 @@
 ],
 "modo": "libertadores",
 "nome": "Agustín Cejas",
+"sem": []
+},
+"Q26255087": {
+"c": [
+{
+"f": "Gonzalo Montiel Argentina v Egypt 7 July 2026-301.jpg",
+"giro": 0.046,
+"nota": 66.6,
+"tam": 137,
+"y": 2026
+},
+{
+"f": "Gonzalo Montiel Argentina v Egypt 7 July 2026-033.jpg",
+"giro": 0.094,
+"nota": 86.2,
+"tam": 420,
+"y": 2026
+}
+],
+"modo": "libertadores",
+"nome": "Gonzalo Montiel",
 "sem": []
 },
 "Q26255578": {
@@ -6727,6 +6823,19 @@
 "modo": "libertadores",
 "nome": "Paulo Nunes",
 "sem": []
+},
+"Q2735135": {
+"c": [],
+"modo": "libertadores",
+"nome": "Alessandro",
+"sem": [
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (51 px)",
+"rosto virado (0.33)"
+]
 },
 "Q27443365": {
 "c": [],
@@ -7126,6 +7235,16 @@
 "modo": "europa",
 "nome": "Alessandro Bastoni",
 "sem": []
+},
+"Q28663925": {
+"c": [],
+"modo": "libertadores",
+"nome": "Matías Viña",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (29 px)",
+"rosto pequeno (31 px)"
+]
 },
 "Q28699707": {
 "c": [],
@@ -7761,6 +7880,12 @@
 "c": [],
 "modo": "libertadores",
 "nome": "Rodrigo Palacio",
+"sem": []
+},
+"Q310727": {
+"c": [],
+"modo": "libertadores",
+"nome": "Clemente Rodríguez",
 "sem": []
 },
 "Q310981": {
@@ -8481,6 +8606,12 @@
 "rosto pequeno (77 px)"
 ]
 },
+"Q3476914": {
+"c": [],
+"modo": "libertadores",
+"nome": "Sebastián Torrico",
+"sem": []
+},
 "Q348407": {
 "c": [],
 "modo": "europa",
@@ -8838,6 +8969,14 @@
 "rosto pequeno (39 px)",
 "rosto pequeno (48 px)",
 "rosto pequeno (56 px)"
+]
+},
+"Q371215": {
+"c": [],
+"modo": "libertadores",
+"nome": "Renan",
+"sem": [
+"rosto pequeno (27 px)"
 ]
 },
 "Q371557": {
@@ -10673,6 +10812,12 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q530286": {
+"c": [],
+"modo": "libertadores",
+"nome": "Richart Báez",
+"sem": []
+},
 "Q531080": {
 "c": [
 {
@@ -11657,6 +11802,12 @@
 "nome": "Karl-Heinz Schnellinger",
 "sem": []
 },
+"Q6053031": {
+"c": [],
+"modo": "libertadores",
+"nome": "Orlando Berrío",
+"sem": []
+},
 "Q605817": {
 "c": [],
 "modo": "copa",
@@ -11831,6 +11982,12 @@
 "nome": "Lionel Messi",
 "sem": []
 },
+"Q615168": {
+"c": [],
+"modo": "libertadores",
+"nome": "Aníbal Matellán",
+"sem": []
+},
 "Q615668": {
 "c": [
 {
@@ -11844,6 +12001,14 @@
 "modo": "libertadores",
 "nome": "Rafael Cabral",
 "sem": []
+},
+"Q6158497": {
+"c": [],
+"modo": "libertadores",
+"nome": "Pierre",
+"sem": [
+"foto borrada (24)"
+]
 },
 "Q61596074": {
 "c": [],
@@ -12985,6 +13150,16 @@
 "modo": "libertadores",
 "nome": "Damián Manso",
 "sem": []
+},
+"Q736584": {
+"c": [],
+"modo": "libertadores",
+"nome": "Oscar Malbernat",
+"sem": [
+"rosto incerto",
+"rosto pequeno (46 px)",
+"rosto virado (0.49)"
+]
 },
 "Q74548": {
 "c": [
