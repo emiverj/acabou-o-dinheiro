@@ -10,6 +10,34 @@
 "rosto virado (0.68)"
 ]
 },
+"Q101053044": {
+"c": [
+{
+"f": "Piero Hincapie Cote D'Ivoire v Ecuador 14 June 2026-247 (cropped).jpg",
+"giro": 0.044,
+"nota": 95.1,
+"tam": 408,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Piero Hincapié",
+"sem": []
+},
+"Q104414736": {
+"c": [
+{
+"f": "Nico Williams Argentina v Spain 19 July 2026-196 (cropped).jpg",
+"giro": 0.071,
+"nota": 93.1,
+"tam": 450,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Nico Williams",
+"sem": []
+},
 "Q104762954": {
 "c": [],
 "modo": "europa",
@@ -22,6 +50,27 @@
 "rosto pequeno (45 px)",
 "rosto pequeno (54 px)"
 ]
+},
+"Q10547335": {
+"c": [
+{
+"f": "John McGinn Scotland v Bolivia 6 June 2026-3.jpg",
+"giro": 0.025,
+"nota": 95.0,
+"tam": 410,
+"y": 2026
+},
+{
+"f": "John McGinn Scotland v Bolivia 6 June 2026-2.jpg",
+"giro": 0.098,
+"nota": 88.0,
+"tam": 381,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "John McGinn",
+"sem": []
 },
 "Q110258306": {
 "c": [
@@ -42,6 +91,27 @@
 ],
 "modo": "europa",
 "nome": "Joan García",
+"sem": []
+},
+"Q111336539": {
+"c": [
+{
+"f": "Nico Paz Argentina v Spain 19 July 2026-028 (cropped).jpg",
+"giro": 0.172,
+"nota": 83.4,
+"tam": 433,
+"y": 2026
+},
+{
+"f": "Nico Paz Argentina v Spain 19 July 2026-026.jpg",
+"giro": 0.115,
+"nota": 79.8,
+"tam": 309,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Nico Paz",
 "sem": []
 },
 "Q112170256": {
@@ -147,6 +217,18 @@
 "nome": "Pau Cubarsí",
 "sem": []
 },
+"Q129116": {
+"c": [],
+"modo": "europa",
+"nome": "Oliver Baumann",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (16 px)",
+"rosto pequeno (88 px)",
+"rosto virado (0.51)",
+"rosto virado (0.88)"
+]
+},
 "Q13014035": {
 "c": [],
 "modo": "europa",
@@ -159,6 +241,20 @@
 "rosto pequeno (41 px)",
 "rosto pequeno (45 px)"
 ]
+},
+"Q133698867": {
+"c": [
+{
+"f": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
+"giro": 0.116,
+"nota": 87.7,
+"tam": 387,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Yan Diomande",
+"sem": []
 },
 "Q133903": {
 "c": [],
@@ -227,6 +323,20 @@
 ],
 "modo": "europa",
 "nome": "Jonathan Tah",
+"sem": []
+},
+"Q15521306": {
+"c": [
+{
+"f": "Bernardo Silva Croatia v Portugal 2 July 2026-238.jpg",
+"giro": 0.133,
+"nota": 74.3,
+"tam": 316,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Bernardo Silva",
 "sem": []
 },
 "Q166317": {
@@ -357,6 +467,27 @@
 "c": [],
 "modo": "europa",
 "nome": "Federico Valverde",
+"sem": []
+},
+"Q19560313": {
+"c": [
+{
+"f": "Dani Olmo France v Spain 7.24.26-176 (cropped).jpg",
+"giro": 0.003,
+"nota": 97.3,
+"tam": 383,
+"y": 2026
+},
+{
+"f": "Dani Olmo Argentina v Spain 19 July 2026-151.jpg",
+"giro": 0.044,
+"nota": 49.4,
+"tam": 126,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Dani Olmo",
 "sem": []
 },
 "Q19665907": {
@@ -544,6 +675,27 @@
 "nome": "Marcos Llorente",
 "sem": []
 },
+"Q21195147": {
+"c": [
+{
+"f": "Mikel Oyarzabal France v Spain 7.24.26-161 (cropped).jpg",
+"giro": 0.017,
+"nota": 95.8,
+"tam": 448,
+"y": 2026
+},
+{
+"f": "Lisandro Martinez Mikel Oyarzabal Argentina v Spain 19 July 2026-086.jpg",
+"giro": 0.071,
+"nota": 45.7,
+"tam": 145,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Oyarzabal",
+"sem": []
+},
 "Q21484126": {
 "c": [
 {
@@ -607,6 +759,14 @@
 "nome": "Kylian Mbappé",
 "sem": []
 },
+"Q22004248": {
+"c": [],
+"modo": "europa",
+"nome": "Wladimiro Falcone",
+"sem": [
+"rosto pequeno (30 px)"
+]
+},
 "Q22082505": {
 "c": [
 {
@@ -628,6 +788,20 @@
 "nome": "Cucurella",
 "sem": []
 },
+"Q23559699": {
+"c": [
+{
+"f": "Waldemar Anton Ecuador v Germany 25 June 2026-151.jpg",
+"giro": 0.134,
+"nota": 86.2,
+"tam": 432,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Waldemar Anton",
+"sem": []
+},
 "Q23759917": {
 "c": [
 {
@@ -641,6 +815,17 @@
 "modo": "europa",
 "nome": "Alexander Isak",
 "sem": []
+},
+"Q23899393": {
+"c": [],
+"modo": "europa",
+"nome": "Manuel Locatelli",
+"sem": [
+"rosto incerto",
+"rosto pequeno (47 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (83 px)"
+]
 },
 "Q23908113": {
 "c": [
@@ -726,6 +911,20 @@
 "nome": "Achraf Hakimi",
 "sem": []
 },
+"Q27063854": {
+"c": [
+{
+"f": "Ezri Konsa England v Panama 27 June 26-259 (cropped).jpg",
+"giro": 0.097,
+"nota": 89.7,
+"tam": 391,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ezri Konsa",
+"sem": []
+},
 "Q27569376": {
 "c": [
 {
@@ -738,6 +937,27 @@
 ],
 "modo": "europa",
 "nome": "Trent Alexander-Arnold",
+"sem": []
+},
+"Q28445512": {
+"c": [
+{
+"f": "Eberechi Eze England v Ghana 23 June 2026-039.jpg",
+"giro": 0.125,
+"nota": 80.2,
+"tam": 337,
+"y": 2026
+},
+{
+"f": "1 Eberechi Eze 2026.jpg",
+"giro": 0.146,
+"nota": 64.2,
+"tam": 186,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Eberechi Eze",
 "sem": []
 },
 "Q28531111": {
@@ -789,6 +1009,19 @@
 "rosto virado (0.22)"
 ]
 },
+"Q28973528": {
+"c": [],
+"modo": "europa",
+"nome": "Gianluca Mancini",
+"sem": [
+"rosto incerto",
+"rosto pequeno (23 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (30 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (68 px)"
+]
+},
 "Q28973866": {
 "c": [
 {
@@ -809,6 +1042,32 @@
 "nome": "Scott McTominay",
 "sem": [
 "rosto virado (0.31)"
+]
+},
+"Q29950055": {
+"c": [],
+"modo": "europa",
+"nome": "Éder Militão",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto pequeno (108 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (36 px)"
+]
+},
+"Q29962926": {
+"c": [],
+"modo": "europa",
+"nome": "Boubacar Kamara",
+"sem": [
+"cabeça inclinada (16°)",
+"rosto pequeno (17 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (68 px)",
+"rosto pequeno (82 px)"
 ]
 },
 "Q30007142": {
@@ -837,6 +1096,41 @@
 ],
 "modo": "europa",
 "nome": "Dominik Szoboszlai",
+"sem": []
+},
+"Q30301454": {
+"c": [
+{
+"f": "Ibrahima Konate France v Senegal 16 June 2026-516 (cropped).jpg",
+"giro": 0.02,
+"nota": 96.1,
+"tam": 423,
+"y": 2026
+},
+{
+"f": "Ibrahima Konate France v Morocco 9 July 2026-055 (cropped).jpg",
+"giro": 0.077,
+"nota": 78.1,
+"tam": 258,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ibrahima Konaté",
+"sem": []
+},
+"Q30729096": {
+"c": [
+{
+"f": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2613, Phil Foden.jpg",
+"giro": 0.194,
+"nota": 68.3,
+"tam": 422,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Phil Foden",
 "sem": []
 },
 "Q3275904": {
@@ -902,6 +1196,19 @@
 "nome": "Kevin De Bruyne",
 "sem": []
 },
+"Q35831063": {
+"c": [],
+"modo": "europa",
+"nome": "Matheus Cunha",
+"sem": [
+"rosto pequeno (11 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (8 px)",
+"rosto pequeno (91 px)"
+]
+},
 "Q36184031": {
 "c": [
 {
@@ -923,6 +1230,19 @@
 "sem": [
 "foto borrada (26)",
 "rosto pequeno (107 px)"
+]
+},
+"Q3855340": {
+"c": [],
+"modo": "europa",
+"nome": "Aymeric Laporte",
+"sem": [
+"rosto pequeno (35 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (67 px)",
+"rosto virado (0.23)",
+"rosto virado (0.26)"
 ]
 },
 "Q38693097": {
@@ -961,6 +1281,20 @@
 "nome": "Marquinhos",
 "sem": []
 },
+"Q42728914": {
+"c": [
+{
+"f": "Rodrygo 2023 (cropped).jpg",
+"giro": 0.14,
+"nota": 51.8,
+"tam": 192,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Rodrygo",
+"sem": []
+},
 "Q43402334": {
 "c": [],
 "modo": "europa",
@@ -973,6 +1307,20 @@
 "rosto pequeno (31 px)",
 "rosto pequeno (52 px)"
 ]
+},
+"Q44297797": {
+"c": [
+{
+"f": "Ferran Torres France v Spain 7.24.26-237 (cropped).jpg",
+"giro": 0.123,
+"nota": 87.3,
+"tam": 394,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ferran Torres",
+"sem": []
 },
 "Q44737396": {
 "c": [
@@ -1104,6 +1452,20 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q53952196": {
+"c": [
+{
+"f": "Jurrien Timber Celebrates.jpg",
+"giro": 0.043,
+"nota": 40.5,
+"tam": 188,
+"y": 2025
+}
+],
+"modo": "europa",
+"nome": "Jurriën Timber",
+"sem": []
+},
 "Q55955918": {
 "c": [
 {
@@ -1178,6 +1540,27 @@
 ],
 "modo": "europa",
 "nome": "Bruno Guimarães",
+"sem": []
+},
+"Q59209505": {
+"c": [
+{
+"f": "Jérémy Doku USMNT v Belgium Mar 28 2026-27 (cropped).jpg",
+"giro": 0.031,
+"nota": 97.0,
+"tam": 437,
+"y": 2026
+},
+{
+"f": "Jeremy Doku Belgium v USA 6 July 2026-156.jpg",
+"giro": 0.088,
+"nota": 86.8,
+"tam": 351,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Jérémy Doku",
 "sem": []
 },
 "Q59306386": {
@@ -1331,6 +1714,27 @@
 ],
 "modo": "europa",
 "nome": "Michael Olise",
+"sem": []
+},
+"Q6298063": {
+"c": [
+{
+"f": "João Cancelo USMNT v Portugal Mar 31 2026-30 (cropped).jpg",
+"giro": 0.037,
+"nota": 95.6,
+"tam": 456,
+"y": 2026
+},
+{
+"f": "Gonçalo Ramos USMNT v Portugal Mar 31 2026-111.jpg",
+"giro": 0.006,
+"nota": 71.4,
+"tam": 170,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "João Cancelo",
 "sem": []
 },
 "Q63384759": {
