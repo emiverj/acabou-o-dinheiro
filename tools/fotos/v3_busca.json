@@ -123,6 +123,20 @@
 "rosto virado (0.33)"
 ]
 },
+"Q110001765": {
+"c": [
+{
+"f": "ÁlvaroCarreras.jpg",
+"giro": 0.087,
+"nota": 42.4,
+"tam": 190,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Álvaro Carreras",
+"sem": []
+},
 "Q110258306": {
 "c": [
 {
@@ -155,6 +169,19 @@
 "rosto pequeno (41 px)",
 "rosto pequeno (43 px)",
 "rosto pequeno (44 px)"
+]
+},
+"Q110874376": {
+"c": [],
+"modo": "europa",
+"nome": "Milos Kerkez",
+"sem": [
+"rosto incerto",
+"rosto pequeno (32 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (57 px)"
 ]
 },
 "Q111280241": {
@@ -301,6 +328,27 @@
 "nome": "Lamine Yamal",
 "sem": []
 },
+"Q114703020": {
+"c": [
+{
+"f": "Bukayo Saka England v Ghana 23 June 2026-057.jpg",
+"giro": 0.088,
+"nota": 84.7,
+"tam": 329,
+"y": 2026
+},
+{
+"f": "Kobbie Mainoo England v Ghana 23 June 2026-042.jpg",
+"giro": 0.179,
+"nota": 76.9,
+"tam": 335,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Kobbie Mainoo",
+"sem": []
+},
 "Q114924158": {
 "c": [],
 "modo": "europa",
@@ -391,6 +439,20 @@
 ],
 "modo": "europa",
 "nome": "Aleksandar Pavlović",
+"sem": []
+},
+"Q122789696": {
+"c": [
+{
+"f": "Robin Roefs 05092026 (9).jpg",
+"giro": 0.022,
+"nota": 51.0,
+"tam": 209,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Robin Roefs",
 "sem": []
 },
 "Q123349034": {
@@ -608,6 +670,27 @@
 "nome": "Bernardo Silva",
 "sem": []
 },
+"Q15627817": {
+"c": [
+{
+"f": "Brice Samba France v Senegal 16 June 2026-280 (cropped).jpg",
+"giro": 0.092,
+"nota": 91.0,
+"tam": 418,
+"y": 2026
+},
+{
+"f": "Brice Samba France v Senegal 16 June 2026-396.jpg",
+"giro": 0.028,
+"nota": 85.5,
+"tam": 283,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Brice Samba",
+"sem": []
+},
 "Q16056053": {
 "c": [],
 "modo": "europa",
@@ -616,6 +699,20 @@
 "rosto incerto",
 "sem rosto"
 ]
+},
+"Q161054": {
+"c": [
+{
+"f": "Nelson Semedo Ivan Perisic Croatia v Portugal 2 July 2026-250.jpg",
+"giro": 0.137,
+"nota": 33.2,
+"tam": 111,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ivan Perišić",
+"sem": []
 },
 "Q16147481": {
 "c": [],
@@ -660,6 +757,19 @@
 "rosto pequeno (71 px)",
 "rosto pequeno (8 px)",
 "sem rosto"
+]
+},
+"Q16302330": {
+"c": [],
+"modo": "europa",
+"nome": "Lucas Torreira",
+"sem": [
+"rosto pequeno (12 px)",
+"rosto pequeno (13 px)",
+"rosto pequeno (18 px)",
+"rosto pequeno (19 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)"
 ]
 },
 "Q165772": {
@@ -949,6 +1059,20 @@
 "nome": "Dani Olmo",
 "sem": []
 },
+"Q196219": {
+"c": [
+{
+"f": "Henrikh Mkhitaryan toy.jpg",
+"giro": 0.166,
+"nota": 63.0,
+"tam": 190,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Henrikh Mkhitaryan",
+"sem": []
+},
 "Q19665907": {
 "c": [
 {
@@ -1043,6 +1167,20 @@
 "rosto pequeno (38 px)",
 "rosto pequeno (41 px)"
 ]
+},
+"Q20090180": {
+"c": [
+{
+"f": "Fredrik Aursnes France v Norway 26 June 26-021.jpg",
+"giro": 0.18,
+"nota": 80.3,
+"tam": 373,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Fredrik Aursnes",
+"sem": []
 },
 "Q20090225": {
 "c": [],
@@ -1167,6 +1305,19 @@
 "nome": "Rodri",
 "sem": []
 },
+"Q21027331": {
+"c": [],
+"modo": "europa",
+"nome": "Fornals",
+"sem": [
+"rosto incerto",
+"rosto pequeno (11 px)",
+"rosto pequeno (15 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (61 px)"
+]
+},
 "Q21039587": {
 "c": [
 {
@@ -1180,6 +1331,14 @@
 "modo": "europa",
 "nome": "Anguissa",
 "sem": []
+},
+"Q21066260": {
+"c": [],
+"modo": "europa",
+"nome": "Denis Zakaria",
+"sem": [
+"rosto pequeno (69 px)"
+]
 },
 "Q21130285": {
 "c": [
@@ -1640,6 +1799,41 @@
 ],
 "modo": "europa",
 "nome": "Trent Alexander-Arnold",
+"sem": []
+},
+"Q27663808": {
+"c": [
+{
+"f": "Mattéo Guendouzi 6 Fenerbahçe 20260805 (8) (cropped).JPG",
+"giro": 0.039,
+"nota": 76.9,
+"tam": 206,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Mattéo Guendouzi",
+"sem": []
+},
+"Q27694": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148 (cropped).jpg",
+"giro": 0.182,
+"nota": 43.1,
+"tam": 216,
+"y": 2023
+},
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148.jpg",
+"giro": 0.11,
+"nota": 47.6,
+"tam": 209,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Emre Can",
 "sem": []
 },
 "Q27881421": {
@@ -2298,6 +2492,19 @@
 "rosto pequeno (52 px)"
 ]
 },
+"Q434354": {
+"c": [],
+"modo": "europa",
+"nome": "Alex Scott",
+"sem": [
+"cabeça inclinada (15°)",
+"rosto pequeno (40 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (80 px)",
+"rosto pequeno (82 px)"
+]
+},
 "Q44080929": {
 "c": [
 {
@@ -2407,6 +2614,26 @@
 "rosto pequeno (63 px)",
 "rosto pequeno (65 px)"
 ]
+},
+"Q472300": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–014.jpg",
+"giro": 0.182,
+"nota": 27.4,
+"tam": 156,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Marcel Sabitzer",
+"sem": []
+},
+"Q47477260": {
+"c": [],
+"modo": "europa",
+"nome": "Luis Milla",
+"sem": []
 },
 "Q483837": {
 "c": [
@@ -2648,6 +2875,26 @@
 "nome": "William Saliba",
 "sem": []
 },
+"Q56877051": {
+"c": [
+{
+"f": "Mohammed Kudus of West Ham United (cropped).jpeg",
+"giro": 0.089,
+"nota": 74.8,
+"tam": 271,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Mohammed Kudus",
+"sem": []
+},
+"Q58011167": {
+"c": [],
+"modo": "europa",
+"nome": "Maximiliano Araújo",
+"sem": []
+},
 "Q58323172": {
 "c": [
 {
@@ -2667,6 +2914,27 @@
 ],
 "modo": "europa",
 "nome": "Bruno Guimarães",
+"sem": []
+},
+"Q58465451": {
+"c": [
+{
+"f": "Lens - Nice (23-01-2021) 36 (cropped).jpg",
+"giro": 0.007,
+"nota": 63.7,
+"tam": 269,
+"y": 2021
+},
+{
+"f": "Lens - Nice (23-01-2021) 36.jpg",
+"giro": 0.048,
+"nota": 53.6,
+"tam": 169,
+"y": 2021
+}
+],
+"modo": "europa",
+"nome": "Khéphren Thuram",
 "sem": []
 },
 "Q59209505": {
@@ -2924,6 +3192,18 @@
 "nome": "Michael Olise",
 "sem": []
 },
+"Q62960177": {
+"c": [],
+"modo": "europa",
+"nome": "Eduardo Camavinga",
+"sem": [
+"rosto pequeno (31 px)",
+"rosto pequeno (36 px)",
+"rosto virado (0.43)",
+"rosto virado (0.54)",
+"rosto virado (0.73)"
+]
+},
 "Q6298063": {
 "c": [
 {
@@ -2980,6 +3260,41 @@
 "rosto incerto",
 "sem rosto"
 ]
+},
+"Q64010197": {
+"c": [
+{
+"f": "FC RB Salzburg vs. FK Austria Wien (2023-04-09) 60.jpg",
+"giro": 0.002,
+"nota": 50.7,
+"tam": 206,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Nicolas Seiwald",
+"sem": []
+},
+"Q64029237": {
+"c": [
+{
+"f": "Manu Kone France v Senegal 16 June 2026-406 (cropped).jpg",
+"giro": 0.046,
+"nota": 94.7,
+"tam": 398,
+"y": 2026
+},
+{
+"f": "Maxence Lacroix France v Norway 26 June 26-031 (cropped).jpg",
+"giro": 0.013,
+"nota": 98.4,
+"tam": 511,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Kouadio Manu Koné",
+"sem": []
 },
 "Q64167417": {
 "c": [],
@@ -3224,6 +3539,19 @@
 "nome": "Isco",
 "sem": []
 },
+"Q83632882": {
+"c": [],
+"modo": "europa",
+"nome": "Kiernan Dewsbury-Hall",
+"sem": [
+"rosto incerto",
+"rosto pequeno (101 px)",
+"rosto pequeno (103 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (65 px)"
+]
+},
 "Q83639138": {
 "c": [],
 "modo": "europa",
@@ -3451,6 +3779,15 @@
 "nome": "Senne Lammens",
 "sem": []
 },
+"Q98682558": {
+"c": [],
+"modo": "europa",
+"nome": "Bart Verbruggen",
+"sem": [
+"rosto pequeno (35 px)",
+"rosto pequeno (40 px)"
+]
+},
 "Q98784065": {
 "c": [
 {
@@ -3470,6 +3807,40 @@
 ],
 "modo": "europa",
 "nome": "Ismael Saibari",
+"sem": []
+},
+"Q99296828": {
+"c": [],
+"modo": "europa",
+"nome": "Mamadou Sangaré",
+"sem": [
+"rosto pequeno (105 px)",
+"rosto pequeno (109 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (70 px)",
+"rosto pequeno (78 px)"
+]
+},
+"Q99328435": {
+"c": [
+{
+"f": "Amadou Onana USMNT v Belgium Mar 28 2026-96 (cropped).jpg",
+"giro": 0.074,
+"nota": 90.0,
+"tam": 388,
+"y": 2026
+},
+{
+"f": "Amadou Onana USMNT v Belgium Mar 28 2026-96.jpg",
+"giro": 0.149,
+"nota": 67.4,
+"tam": 236,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Amadou Onana",
 "sem": []
 },
 "Q99529077": {
