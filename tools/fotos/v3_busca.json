@@ -194,6 +194,14 @@
 "nome": "Matheus Martins",
 "sem": []
 },
+"Q106267810": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luciano Rodríguez",
+"sem": [
+"rosto pequeno (13 px)"
+]
+},
 "Q106625792": {
 "c": [],
 "modo": "europa",
@@ -439,6 +447,22 @@
 "rosto pequeno (45 px)",
 "rosto pequeno (47 px)",
 "rosto pequeno (57 px)"
+]
+},
+"Q110914598": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Pablo Maia",
+"sem": [
+"rosto virado (0.23)"
+]
+},
+"Q110943061": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Arthur Chaves",
+"sem": [
+"rosto pequeno (61 px)"
 ]
 },
 "Q111016177": {
@@ -1019,6 +1043,12 @@
 "nome": "Robin Risser",
 "sem": []
 },
+"Q124830380": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marlon",
+"sem": []
+},
 "Q126365061": {
 "c": [],
 "modo": "brasileirao",
@@ -1076,6 +1106,18 @@
 "rosto pequeno (45 px)"
 ]
 },
+"Q130635636": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Wallace Yan",
+"sem": []
+},
+"Q130646709": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Willian Machado",
+"sem": []
+},
 "Q130731192": {
 "c": [],
 "modo": "brasileirao",
@@ -1083,6 +1125,12 @@
 "sem": [
 "rosto virado (0.37)"
 ]
+},
+"Q131110894": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Néiser Villarreal",
+"sem": []
 },
 "Q131910304": {
 "c": [],
@@ -1167,6 +1215,24 @@
 "modo": "brasileirao",
 "nome": "Gabigol",
 "sem": []
+},
+"Q136808099": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Diego Tarzia",
+"sem": []
+},
+"Q137242": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bernard",
+"sem": [
+"rosto pequeno (22 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (66 px)"
+]
 },
 "Q13784739": {
 "c": [
@@ -1790,6 +1856,27 @@
 "rosto virado (0.46)"
 ]
 },
+"Q18277749": {
+"c": [
+{
+"f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0072-2 (Thiago Mendes).jpg",
+"giro": 0.051,
+"nota": 42.5,
+"tam": 128,
+"y": 2019
+},
+{
+"f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0223 (cropped).jpg",
+"giro": 0.164,
+"nota": 35.6,
+"tam": 178,
+"y": 2019
+}
+],
+"modo": "brasileirao",
+"nome": "Thiago Mendes",
+"sem": []
+},
 "Q18278581": {
 "c": [],
 "modo": "brasileirao",
@@ -2379,6 +2466,20 @@
 "nome": "Alexander Barboza",
 "sem": []
 },
+"Q20976280": {
+"c": [
+{
+"f": "Yeferson Soteldo 2017.jpg",
+"giro": 0.079,
+"nota": 42.5,
+"tam": 160,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Yeferson Soteldo",
+"sem": []
+},
 "Q20994118": {
 "c": [
 {
@@ -2443,6 +2544,19 @@
 "nome": "Denis Zakaria",
 "sem": [
 "rosto pequeno (69 px)"
+]
+},
+"Q21066551": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lyanco",
+"sem": [
+"rosto pequeno (12 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (48 px)"
 ]
 },
 "Q21130285": {
@@ -2868,6 +2982,19 @@
 "nome": "Dominik Greif",
 "sem": [
 "rosto pequeno (79 px)"
+]
+},
+"Q2469796": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Willian José",
+"sem": [
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (61 px)"
 ]
 },
 "Q2476368": {
@@ -3612,6 +3739,12 @@
 "rosto virado (0.31)"
 ]
 },
+"Q29783600": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Mathías Villasanti",
+"sem": []
+},
 "Q29950055": {
 "c": [],
 "modo": "europa",
@@ -4115,6 +4248,33 @@
 "nome": "Marquinhos",
 "sem": []
 },
+"Q3940035": {
+"c": [
+{
+"f": "Série A - Palmeiras 1 x 0 Cuiabá (52226985198).jpg",
+"giro": 0.034,
+"nota": 54.7,
+"tam": 131,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Rodriguinho",
+"sem": []
+},
+"Q39667548": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Arthur Melo",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (15 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (17 px)",
+"rosto pequeno (27 px)",
+"rosto pequeno (39 px)"
+]
+},
 "Q4025436": {
 "c": [],
 "modo": "brasileirao",
@@ -4449,6 +4609,14 @@
 "nome": "Pedro",
 "sem": []
 },
+"Q47537608": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Baralhas",
+"sem": [
+"rosto virado (1.63)"
+]
+},
 "Q483837": {
 "c": [
 {
@@ -4475,6 +4643,12 @@
 ],
 "modo": "europa",
 "nome": "Bryan Mbeumo",
+"sem": []
+},
+"Q4979117": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Rodrigues",
 "sem": []
 },
 "Q4979316": {
@@ -4509,6 +4683,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Arthur Cabral",
+"sem": []
+},
+"Q50807612": {
+"c": [
+{
+"f": "Christian Oliva 2021.png",
+"giro": 0.031,
+"nota": 68.1,
+"tam": 358,
+"y": 2021
+}
+],
+"modo": "brasileirao",
+"nome": "Christian Oliva",
 "sem": []
 },
 "Q50825738": {
@@ -4812,6 +5000,19 @@
 "rosto pequeno (48 px)"
 ]
 },
+"Q56599873": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Angelo Preciado",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (25 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (94 px)"
+]
+},
 "Q56633268": {
 "c": [],
 "modo": "brasileirao",
@@ -5044,6 +5245,27 @@
 "nome": "Bukayo Saka",
 "sem": []
 },
+"Q5933619": {
+"c": [
+{
+"f": "Steven Mendoza-7379 (cropped).jpg",
+"giro": 0.011,
+"nota": 98.9,
+"tam": 464,
+"y": 2025
+},
+{
+"f": "Foto passaporte.jpg",
+"giro": 0.039,
+"nota": 53.8,
+"tam": 230,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Stiven Mendoza",
+"sem": []
+},
 "Q59359855": {
 "c": [],
 "modo": "brasileirao",
@@ -5102,6 +5324,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Johan Carbonero",
+"sem": []
+},
+"Q59784614": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Sebastián Gómez",
 "sem": []
 },
 "Q5981950": {
@@ -5971,6 +6199,12 @@
 "nome": "Hakan Çalhanoğlu",
 "sem": []
 },
+"Q7800068": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Tiago Volpi",
+"sem": []
+},
 "Q794628": {
 "c": [
 {
@@ -6016,6 +6250,27 @@
 ],
 "modo": "europa",
 "nome": "Maximilian Beier",
+"sem": []
+},
+"Q8040741": {
+"c": [
+{
+"f": "Weverton Brazil V Morocco 13 June 2026-67 (cropped).jpg",
+"giro": 0.197,
+"nota": 79.7,
+"tam": 452,
+"y": 2026
+},
+{
+"f": "Weverton Brazil V Morocco 13 June 2026-7 (cropped).jpg",
+"giro": 0.077,
+"nota": 91.0,
+"tam": 481,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Weverton",
 "sem": []
 },
 "Q8078540": {
@@ -6505,6 +6760,12 @@
 ],
 "modo": "europa",
 "nome": "Bradley Barcola",
+"sem": []
+},
+"Q99673891": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Thiago Borbas",
 "sem": []
 },
 "Q99760796": {
