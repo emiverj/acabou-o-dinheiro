@@ -902,6 +902,12 @@
 "rosto virado (0.83)"
 ]
 },
+"Q1132464": {
+"c": [],
+"modo": "libertadores",
+"nome": "Clemer",
+"sem": []
+},
 "Q113488911": {
 "c": [],
 "modo": "europa",
@@ -1202,6 +1208,12 @@
 ],
 "modo": "europa",
 "nome": "Fermín",
+"sem": []
+},
+"Q1174368": {
+"c": [],
+"modo": "libertadores",
+"nome": "Roberto Trotta",
 "sem": []
 },
 "Q117451132": {
@@ -1944,6 +1956,12 @@
 "nome": "Mohamed Salah",
 "sem": []
 },
+"Q1355593": {
+"c": [],
+"modo": "libertadores",
+"nome": "Rolando Schiavi",
+"sem": []
+},
 "Q135625": {
 "c": [],
 "modo": "copa",
@@ -2609,6 +2627,12 @@
 "rosto incerto",
 "sem rosto"
 ]
+},
+"Q161039": {
+"c": [],
+"modo": "libertadores",
+"nome": "Josué",
+"sem": []
 },
 "Q161054": {
 "c": [
@@ -3357,6 +3381,12 @@
 ],
 "modo": "copa",
 "nome": "Dino Zoff",
+"sem": []
+},
+"Q180889": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ricardinho",
 "sem": []
 },
 "Q18199184": {
@@ -4112,6 +4142,12 @@
 "nome": "David Luiz",
 "sem": []
 },
+"Q19392": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ever Banega",
+"sem": []
+},
 "Q19509544": {
 "c": [],
 "modo": "europa",
@@ -4232,6 +4268,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Gustavo Scarpa",
+"sem": []
+},
+"Q197578": {
+"c": [],
+"modo": "libertadores",
+"nome": "Oséas",
 "sem": []
 },
 "Q19818652": {
@@ -4810,6 +4852,12 @@
 "nome": "Ousmane Dembélé",
 "sem": []
 },
+"Q2085243": {
+"c": [],
+"modo": "libertadores",
+"nome": "Hugo Ibarra",
+"sem": []
+},
 "Q20872721": {
 "c": [],
 "modo": "brasileirao",
@@ -4844,6 +4892,20 @@
 ],
 "modo": "libertadores",
 "nome": "Juan Fernando Quintero",
+"sem": []
+},
+"Q2092969": {
+"c": [
+{
+"f": "Luís Carlos de Oliveira Preto (Pintado) 01.jpg",
+"giro": 0.055,
+"nota": 62.7,
+"tam": 299,
+"y": 1993
+}
+],
+"modo": "libertadores",
+"nome": "Pintado",
 "sem": []
 },
 "Q20976280": {
@@ -5479,6 +5541,12 @@
 "nome": "Juan Joya",
 "sem": []
 },
+"Q2314727": {
+"c": [],
+"modo": "libertadores",
+"nome": "Fabão",
+"sem": []
+},
 "Q2322197": {
 "c": [],
 "modo": "libertadores",
@@ -5662,6 +5730,12 @@
 "rosto virado (2.17)"
 ]
 },
+"Q2383612": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mauricio Serna",
+"sem": []
+},
 "Q23899393": {
 "c": [],
 "modo": "europa",
@@ -5699,6 +5773,12 @@
 ],
 "modo": "europa",
 "nome": "Unai Simón",
+"sem": []
+},
+"Q2397321": {
+"c": [],
+"modo": "libertadores",
+"nome": "Carlos Miguel",
 "sem": []
 },
 "Q24006191": {
@@ -5778,6 +5858,18 @@
 "sem": [
 "rosto pequeno (79 px)"
 ]
+},
+"Q2429057": {
+"c": [],
+"modo": "libertadores",
+"nome": "Dinho",
+"sem": []
+},
+"Q2437399": {
+"c": [],
+"modo": "libertadores",
+"nome": "Omar Asad",
+"sem": []
 },
 "Q2440999": {
 "c": [
@@ -6022,6 +6114,12 @@
 "nome": "Victor Osimhen",
 "sem": []
 },
+"Q2551098": {
+"c": [],
+"modo": "libertadores",
+"nome": "José Oscar Flores",
+"sem": []
+},
 "Q2565981": {
 "c": [],
 "modo": "libertadores",
@@ -6082,6 +6180,12 @@
 "c": [],
 "modo": "libertadores",
 "nome": "Jorge Bermúdez",
+"sem": []
+},
+"Q2602055": {
+"c": [],
+"modo": "libertadores",
+"nome": "Pedrinho",
 "sem": []
 },
 "Q261534": {
@@ -7977,6 +8081,12 @@
 "nome": "César Sampaio",
 "sem": []
 },
+"Q316728": {
+"c": [],
+"modo": "libertadores",
+"nome": "Julio César Cáceres",
+"sem": []
+},
 "Q317863": {
 "c": [],
 "modo": "libertadores",
@@ -8916,6 +9026,12 @@
 "nome": "Fernando Torres",
 "sem": []
 },
+"Q4282220": {
+"c": [],
+"modo": "libertadores",
+"nome": "Índio",
+"sem": []
+},
 "Q429039": {
 "c": [],
 "modo": "copa",
@@ -9743,6 +9859,12 @@
 "nome": "Raúl Vicente Amarilla",
 "sem": []
 },
+"Q47766": {
+"c": [],
+"modo": "libertadores",
+"nome": "Elivélton",
+"sem": []
+},
 "Q47778": {
 "c": [],
 "modo": "copa",
@@ -10005,6 +10127,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Jerzy Gorgoń",
+"sem": []
+},
+"Q503242": {
+"c": [],
+"modo": "libertadores",
+"nome": "Fabiano Eller",
 "sem": []
 },
 "Q503281": {
@@ -10422,6 +10550,12 @@
 "c": [],
 "modo": "libertadores",
 "nome": "Jaime Pizarro",
+"sem": []
+},
+"Q548328": {
+"c": [],
+"modo": "libertadores",
+"nome": "Christian Bassedas",
 "sem": []
 },
 "Q5484508": {
@@ -10895,6 +11029,12 @@
 "nome": "Felipe Jonatan",
 "sem": []
 },
+"Q582521": {
+"c": [],
+"modo": "libertadores",
+"nome": "Claudio Bieler",
+"sem": []
+},
 "Q58303243": {
 "c": [],
 "modo": "brasileirao",
@@ -11207,6 +11347,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Nwankwo Kanu",
+"sem": []
+},
+"Q601752": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jorge Wagner",
 "sem": []
 },
 "Q60286976": {
@@ -12343,6 +12489,12 @@
 "rosto pequeno (90 px)"
 ]
 },
+"Q710219": {
+"c": [],
+"modo": "libertadores",
+"nome": "Patricio Urrutia",
+"sem": []
+},
 "Q713886": {
 "c": [
 {
@@ -13036,6 +13188,12 @@
 "rosto pequeno (79 px)"
 ]
 },
+"Q960226": {
+"c": [],
+"modo": "libertadores",
+"nome": "Juan Carlos Henao",
+"sem": []
+},
 "Q96072055": {
 "c": [
 {
@@ -13485,6 +13643,12 @@
 "c": [],
 "modo": "europa",
 "nome": "Cole Palmer",
+"sem": []
+},
+"Q999718": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ricardo Tavarelli",
 "sem": []
 }
 }
