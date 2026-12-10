@@ -1,4 +1,28 @@
 {
+"Q100602910": {
+"c": [],
+"modo": "europa",
+"nome": "Hugo Ekitiké",
+"sem": [
+"foto borrada (21)",
+"rosto virado (0.51)",
+"rosto virado (0.62)",
+"rosto virado (0.68)"
+]
+},
+"Q104762954": {
+"c": [],
+"modo": "europa",
+"nome": "Elliot Anderson",
+"sem": [
+"rosto pequeno (14 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (54 px)"
+]
+},
 "Q110258306": {
 "c": [
 {
@@ -32,6 +56,12 @@
 "rosto pequeno (59 px)",
 "rosto pequeno (75 px)"
 ]
+},
+"Q113184832": {
+"c": [],
+"modo": "europa",
+"nome": "Kenan Yıldız",
+"sem": []
 },
 "Q113551733": {
 "c": [
@@ -73,6 +103,20 @@
 ],
 "modo": "europa",
 "nome": "Lamine Yamal",
+"sem": []
+},
+"Q11571": {
+"c": [
+{
+"f": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+"giro": 0.058,
+"nota": 93.0,
+"tam": 396,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Cristiano Ronaldo",
 "sem": []
 },
 "Q117312887": {
@@ -141,6 +185,27 @@
 ],
 "modo": "europa",
 "nome": "Joshua Kimmich",
+"sem": []
+},
+"Q14327453": {
+"c": [
+{
+"f": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
+"giro": 0.131,
+"nota": 87.2,
+"tam": 456,
+"y": 2026
+},
+{
+"f": "Youri Tielemans Belgium v USA 6 July 2026-254.jpg",
+"giro": 0.216,
+"nota": 79.2,
+"tam": 417,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Youri Tielemans",
 "sem": []
 },
 "Q14640027": {
@@ -218,6 +283,20 @@
 "sem": [
 "rosto virado (0.46)"
 ]
+},
+"Q18637429": {
+"c": [
+{
+"f": "Serhou Guirassy 2024 (cropped).jpg",
+"giro": 0.057,
+"nota": 81.1,
+"tam": 287,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Serhou Guirassy",
+"sem": []
 },
 "Q18637930": {
 "c": [
@@ -314,6 +393,40 @@
 "modo": "europa",
 "nome": "Frenkie de Jong",
 "sem": []
+},
+"Q19903718": {
+"c": [
+{
+"f": "Marcus Thuram France v Senegal 16 June 2026-261 (cropped).jpg",
+"giro": 0.091,
+"nota": 89.1,
+"tam": 441,
+"y": 2026
+},
+{
+"f": "Marcus Thuram France v Senegal 16 June 2026-266.jpg",
+"giro": 0.182,
+"nota": 78.1,
+"tam": 357,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Marcus Thuram",
+"sem": []
+},
+"Q19968626": {
+"c": [],
+"modo": "europa",
+"nome": "Aleix García",
+"sem": [
+"não cabe cabeça e ombros",
+"outra pessoa ao lado",
+"rosto pequeno (35 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (41 px)"
+]
 },
 "Q20090225": {
 "c": [],
@@ -529,6 +642,20 @@
 "nome": "Alexander Isak",
 "sem": []
 },
+"Q23908113": {
+"c": [
+{
+"f": "Unai Simon France v Spain 7.24.26-066.jpg",
+"giro": 0.133,
+"nota": 81.4,
+"tam": 356,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Unai Simón",
+"sem": []
+},
 "Q25175970": {
 "c": [
 {
@@ -541,6 +668,27 @@
 ],
 "modo": "europa",
 "nome": "Gabriel",
+"sem": []
+},
+"Q25253293": {
+"c": [
+{
+"f": "0K8A7984 (53451306826) (cropped).jpg",
+"giro": 0.061,
+"nota": 87.3,
+"tam": 389,
+"y": 2024
+},
+{
+"f": "0K8A7975 (53451429413).jpg",
+"giro": 0.007,
+"nota": 69.2,
+"tam": 114,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Victor Osimhen",
 "sem": []
 },
 "Q26255578": {
@@ -576,6 +724,20 @@
 ],
 "modo": "europa",
 "nome": "Achraf Hakimi",
+"sem": []
+},
+"Q27569376": {
+"c": [
+{
+"f": "Manchester United v Liverpool, 24 October 2021 (21).jpg",
+"giro": 0.052,
+"nota": 42.4,
+"tam": 121,
+"y": 2021
+}
+],
+"modo": "europa",
+"nome": "Trent Alexander-Arnold",
 "sem": []
 },
 "Q28531111": {
@@ -698,6 +860,48 @@
 "nome": "Emiliano Martínez",
 "sem": []
 },
+"Q33297140": {
+"c": [
+{
+"f": "Alexis Mac Allister Argentina v Spain 19 July 2026-162 (cropped).jpg",
+"giro": 0.044,
+"nota": 95.2,
+"tam": 420,
+"y": 2026
+},
+{
+"f": "Alexis Mac Allister Argentina v Spain 19 July 2026-162.jpg",
+"giro": 0.13,
+"nota": 80.9,
+"tam": 346,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Alexis Mac Allister",
+"sem": []
+},
+"Q357984": {
+"c": [
+{
+"f": "Kevin De Bruyne USMNT v Belgium Mar 28 2026-30.jpg",
+"giro": 0.032,
+"nota": 93.2,
+"tam": 370,
+"y": 2026
+},
+{
+"f": "Kevin De Bruyne USMNT v Belgium Mar 28 2026-29.jpg",
+"giro": 0.211,
+"nota": 74.6,
+"tam": 367,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Kevin De Bruyne",
+"sem": []
+},
 "Q36184031": {
 "c": [
 {
@@ -735,6 +939,14 @@
 "nome": "Bremer",
 "sem": []
 },
+"Q39076401": {
+"c": [],
+"modo": "europa",
+"nome": "Reece James",
+"sem": [
+"rosto virado (0.31)"
+]
+},
 "Q39230": {
 "c": [
 {
@@ -762,6 +974,34 @@
 "rosto pequeno (52 px)"
 ]
 },
+"Q44737396": {
+"c": [
+{
+"f": "Marc Guehi England v Panama 27 June 26-182.jpg",
+"giro": 0.027,
+"nota": 95.2,
+"tam": 398,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Marc Guéhi",
+"sem": []
+},
+"Q46951844": {
+"c": [
+{
+"f": "Aurelien Tchouameni France v Senegal 16 June 2026-447 (cropped).jpg",
+"giro": 0.151,
+"nota": 85.5,
+"tam": 423,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Aurélien Tchouaméni",
+"sem": []
+},
 "Q47075606": {
 "c": [
 {
@@ -783,6 +1023,47 @@
 "nome": "Viktor Gyökeres",
 "sem": []
 },
+"Q47170176": {
+"c": [],
+"modo": "europa",
+"nome": "Jules Koundé",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (109 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (65 px)"
+]
+},
+"Q483837": {
+"c": [
+{
+"f": "Казань. Улица Гаяза Исхаки, 13. Мурал «Лука Модрич».JPG",
+"giro": 0.13,
+"nota": 75.2,
+"tam": 281,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Luka Modrić",
+"sem": []
+},
+"Q49561427": {
+"c": [
+{
+"f": "Bryan Mbeumo.jpg",
+"giro": 0.177,
+"nota": 39.1,
+"tam": 201,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Bryan Mbeumo",
+"sem": []
+},
 "Q4979316": {
 "c": [
 {
@@ -795,6 +1076,53 @@
 ],
 "modo": "europa",
 "nome": "Bruno Fernandes",
+"sem": []
+},
+"Q514427": {
+"c": [],
+"modo": "europa",
+"nome": "Granit Xhaka",
+"sem": [
+"cabeça inclinada (14°)",
+"rosto incerto",
+"rosto pequeno (100 px)",
+"rosto pequeno (101 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (44 px)"
+]
+},
+"Q52990659": {
+"c": [],
+"modo": "europa",
+"nome": "Antoine Semenyo",
+"sem": [
+"rosto incerto",
+"rosto pequeno (17 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (49 px)"
+]
+},
+"Q55955918": {
+"c": [
+{
+"f": "Deniz Undav Ecuador v Germany 25 June 2026-203.jpg",
+"giro": 0.188,
+"nota": 75.0,
+"tam": 324,
+"y": 2026
+},
+{
+"f": "Deniz Undav Ecuador v Germany 25 June 2026-203 (cropped).jpg",
+"giro": 0.154,
+"nota": 83.1,
+"tam": 436,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Deniz Undav",
 "sem": []
 },
 "Q56257870": {
@@ -887,6 +1215,27 @@
 "nome": "Julián Alvarez",
 "sem": []
 },
+"Q59938996": {
+"c": [
+{
+"f": "Eric Garcia Argentina v Spain 19 July 2026-313 (cropped).jpg",
+"giro": 0.021,
+"nota": 92.6,
+"tam": 503,
+"y": 2026
+},
+{
+"f": "Eric Garcia Argentina v Spain 19 July 2026-313.jpg",
+"giro": 0.004,
+"nota": 88.7,
+"tam": 348,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Eric García",
+"sem": []
+},
 "Q60889488": {
 "c": [
 {
@@ -920,6 +1269,27 @@
 ],
 "modo": "europa",
 "nome": "Lionel Messi",
+"sem": []
+},
+"Q61598452": {
+"c": [
+{
+"f": "Morgan Rogers England v Panama 27 June 26-144 (cropped).jpg",
+"giro": 0.121,
+"nota": 82.1,
+"tam": 373,
+"y": 2026
+},
+{
+"f": "Morgan Rogers England v Panama 27 June 26-144.jpg",
+"giro": 0.061,
+"nota": 73.3,
+"tam": 192,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Morgan Rogers",
 "sem": []
 },
 "Q61780902": {
@@ -961,6 +1331,27 @@
 ],
 "modo": "europa",
 "nome": "Michael Olise",
+"sem": []
+},
+"Q63384759": {
+"c": [
+{
+"f": "Martin Zubimendi Argentina v Spain 19 July 2026-012.jpg",
+"giro": 0.014,
+"nota": 91.9,
+"tam": 352,
+"y": 2026
+},
+{
+"f": "Martin Zubimendi Argentina v Spain 19 July 2026-231 (cropped).jpg",
+"giro": 0.015,
+"nota": 45.8,
+"tam": 116,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Zubimendi",
 "sem": []
 },
 "Q64167417": {
@@ -1029,6 +1420,19 @@
 "modo": "europa",
 "nome": "Pedri",
 "sem": []
+},
+"Q667596": {
+"c": [],
+"modo": "europa",
+"nome": "Yann Sommer",
+"sem": [
+"rosto pequeno (105 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (78 px)"
+]
 },
 "Q66818509": {
 "c": [
@@ -1230,6 +1634,12 @@
 ],
 "modo": "europa",
 "nome": "Bradley Barcola",
+"sem": []
+},
+"Q99760796": {
+"c": [],
+"modo": "europa",
+"nome": "Cole Palmer",
 "sem": []
 }
 }
