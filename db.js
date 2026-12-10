@@ -15,6 +15,9 @@ export const MODES = {
   copa: { name: 'Copa do Mundo', icon: 'icons/logo-copa.png', list: null, tiers: [91, 95], special: 91, desc: 'Lendas de todas as Copas, de 1930 a 2026', versions: true, verLabel: 'Copa do Mundo' },
   libertadores: { name: 'Libertadores', icon: 'icons/logo-libertadores.png', list: null, tiers: [87, 90], special: 90, desc: 'Campeões da América, de 1960 a 2025', versions: true, verLabel: 'Libertadores' },
 };
+// Fotos dos jogadores desligadas (dez/2026, decisão do Marcos): a carta mostra camisa e o campinho, as iniciais.
+// O pipeline de fotos continua em tools/fotos/; para religar, troque para true.
+export const FOTOS = false;
 export const BASES = {};
 export const BASE_NAMES = Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, m.name]));
 export let PLAYERS = [];
@@ -27,6 +30,7 @@ export function loadBase(b) {
   b = pick(b);
   if (MODES[b].list) return Promise.resolve(MODES[b].list);
   return pending[b] = pending[b] || LOAD[b]().then(list => {
+    if (!FOTOS) list.forEach(p => { delete p.ft; });
     MODES[b].list = list; BASES[b] = list; if (BASE === b) PLAYERS = list;
     listeners.forEach(f => { try { f(b); } catch (e) {} });
     return list;
