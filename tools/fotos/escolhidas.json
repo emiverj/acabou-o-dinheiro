@@ -293,8 +293,10 @@
 "Q120334605": null,
 "Q120367509": null,
 "Q120434440": {
-"f": "Alan Saldivia Everton v Colo-Colo 20230806 02.jpg",
-"s": 50.8
+"antes": "Alan Saldivia Everton v Colo-Colo 20230806 02.jpg",
+"f": "Alan Saldivia Everton v Colo-Colo 20230806 03.jpg",
+"jogo": 1,
+"s": 63.9
 },
 "Q120668096": null,
 "Q121068701": {
@@ -330,9 +332,11 @@
 },
 "Q1248192": null,
 "Q1249859": {
+"antes": "Rogério Ceni.jpg",
 "era": 1,
-"f": "Rogério Ceni.jpg",
-"s": 67.6
+"f": "Rogério Ceni 2008.jpg",
+"jogo": 1,
+"s": 42.4
 },
 "Q125548367": {
 "f": "Sport 0X0 Náutico Pernambucano BetNacional 2024 Final (53637049908) - Pedro Lima.jpg",
@@ -424,9 +428,11 @@
 "s": 50.4
 },
 "Q1345108": {
+"antes": "Víctor Espárrago (1972).png",
 "era": 1,
-"f": "Víctor Espárrago (1972).png",
-"s": 72.2
+"f": "Racing Club vs. Nacional en Avellaneda 02.jpg",
+"jogo": 1,
+"s": 52.5
 },
 "Q1345763": {
 "f": "Renato gaucho.jpg",
@@ -486,8 +492,10 @@
 "s": 49.9
 },
 "Q138172": {
-"f": "Radamel Falcao García (cropped).jpg",
-"s": 87.7
+"antes": "Radamel Falcao García (cropped).jpg",
+"f": "2010–11 UEFA Europa League - SK Rapid Wien vs F.C. Porto (01).jpg",
+"jogo": 1,
+"s": 37.3
 },
 "Q13865408": {
 "f": "Joshua Kimmich Ecuador v Germany 25 June 2026-149.jpg",
@@ -507,8 +515,10 @@
 "s": 74.4
 },
 "Q142794": {
-"f": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
-"s": 94.2
+"antes": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
+"f": "Brasil estreia contra a África do Sul no Mané Garrincha (28484667890).jpg",
+"jogo": 1,
+"s": 65.3
 },
 "Q14327453": {
 "f": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
@@ -544,8 +554,10 @@
 "s": 87.6
 },
 "Q15214940": {
-"f": "Alex Telles con Gremio.jpg",
-"s": 71.8
+"antes": "Alex Telles con Gremio.jpg",
+"f": "Alex Telles '13-14.JPG",
+"jogo": 1,
+"s": 30.3
 },
 "Q152458": null,
 "Q1526974": {
@@ -553,8 +565,11 @@
 "s": 80.0
 },
 "Q152871": {
-"f": "2015-02-06 Rummenigge 0370 (cropped).JPG",
-"s": 70.0
+"antes": "2015-02-06 Rummenigge 0370 (cropped).JPG",
+"era": 1,
+"f": "FC Bayern Munchen tegen Aston Villa 0-1 Europa Cup I 11a Rummennige, close, 12a, Bestanddeelnr 932-1817 (cropped).jpg",
+"jogo": 1,
+"s": 42.5
 },
 "Q15406583": {
 "f": "2019147183151 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0263 - B70I8562.jpg",
@@ -569,8 +584,10 @@
 "s": 79.8
 },
 "Q15543156": {
-"f": "Niclas Eliasson 2014-05-13.jpg",
-"s": 55.0
+"antes": "Niclas Eliasson 2014-05-13.jpg",
+"f": "Niclas Eliasson (after AIK-Malmö FF, 2014).jpg",
+"jogo": 1,
+"s": 53.6
 },
 "Q155911": {
 "f": "Thomas Häßler (cropped).jpg",
@@ -609,9 +626,11 @@
 "s": 76.3
 },
 "Q160206": {
+"antes": "Hernán Crespo - 07FEB2007 - Francia - presidencia-govar.jpg",
 "era": 1,
-"f": "Hernán Crespo - 07FEB2007 - Francia - presidencia-govar.jpg",
-"s": 76.8
+"f": "CrespoInter.jpg",
+"jogo": 1,
+"s": 48.3
 },
 "Q16056053": {
 "f": "ManCity20240722-017 (cropped).jpg",
@@ -626,8 +645,10 @@
 "s": 79.4
 },
 "Q161069": {
-"f": "DavidSilva.jpg",
-"s": 78.7
+"antes": "DavidSilva.jpg",
+"f": "David Silva Euro 2012 final 01.jpg",
+"jogo": 1,
+"s": 76.3
 },
 "Q16147481": null,
 "Q16148978": {
@@ -635,8 +656,11 @@
 "s": 79.2
 },
 "Q161571": {
-"f": "Javier Mascherano NE Revolution Inter Miami 7.9.25-040 (cropped).jpg",
-"s": 97.3
+"antes": "Javier Mascherano NE Revolution Inter Miami 7.9.25-040 (cropped).jpg",
+"era": 1,
+"f": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Javier Mascherano.jpg",
+"jogo": 1,
+"s": 48.7
 },
 "Q1616952": null,
 "Q1617994": null,
@@ -694,8 +718,10 @@
 },
 "Q168540": null,
 "Q16902219": {
-"f": "Martin Odegaard Morocco v Norway 7 June 2026-56 (cropped).jpg",
-"s": 75.0
+"antes": "Martin Odegaard Morocco v Norway 7 June 2026-56 (cropped).jpg",
+"f": "Arsenal v Everton (1) (cropped).jpg",
+"jogo": 1,
+"s": 51.8
 },
 "Q169098": {
 "era": 1,
@@ -909,8 +935,10 @@
 "Q188696": null,
 "Q188720": null,
 "Q18891568": {
-"f": "VitorHugoSEP.jpg",
-"s": 88.8
+"antes": "VitorHugoSEP.jpg",
+"f": "Vitor Hugo Franchescoli de Souza (2020-21 Süper Lig) - Resim1.png",
+"jogo": 1,
+"s": 78.2
 },
 "Q188997": {
 "f": "Wojciech Szczęsny.png",
@@ -974,8 +1002,11 @@
 "s": 93.2
 },
 "Q1913": {
-"f": "Malouda2012.JPG",
-"s": 86.9
+"antes": "Malouda2012.JPG",
+"era": 1,
+"f": "Florent Malouda 18-10-2008 1.jpg",
+"jogo": 1,
+"s": 33.7
 },
 "Q191471": null,
 "Q191492": {
@@ -999,9 +1030,11 @@
 "s": 88.6
 },
 "Q192749": {
+"antes": "Just Fontaine en 1958.jpg",
 "era": 1,
-"f": "Just Fontaine en 1958.jpg",
-"s": 100.0
+"f": "17.1.60. Foot. Simon (TFC) et Just Fontaine (Reims) (1960) - 53Fi6501 (Fontaine).jpg",
+"jogo": 1,
+"s": 61.7
 },
 "Q192965": null,
 "Q192974": null,
@@ -1308,8 +1341,10 @@
 "s": 68.4
 },
 "Q21622039": {
-"f": "Alex Meret (cropped).jpg",
-"s": 80.7
+"antes": "Alex Meret (cropped).jpg",
+"f": "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 49.jpg",
+"jogo": 1,
+"s": 36.7
 },
 "Q216312": {
 "era": 1,
@@ -1357,8 +1392,11 @@
 "Q223158": null,
 "Q22703917": null,
 "Q22717": {
-"f": "Fritz Walter Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (cropped).jpg",
-"s": 60.4
+"antes": "Fritz Walter Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (cropped).jpg",
+"era": 1,
+"f": "Bundesarchiv Bild 183-41853-0007, SC Wismut gegen 1. FC Kaiserslautern.jpg",
+"jogo": 1,
+"s": 33.5
 },
 "Q227892": {
 "antes": "Alessandro Nesta as Miami FC Manager.jpg",
@@ -1685,8 +1723,10 @@
 "s": 56.7
 },
 "Q27569376": {
-"f": "Trent Alexander-Arnold 2018 (cropped).jpg",
-"s": 74.0
+"antes": "Trent Alexander-Arnold 2018 (cropped).jpg",
+"f": "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 36.jpg",
+"jogo": 1,
+"s": 53.7
 },
 "Q276026": {
 "era": 1,
@@ -1769,16 +1809,20 @@
 "s": 71.3
 },
 "Q28736721": {
-"f": "Luis Javier Suárez, Colombia NT presidential send-off, Jun 2026.jpg",
-"s": 100.0
+"antes": "Luis Javier Suárez, Colombia NT presidential send-off, Jun 2026.jpg",
+"f": "Luis Javier Suárez Charris.jpg",
+"jogo": 1,
+"s": 60.8
 },
 "Q28777389": {
 "f": "Artur at Timbers v Dynamo 1 November 2026 02.jpg",
 "s": 57.8
 },
 "Q28801927": {
-"f": "Cody Gakpo Liverpool FC 20261103 (1) (cropped).JPG",
-"s": 95.0
+"antes": "Cody Gakpo Liverpool FC 20261103 (1) (cropped).JPG",
+"f": "Austria U-18 vs. Netherlands U-18 2017-03-23 (078).jpg",
+"jogo": 1,
+"s": 73.0
 },
 "Q28861547": {
 "f": "Raphinha Brazil V Morocco 13 June 2026-133 (cropped).jpg",
@@ -1890,8 +1934,11 @@
 "s": 74.5
 },
 "Q299693": {
-"f": "Djalma Santos.jpg",
-"s": 58.2
+"antes": "Djalma Santos.jpg",
+"era": 1,
+"f": "Djalma Santos, Pelé and Gilmar 1958.jpg",
+"jogo": 1,
+"s": 40.5
 },
 "Q30007142": {
 "f": "Declan Rice England v Ghana 23 June 2026-150 (cropped).jpg",
@@ -1968,8 +2015,11 @@
 "s": 66.8
 },
 "Q311445": {
-"f": "Vavá en 1962.jpg",
-"s": 88.2
+"antes": "Vavá en 1962.jpg",
+"era": 1,
+"f": "Brasil - 1958.jpg",
+"jogo": 1,
+"s": 41.8
 },
 "Q311511": null,
 "Q311739": {
@@ -1998,9 +2048,11 @@
 },
 "Q312408": null,
 "Q312454": {
+"antes": "Paulo Roberto Falcão, Roma 1983-84.jpg",
 "era": 1,
-"f": "Paulo Roberto Falcão, Roma 1983-84.jpg",
-"s": 63.8
+"f": "Falcao roma v napoli 1983.jpg",
+"jogo": 1,
+"s": 59.2
 },
 "Q312486": {
 "era": 1,
@@ -2012,9 +2064,11 @@
 "s": 95.0
 },
 "Q312618": {
+"antes": "Jan Ceulemans.jpg",
 "era": 1,
-"f": "Jan Ceulemans.jpg",
-"s": 72.7
+"f": "Coeck en Ceulemans, Bestanddeelnr 929-0883.jpg",
+"jogo": 1,
+"s": 54.7
 },
 "Q312619": {
 "f": "Franky Van der Elst Lommel United.JPG",
@@ -2104,8 +2158,10 @@
 "s": 80.5
 },
 "Q315839": {
-"f": "Claudio Gentile.jpg",
-"s": 87.1
+"antes": "Claudio Gentile.jpg",
+"f": "1974–75 Serie A - SS Lazio v Juventus - Claudio Gentile and Roberto Bettega.jpg",
+"jogo": 1,
+"s": 49.5
 },
 "Q316205": null,
 "Q316436": null,
@@ -2120,8 +2176,10 @@
 "s": 80.6
 },
 "Q318195": {
-"f": "Argentine - Portugal - Sergio Batista.jpg",
-"s": 82.1
+"antes": "Argentine - Portugal - Sergio Batista.jpg",
+"f": "Funes vs argentinos.jpg",
+"jogo": 1,
+"s": 57.9
 },
 "Q318304": {
 "f": "Bocho.JPG",
@@ -2171,8 +2229,10 @@
 "s": 60.6
 },
 "Q3438450": {
-"f": "2023-01-27 Rodrigo Caio (cropped).jpg",
-"s": 73.9
+"antes": "2023-01-27 Rodrigo Caio (cropped).jpg",
+"f": "Brasil estreia contra a África do Sul no Mané Garrincha — копия (4).jpg",
+"jogo": 1,
+"s": 65.0
 },
 "Q345702": {
 "f": "Kazimierz Deyna.jpg",
@@ -2224,8 +2284,10 @@
 },
 "Q3538173": null,
 "Q355923": {
-"f": "Bruno Conti 1982.jpg",
-"s": 69.7
+"antes": "Bruno Conti 1982.jpg",
+"f": "AS Roma 1974-02-10 Bruno Conti (cropped).jpg",
+"jogo": 1,
+"s": 42.5
 },
 "Q3559484": {
 "f": "Matías Kranevitter Zenit.jpg",
@@ -2270,8 +2332,10 @@
 "Q361953": null,
 "Q36371294": null,
 "Q363766": {
-"f": "Kurt Hamrin (1970).jpg",
-"s": 81.0
+"antes": "Kurt Hamrin (1970).jpg",
+"f": "Juventus FC 1956-1957 Kurt Hamrin.jpg",
+"jogo": 1,
+"s": 46.9
 },
 "Q36386": {
 "f": "2019 Lothar Matthäus.jpg",
@@ -2334,8 +2398,10 @@
 "s": 79.6
 },
 "Q38245742": {
-"f": "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg",
-"s": 77.7
+"antes": "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg",
+"f": "Mile Svilar (cropped).jpeg",
+"jogo": 1,
+"s": 67.1
 },
 "Q3830364": {
 "f": "Leonardo silva.jpg",
@@ -2369,8 +2435,10 @@
 "s": 55.7
 },
 "Q3940035": {
-"f": "20151007MarcoGalvaoFotoarena1008674-480.jpg",
-"s": 74.2
+"antes": "20151007MarcoGalvaoFotoarena1008674-480.jpg",
+"f": "Série A - Palmeiras 1 x 0 Cuiabá (52226985198).jpg",
+"jogo": 1,
+"s": 61.5
 },
 "Q39444": {
 "f": "Sports Festival 2025 - 4 (cropped).jpg",
@@ -2411,8 +2479,10 @@
 },
 "Q4282220": null,
 "Q429039": {
-"f": "LS3 1288 (53332367864) (cropped).jpg",
-"s": 80.5
+"antes": "LS3 1288 (53332367864) (cropped).jpg",
+"f": "Roberto Carlos.JPG",
+"jogo": 1,
+"s": 76.7
 },
 "Q431255": {
 "f": "Bernard Genghini en 1979 (FC Sochaux).jpg",
@@ -2427,8 +2497,10 @@
 "s": 57.4
 },
 "Q43384100": {
-"f": "Pau Torres April 2026 (cropped).jpg",
-"s": 76.2
+"antes": "Pau Torres April 2026 (cropped).jpg",
+"f": "2025-04-15 Aston Villa PSG 7.jpg",
+"jogo": 1,
+"s": 66.5
 },
 "Q43402334": {
 "f": "Norway Italy - June 2025 B 03.jpg",
@@ -2478,8 +2550,10 @@
 "s": 80.2
 },
 "Q44194": {
-"f": "Sepp Maier, 1978.jpg",
-"s": 68.2
+"antes": "Sepp Maier, 1978.jpg",
+"f": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier met, Bestanddeelnr 929-9826.jpg",
+"jogo": 1,
+"s": 48.8
 },
 "Q44297797": {
 "f": "Ferran Torres France v Spain 7.24.26-237 (cropped).jpg",
@@ -2512,8 +2586,10 @@
 "s": 70.9
 },
 "Q446923": {
-"f": "Daniel Bertoni 2006.jpg",
-"s": 65.1
+"antes": "Daniel Bertoni 2006.jpg",
+"f": "Bertoni gol imaginario.jpg",
+"jogo": 1,
+"s": 61.3
 },
 "Q44737396": {
 "f": "Marc Guehi England v Panama 27 June 26-182.jpg",
@@ -2567,8 +2643,10 @@
 "Q463492": null,
 "Q464419": null,
 "Q46502": {
-"f": "Sebastián Verón.png",
-"s": 53.9
+"antes": "Sebastián Verón.png",
+"f": "Juan Sebastian Veron warming up.JPG",
+"jogo": 1,
+"s": 50.2
 },
 "Q465487": null,
 "Q46741": {
@@ -2577,8 +2655,10 @@
 },
 "Q467967": null,
 "Q46896": {
-"f": "Zlatan Ibrahimović nyc.jpg",
-"s": 100.0
+"antes": "Zlatan Ibrahimović nyc.jpg",
+"f": "Ibrahimović.jpg",
+"jogo": 1,
+"s": 63.1
 },
 "Q46951844": {
 "f": "Aurelien Tchouameni France v Senegal 16 June 2026-447 (cropped).jpg",
@@ -2614,8 +2694,10 @@
 "Q47495833": null,
 "Q47516": null,
 "Q47526": {
-"f": "Zico 2012.jpg",
-"s": 49.3
+"antes": "Zico 2012.jpg",
+"f": "Coppa Italia 1983-84 - Triestina vs Udinese - Zico e Franco De Falco.jpg",
+"jogo": 1,
+"s": 35.8
 },
 "Q47731": null,
 "Q47766": null,
@@ -2734,8 +2816,10 @@
 "s": 78.8
 },
 "Q516417": {
-"f": "Pedro Rocha c1966b.jpg",
-"s": 55.5
+"antes": "Pedro Rocha c1966b.jpg",
+"f": "Pedro Rocha c1967.jpg",
+"jogo": 1,
+"s": 89.1
 },
 "Q516743": {
 "f": "Hector enrique lanus.jpg",
@@ -2753,8 +2837,10 @@
 },
 "Q52876": null,
 "Q529207": {
-"f": "051119SMcC0014.jpg",
-"s": 69.6
+"antes": "051119SMcC0014.jpg",
+"f": "Salvaronaldo.jpg",
+"jogo": 1,
+"s": 88.8
 },
 "Q52990659": {
 "f": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped2).jpg",
@@ -2785,8 +2871,10 @@
 "s": 100.0
 },
 "Q543368": {
-"f": "Fernando Morena 2011.jpg",
-"s": 72.7
+"antes": "Fernando Morena 2011.jpg",
+"f": "Morena vs independiente.jpg",
+"jogo": 1,
+"s": 48.8
 },
 "Q5442074": null,
 "Q547441": {
@@ -2840,8 +2928,10 @@
 "s": 60.9
 },
 "Q5621422": {
-"f": "Gustavo Henrique (Press Conference, August 2022).png",
-"s": 64.8
+"antes": "Gustavo Henrique (Press Conference, August 2022).png",
+"f": "16 11 2019 Partida de futebol Santos e São Paulo Gustavo Henrique.jpg",
+"jogo": 1,
+"s": 42.7
 },
 "Q56257870": {
 "f": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg",
@@ -2984,8 +3074,10 @@
 "s": 88.6
 },
 "Q60691": {
-"f": "Helmut Rahn.jpg",
-"s": 59.9
+"antes": "Helmut Rahn.jpg",
+"f": "Blauw-Wit tegen Sportclub Enschede 1-1 Sinterklaas geeft Helmut Rath chocoladel, Bestanddeelnr 913-2503.jpg",
+"jogo": 1,
+"s": 59.4
 },
 "Q608126": {
 "f": "WK 74 training Uruguay in Duitsburg, keeper Mazurkievic laat zijn handen zien, Bestanddeelnr 927-2464.jpg",
@@ -3073,8 +3165,10 @@
 "s": 63.3
 },
 "Q624": {
-"f": "Alessandro Del Piero, New York NY 2015.jpg",
-"s": 92.8
+"antes": "Alessandro Del Piero, New York NY 2015.jpg",
+"f": "Del Piero Italia Mondiali 1998.jpg",
+"jogo": 1,
+"s": 72.1
 },
 "Q62733": {
 "f": "DamiaoInter2013 (cropped).jpg",
@@ -3178,8 +3272,10 @@
 "s": 89.8
 },
 "Q66685601": {
-"f": "Bruno Fuchs 2022.jpg",
-"s": 69.2
+"antes": "Bruno Fuchs 2022.jpg",
+"f": "Bruno-fuchs-palmeiras-juventude-out2025-3.jpg",
+"jogo": 1,
+"s": 68.2
 },
 "Q667596": {
 "f": "Yann Sommer (cropped).jpg",
@@ -3213,8 +3309,10 @@
 },
 "Q67964": null,
 "Q68039": {
-"f": "Boniek Zbigniew.jpg",
-"s": 88.1
+"antes": "Boniek Zbigniew.jpg",
+"f": "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193 (cropped).jpg",
+"jogo": 1,
+"s": 83.7
 },
 "Q68060": {
 "f": "Gianluigi Buffon (31784615942) (cropped).jpg",
@@ -3271,8 +3369,10 @@
 "s": 79.4
 },
 "Q727926": {
-"f": "Wladyslaw Zmuda.jpg",
-"s": 93.7
+"antes": "Wladyslaw Zmuda.jpg",
+"f": "Władysław Żmuda, Wim Jansen (Żmuda cropped).jpg",
+"jogo": 1,
+"s": 58.2
 },
 "Q72904": null,
 "Q7290431": null,
@@ -3297,8 +3397,10 @@
 "s": 68.8
 },
 "Q73480": {
-"f": "Bra-Cos (21) (cropped 2).jpg",
-"s": 72.2
+"antes": "Bra-Cos (21) (cropped 2).jpg",
+"f": "20180610 FIFA Friendly Match Austria vs. Brazil Willian 850 1598.jpg",
+"jogo": 1,
+"s": 60.7
 },
 "Q736416": null,
 "Q736584": {
@@ -3344,8 +3446,10 @@
 "s": 96.5
 },
 "Q828203": {
-"f": "Berti Vogts 1 (cropped).JPG",
-"s": 100.0
+"antes": "Berti Vogts 1 (cropped).JPG",
+"f": "Aanvoerder Vogts (Borussia MG) met de UEFA-cup, Bestanddeelnr 927-9405.jpg",
+"jogo": 1,
+"s": 47.5
 },
 "Q83006": {
 "f": "Spain-Tahiti, Confederations Cup 2013 (02) (Villa crop).jpg",
