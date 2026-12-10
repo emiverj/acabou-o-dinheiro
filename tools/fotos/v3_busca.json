@@ -194,6 +194,20 @@
 "nome": "Flaco López",
 "sem": []
 },
+"Q10520": {
+"c": [
+{
+"f": "David Beckham at Madame Tussauds London.jpg",
+"giro": 0.094,
+"nota": 41.6,
+"tam": 153,
+"y": 2008
+}
+],
+"modo": "copa",
+"nome": "David Beckham",
+"sem": []
+},
 "Q105393903": {
 "c": [],
 "modo": "brasileirao",
@@ -927,6 +941,20 @@
 ],
 "modo": "europa",
 "nome": "Cristiano Ronaldo",
+"sem": []
+},
+"Q11576": {
+"c": [
+{
+"f": "Raúl González in Real Madrid 2009.jpg",
+"giro": 0.057,
+"nota": 44.7,
+"tam": 160,
+"y": 2009
+}
+],
+"modo": "copa",
+"nome": "Raúl",
 "sem": []
 },
 "Q11584": {
@@ -1836,6 +1864,20 @@
 "nome": "Luis Osorio",
 "sem": []
 },
+"Q140319": {
+"c": [
+{
+"f": "Fillol labruna.jpg",
+"giro": 0.033,
+"nota": 48.7,
+"tam": 144,
+"y": 1983
+}
+],
+"modo": "copa",
+"nome": "Ubaldo Fillol",
+"sem": []
+},
 "Q140596527": {
 "c": [],
 "modo": "brasileirao",
@@ -2084,6 +2126,19 @@
 "nome": "Brice Samba",
 "sem": []
 },
+"Q156822": {
+"c": [],
+"modo": "copa",
+"nome": "Lúcio",
+"sem": [
+"rosto pequeno (24 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (66 px)",
+"rosto pequeno (69 px)",
+"rosto pequeno (78 px)"
+]
+},
 "Q15696665": {
 "c": [],
 "modo": "brasileirao",
@@ -2129,6 +2184,12 @@
 "rosto virado (0.26)",
 "rosto virado (0.38)"
 ]
+},
+"Q159045": {
+"c": [],
+"modo": "copa",
+"nome": "Andreas Brehme",
+"sem": []
 },
 "Q16056053": {
 "c": [],
@@ -2309,6 +2370,19 @@
 "rosto pequeno (22 px)"
 ]
 },
+"Q166035": {
+"c": [],
+"modo": "copa",
+"nome": "Nándor Hidegkuti",
+"sem": [
+"rosto pequeno (13 px)",
+"rosto pequeno (19 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (34 px)"
+]
+},
 "Q166317": {
 "c": [],
 "modo": "europa",
@@ -2459,6 +2533,19 @@
 "modo": "brasileirao",
 "nome": "Zé Vitor",
 "sem": []
+},
+"Q17158": {
+"c": [],
+"modo": "copa",
+"nome": "Carles Puyol",
+"sem": [
+"cabeça inclinada (22°)",
+"rosto pequeno (59 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (70 px)",
+"rosto pequeno (90 px)"
+]
 },
 "Q171583": {
 "c": [
@@ -2868,6 +2955,14 @@
 "nome": "Christian Vieri",
 "sem": []
 },
+"Q188720": {
+"c": [],
+"modo": "copa",
+"nome": "Michael Laudrup",
+"sem": [
+"rosto pequeno (47 px)"
+]
+},
 "Q18891568": {
 "c": [
 {
@@ -2995,6 +3090,12 @@
 "nome": "Franco Baresi",
 "sem": []
 },
+"Q191139": {
+"c": [],
+"modo": "copa",
+"nome": "Fabien Barthez",
+"sem": []
+},
 "Q191492": {
 "c": [
 {
@@ -3041,6 +3142,15 @@
 "rosto pequeno (55 px)",
 "rosto virado (0.26)",
 "rosto virado (0.54)"
+]
+},
+"Q193625": {
+"c": [],
+"modo": "copa",
+"nome": "Marcel Desailly",
+"sem": [
+"rosto incerto",
+"rosto pequeno (73 px)"
 ]
 },
 "Q19362872": {
@@ -3380,6 +3490,14 @@
 "rosto pequeno (46 px)"
 ]
 },
+"Q204089": {
+"c": [],
+"modo": "copa",
+"nome": "Carlos Valderrama",
+"sem": [
+"rosto pequeno (41 px)"
+]
+},
 "Q204825": {
 "c": [],
 "modo": "copa",
@@ -3589,6 +3707,15 @@
 "modo": "europa",
 "nome": "Rodri",
 "sem": []
+},
+"Q210083": {
+"c": [],
+"modo": "copa",
+"nome": "Enzo Francescoli",
+"sem": [
+"rosto pequeno (41 px)",
+"rosto pequeno (50 px)"
+]
 },
 "Q210102": {
 "c": [
@@ -3862,6 +3989,20 @@
 "rosto pequeno (80 px)"
 ]
 },
+"Q218915": {
+"c": [
+{
+"f": "Czibor Zoltán Fortepan 261528.jpg",
+"giro": 0.097,
+"nota": 87.1,
+"tam": 432,
+"y": 1954
+}
+],
+"modo": "copa",
+"nome": "Zoltán Czibor",
+"sem": []
+},
 "Q219390": {
 "c": [],
 "modo": "copa",
@@ -3949,6 +4090,14 @@
 "modo": "brasileirao",
 "nome": "Renato Kayzer",
 "sem": []
+},
+"Q223158": {
+"c": [],
+"modo": "copa",
+"nome": "Josef Masopust",
+"sem": [
+"outra pessoa ao lado"
+]
 },
 "Q22703917": {
 "c": [],
@@ -4414,6 +4563,12 @@
 ],
 "modo": "europa",
 "nome": "Victor Osimhen",
+"sem": []
+},
+"Q257548": {
+"c": [],
+"modo": "copa",
+"nome": "Dragan Stojković",
 "sem": []
 },
 "Q2577379": {
@@ -5297,6 +5452,19 @@
 "nome": "Claudio Spinelli",
 "sem": []
 },
+"Q299608": {
+"c": [],
+"modo": "copa",
+"nome": "Gaetano Scirea",
+"sem": [
+"rosto pequeno (34 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (66 px)"
+]
+},
 "Q29962926": {
 "c": [],
 "modo": "europa",
@@ -5508,6 +5676,27 @@
 "nome": "Félix Torres",
 "sem": []
 },
+"Q311393": {
+"c": [
+{
+"f": "Rob Rensenbrink (1978).jpg",
+"giro": 0.058,
+"nota": 94.1,
+"tam": 455,
+"y": 1978
+},
+{
+"f": "Aankomst Nederlands elftal op Schiphol nr. 18 Rensenbrin met dochter, nr. 19 Zw, Bestanddeelnr 929-7932.jpg",
+"giro": 0.005,
+"nota": 70.7,
+"tam": 147,
+"y": 1978
+}
+],
+"modo": "copa",
+"nome": "Rob Rensenbrink",
+"sem": []
+},
 "Q311403": {
 "c": [
 {
@@ -5536,6 +5725,12 @@
 "nome": "Tostão",
 "sem": []
 },
+"Q311410": {
+"c": [],
+"modo": "copa",
+"nome": "Ihor Belanov",
+"sem": []
+},
 "Q311445": {
 "c": [],
 "modo": "copa",
@@ -5543,6 +5738,14 @@
 "sem": [
 "rosto pequeno (63 px)",
 "rosto virado (0.25)"
+]
+},
+"Q311511": {
+"c": [],
+"modo": "copa",
+"nome": "Mário Zagallo",
+"sem": [
+"rosto pequeno (53 px)"
 ]
 },
 "Q311739": {
@@ -5568,6 +5771,20 @@
 "rosto pequeno (63 px)",
 "rosto virado (0.46)"
 ]
+},
+"Q312626": {
+"c": [
+{
+"f": "Marco Tardelli - Pisa Sporting Club.jpg",
+"giro": 0.046,
+"nota": 45.2,
+"tam": 212,
+"y": 1972
+}
+],
+"modo": "copa",
+"nome": "Marco Tardelli",
+"sem": []
 },
 "Q312772": {
 "c": [],
@@ -5599,6 +5816,19 @@
 "rosto pequeno (12 px)",
 "rosto pequeno (13 px)",
 "rosto pequeno (14 px)"
+]
+},
+"Q313180": {
+"c": [],
+"modo": "copa",
+"nome": "Ruud Krol",
+"sem": [
+"rosto pequeno (100 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (82 px)"
 ]
 },
 "Q313316": {
@@ -6292,6 +6522,27 @@
 "nome": "Pedro Porro",
 "sem": []
 },
+"Q44194": {
+"c": [
+{
+"f": "Sepp maier figurita.jpg",
+"giro": 0.016,
+"nota": 95.7,
+"tam": 411,
+"y": 1978
+},
+{
+"f": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier (l), Bestanddeelnr 929-9831.jpg",
+"giro": 0.195,
+"nota": 57.3,
+"tam": 160,
+"y": 1978
+}
+],
+"modo": "copa",
+"nome": "Sepp Maier",
+"sem": []
+},
 "Q44297797": {
 "c": [
 {
@@ -6338,6 +6589,12 @@
 "rosto pequeno (37 px)"
 ]
 },
+"Q44464": {
+"c": [],
+"modo": "copa",
+"nome": "Rudi Völler",
+"sem": []
+},
 "Q44470": {
 "c": [
 {
@@ -6364,6 +6621,20 @@
 ],
 "modo": "copa",
 "nome": "Franz Beckenbauer",
+"sem": []
+},
+"Q44688": {
+"c": [
+{
+"f": "Wolfgang Overath und Hennes Weissweiler 1976.jpeg",
+"giro": 0.041,
+"nota": 52.6,
+"tam": 122,
+"y": 1976
+}
+],
+"modo": "copa",
+"nome": "Wolfgang Overath",
 "sem": []
 },
 "Q44737396": {
@@ -6617,6 +6888,20 @@
 "rosto pequeno (94 px)"
 ]
 },
+"Q483145": {
+"c": [
+{
+"f": "Hagi and Luis Figo.jpg",
+"giro": 0.144,
+"nota": 41.9,
+"tam": 138,
+"y": 2008
+}
+],
+"modo": "copa",
+"nome": "Luís Figo",
+"sem": []
+},
 "Q483309": {
 "c": [],
 "modo": "copa",
@@ -6634,6 +6919,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Rivaldo",
+"sem": []
+},
+"Q483583": {
+"c": [],
+"modo": "copa",
+"nome": "Alan Shearer",
 "sem": []
 },
 "Q483629": {
@@ -7849,6 +8140,14 @@
 "modo": "europa",
 "nome": "Michael Olise",
 "sem": []
+},
+"Q624": {
+"c": [],
+"modo": "copa",
+"nome": "Alessandro Del Piero",
+"sem": [
+"rosto pequeno (59 px)"
+]
 },
 "Q62786": {
 "c": [],
