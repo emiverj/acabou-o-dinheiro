@@ -139,7 +139,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:v
 .pitch-h span{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--chalk);background:rgba(6,20,13,.7);padding:4px 8px;border-radius:6px}
 .ghost{background:transparent;border:1px solid var(--line2);border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px}
 .ghost:hover{border-color:var(--chalk)}
-.gold{background:var(--gold);color:#1b1503;border-radius:10px;padding:11px 16px;font-weight:800;font-size:14px}
+.gold:not(.fc,.mcard){background:var(--gold);color:#1b1503;border-radius:10px;padding:11px 16px;font-weight:800;font-size:14px}
 .ffbar{display:none;margin-top:14px;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:rgba(255,200,51,.08);border:1px solid rgba(255,200,51,.35);font-size:14px}
 .ffbar.on{display:flex}
 
@@ -390,7 +390,7 @@ body.light .board .lbl{color:#9fb3a5}
 body.light .board .leader{color:#f3ecd8}
 body.light .bid{background:#14261b;color:#f3ecd8}
 body.light .bid:hover:not(:disabled){background:#22402c}
-body.light .bid.max,body.light .gold,body.light .cta,body.light .seg button.on,body.light .stabs button.on{color:#1b1503;background:#ffc833}
+body.light .bid.max,body.light .gold:not(.fc,.mcard),body.light .cta,body.light .seg button.on,body.light .stabs button.on{color:#1b1503;background:#ffc833}
 body.light .tag.host,body.light .sp-tag{background:#ffc833}
 body.light .stamp{background:rgba(255,253,247,.9)}
 body.light .hero h1 em,body.light .logo b,body.light .logo .q{color:#b98200}
@@ -944,7 +944,7 @@ img.retro{filter:url(#retro)}
 .fc.icone .pc-sp{color:#3a2a10}
 .fc.icone .pc-sp .sp-ic{color:#fff8e6;background:radial-gradient(circle at 40% 35%,#c9974a,#7a5216);box-shadow:0 0 0 .7cqw #5e3e0e,0 1cqw 2.5cqw rgba(60,40,10,.35)}
 /* apelido: autógrafo entre aspas sobre a foto, em tinta metálica com um traço embaixo */
-.fc-apl{position:absolute;z-index:3;right:4cqw;top:68cqw;max-width:78cqw;transform:rotate(-7deg);transform-origin:right center;pointer-events:none;text-align:right;filter:drop-shadow(0 .5cqw 1.2cqw rgba(0,0,0,.55))}
+.fc-apl{position:absolute;z-index:3;right:4cqw;top:63cqw;max-width:78cqw;transform:rotate(-7deg);transform-origin:right center;pointer-events:none;text-align:right;filter:drop-shadow(0 .5cqw 1.2cqw rgba(0,0,0,.55))}
 .fc-apl span{display:block;white-space:nowrap;overflow:hidden;font:400 8.6cqw/1.15 'Permanent Marker',cursive;padding:0 .6cqw;
   background:linear-gradient(105deg,#fff 0%,#fff 30%,color-mix(in srgb,var(--gold) 55%,#fff) 45%,#fff 55%,color-mix(in srgb,var(--gold) 35%,#fff) 75%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:apl-brilho 6s ease-in-out infinite}
 .fc-apl .swash{display:block;margin:-.6cqw 0 0 auto;width:70%;height:2.4cqw;overflow:visible}
@@ -960,16 +960,16 @@ img.retro{filter:url(#retro)}
 @media (min-width:901px){ .lot-body{grid-template-columns:300px 1fr} }
 .fc-mid.one{grid-template-columns:1fr}
 /* escudo do clube: pequeno na coluna da esquerda e marca d'água grande no fundo */
-.fc-left .fc-crest{width:11cqw;height:11cqw;object-fit:contain;filter:drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.3))}
+.fc-badges{display:flex;align-items:center;justify-content:center;gap:1.4cqw}
+.fc-left .fc-badges .flag{width:10cqw}
+.fc-left .fc-crest{width:8.6cqw;height:8.6cqw;object-fit:contain;filter:drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.3))}
 .fc-wm{position:absolute;right:-14cqw;top:30cqw;width:86cqw;height:86cqw;object-fit:contain;opacity:.09;filter:grayscale(1) contrast(1.4);pointer-events:none;transform:rotate(-8deg)}
 .fc.elite .fc-wm,.fc.ouro-escuro .fc-wm,.fc.prime .fc-wm{opacity:.13;filter:grayscale(1) brightness(1.6)}
 /* sem habilidade, o clube vira um cachecol no rodapé (cores da camisa) */
 .fc-foot{position:absolute;left:5cqw;right:5cqw;bottom:6cqw;height:10cqw;display:flex;align-items:center;gap:3cqw}
 .fc-foot i{flex:1;height:3.2cqw;border-radius:1cqw;background:repeating-linear-gradient(90deg,var(--c1,currentColor) 0 3.2cqw,var(--c2,transparent) 3.2cqw 6.4cqw);box-shadow:0 0 0 .35cqw rgba(0,0,0,.25);opacity:.9}
 .fc-foot .fc-club{flex:none;max-width:62cqw;margin:0;font-family:'Saira Condensed',Anton,sans-serif;font-weight:800;font-size:6cqw;line-height:1;text-transform:uppercase;letter-spacing:.06em;opacity:.9}
-.fc.nosp .fc-art{width:82cqw;height:82cqw}
-.fc.nosp .fc-id{top:90cqw}
-.fc.nosp .fc-mid{top:110cqw}
+.fc.nosp .fc-id{top:89cqw}
 @media (max-width:900px){ .fc{max-width:300px} }
 @media (max-width:560px){ .fc{max-width:250px} }
 
