@@ -8,7 +8,9 @@
 "Q101129365": null,
 "Q101230488": {
 "f": "Breno-lopes-palmeiras-wikipedia-2021 (cropped).jpg",
-"s": 71.9
+"s": 52.5,
+"v3": 1,
+"y": 2021
 },
 "Q101764291": {
 "f": "Luiz Henrique Brazil V Morocco 13 June 2026-147.jpg",
@@ -29,12 +31,16 @@
 "Q10326478": null,
 "Q1033783": {
 "f": "Gustavo Gomez France v Paraguay 4 July 2026-029.jpg",
-"s": 75.1
+"s": 96.6,
+"v3": 1,
+"y": 2026
 },
 "Q10383124": null,
 "Q10394490": {
-"f": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53553783237).jpg",
-"s": 51.8
+"f": "Yago Pikachu - Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835623) (cropped).jpg",
+"s": 59.0,
+"v3": 1,
+"y": 2023
 },
 "Q104414736": null,
 "Q104454": null,
@@ -45,7 +51,9 @@
 "Q104839508": null,
 "Q104903216": {
 "f": "Jose Manuel Lopez Argentina v Spain 19 July 2026-272.jpg",
-"s": 79.2
+"s": 72.6,
+"v3": 1,
+"y": 2026
 },
 "Q10520": {
 "f": "David Beckham UNICEF (cropped).jpg",
@@ -105,9 +113,17 @@
 "f": "CFR Cluj - Lazio 0-0 (52708190375) (Mario Gila).png",
 "s": 67.0
 },
+"Q109327842": {
+"f": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38.jpg",
+"s": 82.1,
+"v3": 1,
+"y": 2026
+},
 "Q109349059": {
 "f": "Kerwin Vargas NYCFC v Charlotte 20 Sep 2025-055 (cropped).jpg",
-"s": 56.0
+"s": 80.7,
+"v3": 1,
+"y": 2025
 },
 "Q110001765": {
 "f": "ÁlvaroCarreras.jpg",
@@ -121,7 +137,9 @@
 },
 "Q110160871": {
 "f": "Ramon Sosa France v Paraguay 4 July 2026-049.jpg",
-"s": 84.0
+"s": 89.4,
+"v3": 1,
+"y": 2026
 },
 "Q110258306": {
 "f": "Joan Garcia Argentina v Spain 19 July 2026-009.jpg",
@@ -136,7 +154,9 @@
 "Q110943061": null,
 "Q111016177": {
 "f": "Vitor-roque-palmeiras-internacional-sep2025.jpg",
-"s": 75.8
+"s": 73.0,
+"v3": 1,
+"y": 2025
 },
 "Q111280241": {
 "f": "Warren Zaire-Emery France v Senegal 16 June 2026-279.jpg",
@@ -151,7 +171,9 @@
 "Q111479885": null,
 "Q111536451": {
 "f": "Nicolás Fonseca (cropped).jpg",
-"s": 61.9
+"s": 46.0,
+"v3": 1,
+"y": 2023
 },
 "Q111672750": {
 "f": "Giuliano Simeone Argentina v Spain 19 July 2026-021.jpg",
@@ -168,7 +190,9 @@
 },
 "Q112184628": {
 "f": "Dean Huijsen 2024.jpg",
-"s": 94.1
+"s": 82.6,
+"v3": 1,
+"y": 2024
 },
 "Q112567459": null,
 "Q112854266": {
@@ -233,7 +257,12 @@
 "f": "Iker Casillas (2007).JPG",
 "s": 61.3
 },
-"Q116054089": null,
+"Q116054089": {
+"f": "Alan Minda Cote D'Ivoire v Ecuador 14 June 2026-186.jpg",
+"s": 73.2,
+"v3": 1,
+"y": 2026
+},
 "Q116215934": {
 "f": "Colombia NT presidential send-off for World Cup, Jun 2026 (09).jpg",
 "s": 46.5
@@ -300,10 +329,10 @@
 "Q120334605": null,
 "Q120367509": null,
 "Q120434440": {
-"antes": "Alan Saldivia Everton v Colo-Colo 20230806 02.jpg",
-"f": "Alan Saldivia Everton v Colo-Colo 20230806 03.jpg",
-"jogo": 1,
-"s": 63.9
+"f": "Alan Saldivia Copiapó v Colo-Colo 20241110 16.jpg",
+"s": 68.1,
+"v3": 1,
+"y": 2024
 },
 "Q120668096": null,
 "Q121068701": {
@@ -318,7 +347,9 @@
 },
 "Q122351097": {
 "f": "Nathaniel Brown Ecuador v Germany 25 June 2026-160.jpg",
-"s": 84.2
+"s": 90.1,
+"v3": 1,
+"y": 2026
 },
 "Q122723624": null,
 "Q122789696": {
@@ -356,7 +387,9 @@
 },
 "Q125548367": {
 "f": "Sport 0X0 Náutico Pernambucano BetNacional 2024 Final (53637049908) - Pedro Lima.jpg",
-"s": 96.5
+"s": 80.7,
+"v3": 1,
+"y": 2024
 },
 "Q1255625": null,
 "Q126365061": null,
@@ -433,7 +466,12 @@
 "v3": 1,
 "y": 2026
 },
-"Q133903": null,
+"Q133903": {
+"f": "Alisson Becker and Virgil van Dijk 04012026 (1).jpg",
+"s": 78.3,
+"v3": 1,
+"y": 2026
+},
 "Q1341709": {
 "f": "DuduPalmeiras2018.jpg",
 "s": 59.3
@@ -484,8 +522,10 @@
 "s": 93.9
 },
 "Q13646572": {
-"f": "Gabriel Barbosa 2016b.jpg",
-"s": 75.0
+"f": "Gabriel Barbosa 2022.jpg",
+"s": 84.1,
+"v3": 1,
+"y": 2022
 },
 "Q1366132": null,
 "Q136808099": null,
@@ -530,10 +570,10 @@
 "s": 74.4
 },
 "Q142794": {
-"antes": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
-"f": "Brasil estreia contra a África do Sul no Mané Garrincha (28484667890).jpg",
-"jogo": 1,
-"s": 65.3
+"f": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
+"s": 81.6,
+"v3": 1,
+"y": 2026
 },
 "Q14327453": {
 "f": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
@@ -542,18 +582,27 @@
 "y": 2026
 },
 "Q14584722": {
-"f": "Vitinho.jpg",
-"s": 79.8
+"f": "CSKA Moscow v Basel (5).jpg",
+"s": 66.7,
+"v3": 1,
+"y": 2017
 },
 "Q14602686": {
-"f": "Gabriel Paulista 20240803.jpg",
-"s": 90.0
+"f": "Gabriel Paulista 2026 (cropped).jpg",
+"s": 41.8,
+"v3": 1,
+"y": 2026
 },
 "Q14640027": {
 "f": "Jonathan Tah Ecuador v Germany 25 June 2026-116.jpg",
 "s": 90.4
 },
-"Q14755607": null,
+"Q14755607": {
+"f": "Lucas-Evangelista-Palmeiras-Santos-mai26-2.jpg",
+"s": 59.6,
+"v3": 1,
+"y": 2026
+},
 "Q14831282": {
 "f": "Norway Italy - June 2025 B 05 (cropped).jpg",
 "s": 52.2,
@@ -567,17 +616,19 @@
 },
 "Q15131398": {
 "f": "Wendell.jpg",
-"s": 97.7
+"s": 95.0,
+"v3": 1,
+"y": 2014
 },
 "Q151838": {
 "f": "Axel Witsel USMNT v Belgium Mar 28 2026-34 (cropped).jpg",
 "s": 87.6
 },
 "Q15214940": {
-"antes": "Alex Telles con Gremio.jpg",
-"f": "Alex Telles '13-14.JPG",
-"jogo": 1,
-"s": 30.3
+"f": "Manchester United v Brentford, 2 May 2022 (27).jpg",
+"s": 62.1,
+"v3": 1,
+"y": 2022
 },
 "Q152458": null,
 "Q1526974": {
@@ -690,11 +741,15 @@
 "Q16236952": null,
 "Q16297591": {
 "f": "Fabian Balbuena France v Paraguay 4 July 2026-016.jpg",
-"s": 75.1
+"s": 94.7,
+"v3": 1,
+"y": 2026
 },
 "Q16298050": {
-"f": "Jonathan Calleri1.jpg",
-"s": 77.1
+"f": "Brasileirão A- Corinthians 1 x 1 São Paulo FC - Jonathan Calleri (cropped).jpg",
+"s": 34.1,
+"v3": 1,
+"y": 2022
 },
 "Q16302330": {
 "f": "Lucas Torreira Galatasaray 20261123 (1) (cropped).JPG",
@@ -707,8 +762,10 @@
 "s": 72.3
 },
 "Q16553648": {
-"f": "NIG-ARG (13).jpg",
-"s": 77.7
+"f": "Hi-res-8d5016df1ce01db1435ca627d6bfa1af crop north.jpg",
+"s": 50.5,
+"v3": 1,
+"y": 2018
 },
 "Q165772": null,
 "Q16595441": null,
@@ -876,7 +933,9 @@
 "Q18237361": null,
 "Q18277749": {
 "f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0223 (cropped).jpg",
-"s": 65.6
+"s": 35.6,
+"v3": 1,
+"y": 2019
 },
 "Q182907": null,
 "Q1835": {
@@ -888,8 +947,10 @@
 "s": 58.9
 },
 "Q18394141": {
-"f": "Brasil estreia contra a África do Sul no Mané Garrincha — копия (3).jpg",
-"s": 86.5
+"f": "Lance da partida Santos 0 x 1 Sport Recife, válida pela 10ª rodada do Brasileirão 2017 (34705495023) (cropped).jpg",
+"s": 55.1,
+"v3": 1,
+"y": 2017
 },
 "Q18428483": {
 "f": "Sofyan Amrabat Brazil V Morocco 13 June 2026-63.jpg",
@@ -910,7 +971,12 @@
 },
 "Q185650": null,
 "Q18600395": null,
-"Q18617137": null,
+"Q18617137": {
+"f": "Lens - Marseille (22-01-2022) 12.jpg",
+"s": 63.4,
+"v3": 1,
+"y": 2022
+},
 "Q186330": {
 "f": "Rafael Márquez 2014.jpg",
 "s": 53.0
@@ -918,6 +984,12 @@
 "Q18637429": {
 "f": "Serhou Guirassy 2024 (cropped).jpg",
 "s": 76.8
+},
+"Q18637804": {
+"f": "Moussa Niakhate France v Senegal 16 June 2026-383.jpg",
+"s": 54.1,
+"v3": 1,
+"y": 2026
 },
 "Q18637930": {
 "f": "Fabian Ruiz Argentina v Spain 19 July 2026-315 (cropped).jpg",
@@ -955,10 +1027,10 @@
 "Q188696": null,
 "Q188720": null,
 "Q18891568": {
-"antes": "VitorHugoSEP.jpg",
 "f": "Vitor Hugo Franchescoli de Souza (2020-21 Süper Lig) - Resim1.png",
-"jogo": 1,
-"s": 78.2
+"s": 49.5,
+"v3": 1,
+"y": 2021
 },
 "Q188997": {
 "f": "Wojciech Szczęsny.png",
@@ -969,7 +1041,12 @@
 "s": 70.2
 },
 "Q18924954": null,
-"Q18938815": null,
+"Q18938815": {
+"f": "Entraînement du RC Lens - 3 juillet 2023 33.jpg",
+"s": 56.5,
+"v3": 1,
+"y": 2023
+},
 "Q1894": {
 "f": "Memphis Depay 2019.jpg",
 "s": 86.5
@@ -1098,13 +1175,24 @@
 "f": "Dani Olmo France v Spain 7.24.26-176 (cropped).jpg",
 "s": 70.1
 },
+"Q19594158": {
+"f": "Filip Krovinovic 2018.png",
+"s": 63.0,
+"v3": 1,
+"y": 2018
+},
 "Q196219": null,
 "Q19665907": {
 "f": "David Raya Argentina v Spain 19 July 2026-003 (cropped).jpg",
 "s": 96.5
 },
 "Q196897": null,
-"Q19709176": null,
+"Q19709176": {
+"f": "Série A - Palmeiras 1 x 0 Cuiabá - Gustavo Scarpa atuando pelo meio de campo.jpg",
+"s": 48.3,
+"v3": 1,
+"y": 2022
+},
 "Q197578": null,
 "Q19818652": null,
 "Q1984552": {
@@ -1133,7 +1221,12 @@
 "f": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2792 (Manuel Akanji).jpg",
 "s": 74.2
 },
-"Q19956526": null,
+"Q19956526": {
+"f": "Lance da partida Santos 0 x 1 Sport Recife, válida pela 10ª rodada do Brasileirão 2017 (34673862594) (cropped).jpg",
+"s": 42.6,
+"v3": 1,
+"y": 2017
+},
 "Q19968626": null,
 "Q20016383": {
 "f": "Mateo Casierra in 2025.jpg",
@@ -1220,7 +1313,9 @@
 },
 "Q20641306": {
 "f": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-30.jpg",
-"s": 90.2
+"s": 92.7,
+"v3": 1,
+"y": 2026
 },
 "Q20641619": {
 "f": "Витор Буэно. 27 августа 2018 года — 900177 (cropped).jpg",
@@ -1292,7 +1387,9 @@
 },
 "Q20976280": {
 "f": "Yeferson Soteldo 2017.jpg",
-"s": 64.2
+"s": 42.5,
+"v3": 1,
+"y": 2017
 },
 "Q20994037": {
 "f": "Nicolás de la Cruz.jpg",
@@ -1327,7 +1424,9 @@
 },
 "Q210453": {
 "f": "20180610 FIFA Friendly Match Austria vs. Brazil Thiago Silva 850 1582.jpg",
-"s": 64.2
+"s": 86.0,
+"v3": 1,
+"y": 2018
 },
 "Q210616": null,
 "Q21066260": null,
@@ -1354,8 +1453,10 @@
 "s": 58.1
 },
 "Q213401": {
-"f": "Fabio Pereira da Silva 2014.jpg",
-"s": 65.3
+"f": "RC Lens - FC Nantes (25-11-2020) 19.jpg",
+"s": 42.8,
+"v3": 1,
+"y": 2020
 },
 "Q213879": null,
 "Q214204": null,
@@ -1520,8 +1621,10 @@
 "s": 76.3
 },
 "Q23638974": {
-"f": "Ayrton Lucas (SPA-KHI21).jpg",
-"s": 53.5
+"f": "Ayrton Lucas 2019 (2).jpg",
+"s": 45.1,
+"v3": 1,
+"y": 2019
 },
 "Q237494": {
 "f": "René Higuita, 2007.jpg",
@@ -1551,7 +1654,9 @@
 "Q23899393": null,
 "Q23907269": {
 "f": "José Luis Rodríguez Bebanz.jpg",
-"s": 55.1
+"s": 37.6,
+"v3": 1,
+"y": 2017
 },
 "Q23908113": {
 "f": "Unai Simon France v Spain 7.24.26-066.jpg",
@@ -1564,7 +1669,12 @@
 "f": "Igor Vinicius - Série A - SÃO PAULO 0 X 0 JUVENTUDE (cropped).jpg",
 "s": 54.5
 },
-"Q24049261": null,
+"Q24049261": {
+"f": "Tchê Tchê, meia do Palmeiras (34929158070).jpg",
+"s": 78.5,
+"v3": 1,
+"y": 2017
+},
 "Q24084301": {
 "f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–130.jpg",
 "s": 35.2,
@@ -1577,8 +1687,10 @@
 "Q2429057": null,
 "Q2437399": null,
 "Q2440999": {
-"f": "Martin Braithwaite Web Summit 2021.jpg",
-"s": 92.5
+"f": "2021 - Q&A SM7 1673 (51652537025).jpg",
+"s": 57.1,
+"v3": 1,
+"y": 2021
 },
 "Q2445366": null,
 "Q244799": {
@@ -1610,7 +1722,12 @@
 "f": "Allan Marques Loureiro in Everton (cropped).jpg",
 "s": 63.1
 },
-"Q2476368": null,
+"Q2476368": {
+"f": "Dan Burn and Harry Wilson 24052026 (1).jpg",
+"s": 29.1,
+"v3": 1,
+"y": 2026
+},
 "Q2476736": {
 "f": "Cortes saopaulo.jpg",
 "s": 55.7
@@ -1621,8 +1738,10 @@
 "s": 95.8
 },
 "Q25175945": {
-"f": "Léo Duarte 5 İstanbul Başakşehir FK 20250731 (1).jpg",
-"s": 55.7
+"f": "Léo Duarte Basaksehir (cropped).jpg",
+"s": 82.3,
+"v3": 1,
+"y": 2022
 },
 "Q25175962": null,
 "Q25175970": {
@@ -1709,19 +1828,33 @@
 "Q266613": null,
 "Q26838145": {
 "f": "Luis Sinisterra.png",
-"s": 71.0
+"s": 41.8,
+"v3": 1,
+"y": 2024
 },
-"Q26838147": null,
+"Q26838147": {
+"f": "(Carlos Cuesta) FORO MADRID ESPAÑA SIN FILTROS. Pablo Casado, Carlos Cuesta, Daniel Lacalle y Jose Luis Martinez Almeida. (45581836112).jpg",
+"s": 67.2,
+"v3": 1,
+"y": 2018
+},
 "Q26838705": {
-"f": "Agustín Canobbio 2018.jpg",
-"s": 45.0
+"f": "SÉRIE A - PALMEIRAS 0 X 2 ATHLETICO PARANAENSE - Mayke e Agustín Canobbio em 2022.jpg",
+"s": 21.8,
+"v3": 1,
+"y": 2022
 },
 "Q26924469": {
 "era": 1,
 "f": "Alberto Poletti-EstudiantesLP.jpg",
 "s": 73.6
 },
-"Q26924482": null,
+"Q26924482": {
+"f": "Ismaila Sarr France v Senegal 16 June 2026-425 (cropped).jpg",
+"s": 65.7,
+"v3": 1,
+"y": 2026
+},
 "Q26932598": {
 "f": "Achraf Hakimi Morocco v Norway 7 June 2026-16.jpg",
 "s": 81.9
@@ -1867,7 +2000,15 @@
 "Q28736721": null,
 "Q28777389": {
 "f": "Artur at Timbers v Dynamo 1 November 2026 02.jpg",
-"s": 57.8
+"s": 77.0,
+"v3": 1,
+"y": 2026
+},
+"Q28777441": {
+"f": "Shaylon atuando pelo São Paulo em 2017 (35660138772) (cropped).jpg",
+"s": 54.5,
+"v3": 1,
+"y": 2017
 },
 "Q28801927": null,
 "Q28861547": {
@@ -1934,7 +2075,12 @@
 "f": "Edmílson 2004.jpg",
 "s": 76.9
 },
-"Q29624459": null,
+"Q29624459": {
+"f": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+"s": 79.0,
+"v3": 1,
+"y": 2026
+},
 "Q296276": {
 "era": 1,
 "f": "Silvio Piola (Pro Vercelli).jpg",
@@ -2000,8 +2146,10 @@
 "s": 75.9
 },
 "Q30123152": {
-"f": "Emerson Royal in 2018 for Atletico Mineiro (cropped).jpg",
-"s": 61.9
+"f": "Emerson-epic-access-02.webp",
+"s": 50.5,
+"v3": 1,
+"y": 2024
 },
 "Q30134278": {
 "f": "Dominik Szoboszlai 04012026 (1).jpg",
@@ -2009,7 +2157,9 @@
 },
 "Q30185287": {
 "f": "Mauro junior-1772636704 (cropped).JPG",
-"s": 90.1
+"s": 40.9,
+"v3": 1,
+"y": 2026
 },
 "Q30301454": {
 "f": "Ibrahima Konate France v Senegal 16 June 2026-516 (cropped).jpg",
@@ -2247,7 +2397,9 @@
 },
 "Q32187582": {
 "f": "Brasileirão 2022- Corinthians 1x0 Ceará - Bruno Pacheco.jpg",
-"s": 64.4
+"s": 43.4,
+"v3": 1,
+"y": 2022
 },
 "Q327456": {
 "f": "Hakim Ziyech 2021.jpg",
@@ -2265,8 +2417,10 @@
 },
 "Q3289656": null,
 "Q329451": {
-"f": "Luis Gustavo Dias.jpg",
-"s": 98.3
+"f": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 42.jpg",
+"s": 41.1,
+"v3": 1,
+"y": 2018
 },
 "Q332012": null,
 "Q332064": {
@@ -2313,8 +2467,10 @@
 "s": 90.4
 },
 "Q35066458": {
-"f": "Joaquin-Piquerez-Palmeiras-Athletico-jul-2022-2.jpg",
-"s": 68.0
+"f": "Joaquin-piquerez-palmeiras-internacional-sep2025.jpg",
+"s": 56.3,
+"v3": 1,
+"y": 2025
 },
 "Q350756": {
 "f": "Luizão futebolista.jpg",
@@ -2348,8 +2504,10 @@
 "s": 79.8
 },
 "Q35694605": {
-"f": "Carlos Vinícius 3 Benfica-Zenit UCL201920 (cropped).jpg",
-"s": 66.7
+"f": "Carlos Vinícius 06042025 (1).jpg",
+"s": 57.4,
+"v3": 1,
+"y": 2025
 },
 "Q3571952": {
 "f": "Yassine Bono (cropped).jpg",
@@ -2483,10 +2641,10 @@
 "s": 55.7
 },
 "Q3940035": {
-"antes": "20151007MarcoGalvaoFotoarena1008674-480.jpg",
 "f": "Série A - Palmeiras 1 x 0 Cuiabá (52226985198).jpg",
-"jogo": 1,
-"s": 61.5
+"s": 54.7,
+"v3": 1,
+"y": 2022
 },
 "Q39444": {
 "f": "Sports Festival 2025 - 4 (cropped).jpg",
@@ -2510,7 +2668,12 @@
 "s": 70.1
 },
 "Q41533": null,
-"Q41800131": null,
+"Q41800131": {
+"f": "Omar Alderete 05092026 (1).jpg",
+"s": 60.7,
+"v3": 1,
+"y": 2026
+},
 "Q42126337": null,
 "Q4241246": {
 "f": "Cristante CSKA-Roma18.jpg",
@@ -2569,7 +2732,9 @@
 },
 "Q437329": {
 "f": "Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg",
-"s": 96.7
+"s": 72.1,
+"v3": 1,
+"y": 2026
 },
 "Q43744": {
 "f": "Gerd Müller c1973 (cropped).jpg",
@@ -2736,7 +2901,9 @@
 "Q47477260": null,
 "Q47491410": {
 "f": "2023-01-27 Pedro Guilherme Abreu dos Santos (cropped).jpg",
-"s": 49.0
+"s": 34.7,
+"v3": 1,
+"y": 2023
 },
 "Q47495833": null,
 "Q47516": null,
@@ -2858,11 +3025,20 @@
 },
 "Q50807612": {
 "f": "Christian Oliva 2021.png",
-"s": 71.4
+"s": 68.1,
+"v3": 1,
+"y": 2021
 },
+"Q50825738": null,
 "Q508711": null,
 "Q509165": null,
 "Q51060159": null,
+"Q51389133": {
+"f": "Lens - Torino FC (02-08-2023) 47 (cropped).jpg",
+"s": 47.8,
+"v3": 1,
+"y": 2023
+},
 "Q514427": null,
 "Q516417": {
 "antes": "Pedro Rocha c1966b.jpg",
@@ -2882,7 +3058,9 @@
 "Q52418817": null,
 "Q52427585": {
 "f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0019-2.jpg",
-"s": 72.9
+"s": 69.0,
+"v3": 1,
+"y": 2019
 },
 "Q52876": null,
 "Q529207": {
@@ -2891,7 +3069,12 @@
 "jogo": 1,
 "s": 88.8
 },
-"Q52990659": null,
+"Q52990659": {
+"f": "Ghana Starting XI England v Ghana 23 June 2026-118.jpg",
+"s": 50.3,
+"v3": 1,
+"y": 2026
+},
 "Q530286": null,
 "Q531814": null,
 "Q532156": {
@@ -2931,8 +3114,10 @@
 "s": 90.8
 },
 "Q551192": {
-"f": "Alex Sandro Brazil V Morocco 13 June 2026-68.jpg",
-"s": 87.3
+"f": "Alex Sandro Brazil V Morocco 13 June 2026-137 (cropped).jpg",
+"s": 82.3,
+"v3": 1,
+"y": 2026
 },
 "Q552917": null,
 "Q5550103": {
@@ -2951,8 +3136,10 @@
 "y": 2018
 },
 "Q55816003": {
-"f": "Leo-Ortiz-Bragantino-Coritiba-jun-2022.jpg",
-"s": 70.0
+"f": "LEO ORTIZ X FLU - ONE9 CONTENT - GABRIEL NUFFER 2024-7.jpg",
+"s": 82.8,
+"v3": 1,
+"y": 2024
 },
 "Q558689": {
 "f": "Michel09.jpg",
@@ -2981,10 +3168,10 @@
 "s": 60.9
 },
 "Q5621422": {
-"antes": "Gustavo Henrique (Press Conference, August 2022).png",
-"f": "16 11 2019 Partida de futebol Santos e São Paulo Gustavo Henrique.jpg",
-"jogo": 1,
-"s": 42.7
+"f": "Botafogo-SP x Corinthians - 14-02-2024 - Gustavo Henrique (cropped).jpg",
+"s": 60.5,
+"v3": 1,
+"y": 2024
 },
 "Q56257870": null,
 "Q56289593": {
@@ -3027,8 +3214,10 @@
 "s": 88.2
 },
 "Q57387537": {
-"f": "Alvarobarreal.jpg",
-"s": 69.6
+"f": "Álvaro Barreal.jpg",
+"s": 53.5,
+"v3": 1,
+"y": 2023
 },
 "Q57433": {
 "f": "Thomas Berthold 2014.JPG",
@@ -3039,7 +3228,12 @@
 "s": 62.0
 },
 "Q58011167": null,
-"Q58011469": null,
+"Q58011469": {
+"f": "Felipe-Jonatan-Santos-Corinthians-jul-2022-6.jpg",
+"s": 40.3,
+"v3": 1,
+"y": 2022
+},
 "Q582521": null,
 "Q58303243": null,
 "Q58323172": {
@@ -3053,6 +3247,12 @@
 "Q58447210": null,
 "Q58465451": null,
 "Q5883075": null,
+"Q59114305": {
+"f": "Alesson-Cuiaba-Palmeiras-jul-2022.jpg",
+"s": 48.9,
+"v3": 1,
+"y": 2022
+},
 "Q59205608": null,
 "Q59207116": null,
 "Q59207905": {
@@ -3072,7 +3272,9 @@
 },
 "Q5933619": {
 "f": "Steven Mendoza-7379 (cropped).jpg",
-"s": 74.6
+"s": 98.9,
+"v3": 1,
+"y": 2025
 },
 "Q59359855": null,
 "Q59381180": {
@@ -3137,7 +3339,9 @@
 "Q60841935": null,
 "Q60842120": {
 "f": "Gonzalo Plata Cote D'Ivoire v Ecuador 14 June 2026-12.jpg",
-"s": 95.0
+"s": 74.9,
+"v3": 1,
+"y": 2026
 },
 "Q60842145": {
 "f": "Gabriel-Menino-Palmeiras-Athletico-jul-2022.jpg",
@@ -3295,15 +3499,27 @@
 "Q65159565": null,
 "Q65378670": {
 "f": "Jhon Arias en Palmeiras - Copa Libertadores 2026.jpg",
-"s": 59.0
+"s": 79.0,
+"v3": 1,
+"y": 2026
 },
 "Q65666360": {
-"f": "João Lucas - Série A - Palmeiras 1 x 0 Cuiabá - 52226971246.jpg",
-"s": 57.6
+"f": "Série A - Palmeiras 1 x 0 Cuiabá - 52227240754.jpg",
+"s": 38.8,
+"v3": 1,
+"y": 2022
+},
+"Q65718617": {
+"f": "Khellven-palmeiras-sport-ago-25-3 (cropped).jpg",
+"s": 58.2,
+"v3": 1,
+"y": 2025
 },
 "Q65925174": {
 "f": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2672 (Xavi Simons).jpg",
-"s": 68.2
+"s": 37.1,
+"v3": 1,
+"y": 2023
 },
 "Q65950315": {
 "f": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 38 (cropped).jpg",
@@ -3333,10 +3549,10 @@
 "s": 89.8
 },
 "Q66685601": {
-"antes": "Bruno Fuchs 2022.jpg",
-"f": "Bruno-fuchs-palmeiras-juventude-out2025-3.jpg",
-"jogo": 1,
-"s": 68.2
+"f": "Bruno-fuchs-palmeiras-juventude-out2025-4.jpg",
+"s": 47.9,
+"v3": 1,
+"y": 2025
 },
 "Q667596": {
 "f": "Yann Sommer (cropped).jpg",
@@ -3493,12 +3709,24 @@
 "Q772710": null,
 "Q7800068": null,
 "Q781385": null,
-"Q794628": null,
+"Q794628": {
+"f": "Felipe-Anderson-Palmeiras-Jacuipense-abr26-2.jpg",
+"s": 46.1,
+"v3": 1,
+"y": 2026
+},
 "Q795017": null,
-"Q80314837": null,
+"Q80314837": {
+"f": "Maximilian Beier Ecuador v Germany 25 June 2026-221.jpg",
+"s": 60.6,
+"v3": 1,
+"y": 2026
+},
 "Q8040741": {
 "f": "Weverton Brazil V Morocco 13 June 2026-67 (cropped).jpg",
-"s": 88.3
+"s": 79.7,
+"v3": 1,
+"y": 2026
 },
 "Q80471": {
 "f": "2016209185719 2016-07-27 Champions for Charity - Sven - 1D X - 0149 - DV3P4742 mod.jpg",
@@ -3623,7 +3851,12 @@
 "f": "Matheus Nunes USMNT v Portugal Mar 31 2026-21.jpg",
 "s": 89.2
 },
-"Q96396963": null,
+"Q96396963": {
+"f": "Tanner Tessmann USMNT v Portugal Mar 31 2026-203.jpg",
+"s": 38.4,
+"v3": 1,
+"y": 2026
+},
 "Q964030": {
 "f": "Palestino - River Plate 20190424 21.jpg",
 "s": 67.7
@@ -3650,7 +3883,12 @@
 "s": 87.5
 },
 "Q97504370": null,
-"Q97608024": null,
+"Q97608024": {
+"f": "Emiliano-Martinez-palmeiras-internacional-sep2025.jpg",
+"s": 47.0,
+"v3": 1,
+"y": 2025
+},
 "Q976595": null,
 "Q977165": null,
 "Q977220": null,

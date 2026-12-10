@@ -9,6 +9,20 @@
 ],
 "nome": "Hugo Ekitiké"
 },
+"Q104414736": {
+"modo": "europa",
+"motivos": [
+"cabeça cortada no alto"
+],
+"nome": "Nico Williams"
+},
+"Q10547335": {
+"modo": "europa",
+"motivos": [
+"sobra de fundo nas laterais"
+],
+"nome": "John McGinn"
+},
 "Q105956269": {
 "modo": "europa",
 "motivos": [
@@ -58,6 +72,13 @@
 "rosto pequeno (57 px)"
 ],
 "nome": "Milos Kerkez"
+},
+"Q111479885": {
+"modo": "europa",
+"motivos": [
+"sobra de fundo nas laterais"
+],
+"nome": "Abdukodir Khusanov"
 },
 "Q113184832": {
 "modo": "europa",
@@ -348,6 +369,13 @@
 ],
 "nome": "Moise Kean"
 },
+"Q28531111": {
+"modo": "europa",
+"motivos": [
+"cabeça cortada no alto"
+],
+"nome": "Luis Díaz"
+},
 "Q28699707": {
 "modo": "europa",
 "motivos": [
@@ -502,10 +530,39 @@
 ],
 "nome": "Anthony Gordon"
 },
+"Q47170176": {
+"modo": "europa",
+"motivos": [
+"cabeça cortada no alto",
+"sobra de fundo nas laterais"
+],
+"nome": "Jules Koundé"
+},
 "Q47477260": {
 "modo": "europa",
 "motivos": [],
 "nome": "Luis Milla"
+},
+"Q50825738": {
+"modo": "europa",
+"motivos": [
+"cabeça cortada no alto"
+],
+"nome": "Rayan Aït-Nouri"
+},
+"Q514427": {
+"modo": "europa",
+"motivos": [
+"sobra de fundo nas laterais"
+],
+"nome": "Granit Xhaka"
+},
+"Q5340648": {
+"modo": "brasileirao",
+"motivos": [
+"cabeça cortada no alto"
+],
+"nome": "Eduardo"
 },
 "Q53952196": {
 "modo": "europa",
@@ -630,6 +687,13 @@
 ],
 "nome": "Marco Carnesecchi"
 },
+"Q6509762": {
+"modo": "europa",
+"motivos": [
+"sobra de fundo nas laterais"
+],
+"nome": "Leandro Trossard"
+},
 "Q7197034": {
 "modo": "europa",
 "motivos": [
@@ -641,6 +705,13 @@
 "rosto virado (0.55)"
 ],
 "nome": "Piotr Zieliński"
+},
+"Q80892": {
+"modo": "europa",
+"motivos": [
+"cabeça cortada no alto"
+],
+"nome": "Isco"
 },
 "Q83632882": {
 "modo": "europa",

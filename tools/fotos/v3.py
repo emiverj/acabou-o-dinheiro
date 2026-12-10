@@ -99,7 +99,7 @@ def membros(R, cat, tipo, n):
     time.sleep(2)
     d = R.api(host='commons.wikimedia.org', action='query', list='categorymembers', cmtitle='Category:' + cat, cmtype=tipo, cmlimit=n,
               **({'cmsort': 'timestamp', 'cmdir': 'desc'} if tipo == 'file' else {}))
-    return [m['title'].split(':', 1)[1] for m in (d or {}).get('query', {}).get('categorymembers', [])]
+    return [m['title'].split(':', 1)[-1] for m in (d or {}).get('query', {}).get('categorymembers', [])]
 def info(R, fs):
     out = {}
     for i in range(0, len(fs), 50):
