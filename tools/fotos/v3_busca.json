@@ -86,6 +86,19 @@
 "nome": "Balde",
 "sem": []
 },
+"Q105956269": {
+"c": [],
+"modo": "europa",
+"nome": "Iliman Ndiaye",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (58 px)",
+"rosto virado (0.23)",
+"rosto virado (0.56)",
+"rosto virado (0.59)",
+"sem rosto"
+]
+},
 "Q108108918": {
 "c": [],
 "modo": "europa",
@@ -179,6 +192,20 @@
 "nome": "Nico Paz",
 "sem": []
 },
+"Q111479885": {
+"c": [
+{
+"f": "Lens - Torino FC (02-08-2023) 58.jpg",
+"giro": 0.014,
+"nota": 63.9,
+"tam": 195,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Abdukodir Khusanov",
+"sem": []
+},
 "Q111672750": {
 "c": [
 {
@@ -218,6 +245,19 @@
 "modo": "europa",
 "nome": "Kenan Yıldız",
 "sem": []
+},
+"Q113488911": {
+"c": [],
+"modo": "europa",
+"nome": "Adam Wharton",
+"sem": [
+"rosto pequeno (38 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (61 px)",
+"rosto virado (0.38)",
+"rosto virado (0.41)"
+]
 },
 "Q113551733": {
 "c": [
@@ -425,6 +465,17 @@
 "rosto pequeno (58 px)"
 ]
 },
+"Q13634114": {
+"c": [],
+"modo": "europa",
+"nome": "José María Giménez",
+"sem": [
+"rosto pequeno (46 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (92 px)"
+]
+},
 "Q13784739": {
 "c": [
 {
@@ -572,6 +623,53 @@
 "nome": "Amir Rrahmani",
 "sem": []
 },
+"Q16148978": {
+"c": [],
+"modo": "europa",
+"nome": "Marco Asensio",
+"sem": [
+"cabeça inclinada (16°)",
+"rosto incerto",
+"rosto pequeno (10 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (25 px)"
+]
+},
+"Q16212492": {
+"c": [],
+"modo": "europa",
+"nome": "Jan Bednarek",
+"sem": [
+"rosto incerto",
+"rosto pequeno (73 px)",
+"rosto pequeno (82 px)",
+"rosto pequeno (98 px)",
+"rosto virado (0.42)",
+"rosto virado (0.70)"
+]
+},
+"Q16236952": {
+"c": [],
+"modo": "europa",
+"nome": "Palhinha",
+"sem": [
+"rosto incerto",
+"rosto pequeno (15 px)",
+"rosto pequeno (18 px)",
+"rosto pequeno (71 px)",
+"rosto pequeno (8 px)",
+"sem rosto"
+]
+},
+"Q165772": {
+"c": [],
+"modo": "europa",
+"nome": "Harry Maguire",
+"sem": [
+"rosto virado (0.63)"
+]
+},
 "Q166317": {
 "c": [],
 "modo": "europa",
@@ -673,6 +771,41 @@
 "rosto pequeno (65 px)",
 "rosto pequeno (67 px)"
 ]
+},
+"Q17505049": {
+"c": [
+{
+"f": "Ante Budimir Croatia v Portugal 2 July 2026-034.jpg",
+"giro": 0.116,
+"nota": 84.2,
+"tam": 347,
+"y": 2026
+},
+{
+"f": "Ante Budimir Croatia v Portugal 2 July 2026-031.jpg",
+"giro": 0.128,
+"nota": 78.3,
+"tam": 308,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ante Budimir",
+"sem": []
+},
+"Q17517177": {
+"c": [
+{
+"f": "Rangers v Tottenham Hotspur (James Maddison).jpg",
+"giro": 0.007,
+"nota": 51.5,
+"tam": 180,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "James Maddison",
+"sem": []
 },
 "Q17612631": {
 "c": [
@@ -936,6 +1069,27 @@
 "rosto pequeno (85 px)",
 "rosto pequeno (88 px)"
 ]
+},
+"Q2025900": {
+"c": [
+{
+"f": "John Stones England v Ghana 23 June 2026-038.jpg",
+"giro": 0.121,
+"nota": 78.3,
+"tam": 352,
+"y": 2026
+},
+{
+"f": "John Stones England v Ghana 23 June 2026-037.jpg",
+"giro": 0.056,
+"nota": 84.2,
+"tam": 327,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "John Stones",
+"sem": []
 },
 "Q2058682": {
 "c": [],
@@ -1213,6 +1367,27 @@
 "nome": "Maximilian Mittelstädt",
 "sem": []
 },
+"Q23413053": {
+"c": [
+{
+"f": "Ferran Torres Marcos Senesi Argentina v Spain 19 July 2026-243 (cropped).jpg",
+"giro": 0.115,
+"nota": 51.3,
+"tam": 259,
+"y": 2026
+},
+{
+"f": "Marcos Senesi Argentina v Egypt 7 July 2026-024.jpg",
+"giro": 0.108,
+"nota": 84.6,
+"tam": 376,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Marcos Senesi",
+"sem": []
+},
 "Q23540953": {
 "c": [
 {
@@ -1378,6 +1553,19 @@
 "nome": "Diogo Costa",
 "sem": []
 },
+"Q26259982": {
+"c": [],
+"modo": "europa",
+"nome": "Matthijs de Ligt",
+"sem": [
+"rosto pequeno (22 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (64 px)"
+]
+},
 "Q26932598": {
 "c": [
 {
@@ -1413,6 +1601,33 @@
 "nome": "Ezri Konsa",
 "sem": []
 },
+"Q27476": {
+"c": [],
+"modo": "europa",
+"nome": "Florian Thauvin",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (105 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (66 px)",
+"rosto pequeno (73 px)",
+"rosto pequeno (99 px)"
+]
+},
+"Q27518278": {
+"c": [
+{
+"f": "Joey Veerman sc Heerenveen.png",
+"giro": 0.15,
+"nota": 47.5,
+"tam": 275,
+"y": 2020
+}
+],
+"modo": "europa",
+"nome": "Joey Veerman",
+"sem": []
+},
 "Q27569376": {
 "c": [
 {
@@ -1441,6 +1656,48 @@
 "nome": "Riccardo Orsolini",
 "sem": []
 },
+"Q27889974": {
+"c": [
+{
+"f": "Moise Kean 25072026 (1).jpg",
+"giro": 0.082,
+"nota": 55.5,
+"tam": 252,
+"y": 2026
+},
+{
+"f": "Moise Kean and David De Gea 25072026 (1).jpg",
+"giro": 0.033,
+"nota": 44.5,
+"tam": 137,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Moise Kean",
+"sem": []
+},
+"Q28058687": {
+"c": [
+{
+"f": "Cristian Romero Argentina v Egypt 7 July 2026-255.jpg",
+"giro": 0.026,
+"nota": 68.7,
+"tam": 139,
+"y": 2026
+},
+{
+"f": "Cristian Romero Argentina v Egypt 7 July 2026-248.jpg",
+"giro": 0.122,
+"nota": 59.8,
+"tam": 121,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Cristian Romero",
+"sem": []
+},
 "Q28059260": {
 "c": [
 {
@@ -1453,6 +1710,20 @@
 ],
 "modo": "europa",
 "nome": "Dean Henderson",
+"sem": []
+},
+"Q28065104": {
+"c": [
+{
+"f": "OmarMarmoush.png",
+"giro": 0.049,
+"nota": 53.8,
+"tam": 247,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Omar Marmoush",
 "sem": []
 },
 "Q28147578": {
@@ -1793,6 +2064,27 @@
 "nome": "Lisandro Martínez",
 "sem": []
 },
+"Q313316": {
+"c": [
+{
+"f": "Romelu Lukaku Belgium v USA 6 July 2026-038.jpg",
+"giro": 0.084,
+"nota": 90.9,
+"tam": 404,
+"y": 2026
+},
+{
+"f": "Romelu Lukaku Belgium v USA 6 July 2026-213.jpg",
+"giro": 0.092,
+"nota": 66.7,
+"tam": 173,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Romelu Lukaku",
+"sem": []
+},
 "Q313822": {
 "c": [],
 "modo": "europa",
@@ -1843,6 +2135,14 @@
 "modo": "europa",
 "nome": "Alexis Mac Allister",
 "sem": []
+},
+"Q348407": {
+"c": [],
+"modo": "europa",
+"nome": "Domenico Berardi",
+"sem": [
+"rosto virado (0.39)"
+]
 },
 "Q357507": {
 "c": [],
@@ -2294,6 +2594,12 @@
 "rosto pequeno (48 px)"
 ]
 },
+"Q56635612": {
+"c": [],
+"modo": "europa",
+"nome": "Jonathan Burkardt",
+"sem": []
+},
 "Q56703599": {
 "c": [],
 "modo": "europa",
@@ -2463,6 +2769,27 @@
 "nome": "Eric García",
 "sem": []
 },
+"Q60286976": {
+"c": [
+{
+"f": "Maxence Lacroix France v Norway 26 June 26-031 (cropped).jpg",
+"giro": 0.013,
+"nota": 98.4,
+"tam": 511,
+"y": 2026
+},
+{
+"f": "Maxence Lacroix France v Sweden 6.30.26-004.jpg",
+"giro": 0.06,
+"nota": 94.5,
+"tam": 423,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Maxence Lacroix",
+"sem": []
+},
 "Q60842159": {
 "c": [],
 "modo": "europa",
@@ -2523,6 +2850,27 @@
 ],
 "modo": "europa",
 "nome": "Morgan Rogers",
+"sem": []
+},
+"Q61744153": {
+"c": [
+{
+"f": "1 Jakub Kiwior arsenal 2025 (cropped).jpg",
+"giro": 0.042,
+"nota": 79.7,
+"tam": 425,
+"y": 2025
+},
+{
+"f": "1 Jakub Kiwior arsenal 2025.jpg",
+"giro": 0.043,
+"nota": 50.8,
+"tam": 120,
+"y": 2025
+}
+],
+"modo": "europa",
+"nome": "Jakub Kiwior",
 "sem": []
 },
 "Q61780902": {
@@ -2597,6 +2945,12 @@
 "nome": "João Cancelo",
 "sem": []
 },
+"Q63368196": {
+"c": [],
+"modo": "europa",
+"nome": "Vivian",
+"sem": []
+},
 "Q63384759": {
 "c": [
 {
@@ -2657,6 +3011,20 @@
 ],
 "modo": "europa",
 "nome": "Rayan Cherki",
+"sem": []
+},
+"Q6509762": {
+"c": [
+{
+"f": "Manchester United v Brighton & Hove Albion, 7 August 2022 (24).jpg",
+"giro": 0.106,
+"nota": 35.6,
+"tam": 114,
+"y": 2022
+}
+],
+"modo": "europa",
+"nome": "Leandro Trossard",
 "sem": []
 },
 "Q65950315": {
@@ -2855,6 +3223,19 @@
 "modo": "europa",
 "nome": "Isco",
 "sem": []
+},
+"Q83639138": {
+"c": [],
+"modo": "europa",
+"nome": "Igor Thiago",
+"sem": [
+"rosto incerto",
+"rosto pequeno (100 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (72 px)",
+"rosto pequeno (73 px)",
+"rosto pequeno (87 px)"
+]
 },
 "Q87715532": {
 "c": [
