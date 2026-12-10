@@ -962,7 +962,7 @@ img.retro{filter:url(#retro)}
 /* escudo do clube: pequeno na coluna da esquerda e marca d'água grande no fundo */
 .fc-badges{display:flex;align-items:center;justify-content:center;gap:1.4cqw}
 .fc-left .fc-badges .flag{width:10cqw}
-.fc-left .fc-crest{width:8.6cqw;height:8.6cqw;object-fit:contain;filter:drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.3))}
+.fc-left .fc-crest{width:8.6cqw;height:8.6cqw;object-fit:contain;filter:drop-shadow(0 0 .35cqw rgba(0,0,0,.55)) drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.3))}
 .fc-wm{position:absolute;right:-14cqw;top:30cqw;width:86cqw;height:86cqw;object-fit:contain;opacity:.09;filter:grayscale(1) contrast(1.4);pointer-events:none;transform:rotate(-8deg)}
 .fc.elite .fc-wm,.fc.ouro-escuro .fc-wm,.fc.prime .fc-wm{opacity:.13;filter:grayscale(1) brightness(1.6)}
 /* sem habilidade, o clube vira um cachecol no rodapé (cores da camisa) */
