@@ -2002,6 +2002,19 @@
 "rosto pequeno (25 px)"
 ]
 },
+"Q162043": {
+"c": [],
+"modo": "copa",
+"nome": "Eusébio",
+"sem": [
+"não cabe cabeça e ombros",
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (101 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (43 px)"
+]
+},
 "Q16212492": {
 "c": [],
 "modo": "europa",
@@ -2153,6 +2166,20 @@
 "nome": "N'Golo Kanté",
 "sem": []
 },
+"Q167828": {
+"c": [
+{
+"f": "Lev Yashin.jpg",
+"giro": 0.074,
+"nota": 77.5,
+"tam": 326,
+"y": 1965
+}
+],
+"modo": "copa",
+"nome": "Lev Yashin",
+"sem": []
+},
 "Q16902219": {
 "c": [
 {
@@ -2242,6 +2269,41 @@
 "nome": "Zé Vitor",
 "sem": []
 },
+"Q171583": {
+"c": [
+{
+"f": "Bobby Charlton (1966).jpg",
+"giro": 0.099,
+"nota": 36.2,
+"tam": 121,
+"y": 1966
+},
+{
+"f": "Aankomst op Schiphol vande voetballer Bobby Charlton en twee Britse mannequins, Bestanddeelnr 919-7142.jpg",
+"giro": 0.051,
+"nota": 47.3,
+"tam": 125,
+"y": 1966
+}
+],
+"modo": "copa",
+"nome": "Bobby Charlton",
+"sem": []
+},
+"Q17163": {
+"c": [
+{
+"f": "Johan Cruyff in trainingspak Nederlands Elftal , kop.jpg",
+"giro": 0.112,
+"nota": 48.3,
+"tam": 177,
+"y": 1973
+}
+],
+"modo": "copa",
+"nome": "Johan Cruyff",
+"sem": []
+},
 "Q17274709": {
 "c": [],
 "modo": "europa",
@@ -2280,6 +2342,27 @@
 ],
 "modo": "europa",
 "nome": "Ante Budimir",
+"sem": []
+},
+"Q17515": {
+"c": [
+{
+"f": "Elgrafico maradona el mas grande.jpg",
+"giro": 0.142,
+"nota": 67.3,
+"tam": 278,
+"y": 1986
+},
+{
+"f": "Elgrafico ed44 maradona.jpg",
+"giro": 0.08,
+"nota": 36.3,
+"tam": 128,
+"y": 1986
+}
+],
+"modo": "copa",
+"nome": "Diego Maradona",
 "sem": []
 },
 "Q17517177": {
@@ -2329,6 +2412,21 @@
 "sem rosto"
 ]
 },
+"Q178649": {
+"c": [],
+"modo": "copa",
+"nome": "Romário",
+"sem": []
+},
+"Q180642": {
+"c": [],
+"modo": "copa",
+"nome": "Garrincha",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto pequeno (78 px)"
+]
+},
 "Q18199184": {
 "c": [],
 "modo": "brasileirao",
@@ -2371,6 +2469,15 @@
 "modo": "brasileirao",
 "nome": "Natanael",
 "sem": []
+},
+"Q1835": {
+"c": [],
+"modo": "copa",
+"nome": "Zinedine Zidane",
+"sem": [
+"outra pessoa ao lado",
+"sem rosto"
+]
 },
 "Q18394141": {
 "c": [
@@ -2588,6 +2695,20 @@
 ],
 "modo": "europa",
 "nome": "Adrien Rabiot",
+"sem": []
+},
+"Q192131": {
+"c": [
+{
+"f": "Giuseppe Meazza - AS Ambrosiana 1930-31.jpg",
+"giro": 0.07,
+"nota": 56.0,
+"tam": 125,
+"y": 1930
+}
+],
+"modo": "copa",
+"nome": "Giuseppe Meazza",
 "sem": []
 },
 "Q19345715": {
@@ -2990,6 +3111,14 @@
 "rosto pequeno (54 px)",
 "rosto pequeno (57 px)",
 "rosto pequeno (58 px)"
+]
+},
+"Q207085": {
+"c": [],
+"modo": "copa",
+"nome": "Zizinho",
+"sem": [
+"sem rosto"
 ]
 },
 "Q20719582": {
@@ -4586,6 +4715,20 @@
 "nome": "Tomás Cuello",
 "sem": []
 },
+"Q295265": {
+"c": [
+{
+"f": "Kocsis Sándor Fortepan 261526.jpg",
+"giro": 0.18,
+"nota": 74.7,
+"tam": 426,
+"y": 1954
+}
+],
+"modo": "copa",
+"nome": "Sándor Kocsis",
+"sem": []
+},
 "Q29624459": {
 "c": [],
 "modo": "europa",
@@ -4818,6 +4961,21 @@
 "nome": "Félix Torres",
 "sem": []
 },
+"Q311739": {
+"c": [],
+"modo": "copa",
+"nome": "Leônidas",
+"sem": []
+},
+"Q312486": {
+"c": [],
+"modo": "copa",
+"nome": "Didi",
+"sem": [
+"rosto pequeno (63 px)",
+"rosto virado (0.46)"
+]
+},
 "Q312772": {
 "c": [],
 "modo": "brasileirao",
@@ -4922,6 +5080,24 @@
 "modo": "brasileirao",
 "nome": "Luiz Gustavo",
 "sem": []
+},
+"Q332012": {
+"c": [],
+"modo": "copa",
+"nome": "Ademir",
+"sem": [
+"rosto virado (0.40)",
+"rosto virado (0.43)",
+"sem rosto"
+]
+},
+"Q332064": {
+"c": [],
+"modo": "copa",
+"nome": "Juan Alberto Schiaffino",
+"sem": [
+"rosto virado (0.75)"
+]
 },
 "Q33297140": {
 "c": [
@@ -5090,6 +5266,16 @@
 "rosto pequeno (8 px)"
 ]
 },
+"Q36386": {
+"c": [],
+"modo": "copa",
+"nome": "Lothar Matthäus",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto pequeno (11 px)",
+"rosto pequeno (21 px)"
+]
+},
 "Q372643": {
 "c": [],
 "modo": "brasileirao",
@@ -5195,6 +5381,19 @@
 "nome": "Rodriguinho",
 "sem": []
 },
+"Q39444": {
+"c": [],
+"modo": "copa",
+"nome": "Ronaldinho",
+"sem": [
+"rosto incerto",
+"rosto pequeno (108 px)",
+"rosto pequeno (74 px)",
+"rosto pequeno (80 px)",
+"rosto pequeno (91 px)",
+"rosto pequeno (99 px)"
+]
+},
 "Q39667548": {
 "c": [],
 "modo": "brasileirao",
@@ -5261,6 +5460,18 @@
 "rosto pequeno (33 px)",
 "rosto pequeno (56 px)",
 "rosto pequeno (61 px)"
+]
+},
+"Q4261": {
+"c": [],
+"modo": "copa",
+"nome": "Michel Platini",
+"sem": [
+"rosto pequeno (35 px)",
+"rosto pequeno (73 px)",
+"rosto pequeno (83 px)",
+"rosto virado (0.31)",
+"sem rosto"
 ]
 },
 "Q42728914": {
@@ -5337,6 +5548,20 @@
 "rosto pequeno (82 px)"
 ]
 },
+"Q43729": {
+"c": [
+{
+"f": "Andrés Iniesta Argentina v Spain 19 July 2026-034 (cropped).jpg",
+"giro": 0.037,
+"nota": 71.5,
+"tam": 257,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Andrés Iniesta",
+"sem": []
+},
 "Q437329": {
 "c": [
 {
@@ -5356,6 +5581,20 @@
 ],
 "modo": "brasileirao",
 "nome": "Danilo",
+"sem": []
+},
+"Q43744": {
+"c": [
+{
+"f": "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3080.jpg",
+"giro": 0.04,
+"nota": 45.8,
+"tam": 126,
+"y": 1974
+}
+],
+"modo": "copa",
+"nome": "Gerd Müller",
 "sem": []
 },
 "Q44080929": {
@@ -5410,6 +5649,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Kevin Viveros",
+"sem": []
+},
+"Q4457": {
+"c": [
+{
+"f": "Franz Beckenbauer (1975).jpg",
+"giro": 0.019,
+"nota": 63.2,
+"tam": 220,
+"y": 1975
+}
+],
+"modo": "copa",
+"nome": "Franz Beckenbauer",
 "sem": []
 },
 "Q44737396": {
@@ -5557,6 +5810,15 @@
 "nome": "Gabriel Batista",
 "sem": []
 },
+"Q47526": {
+"c": [],
+"modo": "copa",
+"nome": "Zico",
+"sem": [
+"rosto pequeno (46 px)",
+"rosto pequeno (79 px)"
+]
+},
 "Q47537608": {
 "c": [],
 "modo": "brasileirao",
@@ -5575,6 +5837,34 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "André Luis",
+"sem": []
+},
+"Q482931": {
+"c": [],
+"modo": "copa",
+"nome": "Ferenc Puskás",
+"sem": [
+"rosto incerto",
+"rosto pequeno (13 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (27 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (31 px)"
+]
+},
+"Q483027": {
+"c": [],
+"modo": "copa",
+"nome": "Paolo Maldini",
+"sem": [
+"rosto pequeno (59 px)",
+"rosto pequeno (94 px)"
+]
+},
+"Q483577": {
+"c": [],
+"modo": "copa",
+"nome": "Rivaldo",
 "sem": []
 },
 "Q483837": {
@@ -5767,6 +6057,19 @@
 "modo": "brasileirao",
 "nome": "Jean Lucas",
 "sem": []
+},
+"Q529207": {
+"c": [],
+"modo": "copa",
+"nome": "Ronaldo",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (108 px)",
+"rosto pequeno (61 px)",
+"rosto virado (0.24)",
+"rosto virado (0.34)"
+]
 },
 "Q52990659": {
 "c": [],
@@ -7244,6 +7547,26 @@
 ],
 "modo": "europa",
 "nome": "Matz Sels",
+"sem": []
+},
+"Q67964": {
+"c": [
+{
+"f": "Roberto Baggio - Italia '90.jpg",
+"giro": 0.218,
+"nota": 74.1,
+"tam": 351,
+"y": 1990
+}
+],
+"modo": "copa",
+"nome": "Roberto Baggio",
+"sem": []
+},
+"Q68060": {
+"c": [],
+"modo": "copa",
+"nome": "Gianluigi Buffon",
 "sem": []
 },
 "Q68224438": {
