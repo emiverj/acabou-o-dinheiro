@@ -938,6 +938,19 @@
 "rosto virado (0.37)"
 ]
 },
+"Q115453": {
+"c": [],
+"modo": "copa",
+"nome": "Ivan Rakitić",
+"sem": [
+"rosto incerto",
+"rosto pequeno (20 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (55 px)"
+]
+},
 "Q1155889": {
 "c": [],
 "modo": "brasileirao",
@@ -1062,6 +1075,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Kaio César",
+"sem": []
+},
+"Q116980": {
+"c": [
+{
+"f": "Gennaro Gattuso Audi Cup 2009.jpg",
+"giro": 0.009,
+"nota": 44.9,
+"tam": 164,
+"y": 2009
+}
+],
+"modo": "copa",
+"nome": "Gennaro Gattuso",
 "sem": []
 },
 "Q116985588": {
@@ -1475,6 +1502,14 @@
 "modo": "brasileirao",
 "nome": "Tomás Pérez",
 "sem": []
+},
+"Q128725": {
+"c": [],
+"modo": "copa",
+"nome": "Hidetoshi Nakata",
+"sem": [
+"rosto pequeno (44 px)"
+]
 },
 "Q128829": {
 "c": [],
@@ -2262,6 +2297,14 @@
 "nome": "Andreas Brehme",
 "sem": []
 },
+"Q160206": {
+"c": [],
+"modo": "copa",
+"nome": "Hernán Crespo",
+"sem": [
+"rosto pequeno (107 px)"
+]
+},
 "Q16056053": {
 "c": [],
 "modo": "europa",
@@ -2284,6 +2327,19 @@
 "modo": "europa",
 "nome": "Ivan Perišić",
 "sem": []
+},
+"Q161069": {
+"c": [],
+"modo": "copa",
+"nome": "David Silva",
+"sem": [
+"rosto pequeno (44 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (66 px)"
+]
 },
 "Q16147481": {
 "c": [],
@@ -2912,6 +2968,20 @@
 "nome": "Mario Kempes",
 "sem": []
 },
+"Q180661": {
+"c": [
+{
+"f": "Juventus FC - 1975 - Dino Zoff & Massimo Piloni.jpg",
+"giro": 0.019,
+"nota": 49.1,
+"tam": 119,
+"y": 1975
+}
+],
+"modo": "copa",
+"nome": "Dino Zoff",
+"sem": []
+},
 "Q18199184": {
 "c": [],
 "modo": "brasileirao",
@@ -2978,6 +3048,20 @@
 "nome": "Thiago Maia",
 "sem": []
 },
+"Q18428483": {
+"c": [
+{
+"f": "Sofyan Amrabat France v Morocco 9 July 2026-033.jpg",
+"giro": 0.103,
+"nota": 73.2,
+"tam": 236,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Sofyan Amrabat",
+"sem": []
+},
 "Q18468006": {
 "c": [],
 "modo": "brasileirao",
@@ -3019,6 +3103,19 @@
 "modo": "brasileirao",
 "nome": "Gerson",
 "sem": []
+},
+"Q186330": {
+"c": [],
+"modo": "copa",
+"nome": "Rafael Márquez",
+"sem": [
+"rosto incerto",
+"rosto pequeno (21 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (30 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (35 px)"
+]
 },
 "Q18637429": {
 "c": [
@@ -3074,6 +3171,20 @@
 ],
 "modo": "europa",
 "nome": "Fabián Ruiz",
+"sem": []
+},
+"Q186478": {
+"c": [
+{
+"f": "Luca Toni Bayern.jpg",
+"giro": 0.162,
+"nota": 49.9,
+"tam": 126,
+"y": 2008
+}
+],
+"modo": "copa",
+"nome": "Luca Toni",
 "sem": []
 },
 "Q186691": {
@@ -3251,6 +3362,12 @@
 "nome": "Adrien Rabiot",
 "sem": []
 },
+"Q189686": {
+"c": [],
+"modo": "copa",
+"nome": "Patrick Kluivert",
+"sem": []
+},
 "Q189892": {
 "c": [],
 "modo": "copa",
@@ -3262,6 +3379,16 @@
 "modo": "copa",
 "nome": "Franco Baresi",
 "sem": []
+},
+"Q190142": {
+"c": [],
+"modo": "copa",
+"nome": "Gilberto Silva",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (32 px)",
+"rosto pequeno (51 px)"
+]
 },
 "Q1907": {
 "c": [
@@ -3344,6 +3471,19 @@
 "modo": "copa",
 "nome": "Giuseppe Meazza",
 "sem": []
+},
+"Q192671": {
+"c": [],
+"modo": "copa",
+"nome": "Arturo Vidal",
+"sem": [
+"rosto pequeno (100 px)",
+"rosto pequeno (102 px)",
+"rosto pequeno (105 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (76 px)"
+]
 },
 "Q192749": {
 "c": [],
@@ -3676,6 +3816,12 @@
 "nome": "Francesco Totti",
 "sem": []
 },
+"Q201900": {
+"c": [],
+"modo": "copa",
+"nome": "Rüştü Reçber",
+"sem": []
+},
 "Q20204829": {
 "c": [],
 "modo": "europa",
@@ -3688,6 +3834,12 @@
 "rosto pequeno (85 px)",
 "rosto pequeno (88 px)"
 ]
+},
+"Q202429": {
+"c": [],
+"modo": "copa",
+"nome": "Juan",
+"sem": []
 },
 "Q2025900": {
 "c": [
@@ -5835,6 +5987,19 @@
 "nome": "Mathías Villasanti",
 "sem": []
 },
+"Q298305": {
+"c": [],
+"modo": "copa",
+"nome": "Jorge Valdano",
+"sem": [
+"cabeça inclinada (27°)",
+"outra pessoa ao lado",
+"rosto pequeno (100 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q29950055": {
 "c": [],
 "modo": "europa",
@@ -6337,6 +6502,19 @@
 "rosto pequeno (72 px)"
 ]
 },
+"Q313774": {
+"c": [],
+"modo": "copa",
+"nome": "Jorge Burruchaga",
+"sem": [
+"cabeça inclinada (22°)",
+"rosto pequeno (109 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (64 px)"
+]
+},
 "Q313822": {
 "c": [],
 "modo": "europa",
@@ -6385,6 +6563,19 @@
 "modo": "brasileirao",
 "nome": "Bruno Pacheco",
 "sem": []
+},
+"Q327456": {
+"c": [],
+"modo": "copa",
+"nome": "Hakim Ziyech",
+"sem": [
+"rosto pequeno (10 px)",
+"rosto pequeno (100 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (47 px)"
+]
 },
 "Q3275904": {
 "c": [
@@ -6521,6 +6712,15 @@
 "modo": "brasileirao",
 "nome": "Joaquín Piquerez",
 "sem": []
+},
+"Q352241": {
+"c": [],
+"modo": "copa",
+"nome": "Kennet Andersson",
+"sem": [
+"rosto pequeno (59 px)",
+"rosto virado (0.31)"
+]
 },
 "Q352611": {
 "c": [],
@@ -7208,6 +7408,14 @@
 "nome": "Bastian Schweinsteiger",
 "sem": []
 },
+"Q44326": {
+"c": [],
+"modo": "copa",
+"nome": "Günter Netzer",
+"sem": [
+"outra pessoa ao lado"
+]
+},
 "Q44395063": {
 "c": [],
 "modo": "europa",
@@ -7335,6 +7543,14 @@
 "nome": "Antoine Griezmann",
 "sem": []
 },
+"Q455565": {
+"c": [],
+"modo": "copa",
+"nome": "Dirceu",
+"sem": [
+"rosto pequeno (43 px)"
+]
+},
 "Q45901": {
 "c": [
 {
@@ -7457,6 +7673,14 @@
 "rosto pequeno (46 px)",
 "rosto pequeno (63 px)",
 "rosto pequeno (65 px)"
+]
+},
+"Q471743": {
+"c": [],
+"modo": "copa",
+"nome": "Obdulio Varela",
+"sem": [
+"sem rosto"
 ]
 },
 "Q472300": {
@@ -7669,6 +7893,33 @@
 "rosto pequeno (78 px)"
 ]
 },
+"Q484909": {
+"c": [],
+"modo": "copa",
+"nome": "Clarence Seedorf",
+"sem": []
+},
+"Q485697": {
+"c": [
+{
+"f": "Pepe - Portugal v Mexico 02072017.jpg",
+"giro": 0.189,
+"nota": 58.7,
+"tam": 196,
+"y": 2017
+},
+{
+"f": "Mex-por-71.jpg",
+"giro": 0.213,
+"nota": 57.7,
+"tam": 198,
+"y": 2017
+}
+],
+"modo": "copa",
+"nome": "Pepe",
+"sem": []
+},
 "Q487155": {
 "c": [],
 "modo": "copa",
@@ -7811,6 +8062,14 @@
 "nome": "Rayan Aït-Nouri",
 "sem": []
 },
+"Q508711": {
+"c": [],
+"modo": "copa",
+"nome": "Didier Deschamps",
+"sem": [
+"rosto pequeno (73 px)"
+]
+},
 "Q51060159": {
 "c": [],
 "modo": "brasileirao",
@@ -7930,6 +8189,12 @@
 "rosto pequeno (77 px)",
 "sem rosto"
 ]
+},
+"Q532156": {
+"c": [],
+"modo": "copa",
+"nome": "Yordan Letchkov",
+"sem": []
 },
 "Q5340648": {
 "c": [
@@ -8651,6 +8916,12 @@
 ],
 "modo": "europa",
 "nome": "Maxence Lacroix",
+"sem": []
+},
+"Q605817": {
+"c": [],
+"modo": "copa",
+"nome": "Jay-Jay Okocha",
 "sem": []
 },
 "Q60691": {
@@ -9496,6 +9767,20 @@
 "nome": "Gianluigi Buffon",
 "sem": []
 },
+"Q68064": {
+"c": [
+{
+"f": "1970s US Cremonese - Antonio Cabrini.jpg",
+"giro": 0.108,
+"nota": 66.5,
+"tam": 188,
+"y": 1973
+}
+],
+"modo": "copa",
+"nome": "Antonio Cabrini",
+"sem": []
+},
 "Q68224438": {
 "c": [],
 "modo": "brasileirao",
@@ -9582,6 +9867,19 @@
 "rosto virado (0.32)"
 ]
 },
+"Q705585": {
+"c": [],
+"modo": "copa",
+"nome": "Mário Coluna",
+"sem": [
+"cabeça inclinada (16°)",
+"cabeça inclinada (19°)",
+"outra pessoa ao lado",
+"rosto pequeno (20 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (33 px)"
+]
+},
 "Q71620133": {
 "c": [],
 "modo": "brasileirao",
@@ -9599,6 +9897,14 @@
 "rosto pequeno (53 px)",
 "rosto virado (0.48)",
 "rosto virado (0.55)"
+]
+},
+"Q727926": {
+"c": [],
+"modo": "copa",
+"nome": "Władysław Żmuda",
+"sem": [
+"rosto virado (3.94)"
 ]
 },
 "Q73360": {
