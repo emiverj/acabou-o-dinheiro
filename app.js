@@ -9,7 +9,7 @@ import { jerseySVG, crestColors } from './kits.js';
 import { STADIUMS } from './estadios.js';
 import { ico } from './icones.js';
 import { createViewer } from './match.js';
-import { CRESTS, CREST_GROUPS, crestSrc, validCrest, crestsFor, crestGroupsFor } from './escudos.js';
+import { CRESTS, CARD_CRESTS, CREST_GROUPS, crestSrc, validCrest, crestsFor, crestGroupsFor } from './escudos.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -698,16 +698,31 @@ function cardHTML(p, hide, scout) {
       : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
     : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
   const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
-  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${E.habOf(p) ? '' : ' nosp'}" data-ft>
+  const cr = crestOfClub(p.t), hab = E.habOf(p), cor = clubColors(p.t);
+  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${hab ? '' : ' nosp'}" data-ft>
+    ${cr ? `<img class="fc-wm" src="${cr}" alt="" aria-hidden="true" loading="lazy">` : ''}
     <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
-    <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>${flagImg(p)}
+    <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>
+      <div class="fc-badges">${cr && state.settings.base === 'copa' ? '' : flagImg(p)}${cr ? `<img class="fc-crest" src="${cr}" alt="" title="${esc(p.t)}" loading="lazy">` : ''}</div>
       ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}</div>
-    <div class="fc-id"><div class="fc-name">${esc(p.n)}</div><div class="fc-club">${club}</div></div>
+    <div class="fc-id"><div class="fc-name">${esc(p.n)}</div>${hab ? `<div class="fc-club">${club}</div>` : ''}</div>
     ${mid}
     ${p.x ? apelido(p) : ''}
-    ${E.habOf(p) ? spBlock(p) : ''}
+    ${hab ? spBlock(p) : `<div class="fc-foot"${cor ? ` style="--c1:${cor.p};--c2:${cor.s}"` : ''}><i></i><span class="fc-club">${club}</span><i></i></div>`}
   </div>`;
 }
+// escudo do clube da carta (nome do clube nas bases → arquivo do escudo): os da sala e os só de carta (CARD_CRESTS)
+let CLUB_CREST = null;
+function crestOfClub(t) {
+  if (!CLUB_CREST) {
+    CLUB_CREST = {};
+    for (const [n, f] of Object.entries(CARD_CRESTS)) CLUB_CREST[n] = 'escudos/' + f;
+    for (const [id, c] of Object.entries(CRESTS)) { if (c.p) continue; CLUB_CREST[c.n] = crestSrc(id); for (const a of E.CLUB_ALIAS[id] || []) CLUB_CREST[a] = crestSrc(id); }
+  }
+  return CLUB_CREST[t] || null;
+}
+// cores do clube (camisa) para o cachecol do rodapé das cartas sem habilidade
+const clubColors = t => crestColors(null, t);
 // faixa compacta do meu elenco no leilão: vagas por setor da formação e se o jogador do lote encaixa
 const LINES = ['GOL', 'DEF', 'MEI', 'ATA'];
 function needsHTML(mt, p) {
