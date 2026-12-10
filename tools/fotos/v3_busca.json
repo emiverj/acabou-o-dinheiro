@@ -380,6 +380,19 @@
 "nome": "Vini Paulista",
 "sem": []
 },
+"Q107076": {
+"c": [],
+"modo": "copa",
+"nome": "Torsten Frings",
+"sem": [
+"rosto pequeno (26 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (83 px)",
+"rosto pequeno (87 px)",
+"rosto pequeno (97 px)",
+"rosto virado (0.24)"
+]
+},
 "Q107365": {
 "c": [],
 "modo": "europa",
@@ -1549,6 +1562,19 @@
 "rosto pequeno (48 px)"
 ]
 },
+"Q128840": {
+"c": [],
+"modo": "copa",
+"nome": "Toby Alderweireld",
+"sem": [
+"rosto pequeno (39 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (64 px)",
+"rosto pequeno (70 px)"
+]
+},
 "Q12897": {
 "c": [],
 "modo": "copa",
@@ -2190,6 +2216,20 @@
 "nome": "Wendell",
 "sem": []
 },
+"Q151838": {
+"c": [
+{
+"f": "Axel Witsel USMNT v Belgium Mar 28 2026-207.jpg",
+"giro": 0.032,
+"nota": 47.7,
+"tam": 124,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Axel Witsel",
+"sem": []
+},
 "Q15214940": {
 "c": [
 {
@@ -2202,6 +2242,20 @@
 ],
 "modo": "brasileirao",
 "nome": "Alex Telles",
+"sem": []
+},
+"Q152458": {
+"c": [],
+"modo": "copa",
+"nome": "Bernd Schneider",
+"sem": [
+"rosto pequeno (90 px)"
+]
+},
+"Q1526974": {
+"c": [],
+"modo": "copa",
+"nome": "Márcio Santos",
 "sem": []
 },
 "Q152871": {
@@ -2799,6 +2853,14 @@
 "nome": "Zé Vitor",
 "sem": []
 },
+"Q171295": {
+"c": [],
+"modo": "copa",
+"nome": "Pavel Nedvěd",
+"sem": [
+"rosto pequeno (30 px)"
+]
+},
 "Q17158": {
 "c": [],
 "modo": "copa",
@@ -3242,6 +3304,19 @@
 "não cabe cabeça e ombros"
 ]
 },
+"Q185650": {
+"c": [],
+"modo": "copa",
+"nome": "Nigel de Jong",
+"sem": [
+"rosto pequeno (16 px)",
+"rosto pequeno (18 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (41 px)"
+]
+},
 "Q18600395": {
 "c": [],
 "modo": "europa",
@@ -3621,6 +3696,21 @@
 "nome": "Fabien Barthez",
 "sem": []
 },
+"Q1912": {
+"c": [],
+"modo": "copa",
+"nome": "Karim Benzema",
+"sem": []
+},
+"Q1913": {
+"c": [],
+"modo": "copa",
+"nome": "Florent Malouda",
+"sem": [
+"rosto pequeno (33 px)",
+"rosto pequeno (34 px)"
+]
+},
 "Q191471": {
 "c": [],
 "modo": "copa",
@@ -3763,6 +3853,16 @@
 "modo": "copa",
 "nome": "Andrés Guardado",
 "sem": []
+},
+"Q1937": {
+"c": [],
+"modo": "copa",
+"nome": "William Gallas",
+"sem": [
+"rosto incerto",
+"rosto pequeno (34 px)",
+"rosto pequeno (35 px)"
+]
 },
 "Q19509544": {
 "c": [],
@@ -4149,6 +4249,20 @@
 "rosto pequeno (38 px)",
 "rosto pequeno (44 px)",
 "rosto pequeno (46 px)"
+]
+},
+"Q203657": {
+"c": [],
+"modo": "copa",
+"nome": "Jon Dahl Tomasson",
+"sem": []
+},
+"Q203749": {
+"c": [],
+"modo": "copa",
+"nome": "Fernando Muslera",
+"sem": [
+"rosto pequeno (100 px)"
 ]
 },
 "Q204089": {
@@ -4638,6 +4752,16 @@
 "modo": "europa",
 "nome": "Ademola Lookman",
 "sem": []
+},
+"Q214886": {
+"c": [],
+"modo": "copa",
+"nome": "Maxi Pereira",
+"sem": [
+"rosto pequeno (26 px)",
+"rosto pequeno (60 px)",
+"rosto virado (0.92)"
+]
 },
 "Q214903": {
 "c": [],
@@ -5259,6 +5383,27 @@
 "nome": "Peter Shilton",
 "sem": []
 },
+"Q246417": {
+"c": [
+{
+"f": "Cheryshev Denis.jpg",
+"giro": 0.002,
+"nota": 83.6,
+"tam": 313,
+"y": 2018
+},
+{
+"f": "Denis Cheryshev 2018 Sochi.jpg",
+"giro": 0.016,
+"nota": 82.0,
+"tam": 315,
+"y": 2018
+}
+],
+"modo": "copa",
+"nome": "Denis Cheryshev",
+"sem": []
+},
 "Q2469796": {
 "c": [],
 "modo": "brasileirao",
@@ -5446,6 +5591,19 @@
 "rosto pequeno (57 px)",
 "rosto pequeno (63 px)",
 "rosto pequeno (64 px)"
+]
+},
+"Q26262219": {
+"c": [],
+"modo": "copa",
+"nome": "Youssef En-Nesyri",
+"sem": [
+"foto borrada (41)",
+"rosto incerto",
+"rosto pequeno (27 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (52 px)"
 ]
 },
 "Q26263573": {
@@ -6255,6 +6413,19 @@
 "rosto virado (0.39)"
 ]
 },
+"Q294214": {
+"c": [],
+"modo": "copa",
+"nome": "Dirk Kuyt",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (16 px)",
+"rosto pequeno (18 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (36 px)"
+]
+},
 "Q294444": {
 "c": [],
 "modo": "copa",
@@ -6321,6 +6492,14 @@
 "nome": "Cláudio Taffarel",
 "sem": [
 "outra pessoa ao lado"
+]
+},
+"Q296058": {
+"c": [],
+"modo": "copa",
+"nome": "Edmílson",
+"sem": [
+"rosto pequeno (49 px)"
 ]
 },
 "Q29624459": {
@@ -6813,6 +6992,20 @@
 "rosto virado (0.46)"
 ]
 },
+"Q312512": {
+"c": [
+{
+"f": "Martin Hyun and Young-pyo Lee ex-soccer player.JPG",
+"giro": 0.041,
+"nota": 42.6,
+"tam": 144,
+"y": 2005
+}
+],
+"modo": "copa",
+"nome": "Young-pyo Lee",
+"sem": []
+},
 "Q312618": {
 "c": [
 {
@@ -6877,6 +7070,19 @@
 "rosto pequeno (12 px)",
 "rosto pequeno (13 px)",
 "rosto pequeno (14 px)"
+]
+},
+"Q313170": {
+"c": [],
+"modo": "copa",
+"nome": "Jan Vertonghen",
+"sem": [
+"rosto pequeno (16 px)",
+"rosto pequeno (17 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (54 px)"
 ]
 },
 "Q313180": {
@@ -6968,6 +7174,12 @@
 "nome": "Myung-bo Hong",
 "sem": []
 },
+"Q314227": {
+"c": [],
+"modo": "copa",
+"nome": "Domagoj Vida",
+"sem": []
+},
 "Q314630": {
 "c": [
 {
@@ -7019,6 +7231,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Sergio Goycochea",
+"sem": []
+},
+"Q316436": {
+"c": [],
+"modo": "copa",
+"nome": "César Sampaio",
 "sem": []
 },
 "Q317885": {
@@ -7201,6 +7419,18 @@
 "nome": "Domenico Berardi",
 "sem": [
 "rosto virado (0.39)"
+]
+},
+"Q349125": {
+"c": [],
+"modo": "copa",
+"nome": "Dejan Lovren",
+"sem": [
+"rosto pequeno (30 px)",
+"rosto pequeno (74 px)",
+"rosto virado (0.26)",
+"rosto virado (0.28)",
+"rosto virado (0.64)"
 ]
 },
 "Q35066458": {
@@ -8165,6 +8395,19 @@
 "nome": "Marc Guéhi",
 "sem": []
 },
+"Q44820": {
+"c": [],
+"modo": "copa",
+"nome": "Hans-Georg Schwarzenbeck",
+"sem": [
+"rosto incerto",
+"rosto pequeno (25 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q448752": {
 "c": [
 {
@@ -8232,6 +8475,12 @@
 "sem": [
 "rosto pequeno (43 px)"
 ]
+},
+"Q45567": {
+"c": [],
+"modo": "copa",
+"nome": "Fernando Morientes",
+"sem": []
 },
 "Q45901": {
 "c": [
@@ -8651,6 +8900,12 @@
 "rosto virado (0.29)"
 ]
 },
+"Q487720": {
+"c": [],
+"modo": "copa",
+"nome": "Anatoliy Byshovets",
+"sem": []
+},
 "Q48892": {
 "c": [],
 "modo": "copa",
@@ -8757,6 +9012,20 @@
 "rosto pequeno (52 px)"
 ]
 },
+"Q503297": {
+"c": [
+{
+"f": "Inter Milan 1970-1971 Tarcisio Burgnich.jpg",
+"giro": 0.014,
+"nota": 54.1,
+"tam": 215,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Tarcisio Burgnich",
+"sem": []
+},
 "Q50600": {
 "c": [],
 "modo": "copa",
@@ -8788,6 +9057,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Arthur Cabral",
+"sem": []
+},
+"Q507890": {
+"c": [
+{
+"f": "Marcos Rojo.jpeg",
+"giro": 0.004,
+"nota": 65.2,
+"tam": 126,
+"y": 2015
+}
+],
+"modo": "copa",
+"nome": "Marcos Rojo",
 "sem": []
 },
 "Q50807612": {
@@ -9715,6 +9998,20 @@
 "nome": "Maxence Lacroix",
 "sem": []
 },
+"Q60435": {
+"c": [
+{
+"f": "Karl-Heinz Schnellinger México 70.jpg",
+"giro": 0.053,
+"nota": 80.0,
+"tam": 297,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Karl-Heinz Schnellinger",
+"sem": []
+},
 "Q605817": {
 "c": [],
 "modo": "copa",
@@ -10077,6 +10374,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Carlos Terán",
+"sem": []
+},
+"Q63676": {
+"c": [
+{
+"f": "Arne Friedrich - Hertha BSC Berlin (1).jpg",
+"giro": 0.015,
+"nota": 98.0,
+"tam": 474,
+"y": 2009
+}
+],
+"modo": "copa",
+"nome": "Arne Friedrich",
 "sem": []
 },
 "Q64005114": {
@@ -10669,6 +10980,20 @@
 "rosto pequeno (69 px)",
 "rosto virado (0.32)"
 ]
+},
+"Q70550": {
+"c": [
+{
+"f": "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Per Mertesacker 01 (cropped).JPG",
+"giro": 0.182,
+"nota": 82.2,
+"tam": 476,
+"y": 2012
+}
+],
+"modo": "copa",
+"nome": "Per Mertesacker",
+"sem": []
 },
 "Q705585": {
 "c": [],
