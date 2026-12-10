@@ -4,8 +4,8 @@
 "modo": "europa",
 "nome": "Hugo Ekitiké",
 "sem": [
-"foto borrada (21)",
-"rosto virado (0.51)",
+"foto borrada (23)",
+"rosto virado (0.58)",
 "rosto virado (0.62)",
 "rosto virado (0.68)"
 ]
@@ -22,18 +22,6 @@
 ],
 "modo": "europa",
 "nome": "Piero Hincapié",
-"sem": []
-},
-"Q101084011": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Esquivel",
-"sem": []
-},
-"Q101129365": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Braian Aguirre",
 "sem": []
 },
 "Q101230488": {
@@ -71,55 +59,6 @@
 "nome": "Luiz Henrique",
 "sem": []
 },
-"Q102027": {
-"c": [],
-"modo": "copa",
-"nome": "Fabio Cannavaro",
-"sem": [
-"rosto incerto",
-"rosto pequeno (34 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (54 px)"
-]
-},
-"Q102331": {
-"c": [],
-"modo": "copa",
-"nome": "Sócrates",
-"sem": [
-"rosto pequeno (109 px)",
-"rosto pequeno (74 px)"
-]
-},
-"Q10289882": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Giovanni Augusto",
-"sem": []
-},
-"Q10312199": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Schmidt",
-"sem": [
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (46 px)"
-]
-},
-"Q10326478": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mario Rodríguez",
-"sem": [
-"foto borrada (27)"
-]
-},
 "Q1033783": {
 "c": [
 {
@@ -139,12 +78,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Gustavo Gómez",
-"sem": []
-},
-"Q10383124": {
-"c": [],
-"modo": "libertadores",
-"nome": "Tomás Rolan",
 "sem": []
 },
 "Q10394490": {
@@ -203,25 +136,6 @@
 "nome": "Mario Götze",
 "sem": []
 },
-"Q104762954": {
-"c": [],
-"modo": "europa",
-"nome": "Elliot Anderson",
-"sem": [
-"rosto pequeno (14 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (54 px)"
-]
-},
-"Q104839508": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Marcelo",
-"sem": []
-},
 "Q104903216": {
 "c": [
 {
@@ -257,12 +171,6 @@
 "nome": "David Beckham",
 "sem": []
 },
-"Q105393903": {
-"c": [],
-"modo": "brasileirao",
-"nome": "John Kennedy",
-"sem": []
-},
 "Q10547335": {
 "c": [
 {
@@ -284,14 +192,6 @@
 "nome": "John McGinn",
 "sem": []
 },
-"Q105487213": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gastón Benavídez",
-"sem": [
-"rosto pequeno (50 px)"
-]
-},
 "Q105681392": {
 "c": [
 {
@@ -305,231 +205,6 @@
 "modo": "europa",
 "nome": "Balde",
 "sem": []
-},
-"Q105714192": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Mateo Ponte",
-"sem": []
-},
-"Q105956269": {
-"c": [],
-"modo": "europa",
-"nome": "Iliman Ndiaye",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (58 px)",
-"rosto virado (0.23)",
-"rosto virado (0.56)",
-"rosto virado (0.59)",
-"sem rosto"
-]
-},
-"Q105977735": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Martins",
-"sem": []
-},
-"Q106144407": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Tiago Cóser",
-"sem": []
-},
-"Q106267810": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luciano Rodríguez",
-"sem": [
-"rosto pequeno (13 px)"
-]
-},
-"Q106625792": {
-"c": [],
-"modo": "europa",
-"nome": "Nico González",
-"sem": [
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (41 px)"
-]
-},
-"Q106638309": {
-"c": [],
-"modo": "brasileirao",
-"nome": "José Andrés Hurtado",
-"sem": [
-"foto borrada (36)",
-"rosto pequeno (51 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (72 px)"
-]
-},
-"Q106714098": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Raniele",
-"sem": []
-},
-"Q106766381": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marino Hinestroza",
-"sem": []
-},
-"Q106766554": {
-"c": [],
-"modo": "europa",
-"nome": "Castello Lukeba",
-"sem": [
-"rosto pequeno (27 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (75 px)"
-]
-},
-"Q107011960": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gustavo Martins",
-"sem": []
-},
-"Q107013015": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Vini Paulista",
-"sem": []
-},
-"Q107076": {
-"c": [],
-"modo": "copa",
-"nome": "Torsten Frings",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (83 px)",
-"rosto pequeno (87 px)",
-"rosto pequeno (97 px)",
-"rosto virado (0.24)"
-]
-},
-"Q107365": {
-"c": [],
-"modo": "europa",
-"nome": "Manuel Neuer",
-"sem": [
-"rosto pequeno (105 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (71 px)"
-]
-},
-"Q107489243": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Paulo",
-"sem": []
-},
-"Q107585758": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Zapelli",
-"sem": []
-},
-"Q107598385": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Victor Gabriel",
-"sem": []
-},
-"Q107930811": {
-"c": [],
-"modo": "europa",
-"nome": "Tino Livramento",
-"sem": []
-},
-"Q108010748": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Edson Carioca",
-"sem": []
-},
-"Q108108918": {
-"c": [],
-"modo": "europa",
-"nome": "Moleiro",
-"sem": []
-},
-"Q108111889": {
-"c": [],
-"modo": "europa",
-"nome": "Gavi",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q108159340": {
-"c": [],
-"modo": "europa",
-"nome": "Arda Güler",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto virado (0.33)"
-]
-},
-"Q108294169": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Joaquín Lavega",
-"sem": []
-},
-"Q108532924": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Nuno Moreira",
-"sem": [
-"rosto virado (0.59)"
-]
-},
-"Q108910786": {
-"c": [],
-"modo": "europa",
-"nome": "Maghnes Akliouche",
-"sem": [
-"foto borrada (42)",
-"rosto virado (0.25)",
-"rosto virado (0.29)"
-]
-},
-"Q109224572": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ignacio Sosa",
-"sem": []
-},
-"Q109255453": {
-"c": [],
-"modo": "europa",
-"nome": "Mario Gila",
-"sem": [
-"rosto pequeno (101 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (38 px)"
-]
 },
 "Q109327842": {
 "c": [
@@ -615,19 +290,6 @@
 "nome": "Ramón Sosa",
 "sem": []
 },
-"Q110220404": {
-"c": [],
-"modo": "europa",
-"nome": "Pubill",
-"sem": [
-"rosto pequeno (35 px)",
-"rosto pequeno (41 px)",
-"rosto virado (0.22)",
-"rosto virado (0.23)",
-"rosto virado (0.34)",
-"rosto virado (0.35)"
-]
-},
 "Q110258306": {
 "c": [
 {
@@ -648,48 +310,6 @@
 "modo": "europa",
 "nome": "Joan García",
 "sem": []
-},
-"Q110487162": {
-"c": [],
-"modo": "europa",
-"nome": "Lewis Hall",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (44 px)"
-]
-},
-"Q110874376": {
-"c": [],
-"modo": "europa",
-"nome": "Milos Kerkez",
-"sem": [
-"rosto incerto",
-"rosto pequeno (32 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q110914598": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Pablo Maia",
-"sem": [
-"rosto virado (0.23)"
-]
-},
-"Q110943061": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Arthur Chaves",
-"sem": [
-"rosto pequeno (61 px)"
-]
 },
 "Q111016177": {
 "c": [
@@ -796,45 +416,6 @@
 "nome": "Giuliano",
 "sem": []
 },
-"Q111913921": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Nathan Mendes",
-"sem": []
-},
-"Q111983266": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Victor Hugo",
-"sem": []
-},
-"Q112075091": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marcos Victor",
-"sem": []
-},
-"Q112082231": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Vanderlan",
-"sem": [
-"rosto virado (0.38)"
-]
-},
-"Q112170256": {
-"c": [],
-"modo": "europa",
-"nome": "Désiré Doué",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (107 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (75 px)"
-]
-},
 "Q112184628": {
 "c": [
 {
@@ -847,12 +428,6 @@
 ],
 "modo": "europa",
 "nome": "Dean Huijsen",
-"sem": []
-},
-"Q112567459": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gustavo Marques",
 "sem": []
 },
 "Q112854266": {
@@ -868,64 +443,6 @@
 "modo": "brasileirao",
 "nome": "Agustín Giay",
 "sem": []
-},
-"Q112877211": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alejo Veliz",
-"sem": [
-"rosto pequeno (77 px)",
-"rosto pequeno (81 px)",
-"rosto virado (0.60)",
-"rosto virado (0.63)"
-]
-},
-"Q112914550": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Robert Renan",
-"sem": [
-"rosto pequeno (101 px)"
-]
-},
-"Q113169020": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Camutanga",
-"sem": []
-},
-"Q113184832": {
-"c": [],
-"modo": "europa",
-"nome": "Kenan Yıldız",
-"sem": []
-},
-"Q113215516": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Maurício Garcez",
-"sem": [
-"rosto virado (0.83)"
-]
-},
-"Q1132464": {
-"c": [],
-"modo": "libertadores",
-"nome": "Clemer",
-"sem": []
-},
-"Q113488911": {
-"c": [],
-"modo": "europa",
-"nome": "Adam Wharton",
-"sem": [
-"rosto pequeno (38 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (61 px)",
-"rosto virado (0.38)",
-"rosto virado (0.41)"
-]
 },
 "Q113551733": {
 "c": [
@@ -990,47 +507,6 @@
 "nome": "Kobbie Mainoo",
 "sem": []
 },
-"Q114924158": {
-"c": [],
-"modo": "europa",
-"nome": "Pablo Barrios",
-"sem": [
-"sem rosto"
-]
-},
-"Q115162374": {
-"c": [],
-"modo": "europa",
-"nome": "Luka Vušković",
-"sem": [
-"rosto virado (0.37)"
-]
-},
-"Q115453": {
-"c": [],
-"modo": "copa",
-"nome": "Ivan Rakitić",
-"sem": [
-"rosto incerto",
-"rosto pequeno (20 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (55 px)"
-]
-},
-"Q1155889": {
-"c": [],
-"modo": "brasileirao",
-"nome": "André Carrillo",
-"sem": [
-"rosto incerto",
-"rosto pequeno (15 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (73 px)"
-]
-},
 "Q11571": {
 "c": [
 {
@@ -1087,38 +563,6 @@
 "nome": "Alan Minda",
 "sem": []
 },
-"Q116215934": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Andrés Gómez",
-"sem": [
-"rosto pequeno (33 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (99 px)"
-]
-},
-"Q116223348": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Damián Bobadilla",
-"sem": []
-},
-"Q116650": {
-"c": [],
-"modo": "libertadores",
-"nome": "Hugo Gatti",
-"sem": [
-"foto borrada (39)",
-"outra pessoa ao lado",
-"rosto pequeno (109 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (68 px)",
-"rosto pequeno (82 px)"
-]
-},
 "Q116753805": {
 "c": [
 {
@@ -1140,24 +584,6 @@
 "nome": "Ousmane Diomande",
 "sem": []
 },
-"Q116753846": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Henry Mosquera",
-"sem": []
-},
-"Q116780485": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Mycael",
-"sem": []
-},
-"Q116783462": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kaio César",
-"sem": []
-},
 "Q116980": {
 "c": [
 {
@@ -1170,36 +596,6 @@
 ],
 "modo": "copa",
 "nome": "Gennaro Gattuso",
-"sem": []
-},
-"Q116985588": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Cauan Barros",
-"sem": []
-},
-"Q117031970": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gustavo Neves",
-"sem": []
-},
-"Q117194591": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Erick Pulga",
-"sem": []
-},
-"Q117210030": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Pedro Rangel",
-"sem": []
-},
-"Q117289166": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kevin Castaño",
 "sem": []
 },
 "Q117312887": {
@@ -1216,24 +612,6 @@
 "nome": "Fermín",
 "sem": []
 },
-"Q1174368": {
-"c": [],
-"modo": "libertadores",
-"nome": "Roberto Trotta",
-"sem": []
-},
-"Q117451132": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Álvaro Montoro",
-"sem": []
-},
-"Q117840813": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Dudu",
-"sem": []
-},
 "Q118473161": {
 "c": [
 {
@@ -1247,31 +625,6 @@
 "modo": "europa",
 "nome": "Pau Cubarsí",
 "sem": []
-},
-"Q1185500": {
-"c": [],
-"modo": "libertadores",
-"nome": "Durval",
-"sem": [
-"rosto incerto",
-"rosto pequeno (22 px)",
-"rosto pequeno (34 px)"
-]
-},
-"Q118592236": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Cuiabano",
-"sem": []
-},
-"Q118593930": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Juan Portilla",
-"sem": [
-"rosto pequeno (50 px)",
-"rosto pequeno (55 px)"
-]
 },
 "Q118645253": {
 "c": [
@@ -1294,51 +647,6 @@
 "nome": "Nico O'Reilly",
 "sem": []
 },
-"Q118903038": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Igor Formiga",
-"sem": []
-},
-"Q11948": {
-"c": [],
-"modo": "copa",
-"nome": "Michael Ballack",
-"sem": [
-"rosto incerto",
-"rosto pequeno (22 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (89 px)",
-"rosto pequeno (91 px)"
-]
-},
-"Q119562": {
-"c": [],
-"modo": "copa",
-"nome": "Sergio Agüero",
-"sem": [
-"rosto pequeno (102 px)"
-]
-},
-"Q11958": {
-"c": [],
-"modo": "copa",
-"nome": "Phillip Cocu",
-"sem": []
-},
-"Q120334605": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodrigo Castillo",
-"sem": []
-},
-"Q120367509": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alan Lescano",
-"sem": []
-},
 "Q120434440": {
 "c": [
 {
@@ -1352,14 +660,6 @@
 "modo": "brasileirao",
 "nome": "Alan Saldivia",
 "sem": []
-},
-"Q120668096": {
-"c": [],
-"modo": "europa",
-"nome": "Michael Kayode",
-"sem": [
-"rosto pequeno (101 px)"
-]
 },
 "Q121068701": {
 "c": [
@@ -1382,14 +682,6 @@
 "nome": "Aleksandar Pavlović",
 "sem": []
 },
-"Q1220376": {
-"c": [],
-"modo": "libertadores",
-"nome": "Diego Aguirre",
-"sem": [
-"outra pessoa ao lado"
-]
-},
 "Q122351097": {
 "c": [
 {
@@ -1402,12 +694,6 @@
 ],
 "modo": "europa",
 "nome": "Nathaniel Brown",
-"sem": []
-},
-"Q122723624": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kevin Serna",
 "sem": []
 },
 "Q122789696": {
@@ -1424,12 +710,6 @@
 "nome": "Robin Roefs",
 "sem": []
 },
-"Q122839902": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Guga",
-"sem": []
-},
 "Q123118": {
 "c": [
 {
@@ -1442,48 +722,6 @@
 ],
 "modo": "copa",
 "nome": "Raymond Kopa",
-"sem": []
-},
-"Q123349034": {
-"c": [],
-"modo": "europa",
-"nome": "Victor Froholdt",
-"sem": []
-},
-"Q123353427": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Arcanjo",
-"sem": []
-},
-"Q123399120": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Josué",
-"sem": []
-},
-"Q123406992": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Johan Rojas",
-"sem": []
-},
-"Q123488359": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Keny Arroyo",
-"sem": []
-},
-"Q123598489": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Pedro Morisco",
-"sem": []
-},
-"Q123685361": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Ronier",
 "sem": []
 },
 "Q124086": {
@@ -1500,36 +738,6 @@
 "nome": "Wesley Sneijder",
 "sem": []
 },
-"Q124255942": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Julián Millán",
-"sem": []
-},
-"Q124340471": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Freitas",
-"sem": []
-},
-"Q124357073": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Breno Bidon",
-"sem": []
-},
-"Q124357777": {
-"c": [],
-"modo": "europa",
-"nome": "Estéban Lepaul",
-"sem": []
-},
-"Q124663099": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ryan Francisco",
-"sem": []
-},
 "Q124745247": {
 "c": [
 {
@@ -1542,18 +750,6 @@
 ],
 "modo": "europa",
 "nome": "Robin Risser",
-"sem": []
-},
-"Q1248192": {
-"c": [],
-"modo": "libertadores",
-"nome": "Bolívar",
-"sem": []
-},
-"Q124830380": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marlon",
 "sem": []
 },
 "Q1249859": {
@@ -1591,90 +787,6 @@
 "nome": "Pedro Lima",
 "sem": []
 },
-"Q1255625": {
-"c": [],
-"modo": "copa",
-"nome": "Samuel Eto'o",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (59 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (98 px)",
-"rosto virado (0.25)",
-"rosto virado (0.31)"
-]
-},
-"Q126365061": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Evertton Araújo",
-"sem": []
-},
-"Q126698041": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jonathan Jesus",
-"sem": []
-},
-"Q126734112": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Vinicinho",
-"sem": []
-},
-"Q127417126": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Cruz",
-"sem": []
-},
-"Q128406895": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Tomás Pérez",
-"sem": []
-},
-"Q128725": {
-"c": [],
-"modo": "copa",
-"nome": "Hidetoshi Nakata",
-"sem": [
-"rosto pequeno (44 px)"
-]
-},
-"Q128829": {
-"c": [],
-"modo": "copa",
-"nome": "Michael Owen",
-"sem": [
-"cabeça inclinada (26°)",
-"rosto pequeno (40 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (48 px)"
-]
-},
-"Q128840": {
-"c": [],
-"modo": "copa",
-"nome": "Toby Alderweireld",
-"sem": [
-"rosto pequeno (39 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (70 px)"
-]
-},
-"Q12897": {
-"c": [],
-"modo": "copa",
-"nome": "Pelé",
-"sem": [
-"outra pessoa ao lado",
-"rosto virado (0.23)"
-]
-},
 "Q129027": {
 "c": [
 {
@@ -1703,75 +815,6 @@
 "nome": "Matthias Ginter",
 "sem": []
 },
-"Q129116": {
-"c": [],
-"modo": "europa",
-"nome": "Oliver Baumann",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (16 px)",
-"rosto pequeno (88 px)",
-"rosto virado (0.51)",
-"rosto virado (0.88)"
-]
-},
-"Q129652289": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ruan Pablo",
-"sem": []
-},
-"Q1298658": {
-"c": [],
-"modo": "libertadores",
-"nome": "Luis Maidana",
-"sem": []
-},
-"Q13014035": {
-"c": [],
-"modo": "europa",
-"nome": "Jordan Pickford",
-"sem": [
-"rosto incerto",
-"rosto pequeno (14 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (45 px)"
-]
-},
-"Q130452980": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Román Gómez",
-"sem": []
-},
-"Q130635636": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Wallace Yan",
-"sem": []
-},
-"Q130646709": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Willian Machado",
-"sem": []
-},
-"Q130731192": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jemmes",
-"sem": [
-"rosto virado (0.37)"
-]
-},
-"Q131110894": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Néiser Villarreal",
-"sem": []
-},
 "Q131234": {
 "c": [
 {
@@ -1784,77 +827,6 @@
 ],
 "modo": "copa",
 "nome": "Toni Kroos",
-"sem": []
-},
-"Q131261": {
-"c": [],
-"modo": "copa",
-"nome": "Oliver Kahn",
-"sem": [
-"rosto pequeno (34 px)",
-"rosto virado (0.74)"
-]
-},
-"Q131300410": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kaique Kenji",
-"sem": []
-},
-"Q131390321": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Delfim",
-"sem": []
-},
-"Q131529": {
-"c": [],
-"modo": "copa",
-"nome": "Hans Krankl",
-"sem": []
-},
-"Q131910304": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Bontempo",
-"sem": [
-"rosto pequeno (50 px)"
-]
-},
-"Q131935711": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Vinicius Lira",
-"sem": []
-},
-"Q132173087": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luis Benedetti",
-"sem": []
-},
-"Q132213617": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Iago",
-"sem": []
-},
-"Q132350902": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Zé Lucas",
-"sem": []
-},
-"Q132471036": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Arthur Dias",
-"sem": []
-},
-"Q1333795": {
-"c": [],
-"modo": "copa",
-"nome": "Nico Claesen",
 "sem": []
 },
 "Q133698867": {
@@ -1872,43 +844,18 @@
 "sem": []
 },
 "Q133903": {
-"c": [],
+"c": [
+{
+"f": "Alisson Becker and Virgil van Dijk 04012026 (1).jpg",
+"giro": 0.07,
+"nota": 78.3,
+"tam": 252,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Virgil van Dijk",
-"sem": [
-"rosto incerto",
-"rosto pequeno (18 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (58 px)"
-]
-},
-"Q134149734": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucca",
 "sem": []
-},
-"Q1341709": {
-"c": [],
-"modo": "libertadores",
-"nome": "Dudu",
-"sem": [
-"rosto virado (0.23)"
-]
-},
-"Q13422031": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Guillermo Varela",
-"sem": [
-"rosto pequeno (11 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (31 px)",
-"rosto virado (0.57)"
-]
 },
 "Q1345108": {
 "c": [
@@ -1929,32 +876,6 @@
 ],
 "modo": "libertadores",
 "nome": "Víctor Espárrago",
-"sem": []
-},
-"Q1345763": {
-"c": [],
-"modo": "libertadores",
-"nome": "Renato Gaúcho",
-"sem": [
-"rosto pequeno (51 px)"
-]
-},
-"Q134884860": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gui Negão",
-"sem": []
-},
-"Q134976": {
-"c": [],
-"modo": "copa",
-"nome": "Lukas Podolski",
-"sem": []
-},
-"Q1353800": {
-"c": [],
-"modo": "libertadores",
-"nome": "Tita",
 "sem": []
 },
 "Q1354960": {
@@ -1978,73 +899,6 @@
 "nome": "Mohamed Salah",
 "sem": []
 },
-"Q1355593": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rolando Schiavi",
-"sem": []
-},
-"Q135625": {
-"c": [],
-"modo": "copa",
-"nome": "Dejan Savićević",
-"sem": []
-},
-"Q135741903": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Dantas",
-"sem": []
-},
-"Q13578003": {
-"c": [],
-"modo": "libertadores",
-"nome": "Giorgian de Arrascaeta",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto virado (0.28)"
-]
-},
-"Q135971677": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Huguinho",
-"sem": []
-},
-"Q136118161": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kauê Furquim",
-"sem": []
-},
-"Q136310743": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kauã Moraes",
-"sem": []
-},
-"Q1363213": {
-"c": [],
-"modo": "libertadores",
-"nome": "Réver",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (64 px)"
-]
-},
-"Q13634114": {
-"c": [],
-"modo": "europa",
-"nome": "José María Giménez",
-"sem": [
-"rosto pequeno (46 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (92 px)"
-]
-},
 "Q13646572": {
 "c": [
 {
@@ -2057,49 +911,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Gabigol",
-"sem": []
-},
-"Q1366132": {
-"c": [],
-"modo": "libertadores",
-"nome": "Santiago Ostolaza",
-"sem": []
-},
-"Q136808099": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Diego Tarzia",
-"sem": []
-},
-"Q137242": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bernard",
-"sem": [
-"rosto pequeno (22 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (66 px)"
-]
-},
-"Q1372491": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Mercado",
-"sem": [
-"foto borrada (48)",
-"rosto pequeno (26 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (72 px)",
-"rosto pequeno (77 px)",
-"rosto pequeno (89 px)"
-]
-},
-"Q137299841": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kauan Toledo",
 "sem": []
 },
 "Q13784739": {
@@ -2121,26 +932,6 @@
 ],
 "modo": "europa",
 "nome": "Alexander Sørloth",
-"sem": []
-},
-"Q137926908": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Léo Derik",
-"sem": []
-},
-"Q138027366": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Arthur Gabriel",
-"sem": [
-"rosto virado (0.33)"
-]
-},
-"Q138072811": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Mamady Cissé",
 "sem": []
 },
 "Q138172": {
@@ -2178,54 +969,6 @@
 "nome": "Joshua Kimmich",
 "sem": []
 },
-"Q138711292": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ryan Augusto",
-"sem": []
-},
-"Q1389230": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Ramón Verón",
-"sem": [
-"cabeça inclinada (16°)",
-"rosto pequeno (25 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q139198167": {
-"c": [],
-"modo": "brasileirao",
-"nome": "David Braga",
-"sem": []
-},
-"Q139255427": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Pedro Gabriel",
-"sem": []
-},
-"Q139666519": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kauã Pascini",
-"sem": []
-},
-"Q139771767": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ramon Rique",
-"sem": []
-},
-"Q139806664": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luis Osorio",
-"sem": []
-},
 "Q140319": {
 "c": [
 {
@@ -2239,21 +982,6 @@
 "modo": "copa",
 "nome": "Ubaldo Fillol",
 "sem": []
-},
-"Q140596527": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Everton",
-"sem": []
-},
-"Q1408157": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Grohe",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto pequeno (25 px)"
-]
 },
 "Q142794": {
 "c": [
@@ -2437,59 +1165,6 @@
 "nome": "Alex Telles",
 "sem": []
 },
-"Q152458": {
-"c": [],
-"modo": "copa",
-"nome": "Bernd Schneider",
-"sem": [
-"rosto pequeno (90 px)"
-]
-},
-"Q1526974": {
-"c": [],
-"modo": "copa",
-"nome": "Márcio Santos",
-"sem": []
-},
-"Q152871": {
-"c": [],
-"modo": "copa",
-"nome": "Karl-Heinz Rummenigge",
-"sem": [
-"cabeça inclinada (26°)",
-"foto borrada (21)",
-"rosto incerto",
-"rosto pequeno (103 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (32 px)"
-]
-},
-"Q15406583": {
-"c": [],
-"modo": "europa",
-"nome": "Corentin Tolisso",
-"sem": [
-"rosto incerto",
-"rosto pequeno (109 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (53 px)"
-]
-},
-"Q154623": {
-"c": [],
-"modo": "libertadores",
-"nome": "Lucas Barrios",
-"sem": [
-"foto borrada (46)",
-"rosto pequeno (45 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (95 px)",
-"rosto virado (0.32)",
-"rosto virado (0.43)"
-]
-},
 "Q15521306": {
 "c": [
 {
@@ -2502,18 +1177,6 @@
 ],
 "modo": "europa",
 "nome": "Bernardo Silva",
-"sem": []
-},
-"Q15543156": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Niclas Eliasson",
-"sem": []
-},
-"Q155911": {
-"c": [],
-"modo": "copa",
-"nome": "Thomas Häßler",
 "sem": []
 },
 "Q15620192": {
@@ -2558,55 +1221,6 @@
 "nome": "Brice Samba",
 "sem": []
 },
-"Q156822": {
-"c": [],
-"modo": "copa",
-"nome": "Lúcio",
-"sem": [
-"rosto pequeno (24 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (78 px)"
-]
-},
-"Q15696665": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucho Acosta",
-"sem": [
-"foto borrada (35)",
-"rosto incerto",
-"rosto pequeno (33 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (42 px)"
-]
-},
-"Q1573556": {
-"c": [],
-"modo": "libertadores",
-"nome": "Leandro Castán",
-"sem": [
-"rosto pequeno (30 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q1573563": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jajá",
-"sem": []
-},
-"Q157847": {
-"c": [],
-"modo": "copa",
-"nome": "Harald Schumacher",
-"sem": []
-},
 "Q15802": {
 "c": [
 {
@@ -2619,54 +1233,6 @@
 ],
 "modo": "copa",
 "nome": "Daniel Passarella",
-"sem": []
-},
-"Q15831118": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Pereira",
-"sem": [
-"rosto pequeno (55 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (75 px)",
-"rosto pequeno (93 px)",
-"rosto virado (0.26)",
-"rosto virado (0.38)"
-]
-},
-"Q159045": {
-"c": [],
-"modo": "copa",
-"nome": "Andreas Brehme",
-"sem": []
-},
-"Q159622": {
-"c": [],
-"modo": "copa",
-"nome": "Ali Daei",
-"sem": []
-},
-"Q160206": {
-"c": [],
-"modo": "copa",
-"nome": "Hernán Crespo",
-"sem": [
-"rosto pequeno (107 px)"
-]
-},
-"Q16056053": {
-"c": [],
-"modo": "europa",
-"nome": "Jack Grealish",
-"sem": [
-"rosto incerto",
-"sem rosto"
-]
-},
-"Q161039": {
-"c": [],
-"modo": "libertadores",
-"nome": "Josué",
 "sem": []
 },
 "Q161054": {
@@ -2683,95 +1249,6 @@
 "nome": "Ivan Perišić",
 "sem": []
 },
-"Q161069": {
-"c": [],
-"modo": "copa",
-"nome": "David Silva",
-"sem": [
-"rosto pequeno (44 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (66 px)"
-]
-},
-"Q16147481": {
-"c": [],
-"modo": "europa",
-"nome": "Amir Rrahmani",
-"sem": []
-},
-"Q16148978": {
-"c": [],
-"modo": "europa",
-"nome": "Marco Asensio",
-"sem": [
-"cabeça inclinada (16°)",
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (25 px)"
-]
-},
-"Q161571": {
-"c": [],
-"modo": "copa",
-"nome": "Javier Mascherano",
-"sem": [
-"foto borrada (26)",
-"outra pessoa ao lado",
-"rosto pequeno (19 px)",
-"rosto pequeno (75 px)",
-"rosto pequeno (84 px)",
-"rosto pequeno (97 px)"
-]
-},
-"Q1616952": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raul Plassmann",
-"sem": []
-},
-"Q1617994": {
-"c": [],
-"modo": "libertadores",
-"nome": "Joãozinho",
-"sem": []
-},
-"Q162043": {
-"c": [],
-"modo": "copa",
-"nome": "Eusébio",
-"sem": [
-"não cabe cabeça e ombros",
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (101 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (43 px)"
-]
-},
-"Q16212492": {
-"c": [],
-"modo": "europa",
-"nome": "Jan Bednarek",
-"sem": [
-"rosto incerto",
-"rosto pequeno (73 px)",
-"rosto pequeno (82 px)",
-"rosto pequeno (98 px)",
-"rosto virado (0.42)",
-"rosto virado (0.70)"
-]
-},
-"Q16229965": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Paulo Henrique",
-"sem": []
-},
 "Q16236537": {
 "c": [
 {
@@ -2785,19 +1262,6 @@
 "modo": "europa",
 "nome": "Rui Silva",
 "sem": []
-},
-"Q16236952": {
-"c": [],
-"modo": "europa",
-"nome": "Palhinha",
-"sem": [
-"rosto incerto",
-"rosto pequeno (15 px)",
-"rosto pequeno (18 px)",
-"rosto pequeno (71 px)",
-"rosto pequeno (8 px)",
-"sem rosto"
-]
 },
 "Q16297591": {
 "c": [
@@ -2834,25 +1298,6 @@
 "nome": "Jonathan Calleri",
 "sem": []
 },
-"Q16302330": {
-"c": [],
-"modo": "europa",
-"nome": "Lucas Torreira",
-"sem": [
-"rosto pequeno (12 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (18 px)",
-"rosto pequeno (19 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)"
-]
-},
-"Q1640486": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Barovero",
-"sem": []
-},
 "Q164546": {
 "c": [
 {
@@ -2881,46 +1326,17 @@
 "nome": "Cristian Pavón",
 "sem": []
 },
-"Q165772": {
-"c": [],
-"modo": "europa",
-"nome": "Harry Maguire",
-"sem": [
-"rosto virado (0.63)"
-]
-},
-"Q16595441": {
-"c": [],
-"modo": "europa",
-"nome": "Remo Freuler",
-"sem": [
-"rosto pequeno (22 px)"
-]
-},
-"Q166035": {
-"c": [],
-"modo": "copa",
-"nome": "Nándor Hidegkuti",
-"sem": [
-"rosto pequeno (13 px)",
-"rosto pequeno (19 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (34 px)"
-]
-},
 "Q166317": {
 "c": [],
 "modo": "europa",
 "nome": "Paulo Dybala",
 "sem": [
+"foto borrada (18)",
 "rosto incerto",
-"rosto pequeno (25 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (33 px)",
 "rosto pequeno (52 px)",
-"rosto pequeno (75 px)"
+"rosto pequeno (57 px)",
+"rosto pequeno (84 px)",
+"rosto virado (0.33)"
 ]
 },
 "Q16665941": {
@@ -2937,25 +1353,6 @@
 "nome": "N'Golo Kanté",
 "sem": []
 },
-"Q167393": {
-"c": [],
-"modo": "copa",
-"nome": "Preben Elkjær",
-"sem": [
-"rosto pequeno (61 px)"
-]
-},
-"Q167790": {
-"c": [],
-"modo": "copa",
-"nome": "Edinson Cavani",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (34 px)",
-"rosto pequeno (75 px)",
-"sem rosto"
-]
-},
 "Q167828": {
 "c": [
 {
@@ -2968,12 +1365,6 @@
 ],
 "modo": "copa",
 "nome": "Lev Yashin",
-"sem": []
-},
-"Q168540": {
-"c": [],
-"modo": "copa",
-"nome": "Roger Milla",
 "sem": []
 },
 "Q16902219": {
@@ -2997,19 +1388,6 @@
 "nome": "Martin Ødegaard",
 "sem": []
 },
-"Q169098": {
-"c": [],
-"modo": "copa",
-"nome": "Frank Rijkaard",
-"sem": [
-"rosto incerto",
-"rosto pequeno (25 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (77 px)",
-"rosto pequeno (81 px)"
-]
-},
 "Q16910257": {
 "c": [
 {
@@ -3024,56 +1402,6 @@
 "nome": "Patrik Schick",
 "sem": []
 },
-"Q16911636": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Erick Pulgar",
-"sem": [
-"rosto pequeno (28 px)"
-]
-},
-"Q16911979": {
-"c": [],
-"modo": "europa",
-"nome": "Ollie Watkins",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (14 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q16919481": {
-"c": [],
-"modo": "libertadores",
-"nome": "Luan",
-"sem": [
-"rosto pequeno (27 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (63 px)"
-]
-},
-"Q170376": {
-"c": [],
-"modo": "copa",
-"nome": "Gabriel Batistuta",
-"sem": [
-"rosto virado (0.26)"
-]
-},
-"Q170452": {
-"c": [],
-"modo": "copa",
-"nome": "Adriano",
-"sem": [
-"sem rosto"
-]
-},
 "Q17074511": {
 "c": [
 {
@@ -3087,46 +1415,6 @@
 "modo": "europa",
 "nome": "Ederson",
 "sem": []
-},
-"Q17086753": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Sergio Rochet",
-"sem": [
-"rosto pequeno (21 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (80 px)"
-]
-},
-"Q1709700": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Zé Vitor",
-"sem": []
-},
-"Q171295": {
-"c": [],
-"modo": "copa",
-"nome": "Pavel Nedvěd",
-"sem": [
-"rosto pequeno (30 px)"
-]
-},
-"Q17158": {
-"c": [],
-"modo": "copa",
-"nome": "Carles Puyol",
-"sem": [
-"cabeça inclinada (22°)",
-"rosto pequeno (59 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (70 px)",
-"rosto pequeno (90 px)"
-]
 },
 "Q171583": {
 "c": [
@@ -3163,25 +1451,6 @@
 "nome": "Johan Cruyff",
 "sem": []
 },
-"Q17274709": {
-"c": [],
-"modo": "europa",
-"nome": "Mike Maignan",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto incerto",
-"rosto pequeno (28 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q17381650": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Duarte",
-"sem": []
-},
 "Q173972": {
 "c": [
 {
@@ -3209,14 +1478,6 @@
 "modo": "libertadores",
 "nome": "Rafinha",
 "sem": []
-},
-"Q17500": {
-"c": [],
-"modo": "copa",
-"nome": "Xavi",
-"sem": [
-"rosto incerto"
-]
 },
 "Q17505049": {
 "c": [
@@ -3251,12 +1512,6 @@
 ],
 "modo": "copa",
 "nome": "Gerard Piqué",
-"sem": []
-},
-"Q1751471": {
-"c": [],
-"modo": "libertadores",
-"nome": "Sergio Órteman",
 "sem": []
 },
 "Q17515": {
@@ -3315,18 +1570,6 @@
 "nome": "Mikel Merino",
 "sem": []
 },
-"Q17619350": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Andreas Pereira",
-"sem": [
-"rosto incerto",
-"rosto pequeno (23 px)",
-"rosto pequeno (41 px)",
-"rosto virado (0.85)",
-"sem rosto"
-]
-},
 "Q178628": {
 "c": [
 {
@@ -3347,54 +1590,6 @@
 "modo": "copa",
 "nome": "Paolo Rossi",
 "sem": []
-},
-"Q178649": {
-"c": [],
-"modo": "copa",
-"nome": "Romário",
-"sem": []
-},
-"Q178683": {
-"c": [],
-"modo": "copa",
-"nome": "Cafu",
-"sem": []
-},
-"Q179334": {
-"c": [],
-"modo": "copa",
-"nome": "Henrik Larsson",
-"sem": [
-"rosto incerto"
-]
-},
-"Q180326": {
-"c": [],
-"modo": "copa",
-"nome": "Lilian Thuram",
-"sem": []
-},
-"Q180553": {
-"c": [],
-"modo": "copa",
-"nome": "Alexis Sánchez",
-"sem": [
-"rosto pequeno (20 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (69 px)",
-"rosto virado (0.26)",
-"rosto virado (0.31)"
-]
-},
-"Q180642": {
-"c": [],
-"modo": "copa",
-"nome": "Garrincha",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto pequeno (78 px)"
-]
 },
 "Q180649": {
 "c": [
@@ -3424,20 +1619,6 @@
 "nome": "Dino Zoff",
 "sem": []
 },
-"Q180889": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ricardinho",
-"sem": []
-},
-"Q18199184": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Léo Pereira",
-"sem": [
-"rosto virado (0.23)"
-]
-},
 "Q182063": {
 "c": [
 {
@@ -3459,18 +1640,12 @@
 "nome": "Nicolás Otamendi",
 "sem": []
 },
-"Q182314": {
-"c": [],
-"modo": "copa",
-"nome": "Peter Schmeichel",
-"sem": []
-},
 "Q18237361": {
 "c": [],
 "modo": "europa",
 "nome": "Alisson",
 "sem": [
-"rosto virado (0.46)"
+"rosto virado (0.39)"
 ]
 },
 "Q18277749": {
@@ -3492,37 +1667,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Thiago Mendes",
-"sem": []
-},
-"Q18278581": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Natanael",
-"sem": []
-},
-"Q182907": {
-"c": [],
-"modo": "copa",
-"nome": "Gianluca Zambrotta",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto pequeno (30 px)",
-"rosto pequeno (70 px)"
-]
-},
-"Q1835": {
-"c": [],
-"modo": "copa",
-"nome": "Zinedine Zidane",
-"sem": [
-"outra pessoa ao lado",
-"sem rosto"
-]
-},
-"Q1839": {
-"c": [],
-"modo": "copa",
-"nome": "Laurent Blanc",
 "sem": []
 },
 "Q18394141": {
@@ -3553,15 +1697,6 @@
 "nome": "Sofyan Amrabat",
 "sem": []
 },
-"Q184362": {
-"c": [],
-"modo": "copa",
-"nome": "Claude Makélélé",
-"sem": [
-"rosto pequeno (33 px)",
-"rosto pequeno (54 px)"
-]
-},
 "Q1845684": {
 "c": [
 {
@@ -3583,47 +1718,6 @@
 "nome": "Lucas Pratto",
 "sem": []
 },
-"Q18468006": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Zé Welison",
-"sem": []
-},
-"Q185115": {
-"c": [],
-"modo": "copa",
-"nome": "Edgar Davids",
-"sem": [
-"rosto pequeno (108 px)"
-]
-},
-"Q185389": {
-"c": [],
-"modo": "copa",
-"nome": "Dennis Bergkamp",
-"sem": [
-"não cabe cabeça e ombros"
-]
-},
-"Q185650": {
-"c": [],
-"modo": "copa",
-"nome": "Nigel de Jong",
-"sem": [
-"rosto pequeno (16 px)",
-"rosto pequeno (18 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (41 px)"
-]
-},
-"Q18600395": {
-"c": [],
-"modo": "europa",
-"nome": "Ivan Provedel",
-"sem": []
-},
 "Q18617137": {
 "c": [
 {
@@ -3637,19 +1731,6 @@
 "modo": "brasileirao",
 "nome": "Gerson",
 "sem": []
-},
-"Q186330": {
-"c": [],
-"modo": "copa",
-"nome": "Rafael Márquez",
-"sem": [
-"rosto incerto",
-"rosto pequeno (21 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (35 px)"
-]
 },
 "Q18637429": {
 "c": [
@@ -3742,38 +1823,6 @@
 "nome": "Oleh Blokhin",
 "sem": []
 },
-"Q18670270": {
-"c": [],
-"modo": "europa",
-"nome": "Konrad Laimer",
-"sem": [
-"cabeça inclinada (33°)",
-"outra pessoa ao lado",
-"rosto pequeno (106 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (59 px)"
-]
-},
-"Q187125": {
-"c": [],
-"modo": "copa",
-"nome": "Hristo Stoichkov",
-"sem": []
-},
-"Q187171": {
-"c": [],
-"modo": "copa",
-"nome": "Mario Mandžukić",
-"sem": [
-"rosto pequeno (103 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (72 px)"
-]
-},
 "Q18719633": {
 "c": [
 {
@@ -3795,42 +1844,6 @@
 "nome": "Rafael Santos Borré",
 "sem": []
 },
-"Q187198": {
-"c": [],
-"modo": "copa",
-"nome": "Kenny Dalglish",
-"sem": []
-},
-"Q187238": {
-"c": [],
-"modo": "copa",
-"nome": "Tim Cahill",
-"sem": [
-"rosto pequeno (27 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (40 px)"
-]
-},
-"Q188544": {
-"c": [],
-"modo": "libertadores",
-"nome": "Dida",
-"sem": []
-},
-"Q188696": {
-"c": [],
-"modo": "copa",
-"nome": "Christian Vieri",
-"sem": []
-},
-"Q188720": {
-"c": [],
-"modo": "copa",
-"nome": "Michael Laudrup",
-"sem": [
-"rosto pequeno (47 px)"
-]
-},
 "Q18891568": {
 "c": [
 {
@@ -3845,51 +1858,6 @@
 "nome": "Vitor Hugo",
 "sem": []
 },
-"Q188997": {
-"c": [],
-"modo": "europa",
-"nome": "Wojciech Szczęsny",
-"sem": [
-"rosto incerto",
-"rosto pequeno (18 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (48 px)"
-]
-},
-"Q189184": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rafael",
-"sem": [
-"rosto incerto",
-"rosto pequeno (17 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (31 px)"
-]
-},
-"Q189217": {
-"c": [],
-"modo": "copa",
-"nome": "Davor Šuker",
-"sem": []
-},
-"Q18924954": {
-"c": [],
-"modo": "europa",
-"nome": "Lucas Hernández",
-"sem": [
-"rosto incerto",
-"rosto pequeno (13 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (16 px)",
-"rosto virado (0.34)"
-]
-},
 "Q18938815": {
 "c": [
 {
@@ -3903,27 +1871,6 @@
 "modo": "europa",
 "nome": "Adrien Thomasson",
 "sem": []
-},
-"Q1894": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Memphis Depay",
-"sem": [
-"rosto pequeno (40 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (73 px)"
-]
-},
-"Q1894022": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marcos Antônio",
-"sem": [
-"rosto virado (0.32)"
-]
 },
 "Q18962": {
 "c": [
@@ -3946,40 +1893,6 @@
 "nome": "Adrien Rabiot",
 "sem": []
 },
-"Q189686": {
-"c": [],
-"modo": "copa",
-"nome": "Patrick Kluivert",
-"sem": []
-},
-"Q189892": {
-"c": [],
-"modo": "copa",
-"nome": "Gheorghe Hagi",
-"sem": []
-},
-"Q189984": {
-"c": [],
-"modo": "copa",
-"nome": "Franco Baresi",
-"sem": []
-},
-"Q190142": {
-"c": [],
-"modo": "copa",
-"nome": "Gilberto Silva",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (32 px)",
-"rosto pequeno (51 px)"
-]
-},
-"Q190608": {
-"c": [],
-"modo": "copa",
-"nome": "Rui Costa",
-"sem": []
-},
 "Q1907": {
 "c": [
 {
@@ -3999,50 +1912,6 @@
 ],
 "modo": "copa",
 "nome": "Hugo Lloris",
-"sem": []
-},
-"Q190929": {
-"c": [],
-"modo": "copa",
-"nome": "Maxi Rodríguez",
-"sem": [
-"rosto pequeno (56 px)"
-]
-},
-"Q1911": {
-"c": [],
-"modo": "copa",
-"nome": "Olivier Giroud",
-"sem": [
-"rosto virado (0.26)",
-"sem rosto"
-]
-},
-"Q191139": {
-"c": [],
-"modo": "copa",
-"nome": "Fabien Barthez",
-"sem": []
-},
-"Q1912": {
-"c": [],
-"modo": "copa",
-"nome": "Karim Benzema",
-"sem": []
-},
-"Q1913": {
-"c": [],
-"modo": "copa",
-"nome": "Florent Malouda",
-"sem": [
-"rosto pequeno (33 px)",
-"rosto pequeno (34 px)"
-]
-},
-"Q191471": {
-"c": [],
-"modo": "copa",
-"nome": "Pedro Cea",
 "sem": []
 },
 "Q191492": {
@@ -4080,12 +1949,6 @@
 "nome": "Franck Ribéry",
 "sem": []
 },
-"Q192035": {
-"c": [],
-"modo": "copa",
-"nome": "Iván Zamorano",
-"sem": []
-},
 "Q192131": {
 "c": [
 {
@@ -4099,74 +1962,6 @@
 "modo": "copa",
 "nome": "Giuseppe Meazza",
 "sem": []
-},
-"Q192671": {
-"c": [],
-"modo": "copa",
-"nome": "Arturo Vidal",
-"sem": [
-"rosto pequeno (100 px)",
-"rosto pequeno (102 px)",
-"rosto pequeno (105 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (76 px)"
-]
-},
-"Q192749": {
-"c": [],
-"modo": "copa",
-"nome": "Just Fontaine",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto virado (0.25)"
-]
-},
-"Q192965": {
-"c": [],
-"modo": "copa",
-"nome": "Juan Román Riquelme",
-"sem": [
-"rosto pequeno (47 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (83 px)",
-"rosto pequeno (98 px)"
-]
-},
-"Q192974": {
-"c": [],
-"modo": "copa",
-"nome": "Hakan Şükür",
-"sem": []
-},
-"Q19345715": {
-"c": [],
-"modo": "europa",
-"nome": "Exequiel Palacios",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (55 px)",
-"rosto virado (0.26)",
-"rosto virado (0.54)"
-]
-},
-"Q193625": {
-"c": [],
-"modo": "copa",
-"nome": "Marcel Desailly",
-"sem": [
-"rosto incerto",
-"rosto pequeno (73 px)"
-]
-},
-"Q19362872": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jorge Carrascal",
-"sem": [
-"rosto virado (0.30)"
-]
 },
 "Q19364": {
 "c": [
@@ -4182,58 +1977,11 @@
 "nome": "Andrés Guardado",
 "sem": []
 },
-"Q1937": {
-"c": [],
-"modo": "copa",
-"nome": "William Gallas",
-"sem": [
-"rosto incerto",
-"rosto pequeno (34 px)",
-"rosto pequeno (35 px)"
-]
-},
-"Q193702": {
-"c": [],
-"modo": "libertadores",
-"nome": "Walter Samuel",
-"sem": []
-},
-"Q193706": {
-"c": [],
-"modo": "libertadores",
-"nome": "David Luiz",
-"sem": []
-},
-"Q19392": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ever Banega",
-"sem": []
-},
 "Q19509544": {
 "c": [],
 "modo": "europa",
 "nome": "Federico Valverde",
 "sem": []
-},
-"Q195426": {
-"c": [],
-"modo": "libertadores",
-"nome": "Evair",
-"sem": []
-},
-"Q19559974": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Guilherme Arana",
-"sem": [
-"rosto pequeno (12 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (67 px)"
-]
 },
 "Q19560313": {
 "c": [
@@ -4305,12 +2053,6 @@
 "nome": "David Raya",
 "sem": []
 },
-"Q196897": {
-"c": [],
-"modo": "libertadores",
-"nome": "Zetti",
-"sem": []
-},
 "Q19709176": {
 "c": [
 {
@@ -4330,64 +2072,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Gustavo Scarpa",
-"sem": []
-},
-"Q197578": {
-"c": [],
-"modo": "libertadores",
-"nome": "Oséas",
-"sem": []
-},
-"Q19818652": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luan Peres",
-"sem": [
-"foto borrada (39)",
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (44 px)"
-]
-},
-"Q1984552": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jorge Seré",
-"sem": []
-},
-"Q19866008": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marlon Freitas",
-"sem": []
-},
-"Q19882816": {
-"c": [],
-"modo": "europa",
-"nome": "Denzel Dumfries",
-"sem": [
-"rosto pequeno (33 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (62 px)"
-]
-},
-"Q19884219": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Yago Felipe",
-"sem": [
-"cabeça inclinada (21°)"
-]
-},
-"Q1988696": {
-"c": [],
-"modo": "libertadores",
-"nome": "Tarciso",
 "sem": []
 },
 "Q19898898": {
@@ -4425,25 +2109,6 @@
 "nome": "Marcus Thuram",
 "sem": []
 },
-"Q19938261": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Ananias",
-"sem": []
-},
-"Q19938984": {
-"c": [],
-"modo": "europa",
-"nome": "Manuel Akanji",
-"sem": [
-"rosto pequeno (10 px)",
-"rosto pequeno (11 px)",
-"rosto pequeno (12 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (52 px)",
-"sem rosto"
-]
-},
 "Q19956526": {
 "c": [
 {
@@ -4456,68 +2121,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Bruno Henrique",
-"sem": []
-},
-"Q19965665": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Cauly",
-"sem": []
-},
-"Q19968626": {
-"c": [],
-"modo": "europa",
-"nome": "Aleix García",
-"sem": [
-"não cabe cabeça e ombros",
-"outra pessoa ao lado",
-"rosto pequeno (35 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (41 px)"
-]
-},
-"Q20016383": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Mateo Cassierra",
-"sem": []
-},
-"Q2001995": {
-"c": [],
-"modo": "libertadores",
-"nome": "Leonel Vangioni",
-"sem": []
-},
-"Q2002761": {
-"c": [],
-"modo": "libertadores",
-"nome": "Alecsandro",
-"sem": []
-},
-"Q20048828": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodinei",
-"sem": []
-},
-"Q2006562": {
-"c": [],
-"modo": "libertadores",
-"nome": "Claudio Marangoni",
-"sem": [
-"rosto pequeno (19 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (50 px)"
-]
-},
-"Q2006606": {
-"c": [],
-"modo": "libertadores",
-"nome": "Néstor Gonçalves",
 "sem": []
 },
 "Q20090180": {
@@ -4533,37 +2136,6 @@
 "modo": "europa",
 "nome": "Fredrik Aursnes",
 "sem": []
-},
-"Q20090225": {
-"c": [],
-"modo": "europa",
-"nome": "Nicolò Barella",
-"sem": [
-"rosto incerto",
-"rosto pequeno (12 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (56 px)"
-]
-},
-"Q20110": {
-"c": [],
-"modo": "copa",
-"nome": "Francesco Totti",
-"sem": []
-},
-"Q201534": {
-"c": [],
-"modo": "copa",
-"nome": "Flórián Albert",
-"sem": [
-"rosto pequeno (11 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (97 px)"
-]
 },
 "Q201860": {
 "c": [
@@ -4584,44 +2156,6 @@
 ],
 "modo": "copa",
 "nome": "Clint Dempsey",
-"sem": []
-},
-"Q201900": {
-"c": [],
-"modo": "copa",
-"nome": "Rüştü Reçber",
-"sem": []
-},
-"Q20204829": {
-"c": [],
-"modo": "europa",
-"nome": "Federico Dimarco",
-"sem": [
-"rosto pequeno (105 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (68 px)",
-"rosto pequeno (85 px)",
-"rosto pequeno (88 px)"
-]
-},
-"Q202237": {
-"c": [],
-"modo": "copa",
-"nome": "Landon Donovan",
-"sem": [
-"foto borrada (53)",
-"outra pessoa ao lado",
-"rosto pequeno (11 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (73 px)",
-"rosto pequeno (75 px)"
-]
-},
-"Q202429": {
-"c": [],
-"modo": "copa",
-"nome": "Juan",
 "sem": []
 },
 "Q2025900": {
@@ -4645,47 +2179,6 @@
 "nome": "John Stones",
 "sem": []
 },
-"Q203451": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juninho Pernambucano",
-"sem": []
-},
-"Q2035459": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Willian Arão",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (46 px)"
-]
-},
-"Q203657": {
-"c": [],
-"modo": "copa",
-"nome": "Jon Dahl Tomasson",
-"sem": []
-},
-"Q203749": {
-"c": [],
-"modo": "copa",
-"nome": "Fernando Muslera",
-"sem": [
-"rosto pequeno (100 px)"
-]
-},
-"Q204089": {
-"c": [],
-"modo": "copa",
-"nome": "Carlos Valderrama",
-"sem": [
-"rosto pequeno (41 px)"
-]
-},
 "Q204450": {
 "c": [
 {
@@ -4706,50 +2199,6 @@
 "modo": "libertadores",
 "nome": "Felipe Melo",
 "sem": []
-},
-"Q204555": {
-"c": [],
-"modo": "libertadores",
-"nome": "Zinho",
-"sem": []
-},
-"Q204825": {
-"c": [],
-"modo": "copa",
-"nome": "Bebeto",
-"sem": []
-},
-"Q20492591": {
-"c": [],
-"modo": "europa",
-"nome": "Álex Remiro",
-"sem": [
-"rosto pequeno (25 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q205499": {
-"c": [],
-"modo": "copa",
-"nome": "Fernando Hierro",
-"sem": []
-},
-"Q2058682": {
-"c": [],
-"modo": "europa",
-"nome": "Jan Oblak",
-"sem": [
-"rosto incerto",
-"rosto pequeno (102 px)",
-"rosto pequeno (17 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (38 px)"
-]
 },
 "Q20641306": {
 "c": [
@@ -4772,48 +2221,6 @@
 "nome": "Nicolas Pépé",
 "sem": []
 },
-"Q20641619": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Vitor Bueno",
-"sem": [
-"rosto pequeno (104 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (58 px)"
-]
-},
-"Q2066580": {
-"c": [],
-"modo": "libertadores",
-"nome": "Iarley",
-"sem": []
-},
-"Q2070423": {
-"c": [],
-"modo": "libertadores",
-"nome": "Antônio Carlos",
-"sem": []
-},
-"Q207085": {
-"c": [],
-"modo": "copa",
-"nome": "Zizinho",
-"sem": [
-"sem rosto"
-]
-},
-"Q20719582": {
-"c": [],
-"modo": "europa",
-"nome": "Mario Hermoso",
-"sem": [
-"rosto pequeno (66 px)",
-"rosto virado (0.27)"
-]
-},
 "Q20723878": {
 "c": [
 {
@@ -4828,44 +2235,6 @@
 "nome": "Dayot Upamecano",
 "sem": []
 },
-"Q2073247": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodrigo Moledo",
-"sem": []
-},
-"Q20735677": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jefferson Savarino",
-"sem": [
-"rosto pequeno (20 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (47 px)"
-]
-},
-"Q20736318": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Agustín Rossi",
-"sem": []
-},
-"Q20737387": {
-"c": [],
-"modo": "libertadores",
-"nome": "Davinson Sánchez",
-"sem": [
-"rosto pequeno (38 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (67 px)"
-]
-},
 "Q207407": {
 "c": [
 {
@@ -4878,25 +2247,6 @@
 ],
 "modo": "libertadores",
 "nome": "Elano",
-"sem": []
-},
-"Q20745071": {
-"c": [],
-"modo": "europa",
-"nome": "Nordi Mukiele",
-"sem": [
-"rosto incerto",
-"rosto pequeno (105 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (44 px)"
-]
-},
-"Q20806743": {
-"c": [],
-"modo": "copa",
-"nome": "Richarlison",
 "sem": []
 },
 "Q208104": {
@@ -4934,18 +2284,6 @@
 "nome": "Gianluigi Donnarumma",
 "sem": []
 },
-"Q208436": {
-"c": [],
-"modo": "libertadores",
-"nome": "Martín Palermo",
-"sem": [
-"rosto pequeno (19 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (83 px)",
-"rosto virado (0.31)"
-]
-},
 "Q20851003": {
 "c": [
 {
@@ -4958,34 +2296,6 @@
 ],
 "modo": "europa",
 "nome": "Ousmane Dembélé",
-"sem": []
-},
-"Q2085243": {
-"c": [],
-"modo": "libertadores",
-"nome": "Hugo Ibarra",
-"sem": []
-},
-"Q20872721": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alexander Barboza",
-"sem": []
-},
-"Q2087275": {
-"c": [],
-"modo": "libertadores",
-"nome": "Hugo de León",
-"sem": [
-"rosto pequeno (58 px)",
-"rosto pequeno (75 px)",
-"rosto pequeno (78 px)"
-]
-},
-"Q20916829": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ademir",
 "sem": []
 },
 "Q2092409": {
@@ -5030,14 +2340,6 @@
 "nome": "Yeferson Soteldo",
 "sem": []
 },
-"Q20994037": {
-"c": [],
-"modo": "libertadores",
-"nome": "Nicolás de la Cruz",
-"sem": [
-"outra pessoa ao lado"
-]
-},
 "Q20994118": {
 "c": [
 {
@@ -5059,39 +2361,6 @@
 "nome": "Rodri",
 "sem": []
 },
-"Q20994192": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marlos Moreno",
-"sem": [
-"cabeça inclinada (15°)",
-"rosto pequeno (69 px)",
-"rosto pequeno (79 px)",
-"rosto virado (0.24)"
-]
-},
-"Q209942": {
-"c": [],
-"modo": "copa",
-"nome": "Sadio Mané",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (107 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (68 px)"
-]
-},
-"Q210083": {
-"c": [],
-"modo": "copa",
-"nome": "Enzo Francescoli",
-"sem": [
-"rosto pequeno (41 px)",
-"rosto pequeno (50 px)"
-]
-},
 "Q210102": {
 "c": [
 {
@@ -5104,35 +2373,6 @@
 ],
 "modo": "copa",
 "nome": "Jairzinho",
-"sem": []
-},
-"Q21020124": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Léo Jardim",
-"sem": [
-"rosto pequeno (81 px)",
-"rosto virado (0.68)",
-"rosto virado (1.17)"
-]
-},
-"Q21027331": {
-"c": [],
-"modo": "europa",
-"nome": "Fornals",
-"sem": [
-"rosto incerto",
-"rosto pequeno (11 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (61 px)"
-]
-},
-"Q21030271": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Thiago Santos",
 "sem": []
 },
 "Q21039587": {
@@ -5162,33 +2402,6 @@
 "modo": "brasileirao",
 "nome": "Thiago Silva",
 "sem": []
-},
-"Q210616": {
-"c": [],
-"modo": "libertadores",
-"nome": "Andrés Escobar",
-"sem": []
-},
-"Q21066260": {
-"c": [],
-"modo": "europa",
-"nome": "Denis Zakaria",
-"sem": [
-"rosto pequeno (69 px)"
-]
-},
-"Q21066551": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lyanco",
-"sem": [
-"rosto pequeno (12 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (48 px)"
-]
 },
 "Q21130285": {
 "c": [
@@ -5225,18 +2438,6 @@
 "nome": "Oyarzabal",
 "sem": []
 },
-"Q212738": {
-"c": [],
-"modo": "copa",
-"nome": "Geoff Hurst",
-"sem": []
-},
-"Q212854": {
-"c": [],
-"modo": "copa",
-"nome": "Brian Laudrup",
-"sem": []
-},
 "Q213401": {
 "c": [
 {
@@ -5264,19 +2465,6 @@
 "modo": "copa",
 "nome": "Gordon Banks",
 "sem": []
-},
-"Q214204": {
-"c": [],
-"modo": "copa",
-"nome": "Eden Hazard",
-"sem": [
-"rosto pequeno (30 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (56 px)"
-]
 },
 "Q21484126": {
 "c": [
@@ -5311,46 +2499,6 @@
 ],
 "modo": "europa",
 "nome": "Ademola Lookman",
-"sem": []
-},
-"Q214886": {
-"c": [],
-"modo": "copa",
-"nome": "Maxi Pereira",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (60 px)",
-"rosto virado (0.92)"
-]
-},
-"Q214903": {
-"c": [],
-"modo": "copa",
-"nome": "Diego Godín",
-"sem": [
-"rosto pequeno (26 px)"
-]
-},
-"Q21515175": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Agustín Sant'Anna",
-"sem": [
-"rosto virado (0.37)"
-]
-},
-"Q215890": {
-"c": [],
-"modo": "copa",
-"nome": "Dunga",
-"sem": [
-"rosto virado (0.75)"
-]
-},
-"Q215963": {
-"c": [],
-"modo": "copa",
-"nome": "Andoni Zubizarreta",
 "sem": []
 },
 "Q21621168": {
@@ -5395,19 +2543,6 @@
 "nome": "Kylian Mbappé",
 "sem": []
 },
-"Q21622039": {
-"c": [],
-"modo": "europa",
-"nome": "Alex Meret",
-"sem": [
-"rosto incerto",
-"rosto pequeno (35 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (70 px)",
-"rosto pequeno (71 px)",
-"rosto pequeno (80 px)"
-]
-},
 "Q216312": {
 "c": [
 {
@@ -5422,12 +2557,6 @@
 "nome": "José Luis Chilavert",
 "sem": []
 },
-"Q218611": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcos Rocha",
-"sem": []
-},
 "Q218915": {
 "c": [
 {
@@ -5440,39 +2569,6 @@
 ],
 "modo": "copa",
 "nome": "Zoltán Czibor",
-"sem": []
-},
-"Q219390": {
-"c": [],
-"modo": "copa",
-"nome": "Giacinto Facchetti",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (48 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q22004248": {
-"c": [],
-"modo": "europa",
-"nome": "Wladimiro Falcone",
-"sem": [
-"rosto pequeno (30 px)"
-]
-},
-"Q220283": {
-"c": [],
-"modo": "copa",
-"nome": "Rivellino",
-"sem": []
-},
-"Q220746": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Pablo Sorín",
 "sem": []
 },
 "Q22082505": {
@@ -5496,44 +2592,6 @@
 "nome": "Cucurella",
 "sem": []
 },
-"Q22082660": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Robert Arboleda",
-"sem": [
-"rosto pequeno (28 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q221432": {
-"c": [],
-"modo": "copa",
-"nome": "Enzo Scifo",
-"sem": []
-},
-"Q221798": {
-"c": [],
-"modo": "libertadores",
-"nome": "Cicinho",
-"sem": []
-},
-"Q222746": {
-"c": [],
-"modo": "copa",
-"nome": "Asamoah Gyan",
-"sem": [
-"rosto pequeno (22 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (39 px)",
-"rosto virado (0.25)",
-"sem rosto"
-]
-},
 "Q22279773": {
 "c": [
 {
@@ -5555,62 +2613,6 @@
 "nome": "Christian Pulisic",
 "sem": []
 },
-"Q22279980": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Renato Kayzer",
-"sem": []
-},
-"Q223158": {
-"c": [],
-"modo": "copa",
-"nome": "Josef Masopust",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q22703917": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Veríssimo",
-"sem": [
-"rosto pequeno (24 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q22717": {
-"c": [],
-"modo": "copa",
-"nome": "Fritz Walter",
-"sem": [
-"rosto pequeno (20 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (60 px)"
-]
-},
-"Q227892": {
-"c": [],
-"modo": "copa",
-"nome": "Alessandro Nesta",
-"sem": []
-},
-"Q22951255": {
-"c": [],
-"modo": "europa",
-"nome": "Marcus Rashford",
-"sem": [
-"foto borrada (27)",
-"rosto virado (0.24)",
-"sem rosto"
-]
-},
 "Q22998602": {
 "c": [
 {
@@ -5624,19 +2626,6 @@
 "modo": "europa",
 "nome": "Maximilian Mittelstädt",
 "sem": []
-},
-"Q230046": {
-"c": [],
-"modo": "copa",
-"nome": "Gianni Rivera",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (101 px)",
-"rosto pequeno (104 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (74 px)",
-"rosto pequeno (83 px)"
-]
 },
 "Q23041943": {
 "c": [
@@ -5652,51 +2641,6 @@
 "nome": "Matty Cash",
 "sem": []
 },
-"Q230529": {
-"c": [],
-"modo": "copa",
-"nome": "Fabio Grosso",
-"sem": [
-"rosto pequeno (26 px)"
-]
-},
-"Q2312052": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Joya",
-"sem": []
-},
-"Q2314727": {
-"c": [],
-"modo": "libertadores",
-"nome": "Fabão",
-"sem": []
-},
-"Q2316179": {
-"c": [],
-"modo": "libertadores",
-"nome": "Fábio Santos",
-"sem": [
-"foto borrada (44)",
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (51 px)"
-]
-},
-"Q2322197": {
-"c": [],
-"modo": "libertadores",
-"nome": "José Francisco Cevallos",
-"sem": []
-},
-"Q2330436": {
-"c": [],
-"modo": "libertadores",
-"nome": "Daniel Morón",
-"sem": []
-},
 "Q233819": {
 "c": [
 {
@@ -5709,12 +2653,6 @@
 ],
 "modo": "copa",
 "nome": "Johan Neeskens",
-"sem": []
-},
-"Q2339": {
-"c": [],
-"modo": "copa",
-"nome": "Robin van Persie",
 "sem": []
 },
 "Q23413053": {
@@ -5738,12 +2676,6 @@
 "nome": "Marcos Senesi",
 "sem": []
 },
-"Q235159": {
-"c": [],
-"modo": "copa",
-"nome": "Giuseppe Bergomi",
-"sem": []
-},
 "Q2352244": {
 "c": [
 {
@@ -5757,19 +2689,6 @@
 "modo": "libertadores",
 "nome": "Chicão",
 "sem": []
-},
-"Q2352258": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jorge Henrique",
-"sem": [
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (44 px)"
-]
 },
 "Q23540953": {
 "c": [
@@ -5834,12 +2753,6 @@
 "nome": "Ayrton Lucas",
 "sem": []
 },
-"Q237494": {
-"c": [],
-"modo": "copa",
-"nome": "René Higuita",
-"sem": []
-},
 "Q23759917": {
 "c": [
 {
@@ -5853,64 +2766,6 @@
 "modo": "europa",
 "nome": "Alexander Isak",
 "sem": []
-},
-"Q23762815": {
-"c": [],
-"modo": "europa",
-"nome": "Dušan Vlahović",
-"sem": [
-"rosto incerto",
-"rosto pequeno (11 px)",
-"rosto pequeno (19 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (69 px)"
-]
-},
-"Q23771427": {
-"c": [],
-"modo": "europa",
-"nome": "Dávid Hancko",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (66 px)"
-]
-},
-"Q237964": {
-"c": [],
-"modo": "copa",
-"nome": "Predrag Mijatović",
-"sem": [
-"sem rosto"
-]
-},
-"Q23800240": {
-"c": [],
-"modo": "europa",
-"nome": "Matthieu Udol",
-"sem": [
-"rosto pequeno (13 px)",
-"rosto virado (0.31)",
-"rosto virado (0.39)",
-"rosto virado (2.17)"
-]
-},
-"Q2383612": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mauricio Serna",
-"sem": []
-},
-"Q23899393": {
-"c": [],
-"modo": "europa",
-"nome": "Manuel Locatelli",
-"sem": [
-"rosto incerto",
-"rosto pequeno (47 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (83 px)"
-]
 },
 "Q23907269": {
 "c": [
@@ -5940,25 +2795,6 @@
 "nome": "Unai Simón",
 "sem": []
 },
-"Q2397321": {
-"c": [],
-"modo": "libertadores",
-"nome": "Carlos Miguel",
-"sem": []
-},
-"Q24006191": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Igor Vinícius",
-"sem": [
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (92 px)"
-]
-},
 "Q24049261": {
 "c": [
 {
@@ -5980,15 +2816,6 @@
 "nome": "Tchê Tchê",
 "sem": []
 },
-"Q24062447": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Thaciano",
-"sem": [
-"rosto incerto",
-"rosto pequeno (66 px)"
-]
-},
 "Q24084301": {
 "c": [
 {
@@ -6001,45 +2828,6 @@
 ],
 "modo": "europa",
 "nome": "Donyell Malen",
-"sem": []
-},
-"Q2420778": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Mercier",
-"sem": []
-},
-"Q24231840": {
-"c": [],
-"modo": "europa",
-"nome": "Vangelis Pavlidis",
-"sem": [
-"cabeça inclinada (16°)",
-"outra pessoa ao lado",
-"rosto pequeno (46 px)",
-"rosto pequeno (75 px)",
-"rosto pequeno (9 px)",
-"rosto virado (0.33)"
-]
-},
-"Q24254392": {
-"c": [],
-"modo": "europa",
-"nome": "Dominik Greif",
-"sem": [
-"rosto pequeno (79 px)"
-]
-},
-"Q2429057": {
-"c": [],
-"modo": "libertadores",
-"nome": "Dinho",
-"sem": []
-},
-"Q2437399": {
-"c": [],
-"modo": "libertadores",
-"nome": "Omar Asad",
 "sem": []
 },
 "Q2440999": {
@@ -6063,70 +2851,6 @@
 "nome": "Martin Braithwaite",
 "sem": []
 },
-"Q2445366": {
-"c": [],
-"modo": "libertadores",
-"nome": "Dorval",
-"sem": []
-},
-"Q244799": {
-"c": [],
-"modo": "copa",
-"nome": "Peter Shilton",
-"sem": []
-},
-"Q2448647": {
-"c": [],
-"modo": "libertadores",
-"nome": "Nunes",
-"sem": []
-},
-"Q2448967": {
-"c": [],
-"modo": "libertadores",
-"nome": "Albeiro Usuriaga",
-"sem": []
-},
-"Q2449583": {
-"c": [],
-"modo": "libertadores",
-"nome": "Lima",
-"sem": [
-"rosto pequeno (50 px)",
-"sem rosto"
-]
-},
-"Q2449611": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mazarópi",
-"sem": []
-},
-"Q2457820": {
-"c": [],
-"modo": "libertadores",
-"nome": "Joffre Guerrón",
-"sem": []
-},
-"Q2459785": {
-"c": [],
-"modo": "libertadores",
-"nome": "Enrique Vidallé",
-"sem": [
-"rosto pequeno (75 px)"
-]
-},
-"Q2460408": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Gilberto Funes",
-"sem": [
-"rosto pequeno (102 px)",
-"rosto pequeno (108 px)",
-"rosto pequeno (86 px)",
-"rosto pequeno (91 px)"
-]
-},
 "Q246417": {
 "c": [
 {
@@ -6148,38 +2872,6 @@
 "nome": "Denis Cheryshev",
 "sem": []
 },
-"Q2469796": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Willian José",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (61 px)"
-]
-},
-"Q2469877": {
-"c": [],
-"modo": "libertadores",
-"nome": "Carlos Germano",
-"sem": []
-},
-"Q2470512": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Allan",
-"sem": [
-"rosto incerto",
-"rosto pequeno (37 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (68 px)"
-]
-},
 "Q2476368": {
 "c": [
 {
@@ -6193,35 +2885,6 @@
 "modo": "europa",
 "nome": "Harry Wilson",
 "sem": []
-},
-"Q2476736": {
-"c": [],
-"modo": "libertadores",
-"nome": "Bruno Cortez",
-"sem": [
-"rosto pequeno (45 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (74 px)"
-]
-},
-"Q2499195": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jhon Viáfara",
-"sem": []
-},
-"Q251683": {
-"c": [],
-"modo": "copa",
-"nome": "Ángel Di María",
-"sem": [
-"rosto incerto",
-"rosto pequeno (101 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (47 px)"
-]
 },
 "Q25175945": {
 "c": [
@@ -6244,17 +2907,6 @@
 "nome": "Léo Duarte",
 "sem": []
 },
-"Q25175962": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luiz Araújo",
-"sem": [
-"rosto pequeno (36 px)",
-"rosto pequeno (80 px)",
-"rosto virado (0.48)",
-"rosto virado (0.56)"
-]
-},
 "Q25175970": {
 "c": [
 {
@@ -6268,25 +2920,6 @@
 "modo": "europa",
 "nome": "Gabriel",
 "sem": []
-},
-"Q2520149": {
-"c": [],
-"modo": "libertadores",
-"nome": "Andrade",
-"sem": []
-},
-"Q252190": {
-"c": [],
-"modo": "copa",
-"nome": "Xherdan Shaqiri",
-"sem": [
-"foto borrada (54)",
-"rosto pequeno (17 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (59 px)"
-]
 },
 "Q25253293": {
 "c": [
@@ -6308,116 +2941,6 @@
 "modo": "europa",
 "nome": "Victor Osimhen",
 "sem": []
-},
-"Q2525342": {
-"c": [],
-"modo": "libertadores",
-"nome": "Norberto Araujo",
-"sem": []
-},
-"Q2539014": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mauricio Caranta",
-"sem": []
-},
-"Q2551098": {
-"c": [],
-"modo": "libertadores",
-"nome": "José Oscar Flores",
-"sem": []
-},
-"Q2565211": {
-"c": [],
-"modo": "libertadores",
-"nome": "Catalino Rivarola",
-"sem": []
-},
-"Q2565981": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mengálvio",
-"sem": []
-},
-"Q2570335": {
-"c": [],
-"modo": "libertadores",
-"nome": "Dirceu Lopes",
-"sem": []
-},
-"Q2570605": {
-"c": [],
-"modo": "libertadores",
-"nome": "Palhinha",
-"sem": []
-},
-"Q257548": {
-"c": [],
-"modo": "copa",
-"nome": "Dragan Stojković",
-"sem": []
-},
-"Q257606": {
-"c": [],
-"modo": "libertadores",
-"nome": "Gilmar",
-"sem": [
-"rosto incerto",
-"rosto pequeno (26 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (72 px)"
-]
-},
-"Q2577379": {
-"c": [],
-"modo": "europa",
-"nome": "Willi Orbán",
-"sem": [
-"rosto pequeno (100 px)",
-"rosto pequeno (108 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (71 px)"
-]
-},
-"Q2579383": {
-"c": [],
-"modo": "libertadores",
-"nome": "Felipe",
-"sem": []
-},
-"Q2583266": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jorge Bermúdez",
-"sem": []
-},
-"Q2602055": {
-"c": [],
-"modo": "libertadores",
-"nome": "Pedrinho",
-"sem": []
-},
-"Q2604244": {
-"c": [],
-"modo": "libertadores",
-"nome": "Hernán Díaz",
-"sem": [
-"rosto pequeno (34 px)"
-]
-},
-"Q261534": {
-"c": [],
-"modo": "copa",
-"nome": "Diego Forlán",
-"sem": [
-"rosto pequeno (57 px)",
-"rosto pequeno (70 px)",
-"rosto virado (0.27)"
-]
 },
 "Q2617906": {
 "c": [
@@ -6468,53 +2991,6 @@
 "nome": "Diogo Costa",
 "sem": []
 },
-"Q26259982": {
-"c": [],
-"modo": "europa",
-"nome": "Matthijs de Ligt",
-"sem": [
-"rosto pequeno (22 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (64 px)"
-]
-},
-"Q26262219": {
-"c": [],
-"modo": "copa",
-"nome": "Youssef En-Nesyri",
-"sem": [
-"foto borrada (41)",
-"rosto incerto",
-"rosto pequeno (27 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (52 px)"
-]
-},
-"Q26263573": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Rojas",
-"sem": [
-"rosto incerto",
-"rosto pequeno (40 px)"
-]
-},
-"Q2628435": {
-"c": [],
-"modo": "libertadores",
-"nome": "José Sasía",
-"sem": []
-},
-"Q2635032": {
-"c": [],
-"modo": "brasileirao",
-"nome": "João Victor",
-"sem": []
-},
 "Q26380": {
 "c": [
 {
@@ -6536,12 +3012,6 @@
 "nome": "Iago Aspas",
 "sem": []
 },
-"Q264228": {
-"c": [],
-"modo": "libertadores",
-"nome": "Francisco Arce",
-"sem": []
-},
 "Q26517": {
 "c": [
 {
@@ -6554,37 +3024,6 @@
 ],
 "modo": "copa",
 "nome": "Luis Suárez",
-"sem": []
-},
-"Q266410": {
-"c": [],
-"modo": "libertadores",
-"nome": "Pedro Geromel",
-"sem": [
-"foto borrada (53)",
-"outra pessoa ao lado",
-"rosto pequeno (107 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (55 px)"
-]
-},
-"Q266489": {
-"c": [],
-"modo": "copa",
-"nome": "Oldřich Nejedlý",
-"sem": []
-},
-"Q266507": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Gallardo",
-"sem": []
-},
-"Q266613": {
-"c": [],
-"modo": "copa",
-"nome": "Wayne Rooney",
 "sem": []
 },
 "Q26838145": {
@@ -6627,12 +3066,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Agustín Canobbio",
-"sem": []
-},
-"Q26924469": {
-"c": [],
-"modo": "libertadores",
-"nome": "Alberto Poletti",
 "sem": []
 },
 "Q26924482": {
@@ -6719,12 +3152,6 @@
 "nome": "Brahim",
 "sem": []
 },
-"Q269883": {
-"c": [],
-"modo": "copa",
-"nome": "Emmanuel Petit",
-"sem": []
-},
 "Q270075": {
 "c": [
 {
@@ -6781,23 +3208,6 @@
 "nome": "Grzegorz Lato",
 "sem": []
 },
-"Q2722553": {
-"c": [],
-"modo": "libertadores",
-"nome": "Arouca",
-"sem": [
-"rosto pequeno (22 px)",
-"rosto pequeno (72 px)",
-"rosto pequeno (91 px)",
-"rosto virado (0.78)"
-]
-},
-"Q2723797": {
-"c": [],
-"modo": "libertadores",
-"nome": "Macnelly Torres",
-"sem": []
-},
 "Q27310755": {
 "c": [
 {
@@ -6811,70 +3221,6 @@
 "modo": "europa",
 "nome": "Kai Havertz",
 "sem": []
-},
-"Q2731629": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ever Hugo Almeida",
-"sem": []
-},
-"Q2734022": {
-"c": [],
-"modo": "libertadores",
-"nome": "Paulo Nunes",
-"sem": []
-},
-"Q2735135": {
-"c": [],
-"modo": "libertadores",
-"nome": "Alessandro",
-"sem": [
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (51 px)",
-"rosto virado (0.33)"
-]
-},
-"Q27443365": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raphael Veiga",
-"sem": [
-"rosto pequeno (21 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (86 px)",
-"rosto virado (0.31)",
-"sem rosto"
-]
-},
-"Q27469970": {
-"c": [],
-"modo": "europa",
-"nome": "Robin Le Normand",
-"sem": [
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (68 px)"
-]
-},
-"Q27476": {
-"c": [],
-"modo": "europa",
-"nome": "Florian Thauvin",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (105 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (73 px)",
-"rosto pequeno (99 px)"
-]
 },
 "Q274872": {
 "c": [
@@ -6981,32 +3327,6 @@
 "nome": "Emre Can",
 "sem": []
 },
-"Q27801691": {
-"c": [],
-"modo": "europa",
-"nome": "David Neres",
-"sem": [
-"rosto pequeno (12 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (45 px)"
-]
-},
-"Q27839155": {
-"c": [],
-"modo": "europa",
-"nome": "Benjamin White",
-"sem": [
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (37 px)"
-]
-},
 "Q27881421": {
 "c": [
 {
@@ -7041,19 +3361,6 @@
 "modo": "europa",
 "nome": "Moise Kean",
 "sem": []
-},
-"Q28012403": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gonzalo Escobar",
-"sem": [
-"rosto pequeno (27 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (87 px)",
-"sem rosto"
-]
 },
 "Q280306": {
 "c": [
@@ -7104,15 +3411,6 @@
 "nome": "Dean Henderson",
 "sem": []
 },
-"Q28059275": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Fabrizio Angileri",
-"sem": [
-"rosto virado (0.50)",
-"rosto virado (0.68)"
-]
-},
 "Q28065104": {
 "c": [
 {
@@ -7126,33 +3424,6 @@
 "modo": "europa",
 "nome": "Omar Marmoush",
 "sem": []
-},
-"Q28113125": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Neto Moura",
-"sem": []
-},
-"Q28113226": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Samuel Xavier",
-"sem": [
-"não cabe cabeça e ombros"
-]
-},
-"Q28147578": {
-"c": [],
-"modo": "europa",
-"nome": "Morgan Gibbs-White",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (20 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (25 px)"
-]
 },
 "Q2843080": {
 "c": [
@@ -7190,22 +3461,17 @@
 "sem": []
 },
 "Q28531111": {
-"c": [],
+"c": [
+{
+"f": "FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 47.jpg",
+"giro": 0.191,
+"nota": 44.9,
+"tam": 287,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Luis Díaz",
-"sem": [
-"cabeça inclinada (23°)",
-"outra pessoa ao lado",
-"rosto pequeno (108 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (85 px)"
-]
-},
-"Q28531145": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Fabrício Bruno",
 "sem": []
 },
 "Q28540571": {
@@ -7236,29 +3502,6 @@
 "nome": "Alessandro Bastoni",
 "sem": []
 },
-"Q28663925": {
-"c": [],
-"modo": "libertadores",
-"nome": "Matías Viña",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (29 px)",
-"rosto pequeno (31 px)"
-]
-},
-"Q28699707": {
-"c": [],
-"modo": "europa",
-"nome": "Kim Min Jae",
-"sem": [
-"rosto pequeno (46 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (66 px)"
-]
-},
 "Q28717698": {
 "c": [
 {
@@ -7279,14 +3522,6 @@
 "modo": "europa",
 "nome": "Julian Ryerson",
 "sem": []
-},
-"Q28736721": {
-"c": [],
-"modo": "europa",
-"nome": "Luis Javier Suárez",
-"sem": [
-"rosto pequeno (92 px)"
-]
 },
 "Q28777389": {
 "c": [
@@ -7316,53 +3551,6 @@
 "nome": "Shaylon",
 "sem": []
 },
-"Q28801927": {
-"c": [],
-"modo": "europa",
-"nome": "Cody Gakpo",
-"sem": [
-"rosto pequeno (10 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (56 px)"
-]
-},
-"Q28861547": {
-"c": [],
-"modo": "europa",
-"nome": "Raphinha",
-"sem": [
-"rosto pequeno (102 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (64 px)",
-"rosto virado (0.27)",
-"rosto virado (0.45)"
-]
-},
-"Q28955583": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Barbosa",
-"sem": []
-},
-"Q28967995": {
-"c": [],
-"modo": "europa",
-"nome": "Erling Haaland",
-"sem": [
-"rosto pequeno (51 px)",
-"rosto virado (0.22)"
-]
-},
-"Q28968068": {
-"c": [],
-"modo": "europa",
-"nome": "Mattia Zaccagni",
-"sem": []
-},
 "Q28971436": {
 "c": [
 {
@@ -7376,19 +3564,6 @@
 "modo": "europa",
 "nome": "Evan Ndicka",
 "sem": []
-},
-"Q28973528": {
-"c": [],
-"modo": "europa",
-"nome": "Gianluca Mancini",
-"sem": [
-"rosto incerto",
-"rosto pequeno (23 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (68 px)"
-]
 },
 "Q28973866": {
 "c": [
@@ -7404,58 +3579,6 @@
 "nome": "Vini Jr.",
 "sem": []
 },
-"Q29169290": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Fernandes",
-"sem": [
-"rosto incerto",
-"rosto pequeno (109 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (76 px)",
-"rosto pequeno (77 px)",
-"rosto virado (0.39)"
-]
-},
-"Q293267": {
-"c": [],
-"modo": "libertadores",
-"nome": "Óscar Córdoba",
-"sem": []
-},
-"Q294214": {
-"c": [],
-"modo": "copa",
-"nome": "Dirk Kuyt",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (16 px)",
-"rosto pequeno (18 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (36 px)"
-]
-},
-"Q294444": {
-"c": [],
-"modo": "copa",
-"nome": "Rinat Dasayev",
-"sem": []
-},
-"Q29477702": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Tomás Cuello",
-"sem": []
-},
-"Q295262": {
-"c": [],
-"modo": "copa",
-"nome": "Carlos Alberto",
-"sem": [
-"rosto pequeno (103 px)"
-]
-},
 "Q295265": {
 "c": [
 {
@@ -7470,78 +3593,19 @@
 "nome": "Sándor Kocsis",
 "sem": []
 },
-"Q295307": {
-"c": [],
-"modo": "copa",
-"nome": "Salvatore Schillaci",
-"sem": []
-},
-"Q295438": {
-"c": [],
-"modo": "copa",
-"nome": "Marcelo Salas",
-"sem": []
-},
-"Q295559": {
-"c": [],
-"modo": "copa",
-"nome": "Jean Tigana",
-"sem": [
-"rosto pequeno (45 px)"
-]
-},
-"Q295746": {
-"c": [],
-"modo": "copa",
-"nome": "Oleg Salenko",
-"sem": []
-},
-"Q295891": {
-"c": [],
-"modo": "copa",
-"nome": "Cláudio Taffarel",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q296058": {
-"c": [],
-"modo": "copa",
-"nome": "Edmílson",
-"sem": [
-"rosto pequeno (49 px)"
-]
-},
 "Q29624459": {
-"c": [],
+"c": [
+{
+"f": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+"giro": 0.15,
+"nota": 79.0,
+"tam": 383,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Scott McTominay",
-"sem": [
-"rosto virado (0.31)"
-]
-},
-"Q296276": {
-"c": [],
-"modo": "copa",
-"nome": "Silvio Piola",
-"sem": [
-"rosto pequeno (83 px)",
-"sem rosto"
-]
-},
-"Q296961": {
-"c": [],
-"modo": "libertadores",
-"nome": "Roberto Abbondanzieri",
 "sem": []
-},
-"Q296965": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ariel Ortega",
-"sem": [
-"rosto pequeno (90 px)"
-]
 },
 "Q297357": {
 "c": [
@@ -7563,94 +3627,6 @@
 "modo": "copa",
 "nome": "Dragan Džajić",
 "sem": []
-},
-"Q297721": {
-"c": [],
-"modo": "copa",
-"nome": "Aldair",
-"sem": []
-},
-"Q29783600": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Mathías Villasanti",
-"sem": []
-},
-"Q298190": {
-"c": [],
-"modo": "copa",
-"nome": "Robert Prosinečki",
-"sem": []
-},
-"Q298305": {
-"c": [],
-"modo": "copa",
-"nome": "Jorge Valdano",
-"sem": [
-"cabeça inclinada (27°)",
-"outra pessoa ao lado",
-"rosto pequeno (100 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q29950055": {
-"c": [],
-"modo": "europa",
-"nome": "Éder Militão",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto pequeno (108 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (36 px)"
-]
-},
-"Q29951707": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Claudio Spinelli",
-"sem": []
-},
-"Q299608": {
-"c": [],
-"modo": "copa",
-"nome": "Gaetano Scirea",
-"sem": [
-"rosto pequeno (34 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (66 px)"
-]
-},
-"Q29962926": {
-"c": [],
-"modo": "europa",
-"nome": "Boubacar Kamara",
-"sem": [
-"cabeça inclinada (16°)",
-"rosto pequeno (17 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (68 px)",
-"rosto pequeno (82 px)"
-]
-},
-"Q299693": {
-"c": [],
-"modo": "copa",
-"nome": "Djalma Santos",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (63 px)",
-"rosto virado (0.87)"
-]
 },
 "Q30007142": {
 "c": [
@@ -7706,18 +3682,6 @@
 ],
 "modo": "europa",
 "nome": "Rafael Leão",
-"sem": []
-},
-"Q30061398": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Antonio Galeano",
-"sem": []
-},
-"Q30089624": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Paquetá",
 "sem": []
 },
 "Q30123152": {
@@ -7783,30 +3747,6 @@
 "nome": "Ibrahima Konaté",
 "sem": []
 },
-"Q30301948": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Nahuel Ferraresi",
-"sem": []
-},
-"Q3057275": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ernesto Mastrángelo",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto virado (0.53)"
-]
-},
-"Q3065508": {
-"c": [],
-"modo": "libertadores",
-"nome": "Vicente Pernía",
-"sem": [
-"rosto pequeno (64 px)"
-]
-},
 "Q30729096": {
 "c": [
 {
@@ -7842,12 +3782,6 @@
 "nome": "Lisandro Martínez",
 "sem": []
 },
-"Q308925": {
-"c": [],
-"modo": "copa",
-"nome": "Jürgen Kohler",
-"sem": []
-},
 "Q30916190": {
 "c": [
 {
@@ -7860,47 +3794,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Félix Torres",
-"sem": []
-},
-"Q309645": {
-"c": [],
-"modo": "copa",
-"nome": "Guillermo Stábile",
-"sem": [
-"rosto virado (0.40)"
-]
-},
-"Q309731": {
-"c": [],
-"modo": "libertadores",
-"nome": "Amoroso",
-"sem": []
-},
-"Q310635": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rodrigo Palacio",
-"sem": []
-},
-"Q310727": {
-"c": [],
-"modo": "libertadores",
-"nome": "Clemente Rodríguez",
-"sem": []
-},
-"Q310981": {
-"c": [],
-"modo": "copa",
-"nome": "Elías Figueroa",
-"sem": [
-"rosto pequeno (62 px)",
-"rosto pequeno (95 px)"
-]
-},
-"Q311035": {
-"c": [],
-"modo": "copa",
-"nome": "Kléberson",
 "sem": []
 },
 "Q311393": {
@@ -7952,106 +3845,6 @@
 "nome": "Tostão",
 "sem": []
 },
-"Q311410": {
-"c": [],
-"modo": "copa",
-"nome": "Ihor Belanov",
-"sem": []
-},
-"Q311424": {
-"c": [],
-"modo": "copa",
-"nome": "Júnior",
-"sem": []
-},
-"Q311445": {
-"c": [],
-"modo": "copa",
-"nome": "Vavá",
-"sem": [
-"rosto pequeno (63 px)",
-"rosto virado (0.25)"
-]
-},
-"Q311511": {
-"c": [],
-"modo": "copa",
-"nome": "Mário Zagallo",
-"sem": [
-"rosto pequeno (53 px)"
-]
-},
-"Q311739": {
-"c": [],
-"modo": "copa",
-"nome": "Leônidas",
-"sem": []
-},
-"Q311872": {
-"c": [],
-"modo": "copa",
-"nome": "Philippe Coutinho",
-"sem": [
-"cabeça inclinada (19°)",
-"rosto pequeno (16 px)",
-"rosto pequeno (17 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (45 px)"
-]
-},
-"Q311898": {
-"c": [],
-"modo": "copa",
-"nome": "Robert Jarni",
-"sem": []
-},
-"Q312157": {
-"c": [],
-"modo": "copa",
-"nome": "Raheem Sterling",
-"sem": []
-},
-"Q312164": {
-"c": [],
-"modo": "copa",
-"nome": "José Nasazzi",
-"sem": [
-"rosto pequeno (72 px)"
-]
-},
-"Q312170": {
-"c": [],
-"modo": "copa",
-"nome": "Alain Giresse",
-"sem": []
-},
-"Q312408": {
-"c": [],
-"modo": "copa",
-"nome": "Telmo Zarra",
-"sem": [
-"rosto virado (0.24)"
-]
-},
-"Q312454": {
-"c": [],
-"modo": "copa",
-"nome": "Falcão",
-"sem": [
-"rosto pequeno (41 px)",
-"rosto pequeno (78 px)"
-]
-},
-"Q312486": {
-"c": [],
-"modo": "copa",
-"nome": "Didi",
-"sem": [
-"rosto pequeno (63 px)",
-"rosto virado (0.46)"
-]
-},
 "Q312512": {
 "c": [
 {
@@ -8080,12 +3873,6 @@
 "nome": "Jan Ceulemans",
 "sem": []
 },
-"Q312619": {
-"c": [],
-"modo": "copa",
-"nome": "Franky Van der Elst",
-"sem": []
-},
 "Q312626": {
 "c": [
 {
@@ -8098,97 +3885,6 @@
 ],
 "modo": "copa",
 "nome": "Marco Tardelli",
-"sem": []
-},
-"Q312687": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mineiro",
-"sem": []
-},
-"Q312772": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Fred",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (20 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (58 px)"
-]
-},
-"Q312865": {
-"c": [],
-"modo": "copa",
-"nome": "Matthias Sindelar",
-"sem": []
-},
-"Q312886": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Moura",
-"sem": [
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (11 px)",
-"rosto pequeno (12 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (14 px)"
-]
-},
-"Q312895": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raí",
-"sem": [
-"sem rosto"
-]
-},
-"Q313082": {
-"c": [],
-"modo": "libertadores",
-"nome": "Diego Alves",
-"sem": [
-"rosto pequeno (25 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q313170": {
-"c": [],
-"modo": "copa",
-"nome": "Jan Vertonghen",
-"sem": [
-"rosto pequeno (16 px)",
-"rosto pequeno (17 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (54 px)"
-]
-},
-"Q313180": {
-"c": [],
-"modo": "copa",
-"nome": "Ruud Krol",
-"sem": [
-"rosto pequeno (100 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (82 px)"
-]
-},
-"Q313309": {
-"c": [],
-"modo": "copa",
-"nome": "Valentin Ivanov",
 "sem": []
 },
 "Q313316": {
@@ -8212,95 +3908,6 @@
 "nome": "Romelu Lukaku",
 "sem": []
 },
-"Q313382": {
-"c": [],
-"modo": "copa",
-"nome": "Johnny Rep",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (70 px)",
-"rosto pequeno (72 px)"
-]
-},
-"Q313480": {
-"c": [],
-"modo": "copa",
-"nome": "Gianluca Pagliuca",
-"sem": [
-"sem rosto"
-]
-},
-"Q313741": {
-"c": [],
-"modo": "libertadores",
-"nome": "Andrés D'Alessandro",
-"sem": [
-"rosto incerto",
-"rosto pequeno (105 px)",
-"rosto pequeno (82 px)",
-"rosto pequeno (95 px)"
-]
-},
-"Q313774": {
-"c": [],
-"modo": "copa",
-"nome": "Jorge Burruchaga",
-"sem": [
-"cabeça inclinada (22°)",
-"rosto pequeno (109 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (64 px)"
-]
-},
-"Q313822": {
-"c": [],
-"modo": "europa",
-"nome": "Konstantinos Fortounis",
-"sem": [
-"rosto pequeno (63 px)",
-"rosto pequeno (80 px)"
-]
-},
-"Q313835": {
-"c": [],
-"modo": "libertadores",
-"nome": "Paulo Henrique Ganso",
-"sem": [
-"cabeça inclinada (17°)",
-"outra pessoa ao lado",
-"sem rosto"
-]
-},
-"Q313940": {
-"c": [],
-"modo": "copa",
-"nome": "Myung-bo Hong",
-"sem": []
-},
-"Q314099": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jô",
-"sem": [
-"rosto pequeno (19 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (61 px)"
-]
-},
-"Q314227": {
-"c": [],
-"modo": "copa",
-"nome": "Domagoj Vida",
-"sem": []
-},
 "Q314630": {
 "c": [
 {
@@ -8313,31 +3920,6 @@
 ],
 "modo": "copa",
 "nome": "Leonel Sánchez",
-"sem": []
-},
-"Q314764": {
-"c": [],
-"modo": "copa",
-"nome": "Dražan Jerković",
-"sem": []
-},
-"Q314856": {
-"c": [],
-"modo": "copa",
-"nome": "Sandro Mazzola",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (101 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q315831": {
-"c": [],
-"modo": "libertadores",
-"nome": "Roque Júnior",
 "sem": []
 },
 "Q315839": {
@@ -8354,30 +3936,6 @@
 "nome": "Claudio Gentile",
 "sem": []
 },
-"Q316205": {
-"c": [],
-"modo": "copa",
-"nome": "Sergio Goycochea",
-"sem": []
-},
-"Q316436": {
-"c": [],
-"modo": "copa",
-"nome": "César Sampaio",
-"sem": []
-},
-"Q316728": {
-"c": [],
-"modo": "libertadores",
-"nome": "Julio César Cáceres",
-"sem": []
-},
-"Q317863": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mário Jardel",
-"sem": []
-},
 "Q317885": {
 "c": [
 {
@@ -8390,48 +3948,6 @@
 ],
 "modo": "copa",
 "nome": "Arie Haan",
-"sem": []
-},
-"Q318172": {
-"c": [],
-"modo": "copa",
-"nome": "Héctor Scarone",
-"sem": []
-},
-"Q318195": {
-"c": [],
-"modo": "libertadores",
-"nome": "Sergio Batista",
-"sem": [
-"rosto pequeno (64 px)",
-"rosto pequeno (66 px)"
-]
-},
-"Q318304": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ricardo Bochini",
-"sem": [
-"foto borrada (34)",
-"rosto pequeno (34 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (60 px)"
-]
-},
-"Q318747": {
-"c": [],
-"modo": "copa",
-"nome": "Martin Dahlin",
-"sem": [
-"rosto pequeno (59 px)"
-]
-},
-"Q321321": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mariano Andújar",
 "sem": []
 },
 "Q32187582": {
@@ -8447,19 +3963,6 @@
 "modo": "brasileirao",
 "nome": "Bruno Pacheco",
 "sem": []
-},
-"Q327456": {
-"c": [],
-"modo": "copa",
-"nome": "Hakim Ziyech",
-"sem": [
-"rosto pequeno (10 px)",
-"rosto pequeno (100 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (47 px)"
-]
 },
 "Q3275904": {
 "c": [
@@ -8482,18 +3985,6 @@
 "nome": "Emiliano Martínez",
 "sem": []
 },
-"Q328770": {
-"c": [],
-"modo": "copa",
-"nome": "Dino Baggio",
-"sem": []
-},
-"Q3289656": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Barticciotto",
-"sem": []
-},
 "Q329451": {
 "c": [
 {
@@ -8507,24 +3998,6 @@
 "modo": "brasileirao",
 "nome": "Luiz Gustavo",
 "sem": []
-},
-"Q332012": {
-"c": [],
-"modo": "copa",
-"nome": "Ademir",
-"sem": [
-"rosto virado (0.40)",
-"rosto virado (0.43)",
-"sem rosto"
-]
-},
-"Q332064": {
-"c": [],
-"modo": "copa",
-"nome": "Juan Alberto Schiaffino",
-"sem": [
-"rosto virado (0.75)"
-]
 },
 "Q33297140": {
 "c": [
@@ -8545,18 +4018,6 @@
 ],
 "modo": "europa",
 "nome": "Alexis Mac Allister",
-"sem": []
-},
-"Q342474": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcos",
-"sem": []
-},
-"Q342489": {
-"c": [],
-"modo": "copa",
-"nome": "Careca",
 "sem": []
 },
 "Q3438450": {
@@ -8586,67 +4047,6 @@
 "modo": "copa",
 "nome": "Kazimierz Deyna",
 "sem": []
-},
-"Q346427": {
-"c": [],
-"modo": "copa",
-"nome": "Marc Wilmots",
-"sem": []
-},
-"Q346942": {
-"c": [],
-"modo": "copa",
-"nome": "Oscar Ruggeri",
-"sem": [
-"não cabe cabeça e ombros",
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (49 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (77 px)"
-]
-},
-"Q3476914": {
-"c": [],
-"modo": "libertadores",
-"nome": "Sebastián Torrico",
-"sem": []
-},
-"Q348407": {
-"c": [],
-"modo": "europa",
-"nome": "Domenico Berardi",
-"sem": [
-"rosto virado (0.39)"
-]
-},
-"Q349125": {
-"c": [],
-"modo": "copa",
-"nome": "Dejan Lovren",
-"sem": [
-"rosto pequeno (30 px)",
-"rosto pequeno (74 px)",
-"rosto virado (0.26)",
-"rosto virado (0.28)",
-"rosto virado (0.64)"
-]
-},
-"Q350288": {
-"c": [],
-"modo": "libertadores",
-"nome": "Germán Burgos",
-"sem": []
-},
-"Q350493": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rafael Sóbis",
-"sem": [
-"rosto incerto",
-"rosto pequeno (61 px)",
-"rosto pequeno (66 px)"
-]
 },
 "Q350547": {
 "c": [
@@ -8682,52 +4082,6 @@
 "modo": "brasileirao",
 "nome": "Joaquín Piquerez",
 "sem": []
-},
-"Q350756": {
-"c": [],
-"modo": "libertadores",
-"nome": "Luizão",
-"sem": []
-},
-"Q351827": {
-"c": [],
-"modo": "copa",
-"nome": "Branco",
-"sem": []
-},
-"Q352241": {
-"c": [],
-"modo": "copa",
-"nome": "Kennet Andersson",
-"sem": [
-"rosto pequeno (59 px)",
-"rosto virado (0.31)"
-]
-},
-"Q352611": {
-"c": [],
-"modo": "copa",
-"nome": "Alcides Ghiggia",
-"sem": []
-},
-"Q353105": {
-"c": [],
-"modo": "copa",
-"nome": "Andrzej Szarmach",
-"sem": []
-},
-"Q3538173": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Romero",
-"sem": [
-"rosto pequeno (35 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (59 px)",
-"rosto virado (0.71)"
-]
 },
 "Q355923": {
 "c": [
@@ -8778,27 +4132,6 @@
 "nome": "Carlos Vinícius",
 "sem": []
 },
-"Q3571952": {
-"c": [],
-"modo": "copa",
-"nome": "Yassine Bounou",
-"sem": [
-"rosto pequeno (10 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (82 px)",
-"rosto pequeno (94 px)"
-]
-},
-"Q357507": {
-"c": [],
-"modo": "europa",
-"nome": "Péter Gulácsi",
-"sem": [
-"rosto virado (0.51)"
-]
-},
 "Q357984": {
 "c": [
 {
@@ -8820,39 +4153,6 @@
 "nome": "Kevin De Bruyne",
 "sem": []
 },
-"Q35831063": {
-"c": [],
-"modo": "europa",
-"nome": "Matheus Cunha",
-"sem": [
-"rosto pequeno (11 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (8 px)",
-"rosto pequeno (91 px)"
-]
-},
-"Q358783": {
-"c": [],
-"modo": "copa",
-"nome": "Florin Răducioiu",
-"sem": []
-},
-"Q359160": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jádson",
-"sem": [
-"rosto virado (0.32)"
-]
-},
-"Q359494": {
-"c": [],
-"modo": "libertadores",
-"nome": "Matías Almeyda",
-"sem": []
-},
 "Q360765": {
 "c": [
 {
@@ -8866,20 +4166,6 @@
 "modo": "libertadores",
 "nome": "Carlos Bilardo",
 "sem": []
-},
-"Q3612361": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Walter Kannemann",
-"sem": []
-},
-"Q361435": {
-"c": [],
-"modo": "copa",
-"nome": "Tomas Brolin",
-"sem": [
-"rosto virado (0.31)"
-]
 },
 "Q36184031": {
 "c": [
@@ -8895,25 +4181,6 @@
 "nome": "Gregor Kobel",
 "sem": []
 },
-"Q361953": {
-"c": [],
-"modo": "copa",
-"nome": "Manuel Amoros",
-"sem": []
-},
-"Q36371294": {
-"c": [],
-"modo": "europa",
-"nome": "Matvey Safonov",
-"sem": [
-"rosto incerto",
-"rosto pequeno (13 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (8 px)"
-]
-},
 "Q363766": {
 "c": [
 {
@@ -8928,16 +4195,6 @@
 "nome": "Kurt Hamrin",
 "sem": []
 },
-"Q36386": {
-"c": [],
-"modo": "copa",
-"nome": "Lothar Matthäus",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto pequeno (11 px)",
-"rosto pequeno (21 px)"
-]
-},
 "Q366022": {
 "c": [
 {
@@ -8951,46 +4208,6 @@
 "modo": "copa",
 "nome": "Roger Hunt",
 "sem": []
-},
-"Q368441": {
-"c": [],
-"modo": "copa",
-"nome": "James Rodríguez",
-"sem": []
-},
-"Q369056": {
-"c": [],
-"modo": "libertadores",
-"nome": "Teófilo Gutiérrez",
-"sem": [
-"rosto pequeno (21 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (56 px)"
-]
-},
-"Q371215": {
-"c": [],
-"modo": "libertadores",
-"nome": "Renan",
-"sem": [
-"rosto pequeno (27 px)"
-]
-},
-"Q371557": {
-"c": [],
-"modo": "copa",
-"nome": "Gyula Grosics",
-"sem": [
-"cabeça inclinada (14°)",
-"rosto pequeno (11 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)"
-]
 },
 "Q372086": {
 "c": [
@@ -9020,62 +4237,6 @@
 "nome": "Zito",
 "sem": []
 },
-"Q372643": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Carlos Eduardo",
-"sem": []
-},
-"Q372755": {
-"c": [],
-"modo": "libertadores",
-"nome": "Leandro Romagnoli",
-"sem": []
-},
-"Q373547": {
-"c": [],
-"modo": "libertadores",
-"nome": "Diego Lugano",
-"sem": [
-"rosto pequeno (23 px)"
-]
-},
-"Q379": {
-"c": [],
-"modo": "copa",
-"nome": "František Plánička",
-"sem": [
-"rosto incerto",
-"rosto pequeno (43 px)",
-"rosto pequeno (90 px)",
-"sem rosto"
-]
-},
-"Q380405": {
-"c": [],
-"modo": "libertadores",
-"nome": "Adílio",
-"sem": []
-},
-"Q380411": {
-"c": [],
-"modo": "libertadores",
-"nome": "Adílson Batista",
-"sem": []
-},
-"Q3810078": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jorginho",
-"sem": [
-"rosto pequeno (30 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (87 px)",
-"rosto pequeno (91 px)"
-]
-},
 "Q3810791": {
 "c": [
 {
@@ -9104,65 +4265,13 @@
 "nome": "Marcelo",
 "sem": []
 },
-"Q381729": {
-"c": [],
-"modo": "libertadores",
-"nome": "Müller",
-"sem": []
-},
 "Q38245742": {
 "c": [],
 "modo": "europa",
 "nome": "Mile Svilar",
 "sem": [
-"foto borrada (26)",
-"rosto pequeno (107 px)"
-]
-},
-"Q3830364": {
-"c": [],
-"modo": "libertadores",
-"nome": "Leonardo Silva",
-"sem": []
-},
-"Q3840503": {
-"c": [],
-"modo": "libertadores",
-"nome": "Fernandinho",
-"sem": [
-"rosto pequeno (45 px)"
-]
-},
-"Q3845710": {
-"c": [],
-"modo": "copa",
-"nome": "Marcelo Brozović",
-"sem": [
-"rosto pequeno (21 px)",
-"rosto pequeno (27 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (56 px)"
-]
-},
-"Q3846637": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcos Conigliaro",
-"sem": []
-},
-"Q3855340": {
-"c": [],
-"modo": "europa",
-"nome": "Aymeric Laporte",
-"sem": [
-"rosto pequeno (35 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (67 px)",
-"rosto virado (0.23)",
-"rosto virado (0.26)"
+"foto borrada (22)",
+"foto borrada (26)"
 ]
 },
 "Q38693097": {
@@ -9179,22 +4288,6 @@
 "nome": "Bremer",
 "sem": []
 },
-"Q39076401": {
-"c": [],
-"modo": "europa",
-"nome": "Reece James",
-"sem": [
-"rosto virado (0.31)"
-]
-},
-"Q39082971": {
-"c": [],
-"modo": "europa",
-"nome": "Julian Chabot",
-"sem": [
-"rosto pequeno (51 px)"
-]
-},
 "Q39230": {
 "c": [
 {
@@ -9207,12 +4300,6 @@
 ],
 "modo": "europa",
 "nome": "Marquinhos",
-"sem": []
-},
-"Q3928977": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rafael Tolói",
 "sem": []
 },
 "Q3940035": {
@@ -9229,85 +4316,6 @@
 "nome": "Rodriguinho",
 "sem": []
 },
-"Q39444": {
-"c": [],
-"modo": "copa",
-"nome": "Ronaldinho",
-"sem": [
-"rosto incerto",
-"rosto pequeno (108 px)",
-"rosto pequeno (74 px)",
-"rosto pequeno (80 px)",
-"rosto pequeno (91 px)",
-"rosto pequeno (99 px)"
-]
-},
-"Q39667548": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Arthur Melo",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (15 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (17 px)",
-"rosto pequeno (27 px)",
-"rosto pequeno (39 px)"
-]
-},
-"Q401554": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ramiro Funes Mori",
-"sem": [
-"rosto pequeno (23 px)"
-]
-},
-"Q4022527": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Yannick Bolasie",
-"sem": [
-"rosto pequeno (106 px)",
-"rosto virado (2.00)"
-]
-},
-"Q4025436": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Everton Ribeiro",
-"sem": [
-"rosto pequeno (57 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (71 px)",
-"rosto pequeno (77 px)",
-"rosto virado (0.23)",
-"rosto virado (0.24)"
-]
-},
-"Q4094820": {
-"c": [],
-"modo": "libertadores",
-"nome": "Miguel Borja",
-"sem": [
-"rosto incerto",
-"rosto pequeno (36 px)",
-"rosto virado (0.36)",
-"rosto virado (0.79)"
-]
-},
-"Q41235": {
-"c": [],
-"modo": "copa",
-"nome": "Emilio Butragueño",
-"sem": []
-},
-"Q41533": {
-"c": [],
-"modo": "copa",
-"nome": "Frank Lampard",
-"sem": []
-},
 "Q41800131": {
 "c": [
 {
@@ -9322,37 +4330,6 @@
 "nome": "Omar Alderete",
 "sem": []
 },
-"Q42126337": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Facundo Colidio",
-"sem": []
-},
-"Q4241246": {
-"c": [],
-"modo": "europa",
-"nome": "Bryan Cristante",
-"sem": [
-"rosto incerto",
-"rosto pequeno (25 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (61 px)"
-]
-},
-"Q4261": {
-"c": [],
-"modo": "copa",
-"nome": "Michel Platini",
-"sem": [
-"rosto pequeno (35 px)",
-"rosto pequeno (73 px)",
-"rosto pequeno (83 px)",
-"rosto virado (0.31)",
-"sem rosto"
-]
-},
 "Q42728914": {
 "c": [
 {
@@ -9366,47 +4343,6 @@
 "modo": "europa",
 "nome": "Rodrygo",
 "sem": []
-},
-"Q42731": {
-"c": [],
-"modo": "copa",
-"nome": "Fernando Torres",
-"sem": []
-},
-"Q4282220": {
-"c": [],
-"modo": "libertadores",
-"nome": "Índio",
-"sem": []
-},
-"Q429039": {
-"c": [],
-"modo": "copa",
-"nome": "Roberto Carlos",
-"sem": [
-"foto borrada (37)",
-"rosto pequeno (21 px)",
-"sem rosto"
-]
-},
-"Q431255": {
-"c": [],
-"modo": "copa",
-"nome": "Bernard Genghini",
-"sem": []
-},
-"Q43252427": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Yuri Alberto",
-"sem": [
-"rosto pequeno (106 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (63 px)"
-]
 },
 "Q433193": {
 "c": [
@@ -9456,24 +4392,11 @@
 "nome": "Sandro Tonali",
 "sem": [
 "rosto incerto",
-"rosto pequeno (12 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (28 px)",
 "rosto pequeno (31 px)",
-"rosto pequeno (52 px)"
-]
-},
-"Q434354": {
-"c": [],
-"modo": "europa",
-"nome": "Alex Scott",
-"sem": [
-"cabeça inclinada (15°)",
-"rosto pequeno (40 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (80 px)",
-"rosto pequeno (82 px)"
+"rosto pequeno (58 px)",
+"rosto virado (0.24)",
+"rosto virado (0.38)",
+"rosto virado (0.39)"
 ]
 },
 "Q43666": {
@@ -9510,14 +4433,6 @@
 "modo": "copa",
 "nome": "Philipp Lahm",
 "sem": []
-},
-"Q437282": {
-"c": [],
-"modo": "libertadores",
-"nome": "Sebastián Battaglia",
-"sem": [
-"rosto pequeno (83 px)"
-]
 },
 "Q43729": {
 "c": [
@@ -9568,25 +4483,6 @@
 "nome": "Gerd Müller",
 "sem": []
 },
-"Q43913": {
-"c": [],
-"modo": "copa",
-"nome": "Arjen Robben",
-"sem": [
-"foto borrada (54)",
-"rosto pequeno (51 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (80 px)",
-"rosto pequeno (89 px)",
-"rosto pequeno (98 px)"
-]
-},
-"Q43926": {
-"c": [],
-"modo": "copa",
-"nome": "Andrea Pirlo",
-"sem": []
-},
 "Q439722": {
 "c": [
 {
@@ -9600,14 +4496,6 @@
 "modo": "copa",
 "nome": "Heung-min Son",
 "sem": []
-},
-"Q44073": {
-"c": [],
-"modo": "copa",
-"nome": "Bixente Lizarazu",
-"sem": [
-"rosto incerto"
-]
 },
 "Q44080929": {
 "c": [
@@ -9628,12 +4516,6 @@
 ],
 "modo": "europa",
 "nome": "Pedro Porro",
-"sem": []
-},
-"Q440945": {
-"c": [],
-"modo": "libertadores",
-"nome": "Júnior Baiano",
 "sem": []
 },
 "Q44194": {
@@ -9685,64 +4567,6 @@
 "nome": "Bastian Schweinsteiger",
 "sem": []
 },
-"Q44326": {
-"c": [],
-"modo": "copa",
-"nome": "Günter Netzer",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q443423": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rodolfo Rodríguez",
-"sem": []
-},
-"Q44395063": {
-"c": [],
-"modo": "europa",
-"nome": "Kaoru Mitoma",
-"sem": [
-"cabeça inclinada (18°)",
-"outra pessoa ao lado",
-"rosto pequeno (24 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q44398304": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kevin Viveros",
-"sem": []
-},
-"Q444293": {
-"c": [],
-"modo": "copa",
-"nome": "Tomáš Skuhravý",
-"sem": []
-},
-"Q44458": {
-"c": [],
-"modo": "copa",
-"nome": "Paul Breitner",
-"sem": [
-"rosto incerto",
-"rosto pequeno (104 px)",
-"rosto pequeno (105 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (37 px)"
-]
-},
-"Q44464": {
-"c": [],
-"modo": "copa",
-"nome": "Rudi Völler",
-"sem": []
-},
 "Q44470": {
 "c": [
 {
@@ -9785,16 +4609,6 @@
 "nome": "Wolfgang Overath",
 "sem": []
 },
-"Q446923": {
-"c": [],
-"modo": "copa",
-"nome": "Daniel Bertoni",
-"sem": [
-"rosto pequeno (55 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (65 px)"
-]
-},
 "Q44737396": {
 "c": [
 {
@@ -9809,19 +4623,6 @@
 "nome": "Marc Guéhi",
 "sem": []
 },
-"Q44820": {
-"c": [],
-"modo": "copa",
-"nome": "Hans-Georg Schwarzenbeck",
-"sem": [
-"rosto incerto",
-"rosto pequeno (25 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (67 px)"
-]
-},
 "Q448752": {
 "c": [
 {
@@ -9834,38 +4635,6 @@
 ],
 "modo": "copa",
 "nome": "Roberto Boninsegna",
-"sem": []
-},
-"Q44917": {
-"c": [],
-"modo": "copa",
-"nome": "Jürgen Grabowski",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (25 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q45179405": {
-"c": [],
-"modo": "europa",
-"nome": "Anthony Gordon",
-"sem": [
-"rosto pequeno (14 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (53 px)"
-]
-},
-"Q454934": {
-"c": [],
-"modo": "copa",
-"nome": "Amarildo",
 "sem": []
 },
 "Q455462": {
@@ -9882,20 +4651,6 @@
 "nome": "Antoine Griezmann",
 "sem": []
 },
-"Q455565": {
-"c": [],
-"modo": "copa",
-"nome": "Dirceu",
-"sem": [
-"rosto pequeno (43 px)"
-]
-},
-"Q45567": {
-"c": [],
-"modo": "copa",
-"nome": "Fernando Morientes",
-"sem": []
-},
 "Q45901": {
 "c": [
 {
@@ -9909,32 +4664,6 @@
 "modo": "copa",
 "nome": "Thierry Henry",
 "sem": []
-},
-"Q459830": {
-"c": [],
-"modo": "copa",
-"nome": "Steven Gerrard",
-"sem": [
-"rosto pequeno (38 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (47 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q461838": {
-"c": [],
-"modo": "copa",
-"nome": "Nery Pumpido",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (108 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (77 px)"
-]
 },
 "Q462230": {
 "c": [
@@ -9971,90 +4700,6 @@
 "nome": "Alfio Basile",
 "sem": []
 },
-"Q463460": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mauro Ramos",
-"sem": []
-},
-"Q46347": {
-"c": [],
-"modo": "copa",
-"nome": "Patrick Vieira",
-"sem": [
-"rosto pequeno (77 px)",
-"rosto pequeno (81 px)",
-"rosto virado (0.34)",
-"rosto virado (1.22)",
-"sem rosto"
-]
-},
-"Q463492": {
-"c": [],
-"modo": "copa",
-"nome": "René Houseman",
-"sem": [
-"cabeça inclinada (22°)",
-"rosto pequeno (39 px)",
-"rosto pequeno (83 px)",
-"rosto virado (0.63)"
-]
-},
-"Q464419": {
-"c": [],
-"modo": "copa",
-"nome": "Clodoaldo",
-"sem": []
-},
-"Q46502": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Sebastián Verón",
-"sem": [
-"rosto pequeno (50 px)",
-"rosto pequeno (52 px)",
-"rosto virado (0.40)"
-]
-},
-"Q465487": {
-"c": [],
-"modo": "libertadores",
-"nome": "Américo Gallego",
-"sem": [
-"rosto pequeno (49 px)",
-"rosto virado (0.41)"
-]
-},
-"Q46696898": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Francis Amuzu",
-"sem": []
-},
-"Q46741": {
-"c": [],
-"modo": "copa",
-"nome": "Leonardo",
-"sem": []
-},
-"Q467967": {
-"c": [],
-"modo": "libertadores",
-"nome": "Antonio Alzamendi",
-"sem": [
-"foto borrada (37)",
-"rosto pequeno (22 px)",
-"rosto pequeno (30 px)",
-"rosto pequeno (36 px)",
-"rosto virado (0.23)"
-]
-},
-"Q46896": {
-"c": [],
-"modo": "copa",
-"nome": "Zlatan Ibrahimović",
-"sem": []
-},
 "Q46951844": {
 "c": [
 {
@@ -10068,19 +4713,6 @@
 "modo": "europa",
 "nome": "Aurélien Tchouaméni",
 "sem": []
-},
-"Q47011424": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Juninho Capixaba",
-"sem": [
-"rosto pequeno (38 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (90 px)",
-"rosto pequeno (97 px)"
-]
 },
 "Q47075606": {
 "c": [
@@ -10104,25 +4736,25 @@
 "sem": []
 },
 "Q47170176": {
-"c": [],
+"c": [
+{
+"f": "Jules Kounde France v Senegal 16 June 2026-449 (cropped).jpg",
+"giro": 0.072,
+"nota": 92.3,
+"tam": 424,
+"y": 2026
+},
+{
+"f": "France v Morocco 9 July 2026-177.jpg",
+"giro": 0.151,
+"nota": 75.4,
+"tam": 293,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Jules Koundé",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (109 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (65 px)"
-]
-},
-"Q471743": {
-"c": [],
-"modo": "copa",
-"nome": "Obdulio Varela",
-"sem": [
-"sem rosto"
-]
+"sem": []
 },
 "Q472300": {
 "c": [
@@ -10136,32 +4768,6 @@
 ],
 "modo": "europa",
 "nome": "Marcel Sabitzer",
-"sem": []
-},
-"Q472740": {
-"c": [],
-"modo": "copa",
-"nome": "Maxime Bossis",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (91 px)"
-]
-},
-"Q47436345": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Benjamín Rollheiser",
-"sem": [
-"rosto incerto",
-"rosto pequeno (19 px)",
-"rosto pequeno (46 px)",
-"sem rosto"
-]
-},
-"Q47477260": {
-"c": [],
-"modo": "europa",
-"nome": "Luis Milla",
 "sem": []
 },
 "Q47491410": {
@@ -10178,91 +4784,6 @@
 "nome": "Pedro",
 "sem": []
 },
-"Q47495833": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Batista",
-"sem": []
-},
-"Q47516": {
-"c": [],
-"modo": "copa",
-"nome": "Pierre Littbarski",
-"sem": [
-"rosto pequeno (60 px)"
-]
-},
-"Q47526": {
-"c": [],
-"modo": "copa",
-"nome": "Zico",
-"sem": [
-"rosto pequeno (46 px)",
-"rosto pequeno (79 px)"
-]
-},
-"Q47537608": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Baralhas",
-"sem": [
-"rosto virado (1.63)"
-]
-},
-"Q4754058": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kanu",
-"sem": []
-},
-"Q47540889": {
-"c": [],
-"modo": "brasileirao",
-"nome": "André Luis",
-"sem": []
-},
-"Q47731": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raúl Vicente Amarilla",
-"sem": []
-},
-"Q47766": {
-"c": [],
-"modo": "libertadores",
-"nome": "Elivélton",
-"sem": []
-},
-"Q47778": {
-"c": [],
-"modo": "copa",
-"nome": "Gary Lineker",
-"sem": [
-"rosto pequeno (47 px)"
-]
-},
-"Q482931": {
-"c": [],
-"modo": "copa",
-"nome": "Ferenc Puskás",
-"sem": [
-"rosto incerto",
-"rosto pequeno (13 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (27 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (31 px)"
-]
-},
-"Q483027": {
-"c": [],
-"modo": "copa",
-"nome": "Paolo Maldini",
-"sem": [
-"rosto pequeno (59 px)",
-"rosto pequeno (94 px)"
-]
-},
 "Q483145": {
 "c": [
 {
@@ -10275,31 +4796,6 @@
 ],
 "modo": "copa",
 "nome": "Luís Figo",
-"sem": []
-},
-"Q483309": {
-"c": [],
-"modo": "copa",
-"nome": "Sergio Ramos",
-"sem": [
-"rosto pequeno (32 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (60 px)"
-]
-},
-"Q483577": {
-"c": [],
-"modo": "copa",
-"nome": "Rivaldo",
-"sem": []
-},
-"Q483583": {
-"c": [],
-"modo": "copa",
-"nome": "Alan Shearer",
 "sem": []
 },
 "Q483629": {
@@ -10337,38 +4833,6 @@
 "nome": "Luka Modrić",
 "sem": []
 },
-"Q483846": {
-"c": [],
-"modo": "copa",
-"nome": "Gonzalo Higuaín",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (13 px)",
-"rosto pequeno (27 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q484772": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Anderson",
-"sem": [
-"rosto pequeno (37 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (78 px)"
-]
-},
-"Q484909": {
-"c": [],
-"modo": "copa",
-"nome": "Clarence Seedorf",
-"sem": []
-},
 "Q485697": {
 "c": [
 {
@@ -10390,20 +4854,6 @@
 "nome": "Pepe",
 "sem": []
 },
-"Q487155": {
-"c": [],
-"modo": "copa",
-"nome": "Hugo Sánchez",
-"sem": [
-"rosto virado (0.29)"
-]
-},
-"Q487720": {
-"c": [],
-"modo": "copa",
-"nome": "Anatoliy Byshovets",
-"sem": []
-},
 "Q488139": {
 "c": [
 {
@@ -10416,25 +4866,6 @@
 ],
 "modo": "libertadores",
 "nome": "Everton",
-"sem": []
-},
-"Q48892": {
-"c": [],
-"modo": "copa",
-"nome": "Didier Drogba",
-"sem": [
-"foto borrada (23)",
-"outra pessoa ao lado",
-"rosto pequeno (49 px)",
-"rosto pequeno (53 px)",
-"rosto virado (0.23)",
-"rosto virado (0.25)"
-]
-},
-"Q489039": {
-"c": [],
-"modo": "copa",
-"nome": "Raphaël Varane",
 "sem": []
 },
 "Q49561427": {
@@ -10465,12 +4896,6 @@
 "nome": "Sergio Busquets",
 "sem": []
 },
-"Q4979117": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Rodrigues",
-"sem": []
-},
 "Q4979316": {
 "c": [
 {
@@ -10483,12 +4908,6 @@
 ],
 "modo": "europa",
 "nome": "Bruno Fernandes",
-"sem": []
-},
-"Q4979391": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Santos",
 "sem": []
 },
 "Q502898": {
@@ -10504,31 +4923,6 @@
 "modo": "europa",
 "nome": "Andrej Kramarić",
 "sem": []
-},
-"Q503171": {
-"c": [],
-"modo": "copa",
-"nome": "Jerzy Gorgoń",
-"sem": []
-},
-"Q503242": {
-"c": [],
-"modo": "libertadores",
-"nome": "Fabiano Eller",
-"sem": []
-},
-"Q503281": {
-"c": [],
-"modo": "copa",
-"nome": "Wim Jansen",
-"sem": [
-"rosto pequeno (100 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (32 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (52 px)"
-]
 },
 "Q503297": {
 "c": [
@@ -10558,19 +4952,6 @@
 "nome": "Carlos Sánchez",
 "sem": []
 },
-"Q50600": {
-"c": [],
-"modo": "copa",
-"nome": "Carlos Tevez",
-"sem": [
-"rosto pequeno (15 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (22 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (59 px)"
-]
-},
 "Q50603": {
 "c": [
 {
@@ -10583,24 +4964,6 @@
 ],
 "modo": "copa",
 "nome": "Ji-sung Park",
-"sem": []
-},
-"Q50622134": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Arthur Cabral",
-"sem": []
-},
-"Q507163": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Delgado",
-"sem": []
-},
-"Q507815": {
-"c": [],
-"modo": "libertadores",
-"nome": "Alex",
 "sem": []
 },
 "Q507890": {
@@ -10645,40 +5008,6 @@
 "nome": "Rayan Aït-Nouri",
 "sem": []
 },
-"Q508711": {
-"c": [],
-"modo": "copa",
-"nome": "Didier Deschamps",
-"sem": [
-"rosto pequeno (73 px)"
-]
-},
-"Q509165": {
-"c": [],
-"modo": "libertadores",
-"nome": "Guillermo Barros Schelotto",
-"sem": []
-},
-"Q509491": {
-"c": [],
-"modo": "libertadores",
-"nome": "Pepe",
-"sem": [
-"rosto pequeno (50 px)"
-]
-},
-"Q51060159": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Juan Felipe Aguirre",
-"sem": []
-},
-"Q5129312": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Claudinho",
-"sem": []
-},
 "Q51389133": {
 "c": [
 {
@@ -10701,17 +5030,18 @@
 "sem": []
 },
 "Q514427": {
-"c": [],
+"c": [
+{
+"f": "Brentford v Sunderland 05092026 (02).jpg",
+"giro": 0.13,
+"nota": 41.8,
+"tam": 232,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Granit Xhaka",
-"sem": [
-"cabeça inclinada (14°)",
-"rosto incerto",
-"rosto pequeno (100 px)",
-"rosto pequeno (101 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (44 px)"
-]
+"sem": []
 },
 "Q516417": {
 "c": [
@@ -10727,43 +5057,6 @@
 "nome": "Pedro Rocha",
 "sem": []
 },
-"Q516743": {
-"c": [],
-"modo": "libertadores",
-"nome": "Héctor Enrique",
-"sem": [
-"rosto pequeno (77 px)"
-]
-},
-"Q516805": {
-"c": [],
-"modo": "libertadores",
-"nome": "Claudio Borghi",
-"sem": [
-"rosto pequeno (106 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (72 px)",
-"rosto pequeno (81 px)",
-"rosto pequeno (96 px)"
-]
-},
-"Q522418": {
-"c": [],
-"modo": "brasileirao",
-"nome": "André Ramalho",
-"sem": [
-"rosto incerto"
-]
-},
-"Q52418817": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Emanuel Brítez",
-"sem": [
-"outra pessoa ao lado"
-]
-},
 "Q52427585": {
 "c": [
 {
@@ -10778,44 +5071,25 @@
 "nome": "Jean Lucas",
 "sem": []
 },
-"Q52876": {
-"c": [],
-"modo": "copa",
-"nome": "Javier Zanetti",
-"sem": [
-"rosto pequeno (52 px)"
-]
-},
-"Q529207": {
-"c": [],
-"modo": "copa",
-"nome": "Ronaldo",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (108 px)",
-"rosto pequeno (61 px)",
-"rosto virado (0.24)",
-"rosto virado (0.34)"
-]
-},
 "Q52990659": {
-"c": [],
+"c": [
+{
+"f": "Ghana Starting XI England v Ghana 23 June 2026-117.jpg",
+"giro": 0.052,
+"nota": 58.3,
+"tam": 179,
+"y": 2026
+},
+{
+"f": "Ghana Starting XI England v Ghana 23 June 2026-118.jpg",
+"giro": 0.057,
+"nota": 50.3,
+"tam": 167,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Antoine Semenyo",
-"sem": [
-"rosto incerto",
-"rosto pequeno (17 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q530286": {
-"c": [],
-"modo": "libertadores",
-"nome": "Richart Báez",
 "sem": []
 },
 "Q531080": {
@@ -10832,22 +5106,6 @@
 "nome": "Tinga",
 "sem": []
 },
-"Q531814": {
-"c": [],
-"modo": "copa",
-"nome": "Kaká",
-"sem": [
-"rosto pequeno (41 px)",
-"rosto pequeno (77 px)",
-"sem rosto"
-]
-},
-"Q532156": {
-"c": [],
-"modo": "copa",
-"nome": "Yordan Letchkov",
-"sem": []
-},
 "Q5340648": {
 "c": [
 {
@@ -10860,31 +5118,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Eduardo",
-"sem": []
-},
-"Q5340762": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Eduardo Sasha",
-"sem": [
-"rosto pequeno (16 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (29 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (43 px)"
-]
-},
-"Q535520": {
-"c": [],
-"modo": "libertadores",
-"nome": "Wilson Piazza",
-"sem": []
-},
-"Q5373286": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Emmanuel Martínez",
 "sem": []
 },
 "Q53952196": {
@@ -10901,19 +5134,6 @@
 "nome": "Jurriën Timber",
 "sem": []
 },
-"Q54094": {
-"c": [],
-"modo": "copa",
-"nome": "Sami Khedira",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (13 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (53 px)"
-]
-},
 "Q543368": {
 "c": [
 {
@@ -10927,58 +5147,6 @@
 "modo": "libertadores",
 "nome": "Fernando Morena",
 "sem": []
-},
-"Q5442074": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Felipinho",
-"sem": []
-},
-"Q547441": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jaime Pizarro",
-"sem": []
-},
-"Q548328": {
-"c": [],
-"modo": "libertadores",
-"nome": "Christian Bassedas",
-"sem": []
-},
-"Q5484508": {
-"c": [],
-"modo": "libertadores",
-"nome": "Franco Armani",
-"sem": [
-"rosto pequeno (12 px)",
-"rosto pequeno (17 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (56 px)",
-"rosto virado (0.45)",
-"rosto virado (0.46)"
-]
-},
-"Q55055451": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Renan Lodi",
-"sem": [
-"rosto pequeno (79 px)"
-]
-},
-"Q55081204": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alerrandro",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (53 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (66 px)"
-]
 },
 "Q551192": {
 "c": [
@@ -10994,14 +5162,6 @@
 "nome": "Alex Sandro",
 "sem": []
 },
-"Q552917": {
-"c": [],
-"modo": "libertadores",
-"nome": "Toninho Cerezo",
-"sem": [
-"sem rosto"
-]
-},
 "Q5550103": {
 "c": [
 {
@@ -11015,29 +5175,6 @@
 "modo": "europa",
 "nome": "Gerard Moreno",
 "sem": []
-},
-"Q555204": {
-"c": [],
-"modo": "copa",
-"nome": "Luis Cubilla",
-"sem": [
-"rosto pequeno (24 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q555391": {
-"c": [],
-"modo": "libertadores",
-"nome": "Danilo",
-"sem": [
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (54 px)",
-"rosto virado (0.33)"
-]
 },
 "Q55761514": {
 "c": [
@@ -11074,23 +5211,6 @@
 "nome": "Léo Ortiz",
 "sem": []
 },
-"Q558689": {
-"c": [],
-"modo": "copa",
-"nome": "Míchel",
-"sem": []
-},
-"Q559474": {
-"c": [],
-"modo": "libertadores",
-"nome": "Edu Dracena",
-"sem": [
-"rosto incerto",
-"rosto pequeno (12 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (23 px)"
-]
-},
 "Q55955918": {
 "c": [
 {
@@ -11126,51 +5246,6 @@
 "nome": "Christoph Baumgartner",
 "sem": []
 },
-"Q56065071": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Júnior Santos",
-"sem": []
-},
-"Q56070722": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Erick",
-"sem": []
-},
-"Q561087": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mauro Boselli",
-"sem": []
-},
-"Q5616198": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Guillermo Maripán",
-"sem": []
-},
-"Q56164119": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alan Franco",
-"sem": [
-"rosto virado (0.51)"
-]
-},
-"Q56183905": {
-"c": [],
-"modo": "europa",
-"nome": "Sven Botman",
-"sem": [
-"rosto pequeno (13 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (41 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (47 px)"
-]
-},
 "Q5621422": {
 "c": [
 {
@@ -11190,12 +5265,12 @@
 "modo": "europa",
 "nome": "Ryan Gravenberch",
 "sem": [
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (13 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (41 px)"
+"outra pessoa ao lado",
+"rosto pequeno (104 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (99 px)",
+"rosto virado (0.43)"
 ]
 },
 "Q56289593": {
@@ -11212,83 +5287,6 @@
 "nome": "Pedro Gonçalves",
 "sem": []
 },
-"Q563649": {
-"c": [],
-"modo": "libertadores",
-"nome": "Victor",
-"sem": [
-"rosto incerto",
-"rosto pequeno (24 px)",
-"rosto pequeno (49 px)"
-]
-},
-"Q56378908": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Santiago Sosa",
-"sem": []
-},
-"Q56424307": {
-"c": [],
-"modo": "europa",
-"nome": "Karim Adeyemi",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q56433997": {
-"c": [],
-"modo": "europa",
-"nome": "Edmond Tapsoba",
-"sem": [
-"rosto incerto",
-"rosto pequeno (33 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (48 px)"
-]
-},
-"Q56599873": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Angelo Preciado",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (25 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (94 px)"
-]
-},
-"Q56633268": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Henrique",
-"sem": [
-"sem rosto"
-]
-},
-"Q56635612": {
-"c": [],
-"modo": "europa",
-"nome": "Jonathan Burkardt",
-"sem": []
-},
-"Q56703599": {
-"c": [],
-"modo": "europa",
-"nome": "Daniel Muñoz",
-"sem": [
-"rosto pequeno (18 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (89 px)",
-"rosto virado (0.40)",
-"rosto virado (0.42)",
-"rosto virado (0.54)"
-]
-},
 "Q56788302": {
 "c": [
 {
@@ -11301,12 +5299,6 @@
 ],
 "modo": "europa",
 "nome": "Orkun Kökçü",
-"sem": []
-},
-"Q56826476": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Eric Ramires",
 "sem": []
 },
 "Q56868118": {
@@ -11330,12 +5322,6 @@
 "nome": "William Saliba",
 "sem": []
 },
-"Q56876908": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Kaio Jorge",
-"sem": []
-},
 "Q56877051": {
 "c": [
 {
@@ -11350,27 +5336,6 @@
 "nome": "Mohammed Kudus",
 "sem": []
 },
-"Q57079": {
-"c": [],
-"modo": "copa",
-"nome": "Jürgen Klinsmann",
-"sem": [
-"rosto pequeno (71 px)"
-]
-},
-"Q57293140": {
-"c": [],
-"modo": "libertadores",
-"nome": "Thiago Almada",
-"sem": [
-"rosto pequeno (29 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (62 px)",
-"rosto virado (0.26)",
-"rosto virado (0.31)",
-"rosto virado (0.39)"
-]
-},
 "Q57387537": {
 "c": [
 {
@@ -11383,28 +5348,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Álvaro Barreal",
-"sem": []
-},
-"Q57433": {
-"c": [],
-"modo": "copa",
-"nome": "Thomas Berthold",
-"sem": []
-},
-"Q577910": {
-"c": [],
-"modo": "libertadores",
-"nome": "Miguel Ángel Santoro",
-"sem": [
-"rosto pequeno (56 px)",
-"rosto pequeno (96 px)",
-"rosto virado (0.30)"
-]
-},
-"Q58011167": {
-"c": [],
-"modo": "europa",
-"nome": "Maximiliano Araújo",
 "sem": []
 },
 "Q58011469": {
@@ -11428,18 +5371,6 @@
 "nome": "Felipe Jonatan",
 "sem": []
 },
-"Q582521": {
-"c": [],
-"modo": "libertadores",
-"nome": "Claudio Bieler",
-"sem": []
-},
-"Q58303243": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Enzo Díaz",
-"sem": []
-},
 "Q58323172": {
 "c": [
 {
@@ -11460,25 +5391,6 @@
 "modo": "europa",
 "nome": "Bruno Guimarães",
 "sem": []
-},
-"Q58414178": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Ramon",
-"sem": []
-},
-"Q58447210": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Brazão",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto incerto",
-"rosto pequeno (14 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (52 px)"
-]
 },
 "Q58465451": {
 "c": [
@@ -11501,15 +5413,6 @@
 "nome": "Khéphren Thuram",
 "sem": []
 },
-"Q5883075": {
-"c": [],
-"modo": "libertadores",
-"nome": "Gonzalo Martínez",
-"sem": [
-"rosto pequeno (39 px)",
-"rosto virado (0.23)"
-]
-},
 "Q59114305": {
 "c": [
 {
@@ -11523,35 +5426,6 @@
 "modo": "brasileirao",
 "nome": "Alesson",
 "sem": []
-},
-"Q59205608": {
-"c": [],
-"modo": "europa",
-"nome": "Antony",
-"sem": [
-"rosto pequeno (67 px)"
-]
-},
-"Q59207116": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luan Cândido",
-"sem": [
-"rosto pequeno (54 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (62 px)",
-"rosto pequeno (95 px)"
-]
-},
-"Q59207905": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Igor Gomes",
-"sem": [
-"rosto pequeno (36 px)",
-"rosto virado (0.37)"
-]
 },
 "Q59209505": {
 "c": [
@@ -11573,19 +5447,6 @@
 "modo": "europa",
 "nome": "Jérémy Doku",
 "sem": []
-},
-"Q59255": {
-"c": [],
-"modo": "libertadores",
-"nome": "Sandro",
-"sem": [
-"rosto pequeno (100 px)",
-"rosto pequeno (103 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (62 px)"
-]
 },
 "Q59306386": {
 "c": [
@@ -11622,16 +5483,6 @@
 "nome": "Stiven Mendoza",
 "sem": []
 },
-"Q59359855": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Nicolás Acevedo",
-"sem": [
-"rosto pequeno (61 px)",
-"rosto pequeno (64 px)",
-"rosto virado (0.83)"
-]
-},
 "Q59381180": {
 "c": [
 {
@@ -11667,27 +5518,6 @@
 "nome": "Serge Gnabry",
 "sem": []
 },
-"Q5951550": {
-"c": [],
-"modo": "europa",
-"nome": "Juan Musso",
-"sem": [
-"não cabe cabeça e ombros",
-"rosto virado (0.28)"
-]
-},
-"Q59644108": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Johan Carbonero",
-"sem": []
-},
-"Q59784614": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Sebastián Gómez",
-"sem": []
-},
 "Q5981833": {
 "c": [
 {
@@ -11701,38 +5531,6 @@
 "modo": "libertadores",
 "nome": "Lucas Alario",
 "sem": []
-},
-"Q5981950": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Villalba",
-"sem": []
-},
-"Q59870": {
-"c": [],
-"modo": "libertadores",
-"nome": "Emerson Sheik",
-"sem": [
-"rosto pequeno (24 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (97 px)"
-]
-},
-"Q59914139": {
-"c": [],
-"modo": "europa",
-"nome": "Dejan Kulusevski",
-"sem": [
-"rosto incerto",
-"rosto pequeno (16 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (61 px)"
-]
 },
 "Q59938996": {
 "c": [
@@ -11753,18 +5551,6 @@
 ],
 "modo": "europa",
 "nome": "Eric García",
-"sem": []
-},
-"Q599675": {
-"c": [],
-"modo": "copa",
-"nome": "Nwankwo Kanu",
-"sem": []
-},
-"Q601752": {
-"c": [],
-"modo": "libertadores",
-"nome": "Jorge Wagner",
 "sem": []
 },
 "Q60286976": {
@@ -11802,18 +5588,6 @@
 "nome": "Karl-Heinz Schnellinger",
 "sem": []
 },
-"Q6053031": {
-"c": [],
-"modo": "libertadores",
-"nome": "Orlando Berrío",
-"sem": []
-},
-"Q605817": {
-"c": [],
-"modo": "copa",
-"nome": "Jay-Jay Okocha",
-"sem": []
-},
 "Q60621615": {
 "c": [
 {
@@ -11835,32 +5609,6 @@
 "nome": "Gonçalo Ramos",
 "sem": []
 },
-"Q60691": {
-"c": [],
-"modo": "copa",
-"nome": "Helmut Rahn",
-"sem": [
-"rosto pequeno (22 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (84 px)",
-"sem rosto"
-]
-},
-"Q608126": {
-"c": [],
-"modo": "copa",
-"nome": "Ladislao Mazurkiewicz",
-"sem": []
-},
-"Q60841935": {
-"c": [],
-"modo": "brasileirao",
-"nome": "José Enamorado",
-"sem": [
-"rosto virado (0.36)"
-]
-},
 "Q60842120": {
 "c": [
 {
@@ -11880,33 +5628,6 @@
 ],
 "modo": "brasileirao",
 "nome": "Gonzalo Plata",
-"sem": []
-},
-"Q60842145": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Menino",
-"sem": [
-"rosto pequeno (32 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (34 px)",
-"rosto virado (0.27)",
-"rosto virado (0.30)",
-"rosto virado (0.32)"
-]
-},
-"Q60842153": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Tetê",
-"sem": [
-"rosto pequeno (57 px)"
-]
-},
-"Q60842159": {
-"c": [],
-"modo": "europa",
-"nome": "Rodrigo Zalazar",
 "sem": []
 },
 "Q60889488": {
@@ -11930,44 +5651,6 @@
 "nome": "Felix Nmecha",
 "sem": []
 },
-"Q610064": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raúl Bernao",
-"sem": [
-"foto borrada (33)",
-"rosto pequeno (45 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (61 px)"
-]
-},
-"Q6101038": {
-"c": [],
-"modo": "libertadores",
-"nome": "Raúl Savoy",
-"sem": []
-},
-"Q6110670": {
-"c": [],
-"modo": "copa",
-"nome": "Rodrigo De Paul",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (60 px)",
-"rosto virado (0.31)",
-"rosto virado (0.42)",
-"rosto virado (0.44)",
-"rosto virado (0.49)"
-]
-},
-"Q612073": {
-"c": [],
-"modo": "libertadores",
-"nome": "Coutinho",
-"sem": [
-"sem rosto"
-]
-},
 "Q615": {
 "c": [
 {
@@ -11980,12 +5663,6 @@
 ],
 "modo": "europa",
 "nome": "Lionel Messi",
-"sem": []
-},
-"Q615168": {
-"c": [],
-"modo": "libertadores",
-"nome": "Aníbal Matellán",
 "sem": []
 },
 "Q615668": {
@@ -12001,22 +5678,6 @@
 "modo": "libertadores",
 "nome": "Rafael Cabral",
 "sem": []
-},
-"Q6158497": {
-"c": [],
-"modo": "libertadores",
-"nome": "Pierre",
-"sem": [
-"foto borrada (24)"
-]
-},
-"Q61596074": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Melo",
-"sem": [
-"rosto pequeno (42 px)"
-]
 },
 "Q61598452": {
 "c": [
@@ -12039,23 +5700,6 @@
 "nome": "Morgan Rogers",
 "sem": []
 },
-"Q61609728": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodrigo Garro",
-"sem": [
-"rosto virado (0.93)"
-]
-},
-"Q616664": {
-"c": [],
-"modo": "copa",
-"nome": "Casemiro",
-"sem": [
-"rosto virado (0.22)",
-"rosto virado (0.29)"
-]
-},
 "Q61744153": {
 "c": [
 {
@@ -12076,61 +5720,6 @@
 "modo": "europa",
 "nome": "Jakub Kiwior",
 "sem": []
-},
-"Q61745498": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Juan Pablo Freytes",
-"sem": [
-"rosto virado (0.25)"
-]
-},
-"Q61780902": {
-"c": [],
-"modo": "europa",
-"nome": "Khvicha Kvaratskhelia",
-"sem": [
-"rosto incerto",
-"rosto pequeno (13 px)",
-"rosto pequeno (14 px)",
-"rosto pequeno (15 px)",
-"rosto pequeno (16 px)",
-"rosto pequeno (18 px)"
-]
-},
-"Q6186603": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Jesse Lingard",
-"sem": [
-"rosto incerto"
-]
-},
-"Q61908191": {
-"c": [],
-"modo": "europa",
-"nome": "James Garner",
-"sem": [
-"rosto incerto",
-"rosto pequeno (58 px)",
-"sem rosto"
-]
-},
-"Q61940543": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Leonel Picco",
-"sem": []
-},
-"Q61995785": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Wagner Leonardo",
-"sem": [
-"rosto pequeno (31 px)",
-"rosto pequeno (37 px)",
-"rosto virado (0.60)"
-]
 },
 "Q62015814": {
 "c": [
@@ -12160,14 +5749,6 @@
 "nome": "Michael Olise",
 "sem": []
 },
-"Q624": {
-"c": [],
-"modo": "copa",
-"nome": "Alessandro Del Piero",
-"sem": [
-"rosto pequeno (59 px)"
-]
-},
 "Q62733": {
 "c": [
 {
@@ -12181,30 +5762,6 @@
 "modo": "libertadores",
 "nome": "Leandro Damião",
 "sem": []
-},
-"Q62786": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Hulk",
-"sem": []
-},
-"Q62806839": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodrigo Villagra",
-"sem": []
-},
-"Q62960177": {
-"c": [],
-"modo": "europa",
-"nome": "Eduardo Camavinga",
-"sem": [
-"rosto pequeno (31 px)",
-"rosto pequeno (36 px)",
-"rosto virado (0.43)",
-"rosto virado (0.54)",
-"rosto virado (0.73)"
-]
 },
 "Q6298063": {
 "c": [
@@ -12227,12 +5784,6 @@
 "nome": "João Cancelo",
 "sem": []
 },
-"Q63368196": {
-"c": [],
-"modo": "europa",
-"nome": "Vivian",
-"sem": []
-},
 "Q63384759": {
 "c": [
 {
@@ -12252,12 +5803,6 @@
 ],
 "modo": "europa",
 "nome": "Zubimendi",
-"sem": []
-},
-"Q63465029": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Carlos Terán",
 "sem": []
 },
 "Q63676": {
@@ -12287,15 +5832,6 @@
 "modo": "libertadores",
 "nome": "Nino",
 "sem": []
-},
-"Q64005114": {
-"c": [],
-"modo": "europa",
-"nome": "João Pedro",
-"sem": [
-"rosto incerto",
-"sem rosto"
-]
 },
 "Q64010197": {
 "c": [
@@ -12332,49 +5868,15 @@
 "nome": "Kouadio Manu Koné",
 "sem": []
 },
-"Q64167374": {
-"c": [],
-"modo": "brasileirao",
-"nome": "David Duarte",
-"sem": []
-},
 "Q64167417": {
 "c": [],
 "modo": "europa",
 "nome": "Marco Carnesecchi",
 "sem": [
-"rosto pequeno (73 px)",
-"rosto pequeno (94 px)",
-"rosto pequeno (95 px)",
-"rosto virado (0.31)"
-]
-},
-"Q6447402": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ignacio Fernández",
-"sem": [
-"rosto pequeno (64 px)",
-"rosto virado (0.40)"
-]
-},
-"Q64577950": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Hugo Souza",
-"sem": [
-"rosto pequeno (31 px)",
-"rosto pequeno (95 px)",
-"rosto virado (0.29)"
-]
-},
-"Q64606160": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Reinier",
-"sem": [
-"rosto pequeno (69 px)",
-"rosto virado (0.52)"
+"outra pessoa ao lado",
+"rosto virado (0.29)",
+"rosto virado (0.34)",
+"rosto virado (0.56)"
 ]
 },
 "Q64736321": {
@@ -12398,43 +5900,6 @@
 "nome": "Rayan Cherki",
 "sem": []
 },
-"Q64738587": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Cristian Olivera",
-"sem": []
-},
-"Q64743783": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Justino",
-"sem": []
-},
-"Q64746890": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Rodrigo Nestor",
-"sem": [
-"rosto pequeno (98 px)",
-"rosto virado (0.29)"
-]
-},
-"Q65029955": {
-"c": [],
-"modo": "europa",
-"nome": "Kaishū Sano",
-"sem": [
-"rosto pequeno (54 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (67 px)"
-]
-},
-"Q65030995": {
-"c": [],
-"modo": "libertadores",
-"nome": "Igor Jesus",
-"sem": []
-},
 "Q6509762": {
 "c": [
 {
@@ -12447,12 +5912,6 @@
 ],
 "modo": "europa",
 "nome": "Leandro Trossard",
-"sem": []
-},
-"Q65159565": {
-"c": [],
-"modo": "europa",
-"nome": "De Frutos",
 "sem": []
 },
 "Q65378670": {
@@ -12504,14 +5963,6 @@
 "nome": "Khellven",
 "sem": []
 },
-"Q65745176": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Reinaldo",
-"sem": [
-"rosto virado (0.58)"
-]
-},
 "Q65925174": {
 "c": [
 {
@@ -12540,15 +5991,6 @@
 "nome": "Benjamin Šeško",
 "sem": []
 },
-"Q659634": {
-"c": [],
-"modo": "copa",
-"nome": "Deco",
-"sem": [
-"rosto incerto",
-"rosto pequeno (49 px)"
-]
-},
 "Q66241169": {
 "c": [
 {
@@ -12562,32 +6004,6 @@
 "modo": "europa",
 "nome": "Jude Bellingham",
 "sem": []
-},
-"Q66372460": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Caio Paulista",
-"sem": [
-"outra pessoa ao lado"
-]
-},
-"Q664053": {
-"c": [],
-"modo": "libertadores",
-"nome": "Fernandão",
-"sem": [
-"rosto virado (0.25)"
-]
-},
-"Q66466886": {
-"c": [],
-"modo": "europa",
-"nome": "Sancet",
-"sem": [
-"rosto pequeno (9 px)",
-"rosto virado (0.30)",
-"sem rosto"
-]
 },
 "Q66606355": {
 "c": [
@@ -12610,19 +6026,6 @@
 "nome": "Pedri",
 "sem": []
 },
-"Q66678685": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Piton",
-"sem": [
-"rosto pequeno (108 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (42 px)",
-"rosto pequeno (98 px)",
-"rosto virado (0.48)",
-"rosto virado (0.55)"
-]
-},
 "Q66685601": {
 "c": [
 {
@@ -12644,19 +6047,6 @@
 "nome": "Bruno Fuchs",
 "sem": []
 },
-"Q667596": {
-"c": [],
-"modo": "europa",
-"nome": "Yann Sommer",
-"sem": [
-"rosto pequeno (105 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (78 px)"
-]
-},
 "Q66818509": {
 "c": [
 {
@@ -12677,74 +6067,6 @@
 "modo": "europa",
 "nome": "Vitinha",
 "sem": []
-},
-"Q66828825": {
-"c": [],
-"modo": "europa",
-"nome": "Jan Paul van Hecke",
-"sem": [
-"rosto incerto",
-"rosto pequeno (24 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (65 px)",
-"rosto virado (0.38)"
-]
-},
-"Q6696318": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Silva",
-"sem": [
-"rosto pequeno (51 px)"
-]
-},
-"Q67198835": {
-"c": [],
-"modo": "europa",
-"nome": "Jeremie Frimpong",
-"sem": [
-"sem rosto"
-]
-},
-"Q67222776": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Samuel Lino",
-"sem": [
-"rosto pequeno (55 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (68 px)",
-"rosto virado (0.23)"
-]
-},
-"Q673691": {
-"c": [],
-"modo": "europa",
-"nome": "Fabian Schär",
-"sem": [
-"rosto pequeno (15 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (44 px)",
-"rosto pequeno (53 px)",
-"rosto virado (0.30)"
-]
-},
-"Q677135": {
-"c": [],
-"modo": "libertadores",
-"nome": "Francisco Sá",
-"sem": []
-},
-"Q6771886": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marllon",
-"sem": [
-"rosto pequeno (43 px)",
-"rosto virado (0.52)"
-]
 },
 "Q6792066": {
 "c": [
@@ -12802,12 +6124,6 @@
 "nome": "Zbigniew Boniek",
 "sem": []
 },
-"Q68060": {
-"c": [],
-"modo": "copa",
-"nome": "Gianluigi Buffon",
-"sem": []
-},
 "Q68064": {
 "c": [
 {
@@ -12820,12 +6136,6 @@
 ],
 "modo": "copa",
 "nome": "Antonio Cabrini",
-"sem": []
-},
-"Q68224438": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Pec",
 "sem": []
 },
 "Q68607008": {
@@ -12891,43 +6201,6 @@
 "nome": "Ernst Ocwirk",
 "sem": []
 },
-"Q69812902": {
-"c": [],
-"modo": "europa",
-"nome": "Micky van de Ven",
-"sem": [
-"foto borrada (33)",
-"outra pessoa ao lado",
-"rosto pequeno (43 px)",
-"rosto pequeno (46 px)",
-"rosto virado (0.26)"
-]
-},
-"Q69982022": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Bruno Gomes",
-"sem": []
-},
-"Q701297": {
-"c": [],
-"modo": "europa",
-"nome": "Mateo Kovačić",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (53 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (67 px)",
-"rosto pequeno (69 px)",
-"rosto virado (0.32)"
-]
-},
-"Q704960": {
-"c": [],
-"modo": "libertadores",
-"nome": "Celso Ayala",
-"sem": []
-},
 "Q70550": {
 "c": [
 {
@@ -12942,44 +6215,6 @@
 "nome": "Per Mertesacker",
 "sem": []
 },
-"Q705585": {
-"c": [],
-"modo": "copa",
-"nome": "Mário Coluna",
-"sem": [
-"cabeça inclinada (16°)",
-"cabeça inclinada (19°)",
-"outra pessoa ao lado",
-"rosto pequeno (20 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (33 px)"
-]
-},
-"Q706715": {
-"c": [],
-"modo": "copa",
-"nome": "Hristo Bonev",
-"sem": [
-"rosto pequeno (87 px)",
-"rosto pequeno (90 px)"
-]
-},
-"Q710219": {
-"c": [],
-"modo": "libertadores",
-"nome": "Patricio Urrutia",
-"sem": []
-},
-"Q7121685": {
-"c": [],
-"modo": "libertadores",
-"nome": "Pablo Marí",
-"sem": [
-"rosto incerto",
-"rosto pequeno (34 px)",
-"sem rosto"
-]
-},
 "Q713886": {
 "c": [
 {
@@ -12993,94 +6228,6 @@
 "modo": "libertadores",
 "nome": "Giuliano",
 "sem": []
-},
-"Q714500": {
-"c": [],
-"modo": "copa",
-"nome": "Oscar",
-"sem": []
-},
-"Q71620133": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alexandro Bernabei",
-"sem": []
-},
-"Q7197034": {
-"c": [],
-"modo": "europa",
-"nome": "Piotr Zieliński",
-"sem": [
-"outra pessoa ao lado",
-"rosto incerto",
-"rosto pequeno (48 px)",
-"rosto pequeno (53 px)",
-"rosto virado (0.48)",
-"rosto virado (0.55)"
-]
-},
-"Q720014": {
-"c": [],
-"modo": "libertadores",
-"nome": "Leonel Álvarez",
-"sem": []
-},
-"Q721996": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ricardo Giusti",
-"sem": [
-"rosto pequeno (43 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (78 px)"
-]
-},
-"Q727926": {
-"c": [],
-"modo": "copa",
-"nome": "Władysław Żmuda",
-"sem": [
-"rosto virado (3.94)"
-]
-},
-"Q72904": {
-"c": [],
-"modo": "libertadores",
-"nome": "Luiz Adriano",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (22 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (47 px)"
-]
-},
-"Q7290431": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ramón Aguirre Suárez",
-"sem": []
-},
-"Q73018": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ralf",
-"sem": []
-},
-"Q73082": {
-"c": [],
-"modo": "libertadores",
-"nome": "Paulinho",
-"sem": [
-"rosto pequeno (24 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (54 px)"
-]
 },
 "Q73360": {
 "c": [
@@ -13145,22 +6292,6 @@
 "nome": "Willian",
 "sem": []
 },
-"Q736416": {
-"c": [],
-"modo": "libertadores",
-"nome": "Damián Manso",
-"sem": []
-},
-"Q736584": {
-"c": [],
-"modo": "libertadores",
-"nome": "Oscar Malbernat",
-"sem": [
-"rosto incerto",
-"rosto pequeno (46 px)",
-"rosto virado (0.49)"
-]
-},
 "Q74548": {
 "c": [
 {
@@ -13173,12 +6304,6 @@
 ],
 "modo": "europa",
 "nome": "Chris Wood",
-"sem": []
-},
-"Q755895": {
-"c": [],
-"modo": "libertadores",
-"nome": "Atilio Ancheta",
 "sem": []
 },
 "Q7599020": {
@@ -13207,30 +6332,6 @@
 ],
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
-"sem": []
-},
-"Q76822551": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Marcelo Rangel",
-"sem": []
-},
-"Q772710": {
-"c": [],
-"modo": "libertadores",
-"nome": "Cássio",
-"sem": []
-},
-"Q77896856": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Ferreirinha",
-"sem": []
-},
-"Q7800068": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Tiago Volpi",
 "sem": []
 },
 "Q781385": {
@@ -13267,18 +6368,6 @@
 "modo": "brasileirao",
 "nome": "Felipe Anderson",
 "sem": []
-},
-"Q795017": {
-"c": [],
-"modo": "europa",
-"nome": "Alessio Romagnoli",
-"sem": [
-"foto borrada (37)",
-"rosto pequeno (44 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (60 px)"
-]
 },
 "Q80314837": {
 "c": [
@@ -13329,14 +6418,6 @@
 "nome": "Miroslav Klose",
 "sem": []
 },
-"Q8078540": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Everson",
-"sem": [
-"rosto pequeno (24 px)"
-]
-},
 "Q80892": {
 "c": [
 {
@@ -13350,19 +6431,6 @@
 "modo": "europa",
 "nome": "Isco",
 "sem": []
-},
-"Q828203": {
-"c": [],
-"modo": "copa",
-"nome": "Berti Vogts",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (33 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (67 px)"
-]
 },
 "Q83006": {
 "c": [
@@ -13383,72 +6451,6 @@
 ],
 "modo": "copa",
 "nome": "David Villa",
-"sem": []
-},
-"Q83329": {
-"c": [],
-"modo": "copa",
-"nome": "Nílton Santos",
-"sem": [
-"rosto pequeno (52 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (63 px)"
-]
-},
-"Q83488": {
-"c": [],
-"modo": "copa",
-"nome": "Mesut Özil",
-"sem": []
-},
-"Q83632882": {
-"c": [],
-"modo": "europa",
-"nome": "Kiernan Dewsbury-Hall",
-"sem": [
-"rosto incerto",
-"rosto pequeno (101 px)",
-"rosto pequeno (103 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (65 px)"
-]
-},
-"Q83639138": {
-"c": [],
-"modo": "europa",
-"nome": "Igor Thiago",
-"sem": [
-"rosto incerto",
-"rosto pequeno (100 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (72 px)",
-"rosto pequeno (73 px)",
-"rosto pequeno (87 px)"
-]
-},
-"Q84314202": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo",
-"sem": []
-},
-"Q85713528": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Cristian Medina",
-"sem": []
-},
-"Q85872828": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Erick Noriega",
-"sem": []
-},
-"Q86588880": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Pedro Milans",
 "sem": []
 },
 "Q87268125": {
@@ -13493,31 +6495,6 @@
 "nome": "Willian Pacho",
 "sem": []
 },
-"Q891520": {
-"c": [],
-"modo": "europa",
-"nome": "Milan Škriniar",
-"sem": [
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (18 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (54 px)",
-"rosto pequeno (56 px)"
-]
-},
-"Q89425815": {
-"c": [],
-"modo": "europa",
-"nome": "Álvaro García",
-"sem": []
-},
-"Q905206": {
-"c": [],
-"modo": "libertadores",
-"nome": "Diego Tardelli",
-"sem": []
-},
 "Q918388": {
 "c": [
 {
@@ -13532,12 +6509,6 @@
 "nome": "Alberto Spencer",
 "sem": []
 },
-"Q919825": {
-"c": [],
-"modo": "libertadores",
-"nome": "Nelinho",
-"sem": []
-},
 "Q921324": {
 "c": [
 {
@@ -13550,126 +6521,6 @@
 ],
 "modo": "europa",
 "nome": "Grimaldo",
-"sem": []
-},
-"Q921404": {
-"c": [],
-"modo": "libertadores",
-"nome": "Enzo Trossero",
-"sem": [
-"rosto incerto",
-"rosto pequeno (32 px)",
-"rosto pequeno (77 px)",
-"rosto pequeno (86 px)",
-"rosto pequeno (89 px)",
-"rosto virado (0.49)"
-]
-},
-"Q923286": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rubén Galván",
-"sem": []
-},
-"Q923402": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Alan Patrick",
-"sem": [
-"rosto pequeno (19 px)",
-"rosto pequeno (48 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (64 px)",
-"rosto pequeno (76 px)"
-]
-},
-"Q926353": {
-"c": [],
-"modo": "libertadores",
-"nome": "Enzo Pérez",
-"sem": [
-"rosto pequeno (26 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (74 px)",
-"rosto pequeno (75 px)"
-]
-},
-"Q927507": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mozer",
-"sem": []
-},
-"Q928137": {
-"c": [],
-"modo": "libertadores",
-"nome": "Marcelo Ramos",
-"sem": []
-},
-"Q928184": {
-"c": [],
-"modo": "libertadores",
-"nome": "Mauro Galvão",
-"sem": []
-},
-"Q929023": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ronaldão",
-"sem": []
-},
-"Q932827": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Fagner",
-"sem": [
-"rosto pequeno (108 px)",
-"rosto pequeno (49 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (60 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (73 px)"
-]
-},
-"Q934402": {
-"c": [],
-"modo": "libertadores",
-"nome": "Humberto Maschio",
-"sem": [
-"rosto incerto",
-"rosto pequeno (37 px)",
-"rosto pequeno (51 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (57 px)"
-]
-},
-"Q936134": {
-"c": [],
-"modo": "libertadores",
-"nome": "Luis Fernando Herrera",
-"sem": []
-},
-"Q937809": {
-"c": [],
-"modo": "libertadores",
-"nome": "Roberto Mouzo",
-"sem": [
-"rosto pequeno (106 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (50 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (86 px)"
-]
-},
-"Q938447": {
-"c": [],
-"modo": "libertadores",
-"nome": "Gabriel Mendoza",
 "sem": []
 },
 "Q94699949": {
@@ -13691,33 +6542,6 @@
 ],
 "modo": "europa",
 "nome": "Florian Wirtz",
-"sem": []
-},
-"Q94731943": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Caio Alexandre",
-"sem": [
-"rosto virado (0.33)"
-]
-},
-"Q94949": {
-"c": [],
-"modo": "libertadores",
-"nome": "Norberto Alonso",
-"sem": [
-"foto borrada (19)",
-"foto borrada (36)",
-"rosto pequeno (49 px)",
-"rosto pequeno (65 px)",
-"rosto pequeno (72 px)",
-"rosto pequeno (79 px)"
-]
-},
-"Q960226": {
-"c": [],
-"modo": "libertadores",
-"nome": "Juan Carlos Henao",
 "sem": []
 },
 "Q96072055": {
@@ -13755,57 +6579,19 @@
 "nome": "Enzo Fernández",
 "sem": []
 },
-"Q9613708": {
-"c": [],
-"modo": "europa",
-"nome": "Anderson Talisca",
-"sem": [
-"rosto incerto",
-"rosto pequeno (10 px)",
-"rosto pequeno (23 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (25 px)",
-"rosto pequeno (9 px)"
-]
-},
-"Q96182871": {
-"c": [],
-"modo": "europa",
-"nome": "Christos Tzolis",
-"sem": [
-"rosto pequeno (16 px)",
-"rosto pequeno (19 px)",
-"rosto pequeno (66 px)",
-"rosto pequeno (73 px)",
-"rosto pequeno (75 px)",
-"rosto pequeno (83 px)"
-]
-},
-"Q96211488": {
-"c": [],
-"modo": "europa",
-"nome": "Matheus Nunes",
-"sem": [
-"rosto pequeno (19 px)",
-"rosto pequeno (20 px)",
-"rosto pequeno (21 px)",
-"rosto pequeno (24 px)",
-"rosto pequeno (52 px)",
-"rosto pequeno (64 px)"
-]
-},
 "Q96396963": {
-"c": [],
+"c": [
+{
+"f": "Tanner Tessmann USMNT v Portugal Mar 31 2026-203.jpg",
+"giro": 0.203,
+"nota": 38.4,
+"tam": 232,
+"y": 2026
+}
+],
 "modo": "europa",
 "nome": "Nuno Mendes",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (53 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (93 px)",
-"rosto virado (0.23)"
-]
+"sem": []
 },
 "Q964030": {
 "c": [
@@ -13819,12 +6605,6 @@
 ],
 "modo": "libertadores",
 "nome": "Leonardo Ponzio",
-"sem": []
-},
-"Q965316": {
-"c": [],
-"modo": "libertadores",
-"nome": "Rodrigo Mora",
 "sem": []
 },
 "Q96755": {
@@ -13841,12 +6621,6 @@
 "nome": "Antonio Rüdiger",
 "sem": []
 },
-"Q969550": {
-"c": [],
-"modo": "libertadores",
-"nome": "Agustín Balbuena",
-"sem": []
-},
 "Q969725": {
 "c": [
 {
@@ -13861,12 +6635,6 @@
 "nome": "Harry Kane",
 "sem": []
 },
-"Q97355375": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Bidu",
-"sem": []
-},
 "Q97404267": {
 "c": [
 {
@@ -13879,12 +6647,6 @@
 ],
 "modo": "europa",
 "nome": "Álex Baena",
-"sem": []
-},
-"Q97504370": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Taliari",
 "sem": []
 },
 "Q97608024": {
@@ -13907,34 +6669,6 @@
 "modo": "brasileirao",
 "nome": "Emiliano Martínez",
 "sem": []
-},
-"Q976595": {
-"c": [],
-"modo": "libertadores",
-"nome": "Waldemar Victorino",
-"sem": [
-"rosto pequeno (21 px)"
-]
-},
-"Q977165": {
-"c": [],
-"modo": "libertadores",
-"nome": "William Martínez",
-"sem": []
-},
-"Q977220": {
-"c": [],
-"modo": "libertadores",
-"nome": "Venancio Ramos",
-"sem": []
-},
-"Q979528": {
-"c": [],
-"modo": "libertadores",
-"nome": "Palhinha",
-"sem": [
-"outra pessoa ao lado"
-]
 },
 "Q97999586": {
 "c": [
@@ -13971,19 +6705,6 @@
 "nome": "Senne Lammens",
 "sem": []
 },
-"Q98270254": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Gabriel Pereira",
-"sem": [
-"cabeça inclinada (31°)",
-"rosto pequeno (49 px)",
-"rosto pequeno (53 px)",
-"rosto pequeno (56 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (62 px)"
-]
-},
 "Q984275": {
 "c": [
 {
@@ -14004,29 +6725,6 @@
 "modo": "libertadores",
 "nome": "Manga",
 "sem": []
-},
-"Q98649113": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Lucas Monzón",
-"sem": []
-},
-"Q98669392": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Guzmán Rodríguez",
-"sem": [
-"rosto virado (0.84)"
-]
-},
-"Q98682558": {
-"c": [],
-"modo": "europa",
-"nome": "Bart Verbruggen",
-"sem": [
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)"
-]
 },
 "Q98784065": {
 "c": [
@@ -14049,56 +6747,6 @@
 "nome": "Ismael Saibari",
 "sem": []
 },
-"Q98815671": {
-"c": [],
-"modo": "europa",
-"nome": "Pierre Kalulu",
-"sem": [
-"rosto incerto",
-"rosto pequeno (14 px)",
-"rosto pequeno (26 px)",
-"rosto pequeno (33 px)",
-"rosto pequeno (34 px)",
-"rosto pequeno (41 px)"
-]
-},
-"Q98940104": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Luciano Juba",
-"sem": []
-},
-"Q99096411": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Isidro Pitta",
-"sem": [
-"outra pessoa ao lado",
-"rosto pequeno (53 px)",
-"rosto pequeno (55 px)",
-"rosto pequeno (58 px)",
-"rosto pequeno (94 px)"
-]
-},
-"Q99228245": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Matheus Bahia",
-"sem": []
-},
-"Q99296828": {
-"c": [],
-"modo": "europa",
-"nome": "Mamadou Sangaré",
-"sem": [
-"rosto pequeno (105 px)",
-"rosto pequeno (109 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (57 px)",
-"rosto pequeno (70 px)",
-"rosto pequeno (78 px)"
-]
-},
 "Q99328435": {
 "c": [
 {
@@ -14120,31 +6768,6 @@
 "nome": "Amadou Onana",
 "sem": []
 },
-"Q99529077": {
-"c": [],
-"modo": "europa",
-"nome": "Giorgi Mamardashvili",
-"sem": [
-"cabeça inclinada (15°)",
-"rosto pequeno (107 px)",
-"rosto pequeno (63 px)",
-"rosto virado (0.36)",
-"rosto virado (0.64)"
-]
-},
-"Q99557093": {
-"c": [],
-"modo": "libertadores",
-"nome": "Danilo",
-"sem": [
-"rosto pequeno (10 px)",
-"rosto pequeno (31 px)",
-"rosto pequeno (36 px)",
-"rosto pequeno (37 px)",
-"rosto pequeno (67 px)",
-"rosto virado (0.24)"
-]
-},
 "Q99670930": {
 "c": [
 {
@@ -14159,22 +6782,10 @@
 "nome": "Bradley Barcola",
 "sem": []
 },
-"Q99673891": {
-"c": [],
-"modo": "brasileirao",
-"nome": "Thiago Borbas",
-"sem": []
-},
 "Q99760796": {
 "c": [],
 "modo": "europa",
 "nome": "Cole Palmer",
-"sem": []
-},
-"Q999718": {
-"c": [],
-"modo": "libertadores",
-"nome": "Ricardo Tavarelli",
 "sem": []
 }
 }
