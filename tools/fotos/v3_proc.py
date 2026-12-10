@@ -13,7 +13,7 @@ _det = None; _seg = None
 def rostos(img):
     """Lista de rostos [(x, y, w, h, olho_d, olho_e, nariz, boca_d, boca_e, conf)] em ordem de tamanho."""
     global _det
-    h, w = img.shape[:2]; k = min(1.0, 1600 / max(h, w))
+    h, w = img.shape[:2]; k = min(1.0, 2400 / max(h, w))
     im = cv2.resize(img, (int(w * k), int(h * k))) if k < 1 else img
     if _det is None: _det = cv2.FaceDetectorYN.create(YUNET, '', (320, 320), 0.7, 0.3, 50)
     _det.setInputSize((im.shape[1], im.shape[0]))

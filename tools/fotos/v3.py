@@ -8,6 +8,8 @@
 #       mais nova para a mais velha, baixa, confere o rosto e grava até 2 recortes por pessoa em tools/fotos/v3_cortes/
 #       (<QID>_<n>.webp, 640 px; transparente onde a foto não alcança) e a lista em tools/fotos/v3_busca.json.
 #       Retoma de onde parou. modos: europa,brasileirao,copa,libertadores (padrão: todos, nessa ordem).
+#   python tools/fotos/v3.py repesca [modos] (computador do Marcos) refaz quem ficou sem recorte, baixando o original
+#       quando o rosto sai pequeno na miniatura.
 #   python3 tools/fotos/v3.py fundo           (nuvem) tira o fundo dos recortes (BiRefNet-portrait), confere a máscara,
 #       grava img/fotos/<QID>.webp (384 px) e escolhidas.json, e monta folhas de revisão em cache/v3_revisao/.
 #       Quem fica sem foto boa perde a foto antiga (carta com camisa) e vai para v3_sem_foto.json.
@@ -116,6 +118,7 @@ def candidatas(R, d):
         for s in subs[:4]: fs += membros(R, s, 'file', 60)
     fs = [f for f in dict.fromkeys(fs) if f and not MAU.search(f)]
     meta = info(R, fs[:250])
+    if fs and not meta: return None                          # a Wikimedia não respondeu: tenta de novo depois
     lim0 = (d['nasc'] or d['ini'] - 28) + 16; lim1 = d['fim'] + 3 if d['lenda'] else 2100
     cand = []
     for f in fs[:250]:
@@ -127,9 +130,9 @@ def candidatas(R, d):
         cand.append((-(y or 0), -bool(BOM.search(f)), f, m))
     cand.sort(key=lambda c: c[:2])
     return [(f, m) for _, _, f, m in cand]
-def baixa_img(R, f, m):
+def baixa_img(R, f, m, original=False):
     import hashlib
-    if m['w'] <= 1600 and m.get('url'): url = m['url']
+    if (original or m['w'] <= 1600) and m.get('url'): url = m['url']
     else:
         n = f.replace(' ', '_'); h = hashlib.md5(n.encode()).hexdigest(); q = urllib.parse.quote(n)
         url = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/1280px-{q}' + ('.png' if n.lower().endswith(('.tif', '.tiff')) else '')
@@ -142,12 +145,17 @@ def busca(modos):
     print(f'{len(P)} pessoas, {len(fila)} para buscar', flush=True)
     for n, q in enumerate(fila):
         d = P[q]; achou = []; motivos = []; baixadas = 0
-        for f, m in candidatas(R, d):
-            if baixadas >= 10 or len(achou) >= 2: break
+        cs = candidatas(R, d)
+        if cs is None: print(n + 1, '/', len(fila), q, d['nome'], '· Wikimedia não respondeu, fica para a próxima', flush=True); continue
+        for f, m in cs:
+            if baixadas >= 14 or len(achou) >= 2: break
             if achou and (m['y'] or 0) < (achou[0]['y'] or 0): break   # só a foto mais nova que preste
             img = baixa_img(R, f, m); baixadas += 1
             if img is None: motivos.append('download falhou'); continue
             a = V.avalia(img)
+            if not a['ok'] and a['motivo'].startswith('rosto pequeno') and m['w'] > 1900:
+                img2 = baixa_img(R, f, m, original=True); baixadas += 1   # foto de jogo: no original o rosto é 3 a 4 vezes maior
+                if img2 is not None: img = img2; a = V.avalia(img)
             if not a['ok']: motivos.append(a['motivo']); continue
             e = V.enquadra(img, a)
             if e is None: motivos.append('não cabe cabeça e ombros'); continue
@@ -209,5 +217,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     modos = sys.argv[2].split(',') if len(sys.argv) > 2 else MODOS
     if cmd == 'busca': busca(modos)
+    elif cmd == 'repesca':  # refaz quem ficou sem recorte (com download do original quando o rosto sai pequeno)
+        B = jload(FB, {}); jsave({q: v for q, v in B.items() if v['c']}, FB); busca(modos)
     elif cmd == 'fundo': fundo()
     else: print(__doc__ or 'uso: v3.py busca [modos] | v3.py fundo')
