@@ -891,12 +891,12 @@ img.mlogo{object-fit:contain;background:#fff;border-radius:10px;padding:3px;box-
 .fc.prime{background:radial-gradient(ellipse at 76% 10%,rgba(255,246,214,.8) 0%,rgba(255,246,214,0) 40%),repeating-linear-gradient(120deg,rgba(255,236,180,.08) 0 2px,transparent 2px 8px),linear-gradient(165deg,#f3d58a 0%,#c18f2e 30%,#6e4612 62%,#2a1705 100%);box-shadow:0 20px 40px rgba(90,50,0,.55),0 0 0 2px #ffe7a6 inset,0 0 0 5px rgba(90,55,10,.6) inset;color:#fff3d4}
 .fc.prime .fc-pos{color:#ffe7a6;opacity:1}
 .fc.prime .fc-ovr,.fc.prime .fc-name{text-shadow:0 .4cqw 1.4cqw rgba(40,20,0,.6)}
-.fc-art{position:absolute;top:4cqw;right:0;width:76cqw;height:76cqw}
+.fc-art{position:absolute;top:4cqw;right:0;width:80cqw;height:80cqw}
 .fc-ph{width:100%;height:100%;object-fit:cover;display:block;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%);mask-image:linear-gradient(180deg,#000 72%,transparent 98%);filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
 /* lendas: foto com tom de época (filtro #retro no index.html) */
 img.retro{filter:url(#retro)}
 .fc-ph.retro{filter:url(#retro) drop-shadow(0 6px 10px rgba(0,0,0,.25))}
-.fc-art .jersey{display:none;position:absolute;left:8cqw;top:6cqw;width:58cqw;height:58cqw;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.fc-art .jersey{display:none;position:absolute;left:5cqw;top:5cqw;width:72cqw;height:72cqw;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
 .fc.noft .fc-art .jersey{display:block}
 .fc-left{position:absolute;left:4cqw;top:4cqw;width:21cqw;display:flex;flex-direction:column;align-items:center;gap:1.4cqw;text-align:center;z-index:1}
 .fc-ovr{font-family:Anton;font-size:19cqw;line-height:.92}
@@ -906,19 +906,19 @@ img.retro{filter:url(#retro)}
 .fc-left .flag{width:11cqw;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 2px 5px rgba(0,0,0,.3)}
 .fc-alt{font-size:3.6cqw;font-weight:800;line-height:1.35;opacity:.72;letter-spacing:.3px}
 .fc-ic{font-size:6cqw;line-height:1}
-.fc-id{position:absolute;left:4cqw;right:4cqw;top:80cqw;text-align:center}
+.fc-id{position:absolute;left:4cqw;right:4cqw;top:85cqw;text-align:center}
 .fc-name{font-family:Anton;font-size:10cqw;text-transform:uppercase;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.2px}
 .fc-club{font-size:4cqw;font-weight:700;opacity:.78;margin-top:1cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fc-club b{opacity:1}
-.fc-mid{position:absolute;left:5cqw;right:5cqw;top:98cqw;display:grid;grid-template-columns:1fr 1fr;gap:2cqw;padding-top:2.4cqw;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 25%,transparent);text-align:center}
+.fc-mid{position:absolute;left:5cqw;right:5cqw;top:104cqw;display:grid;grid-template-columns:1fr 1fr;gap:2cqw;padding-top:2.4cqw;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 25%,transparent);text-align:center}
 .fc-mid span{min-width:0;display:flex;flex-direction:column}
 .fc-mid i{font-style:normal;font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:2.9cqw;letter-spacing:.8px;text-transform:uppercase;opacity:.7}
 .fc-mid b{font-size:4.4cqw;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fc-stats{grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
 .fc-stats b{font-family:Anton;font-weight:400;font-size:6.6cqw;line-height:1.1}
-.fc-mid.scout{grid-template-columns:1fr}
+.fc-mid.scout:not(.fc-stats){grid-template-columns:1fr}
 .fc-mid.scout:not(.fc-stats) b{font-size:4cqw;white-space:normal}
-.fc-mid.scout::before{content:"🕵️";position:absolute;right:0;top:-3.4cqw;font-size:4.4cqw;line-height:1}
+.fc-mid.scout:not(.fc-stats)::before{content:"🕵️";position:absolute;right:0;top:-3.4cqw;font-size:4.4cqw;line-height:1}
 .fc-stats::before{content:none}
 /* ícones próprios (icones.js) */
 .ico{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -931,7 +931,7 @@ img.retro{filter:url(#retro)}
 .fc.icone .fc-left .fc-ic{color:#8a5a12}
 .fc.silver .fc-left .fc-ic,.fc.gold .fc-left .fc-ic,.fc.verde .fc-left .fc-ic,.fc.bronze .fc-left .fc-ic,.fc.ouro-esp .fc-left .fc-ic{color:inherit;opacity:.75}
 /* habilidade: patch bordado redondo, solto no pé da carta */
-.fc .pc-sp{position:absolute;left:4cqw;right:4cqw;bottom:3cqw;margin:0;max-width:none;padding:0;gap:3cqw;border:none;background:none;box-shadow:none}
+.fc .pc-sp{position:absolute;left:4cqw;right:4cqw;bottom:4.5cqw;margin:0;max-width:none;padding:0;gap:3cqw;border:none;background:none;box-shadow:none}
 .fc .pc-sp .sp-ic{position:relative;width:13cqw;height:13cqw;color:#fff;background:radial-gradient(circle at 40% 35%,color-mix(in srgb,var(--gold) 80%,#000),color-mix(in srgb,var(--gold) 45%,#000));box-shadow:0 0 0 .7cqw color-mix(in srgb,var(--gold) 70%,#fff),0 1cqw 2.5cqw rgba(0,0,0,.45)}
 .fc .pc-sp .sp-ic::after{content:"";position:absolute;inset:1.1cqw;border-radius:50%;border:.45cqw dashed rgba(255,255,255,.75)}
 .fc .pc-sp .sp-ic svg{width:55%;height:55%;filter:drop-shadow(0 .3cqw 0 rgba(0,0,0,.35))}
@@ -944,7 +944,7 @@ img.retro{filter:url(#retro)}
 .fc.icone .pc-sp{color:#3a2a10}
 .fc.icone .pc-sp .sp-ic{color:#fff8e6;background:radial-gradient(circle at 40% 35%,#c9974a,#7a5216);box-shadow:0 0 0 .7cqw #5e3e0e,0 1cqw 2.5cqw rgba(60,40,10,.35)}
 /* apelido: autógrafo entre aspas sobre a foto, em tinta metálica com um traço embaixo */
-.fc-apl{position:absolute;z-index:3;right:4cqw;top:59cqw;max-width:78cqw;transform:rotate(-7deg);transform-origin:right center;pointer-events:none;text-align:right;filter:drop-shadow(0 .5cqw 1.2cqw rgba(0,0,0,.55))}
+.fc-apl{position:absolute;z-index:3;right:4cqw;top:68cqw;max-width:78cqw;transform:rotate(-7deg);transform-origin:right center;pointer-events:none;text-align:right;filter:drop-shadow(0 .5cqw 1.2cqw rgba(0,0,0,.55))}
 .fc-apl span{display:block;white-space:nowrap;overflow:hidden;font:400 8.6cqw/1.15 'Permanent Marker',cursive;padding:0 .6cqw;
   background:linear-gradient(105deg,#fff 0%,#fff 30%,color-mix(in srgb,var(--gold) 55%,#fff) 45%,#fff 55%,color-mix(in srgb,var(--gold) 35%,#fff) 75%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:apl-brilho 6s ease-in-out infinite}
 .fc-apl .swash{display:block;margin:-.6cqw 0 0 auto;width:70%;height:2.4cqw;overflow:visible}
@@ -959,6 +959,14 @@ img.retro{filter:url(#retro)}
 @media (prefers-reduced-motion:reduce){.fc-apl span{animation:none}}
 @media (min-width:901px){ .lot-body{grid-template-columns:300px 1fr} }
 .fc-mid.one{grid-template-columns:1fr}
+/* escudo do clube: pequeno na coluna da esquerda e marca d'água grande no fundo */
+.fc-left .fc-crest{width:11cqw;height:11cqw;object-fit:contain;filter:drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.3))}
+.fc-wm{position:absolute;right:-14cqw;top:30cqw;width:86cqw;height:86cqw;object-fit:contain;opacity:.09;filter:grayscale(1) contrast(1.4);pointer-events:none;transform:rotate(-8deg)}
+.fc.elite .fc-wm,.fc.ouro-escuro .fc-wm,.fc.prime .fc-wm{opacity:.13;filter:grayscale(1) brightness(1.6)}
+/* sem habilidade, o clube vira um cachecol no rodapé (cores da camisa) */
+.fc-foot{position:absolute;left:5cqw;right:5cqw;bottom:6cqw;height:10cqw;display:flex;align-items:center;gap:3cqw}
+.fc-foot i{flex:1;height:3.2cqw;border-radius:1cqw;background:repeating-linear-gradient(90deg,var(--c1,currentColor) 0 3.2cqw,var(--c2,transparent) 3.2cqw 6.4cqw);box-shadow:0 0 0 .35cqw rgba(0,0,0,.25);opacity:.9}
+.fc-foot .fc-club{flex:none;max-width:62cqw;margin:0;font-family:'Saira Condensed',Anton,sans-serif;font-weight:800;font-size:6cqw;line-height:1;text-transform:uppercase;letter-spacing:.06em;opacity:.9}
 .fc.nosp .fc-art{width:82cqw;height:82cqw}
 .fc.nosp .fc-id{top:90cqw}
 .fc.nosp .fc-mid{top:110cqw}
