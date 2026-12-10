@@ -1,4 +1,17 @@
 {
+"Q112170256": {
+"c": [],
+"modo": "europa",
+"nome": "Désiré Doué",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (107 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (75 px)"
+]
+},
 "Q113551733": {
 "c": [
 {
@@ -41,6 +54,33 @@
 "nome": "Lamine Yamal",
 "sem": []
 },
+"Q118473161": {
+"c": [
+{
+"f": "Pau Cubarsi Argentina v Spain 19 July 2026-181 (cropped).jpg",
+"giro": 0.038,
+"nota": 86.8,
+"tam": 327,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Pau Cubarsí",
+"sem": []
+},
+"Q133903": {
+"c": [],
+"modo": "europa",
+"nome": "Virgil van Dijk",
+"sem": [
+"rosto incerto",
+"rosto pequeno (18 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (58 px)"
+]
+},
 "Q13865408": {
 "c": [
 {
@@ -53,6 +93,75 @@
 ],
 "modo": "europa",
 "nome": "Joshua Kimmich",
+"sem": []
+},
+"Q14640027": {
+"c": [
+{
+"f": "Jonathan Tah Ecuador v Germany 25 June 2026-116.jpg",
+"giro": 0.074,
+"nota": 91.9,
+"tam": 426,
+"y": 2026
+},
+{
+"f": "Jonathan Tah Ecuador v Germany 25 June 2026-242.jpg",
+"giro": 0.012,
+"nota": 62.5,
+"tam": 130,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Jonathan Tah",
+"sem": []
+},
+"Q17274709": {
+"c": [],
+"modo": "europa",
+"nome": "Mike Maignan",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto incerto",
+"rosto pequeno (28 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (67 px)"
+]
+},
+"Q18237361": {
+"c": [],
+"modo": "europa",
+"nome": "Alisson",
+"sem": [
+"rosto virado (0.46)"
+]
+},
+"Q18637930": {
+"c": [
+{
+"f": "Fabian Ruiz Argentina v Spain 19 July 2026-315 (cropped).jpg",
+"giro": 0.061,
+"nota": 93.5,
+"tam": 464,
+"y": 2026
+},
+{
+"f": "Fabian Ruiz Michael Olise France v Spain 7.24.26-210.jpg",
+"giro": 0.172,
+"nota": 52.4,
+"tam": 126,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Fabián Ruiz",
+"sem": []
+},
+"Q19509544": {
+"c": [],
+"modo": "europa",
+"nome": "Federico Valverde",
 "sem": []
 },
 "Q19665907": {
@@ -74,6 +183,59 @@
 ],
 "modo": "europa",
 "nome": "David Raya",
+"sem": []
+},
+"Q20090225": {
+"c": [],
+"modo": "europa",
+"nome": "Nicolò Barella",
+"sem": [
+"rosto incerto",
+"rosto pequeno (12 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (56 px)"
+]
+},
+"Q20204829": {
+"c": [],
+"modo": "europa",
+"nome": "Federico Dimarco",
+"sem": [
+"rosto pequeno (105 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (68 px)",
+"rosto pequeno (85 px)",
+"rosto pequeno (88 px)"
+]
+},
+"Q2058682": {
+"c": [],
+"modo": "europa",
+"nome": "Jan Oblak",
+"sem": [
+"rosto incerto",
+"rosto pequeno (102 px)",
+"rosto pequeno (17 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (38 px)"
+]
+},
+"Q20723878": {
+"c": [
+{
+"f": "Dayot Upamecano France v Senegal 16 June 2026-402 (cropped).jpg",
+"giro": 0.114,
+"nota": 87.4,
+"tam": 380,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Dayot Upamecano",
 "sem": []
 },
 "Q20830808": {
@@ -125,6 +287,48 @@
 "nome": "Rodri",
 "sem": []
 },
+"Q21484126": {
+"c": [
+{
+"f": "Lautaro Martinez Argentina v Spain 19 July 2026-049 (cropped).jpg",
+"giro": 0.18,
+"nota": 78.7,
+"tam": 381,
+"y": 2026
+},
+{
+"f": "Lautaro Martinez Argentina v Egypt 7 July 2026-041.jpg",
+"giro": 0.027,
+"nota": 94.5,
+"tam": 405,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Lautaro Martínez",
+"sem": []
+},
+"Q21621168": {
+"c": [
+{
+"f": "Ruben Dias Croatia v Portugal 2 July 2026-228 (cropped).jpg",
+"giro": 0.064,
+"nota": 93.8,
+"tam": 492,
+"y": 2026
+},
+{
+"f": "Ruben Dias Croatia v Portugal 2 July 2026-228.jpg",
+"giro": 0.091,
+"nota": 89.2,
+"tam": 385,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Rúben Dias",
+"sem": []
+},
 "Q21621995": {
 "c": [
 {
@@ -144,6 +348,27 @@
 ],
 "modo": "europa",
 "nome": "Kylian Mbappé",
+"sem": []
+},
+"Q22082505": {
+"c": [
+{
+"f": "Marc Cucurella France v Spain 7.24.26-149 (cropped).jpg",
+"giro": 0.049,
+"nota": 91.8,
+"tam": 370,
+"y": 2026
+},
+{
+"f": "Marc Cucurella France v Spain 7.24.26-203.jpg",
+"giro": 0.063,
+"nota": 62.2,
+"tam": 126,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Cucurella",
 "sem": []
 },
 "Q25175970": {
@@ -181,6 +406,19 @@
 "nome": "Achraf Hakimi",
 "sem": []
 },
+"Q28531111": {
+"c": [],
+"modo": "europa",
+"nome": "Luis Díaz",
+"sem": [
+"cabeça inclinada (23°)",
+"outra pessoa ao lado",
+"rosto pequeno (108 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (85 px)"
+]
+},
 "Q28861547": {
 "c": [],
 "modo": "europa",
@@ -217,6 +455,14 @@
 "nome": "Vini Jr.",
 "sem": []
 },
+"Q29624459": {
+"c": [],
+"modo": "europa",
+"nome": "Scott McTominay",
+"sem": [
+"rosto virado (0.31)"
+]
+},
 "Q30007142": {
 "c": [
 {
@@ -229,6 +475,48 @@
 ],
 "modo": "europa",
 "nome": "Declan Rice",
+"sem": []
+},
+"Q30134278": {
+"c": [
+{
+"f": "Dominik Szoboszlai 04012026 (1).jpg",
+"giro": 0.041,
+"nota": 56.2,
+"tam": 258,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Dominik Szoboszlai",
+"sem": []
+},
+"Q36184031": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–090.jpg",
+"giro": 0.144,
+"nota": 48.3,
+"tam": 283,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Gregor Kobel",
+"sem": []
+},
+"Q39230": {
+"c": [
+{
+"f": "Marquinhos Brazil V Morocco 13 June 2026-153 (cropped).jpg",
+"giro": 0.105,
+"nota": 87.6,
+"tam": 440,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Marquinhos",
 "sem": []
 },
 "Q4979316": {
@@ -266,6 +554,62 @@
 "nome": "William Saliba",
 "sem": []
 },
+"Q58323172": {
+"c": [
+{
+"f": "Bruno Guimaraes Brazil V Morocco 13 June 2026-78 (cropped).jpg",
+"giro": 0.149,
+"nota": 81.8,
+"tam": 406,
+"y": 2026
+},
+{
+"f": "Bruno Guimaraes Brazil V Morocco 13 June 2026-78.jpg",
+"giro": 0.168,
+"nota": 73.5,
+"tam": 328,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Bruno Guimarães",
+"sem": []
+},
+"Q59306386": {
+"c": [
+{
+"f": "Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg",
+"giro": 0.054,
+"nota": 93.8,
+"tam": 428,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Bukayo Saka",
+"sem": []
+},
+"Q59381180": {
+"c": [
+{
+"f": "Julian Alvarez Argentina v Spain 19 July 2026-052 (cropped).jpg",
+"giro": 0.049,
+"nota": 92.3,
+"tam": 475,
+"y": 2026
+},
+{
+"f": "Julian Alvarez Argentina v Spain 19 July 2026-173 (cropped).jpg",
+"giro": 0.007,
+"nota": 99.1,
+"tam": 427,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Julián Alvarez",
+"sem": []
+},
 "Q615": {
 "c": [
 {
@@ -292,6 +636,20 @@
 "rosto pequeno (16 px)",
 "rosto pequeno (18 px)"
 ]
+},
+"Q62015814": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–069.jpg",
+"giro": 0.067,
+"nota": 77.2,
+"tam": 337,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Nico Schlotterbeck",
+"sem": []
 },
 "Q62050484": {
 "c": [
@@ -377,6 +735,20 @@
 "nome": "Thibaut Courtois",
 "sem": []
 },
+"Q87715532": {
+"c": [
+{
+"f": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+"giro": 0.072,
+"nota": 92.4,
+"tam": 449,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Moisés Caicedo",
+"sem": []
+},
 "Q87767569": {
 "c": [
 {
@@ -389,6 +761,27 @@
 ],
 "modo": "europa",
 "nome": "Willian Pacho",
+"sem": []
+},
+"Q96072055": {
+"c": [
+{
+"f": "Jamal Musiala Ecuador v Germany 25 June 2026-174 (cropped).jpg",
+"giro": 0.101,
+"nota": 83.5,
+"tam": 424,
+"y": 2026
+},
+{
+"f": "Jamal Musiala Ecuador v Germany 25 June 2026-174.jpg",
+"giro": 0.045,
+"nota": 62.6,
+"tam": 167,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Jamal Musiala",
 "sem": []
 },
 "Q96396963": {
