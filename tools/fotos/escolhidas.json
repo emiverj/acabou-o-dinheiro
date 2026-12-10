@@ -36,10 +36,7 @@
 "f": "Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53553783237).jpg",
 "s": 51.8
 },
-"Q104414736": {
-"f": "Nico Williams Argentina v Spain 19 July 2026-196 (cropped).jpg",
-"s": 81.0
-},
+"Q104414736": null,
 "Q104454": null,
 "Q104762954": {
 "f": "Elliot Anderson England v Ghana 23 June 2026-059 (cropped).jpg",
@@ -55,16 +52,16 @@
 "s": 53.5
 },
 "Q105393903": null,
-"Q10547335": {
-"f": "John McGinn Scotland v Bolivia 6 June 2026-3.jpg",
-"s": 92.7
-},
+"Q10547335": null,
 "Q105487213": null,
-"Q105714192": null,
-"Q105956269": {
-"f": "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg",
-"s": 76.4
+"Q105681392": {
+"f": "Esapana-inglaterra-74 (48899354493).jpg",
+"s": 45.6,
+"v3": 1,
+"y": 2019
 },
+"Q105714192": null,
+"Q105956269": null,
 "Q105977735": null,
 "Q106144407": null,
 "Q106267810": null,
@@ -91,10 +88,12 @@
 "Q107598385": null,
 "Q107930811": null,
 "Q108010748": null,
+"Q108108918": null,
 "Q108111889": {
 "f": "Gavi France v Spain 7.24.26-275 (cropped).jpg",
 "s": 87.5
 },
+"Q108159340": null,
 "Q108294169": null,
 "Q108532924": null,
 "Q108910786": {
@@ -112,7 +111,9 @@
 },
 "Q110001765": {
 "f": "ÁlvaroCarreras.jpg",
-"s": 76.0
+"s": 42.4,
+"v3": 1,
+"y": 2024
 },
 "Q110053": {
 "f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–103 (cropped).jpg",
@@ -126,14 +127,8 @@
 "f": "Joan Garcia Argentina v Spain 19 July 2026-009.jpg",
 "s": 82.1
 },
-"Q110487162": {
-"f": "Lewis Hall 24052026 (2).jpg",
-"s": 63.2
-},
-"Q110874376": {
-"f": "Milot Kerkez (cropped).png",
-"s": 72.4
-},
+"Q110487162": null,
+"Q110874376": null,
 "Q110914598": {
 "f": "PABLO MAIA - Série A - SÃO PAULO 0 X 0 JUVENTUDE (cropped).jpg",
 "s": 56.8
@@ -148,16 +143,21 @@
 "s": 83.5
 },
 "Q111336539": {
-"f": "Nico Paz Argentina v Spain 19 July 2026-057.jpg",
-"s": 54.2
+"f": "Nico Paz Argentina v Spain 19 July 2026-028 (cropped).jpg",
+"s": 83.4,
+"v3": 1,
+"y": 2026
 },
-"Q111479885": {
-"f": "Abdukodir Khusanov (cropped).jpg",
-"s": 87.2
-},
+"Q111479885": null,
 "Q111536451": {
 "f": "Nicolás Fonseca (cropped).jpg",
 "s": 61.9
+},
+"Q111672750": {
+"f": "Giuliano Simeone Argentina v Spain 19 July 2026-021.jpg",
+"s": 69.1,
+"v3": 1,
+"y": 2026
 },
 "Q111913921": null,
 "Q111983266": null,
@@ -189,10 +189,7 @@
 "f": "Clemer.jpg",
 "s": 51.1
 },
-"Q113488911": {
-"f": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B06 (cropped).jpg",
-"s": 47.5
-},
+"Q113488911": null,
 "Q113551733": {
 "f": "Joao Neves Croatia v Portugal 2 July 2026-102 (cropped).jpg",
 "s": 96.9
@@ -203,7 +200,9 @@
 },
 "Q114703020": {
 "f": "Bukayo Saka England v Ghana 23 June 2026-057.jpg",
-"s": 83.8
+"s": 84.7,
+"v3": 1,
+"y": 2026
 },
 "Q114924158": null,
 "Q115162374": {
@@ -265,6 +264,12 @@
 "f": "Kevin Castaño, Colombia NT presidential send-off, Jun 2026.jpg",
 "s": 93.3
 },
+"Q117312887": {
+"f": "Fermín López (cropped).jpg",
+"s": 48.4,
+"v3": 1,
+"y": 2025
+},
 "Q1174368": null,
 "Q117451132": null,
 "Q117840813": null,
@@ -276,7 +281,9 @@
 "Q118593930": null,
 "Q118645253": {
 "f": "Nico O'Reilly England v Ghana 23 June 2026-043 (cropped).jpg",
-"s": 86.2
+"s": 84.1,
+"v3": 1,
+"y": 2026
 },
 "Q11948": {
 "f": "10. Tag der Legenden 2014 69.jpg",
@@ -301,7 +308,9 @@
 "Q120668096": null,
 "Q121068701": {
 "f": "Aleksandar Pavlovic Ecuador v Germany 25 June 2026-036.jpg",
-"s": 72.2
+"s": 92.9,
+"v3": 1,
+"y": 2026
 },
 "Q1220376": {
 "f": "Aguirre Al Rayyan.jpg",
@@ -312,7 +321,14 @@
 "s": 84.2
 },
 "Q122723624": null,
+"Q122789696": {
+"f": "Robin Roefs 05092026 (9).jpg",
+"s": 51.0,
+"v3": 1,
+"y": 2026
+},
 "Q123118": null,
+"Q123349034": null,
 "Q123353427": null,
 "Q123406992": null,
 "Q123488359": null,
@@ -413,12 +429,11 @@
 "Q1333795": null,
 "Q133698867": {
 "f": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
-"s": 92.9
+"s": 87.7,
+"v3": 1,
+"y": 2026
 },
-"Q133903": {
-"f": "20160604 AUT NED 8876 (cropped).jpg",
-"s": 100.0
-},
+"Q133903": null,
 "Q1341709": {
 "f": "DuduPalmeiras2018.jpg",
 "s": 59.3
@@ -522,7 +537,9 @@
 },
 "Q14327453": {
 "f": "Youri Tielemans USMNT v Belgium Mar 28 2026-20 (cropped).jpg",
-"s": 98.3
+"s": 87.2,
+"v3": 1,
+"y": 2026
 },
 "Q14584722": {
 "f": "Vitinho.jpg",
@@ -537,10 +554,13 @@
 "s": 90.4
 },
 "Q14755607": null,
-"Q150268": {
-"f": "David de Gea 2017.jpg",
-"s": 85.3
+"Q14831282": {
+"f": "Norway Italy - June 2025 B 05 (cropped).jpg",
+"s": 52.2,
+"v3": 1,
+"y": 2025
 },
+"Q150268": null,
 "Q151269": {
 "f": "Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg",
 "s": 88.2
@@ -632,10 +652,7 @@
 "jogo": 1,
 "s": 48.3
 },
-"Q16056053": {
-"f": "ManCity20240722-017 (cropped).jpg",
-"s": 100.0
-},
+"Q16056053": null,
 "Q161039": {
 "f": "JosueUCL.jpg",
 "s": 71.9
@@ -651,10 +668,7 @@
 "s": 76.3
 },
 "Q16147481": null,
-"Q16148978": {
-"f": "Marco Asensio 10 Fenerbahçe 20260805 (4) (cropped).JPG",
-"s": 79.2
-},
+"Q16148978": null,
 "Q161571": {
 "antes": "Javier Mascherano NE Revolution Inter Miami 7.9.25-040 (cropped).jpg",
 "era": 1,
@@ -668,10 +682,12 @@
 "f": "Eusebio en 1973.jpg",
 "s": 75.1
 },
+"Q16212492": null,
 "Q16236537": {
 "f": "Rui Silva USMNT v Portugal Mar 31 2026-14.jpg",
 "s": 81.2
 },
+"Q16236952": null,
 "Q16297591": {
 "f": "Fabian Balbuena France v Paraguay 4 July 2026-016.jpg",
 "s": 75.1
@@ -694,16 +710,14 @@
 "f": "NIG-ARG (13).jpg",
 "s": 77.7
 },
+"Q165772": null,
 "Q16595441": null,
 "Q166035": {
 "era": 1,
 "f": "Hidegkuti 1953 (cropped).jpg",
 "s": 76.4
 },
-"Q166317": {
-"f": "Матч «Динамо» - «Ювентус» 0-2. 20 октября 2020 года — 1153905 (cropped).jpg",
-"s": 54.8
-},
+"Q166317": null,
 "Q16665941": {
 "f": "Ngolo Kante 2016.jpg",
 "s": 50.0
@@ -718,10 +732,10 @@
 },
 "Q168540": null,
 "Q16902219": {
-"antes": "Martin Odegaard Morocco v Norway 7 June 2026-56 (cropped).jpg",
-"f": "Arsenal v Everton (1) (cropped).jpg",
-"jogo": 1,
-"s": 51.8
+"f": "Martin Odegaard France v Norway 26 June 26-014.jpg",
+"s": 82.9,
+"v3": 1,
+"y": 2026
 },
 "Q169098": {
 "era": 1,
@@ -729,8 +743,10 @@
 "s": 71.8
 },
 "Q16910257": {
-"f": "Patrik Schick 20180601 AUSCZE 3910 (cropped).jpg",
-"s": 90.6
+"f": "Schick 2020 RB Leipzig vs Tottenham.jpg",
+"s": 44.7,
+"v3": 1,
+"y": 2020
 },
 "Q16911636": null,
 "Q16911979": {
@@ -752,8 +768,10 @@
 "s": 69.0
 },
 "Q17074511": {
-"f": "Ederson Moraes 31 Fenerbahçe 20260805 (7) (cropped).JPG",
-"s": 61.8
+"f": "Ederson Brazil V Morocco 13 June 2026-14 (cropped).jpg",
+"s": 77.7,
+"v3": 1,
+"y": 2026
 },
 "Q17086753": null,
 "Q1709700": null,
@@ -804,7 +822,12 @@
 "s": 92.5
 },
 "Q1751471": null,
-"Q17517177": null,
+"Q17517177": {
+"f": "Rangers v Tottenham Hotspur (James Maddison).jpg",
+"s": 51.5,
+"v3": 1,
+"y": 2024
+},
 "Q17612631": {
 "f": "Mikel Merino France v Spain 7.24.26-241 (cropped).jpg",
 "s": 95.6
@@ -850,10 +873,7 @@
 "f": "Nicolas Otamendi Argentina v Egypt 7 July 2026-030.jpg",
 "s": 57.3
 },
-"Q18237361": {
-"f": "Alisson Becker Brazil V Morocco 13 June 2026-117 (cropped).jpg",
-"s": 67.0
-},
+"Q18237361": null,
 "Q18277749": {
 "f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0223 (cropped).jpg",
 "s": 65.6
@@ -1038,10 +1058,7 @@
 },
 "Q192965": null,
 "Q192974": null,
-"Q19345715": {
-"f": "Exequiel Palacios Argentina v Spain 19 July 2026-022.jpg",
-"s": 77.1
-},
+"Q19345715": null,
 "Q193625": {
 "f": "25th Laureus World Sports Awards - Red Carpet - Marcel Desailly - 240422 192752-3 (cropped).jpg",
 "s": 57.5
@@ -1068,6 +1085,7 @@
 "f": "05-05-2016 - Sevilla FC - FC Shakhtar Donetsk - 3-1 Éver Maximiliano David Banega.jpg",
 "s": 62.8
 },
+"Q19509544": null,
 "Q195426": {
 "f": "Evair 2013.jpg",
 "s": 53.8
@@ -1080,10 +1098,7 @@
 "f": "Dani Olmo France v Spain 7.24.26-176 (cropped).jpg",
 "s": 70.1
 },
-"Q196219": {
-"f": "Henrikh Mkhitaryan 2017.jpg",
-"s": 86.5
-},
+"Q196219": null,
 "Q19665907": {
 "f": "David Raya Argentina v Spain 19 July 2026-003 (cropped).jpg",
 "s": 96.5
@@ -1103,7 +1118,12 @@
 },
 "Q19882816": null,
 "Q1988696": null,
-"Q19898898": null,
+"Q19898898": {
+"f": "Frenkie De Jong (2025).png",
+"s": 57.2,
+"v3": 1,
+"y": 2025
+},
 "Q19903718": {
 "f": "Marcus Thuram France v Senegal 16 June 2026-261 (cropped).jpg",
 "s": 94.2
@@ -1213,7 +1233,12 @@
 "s": 80.9
 },
 "Q20719582": null,
-"Q20723878": null,
+"Q20723878": {
+"f": "Dayot Upamecano France v Senegal 16 June 2026-402 (cropped).jpg",
+"s": 87.4,
+"v3": 1,
+"y": 2026
+},
 "Q2073247": {
 "f": "Rodrigo Moledo.jpg",
 "s": 52.2
@@ -1241,13 +1266,23 @@
 "s": 81.8
 },
 "Q208104": null,
-"Q20830808": null,
+"Q20830808": {
+"f": "Norway Italy - June 2025 A 17 (cropped).jpg",
+"s": 71.2,
+"v3": 1,
+"y": 2025
+},
 "Q208436": {
 "era": 1,
 "f": "Martin palermo fkm08.jpg",
 "s": 64.5
 },
-"Q20851003": null,
+"Q20851003": {
+"f": "Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg",
+"s": 82.0,
+"v3": 1,
+"y": 2026
+},
 "Q2085243": null,
 "Q2087275": null,
 "Q2092409": null,
@@ -1282,17 +1317,31 @@
 "s": 50.4
 },
 "Q21020124": null,
+"Q21027331": null,
 "Q21030271": null,
+"Q21039587": {
+"f": "Fabrice Ondoa 2023 Africa Cup of Nations.jpg",
+"s": 56.8,
+"v3": 1,
+"y": 2024
+},
 "Q210453": {
 "f": "20180610 FIFA Friendly Match Austria vs. Brazil Thiago Silva 850 1582.jpg",
 "s": 64.2
 },
 "Q210616": null,
 "Q21066260": null,
-"Q21130285": null,
+"Q21130285": {
+"f": "Marcos Llorente Argentina v Spain 19 July 2026-011.jpg",
+"s": 84.5,
+"v3": 1,
+"y": 2026
+},
 "Q21195147": {
 "f": "Mikel Oyarzabal France v Spain 7.24.26-161 (cropped).jpg",
-"s": 96.2
+"s": 95.8,
+"v3": 1,
+"y": 2026
 },
 "Q212738": {
 "antes": "Geoff Hurst (2).jpg",
@@ -1371,7 +1420,9 @@
 "Q220746": null,
 "Q22082505": {
 "f": "Marc Cucurella France v Spain 7.24.26-149 (cropped).jpg",
-"s": 89.0
+"s": 91.8,
+"v3": 1,
+"y": 2026
 },
 "Q22082660": {
 "f": "Robert Arboleda - 16 de setembro de 2018.jpg",
@@ -1484,6 +1535,7 @@
 "f": "Dušan Vlahović 20261002 (1) (cropped).JPG",
 "s": 79.4
 },
+"Q23771427": null,
 "Q237964": {
 "f": "Predrag Mijatović 2007 b.jpg",
 "s": 87.4
@@ -1502,8 +1554,10 @@
 "s": 55.1
 },
 "Q23908113": {
-"f": "Unai Simon Argentina v Spain 19 July 2026-078 (cropped).jpg",
-"s": 89.6
+"f": "Unai Simon France v Spain 7.24.26-066.jpg",
+"s": 81.4,
+"v3": 1,
+"y": 2026
 },
 "Q2397321": null,
 "Q24006191": {
@@ -1512,8 +1566,10 @@
 },
 "Q24049261": null,
 "Q24084301": {
-"f": "DONYELL MALEN – 2023.08.12 (02).jpg",
-"s": 89.9
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–130.jpg",
+"s": 35.2,
+"v3": 1,
+"y": 2023
 },
 "Q2420778": null,
 "Q24231840": null,
@@ -1579,8 +1635,10 @@
 "s": 94.0
 },
 "Q25253293": {
-"f": "Victor-osimhen-nigeria-2024-3-4.jpg",
-"s": 97.0
+"f": "0K8A7975 (53451429413).jpg",
+"s": 69.2,
+"v3": 1,
+"y": 2024
 },
 "Q2525342": {
 "f": "LDU Quito-2015 (4).jpg",
@@ -1597,10 +1655,7 @@
 "s": 73.7
 },
 "Q257606": null,
-"Q2577379": {
-"f": "2022-04-20 Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin 1DX 8250 by Stepro (cropped).jpg",
-"s": 85.9
-},
+"Q2577379": null,
 "Q2579383": {
 "f": "Felipe Loureiro 2022.png",
 "s": 58.9
@@ -1722,12 +1777,7 @@
 "f": "Joey Veerman sc Heerenveen.png",
 "s": 56.7
 },
-"Q27569376": {
-"antes": "Trent Alexander-Arnold 2018 (cropped).jpg",
-"f": "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 36.jpg",
-"jogo": 1,
-"s": 53.7
-},
+"Q27569376": null,
 "Q276026": {
 "era": 1,
 "f": "Gigi Riva, Italia, 1968 (cropped).JPG",
@@ -1737,10 +1787,7 @@
 "f": "Koke 2019.jpg",
 "s": 65.8
 },
-"Q27663808": {
-"f": "Mattéo Guendouzi 6 Fenerbahçe 20260805 (8) (cropped).JPG",
-"s": 100.0
-},
+"Q27663808": null,
 "Q27694": {
 "f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148 (cropped).jpg",
 "s": 77.0
@@ -1766,7 +1813,12 @@
 "f": "Palestino - River Plate 20190424 06.jpg",
 "s": 89.4
 },
-"Q28065104": null,
+"Q28065104": {
+"f": "OmarMarmoush.png",
+"s": 53.8,
+"v3": 1,
+"y": 2024
+},
 "Q28113125": {
 "f": "08-05-2023 - Botafogo SP v Mirassol - Neto Moura (cropped).jpg",
 "s": 75.1
@@ -1785,16 +1837,17 @@
 },
 "Q28445512": {
 "f": "Eberechi Eze England v Ghana 23 June 2026-039.jpg",
-"s": 82.7
+"s": 80.2,
+"v3": 1,
+"y": 2026
 },
-"Q28531111": {
-"f": "FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 40 (Luiz Díaz).jpg",
-"s": 77.9
-},
+"Q28531111": null,
 "Q28531145": null,
 "Q28540571": {
 "f": "David Raum Ecuador v Germany 25 June 2026-117.jpg",
-"s": 87.9
+"s": 80.2,
+"v3": 1,
+"y": 2026
 },
 "Q28561068": {
 "f": "Norway Italy - June 2025 A 36 (cropped).jpg",
@@ -1804,26 +1857,19 @@
 "f": "Matías Viña.jpg",
 "s": 71.7
 },
+"Q28699707": null,
 "Q28717698": {
 "f": "Julian Ryerson Morocco v Norway 7 June 2026-200 (cropped).jpg",
-"s": 71.3
+"s": 94.6,
+"v3": 1,
+"y": 2026
 },
-"Q28736721": {
-"antes": "Luis Javier Suárez, Colombia NT presidential send-off, Jun 2026.jpg",
-"f": "Luis Javier Suárez Charris.jpg",
-"jogo": 1,
-"s": 60.8
-},
+"Q28736721": null,
 "Q28777389": {
 "f": "Artur at Timbers v Dynamo 1 November 2026 02.jpg",
 "s": 57.8
 },
-"Q28801927": {
-"antes": "Cody Gakpo Liverpool FC 20261103 (1) (cropped).JPG",
-"f": "Austria U-18 vs. Netherlands U-18 2017-03-23 (078).jpg",
-"jogo": 1,
-"s": 73.0
-},
+"Q28801927": null,
 "Q28861547": {
 "f": "Raphinha Brazil V Morocco 13 June 2026-133 (cropped).jpg",
 "s": 85.6
@@ -1833,17 +1879,19 @@
 "f": "Erling Braut Haaland Norway.jpg",
 "s": 54.2
 },
-"Q28968068": {
-"f": "Mattia Zaccagni 2021.jpg",
-"s": 65.7
+"Q28968068": null,
+"Q28971436": {
+"f": "Evan Ndicka Cote D'Ivoire v Ecuador 14 June 2026-19.jpg",
+"s": 75.8,
+"v3": 1,
+"y": 2026
 },
-"Q28973528": {
-"f": "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 15 (cropped).jpg",
-"s": 56.5
-},
+"Q28973528": null,
 "Q28973866": {
 "f": "Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg",
-"s": 91.9
+"s": 82.2,
+"v3": 1,
+"y": 2026
 },
 "Q29169290": null,
 "Q293267": null,
@@ -1886,10 +1934,7 @@
 "f": "Edmílson 2004.jpg",
 "s": 76.9
 },
-"Q29624459": {
-"f": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
-"s": 70.9
-},
+"Q29624459": null,
 "Q296276": {
 "era": 1,
 "f": "Silvio Piola (Pro Vercelli).jpg",
@@ -1929,10 +1974,7 @@
 "f": "1975–76 Juventus FC - Gaetano Scirea.jpg",
 "s": 57.9
 },
-"Q29962926": {
-"f": "Lens - Marseille (22-01-2022) 17.jpg",
-"s": 74.5
-},
+"Q29962926": null,
 "Q299693": {
 "antes": "Djalma Santos.jpg",
 "era": 1,
@@ -1969,7 +2011,12 @@
 "f": "Mauro junior-1772636704 (cropped).JPG",
 "s": 90.1
 },
-"Q30301454": null,
+"Q30301454": {
+"f": "Ibrahima Konate France v Senegal 16 June 2026-516 (cropped).jpg",
+"s": 96.1,
+"v3": 1,
+"y": 2026
+},
 "Q30301948": null,
 "Q3057275": null,
 "Q3065508": null,
@@ -2112,7 +2159,12 @@
 "f": "Valentin Kozmich Ivanov.jpg",
 "s": 48.1
 },
-"Q313316": null,
+"Q313316": {
+"f": "Romelu Lukaku Belgium v USA 6 July 2026-038.jpg",
+"s": 90.9,
+"v3": 1,
+"y": 2026
+},
 "Q313382": {
 "f": "John Rep.jpg",
 "s": 95.4
@@ -2202,8 +2254,10 @@
 "s": 98.5
 },
 "Q3275904": {
-"f": "Emiliano Martinez Argentina v Spain 19 July 2026-269.jpg",
-"s": 62.0
+"f": "Emiliano Martinez Argentina v Egypt 7 July 2026-093 (cropped).jpg",
+"s": 77.4,
+"v3": 1,
+"y": 2026
 },
 "Q328770": {
 "f": "KL-2018 (16) (cropped).jpg",
@@ -2397,12 +2451,7 @@
 "f": "Luís Antônio Corrêa da Costa (Müller) 01.jpg",
 "s": 79.6
 },
-"Q38245742": {
-"antes": "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg",
-"f": "Mile Svilar (cropped).jpeg",
-"jogo": 1,
-"s": 67.1
-},
+"Q38245742": null,
 "Q3830364": {
 "f": "Leonardo silva.jpg",
 "s": 80.6
@@ -2419,12 +2468,11 @@
 },
 "Q38693097": {
 "f": "Bremer Brazil V Morocco 13 June 2026-143 (cropped).jpg",
-"s": 92.3
+"s": 80.7,
+"v3": 1,
+"y": 2026
 },
-"Q39076401": {
-"f": "Reece James England v Ghana 23 June 2026-248 (cropped).jpg",
-"s": 75.7
-},
+"Q39076401": null,
 "Q39082971": null,
 "Q39230": {
 "f": "Marquinhos Brazil V Morocco 13 June 2026-153 (cropped).jpg",
@@ -2471,7 +2519,9 @@
 "Q4261": null,
 "Q42728914": {
 "f": "Rodrygo 2023 (cropped).jpg",
-"s": 71.1
+"s": 51.8,
+"v3": 1,
+"y": 2023
 },
 "Q42731": {
 "f": "Fernando Torres 2017.jpg",
@@ -2502,10 +2552,7 @@
 "jogo": 1,
 "s": 66.5
 },
-"Q43402334": {
-"f": "Norway Italy - June 2025 B 03.jpg",
-"s": 45.6
-},
+"Q43402334": null,
 "Q434354": null,
 "Q43666": {
 "f": "Thomas Müller 2022 (cropped).jpg",
@@ -2557,7 +2604,9 @@
 },
 "Q44297797": {
 "f": "Ferran Torres France v Spain 7.24.26-237 (cropped).jpg",
-"s": 86.7
+"s": 87.3,
+"v3": 1,
+"y": 2026
 },
 "Q44298": {
 "f": "Re-publica 23 - Tag 3 (52957826298) (cropped).jpg",
@@ -2604,10 +2653,7 @@
 "f": "2018-09-17 Eintracht Frankfurt Golf Open Jürgen Grabowski-8891 (cropped).jpg",
 "s": 80.0
 },
-"Q45179405": {
-"f": "Anthony Gordon England v Ghana 23 June 2026-017 (cropped).jpg",
-"s": 88.7
-},
+"Q45179405": null,
 "Q454934": {
 "f": "Amarildo en 1965 au Milan AC.jpg",
 "s": 82.5
@@ -2662,7 +2708,9 @@
 },
 "Q46951844": {
 "f": "Aurelien Tchouameni France v Senegal 16 June 2026-447 (cropped).jpg",
-"s": 87.3
+"s": 85.5,
+"v3": 1,
+"y": 2026
 },
 "Q47011424": {
 "f": "Série A1 Bragantino 1x0 Corinthians (52632089637).jpg",
@@ -2670,12 +2718,11 @@
 },
 "Q47075606": {
 "f": "Viktor Gyokeres France v Sweden 6.30.26-123 (cropped).jpg",
-"s": 88.7
+"s": 63.7,
+"v3": 1,
+"y": 2026
 },
-"Q47170176": {
-"f": "Jules Kounde France v Senegal 16 June 2026-449 (cropped).jpg",
-"s": 84.4
-},
+"Q47170176": null,
 "Q471743": {
 "f": "Obdulio varela uruguay.jpg",
 "s": 56.2
@@ -2754,7 +2801,12 @@
 "f": "Liver-RM (8) (Varane).jpg",
 "s": 78.1
 },
-"Q49561427": null,
+"Q49561427": {
+"f": "Bryan Mbeumo.jpg",
+"s": 39.1,
+"v3": 1,
+"y": 2019
+},
 "Q49704": {
 "f": "Sergio Busquets NYCFC Miami 24 Sep 2025-020 (cropped).jpg",
 "s": 93.8
@@ -2811,10 +2863,7 @@
 "Q508711": null,
 "Q509165": null,
 "Q51060159": null,
-"Q514427": {
-"f": "Granit Xhaka (cropped).jpg",
-"s": 78.8
-},
+"Q514427": null,
 "Q516417": {
 "antes": "Pedro Rocha c1966b.jpg",
 "f": "Pedro Rocha c1967.jpg",
@@ -2842,10 +2891,7 @@
 "jogo": 1,
 "s": 88.8
 },
-"Q52990659": {
-"f": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped2).jpg",
-"s": 62.2
-},
+"Q52990659": null,
 "Q530286": null,
 "Q531814": null,
 "Q532156": {
@@ -2862,10 +2908,7 @@
 "s": 71.2
 },
 "Q5373286": null,
-"Q53952196": {
-"f": "JURRIEN TIMBER.jpg",
-"s": 56.7
-},
+"Q53952196": null,
 "Q54094": {
 "f": "20180602 FIFA Friendly Match Austria vs. Germany Sami Khedira 850 0707.jpg",
 "s": 100.0
@@ -2901,7 +2944,12 @@
 "s": 67.9
 },
 "Q555391": null,
-"Q55761514": null,
+"Q55761514": {
+"f": "FC Admira Wacker Mödling vs. LASK Linz 2018-08-12 (046).jpg",
+"s": 34.8,
+"v3": 1,
+"y": 2018
+},
 "Q55816003": {
 "f": "Leo-Ortiz-Bragantino-Coritiba-jun-2022.jpg",
 "s": 70.0
@@ -2918,7 +2966,12 @@
 "f": "Deniz Undav Ecuador v Germany 25 June 2026-203.jpg",
 "s": 83.8
 },
-"Q55999670": null,
+"Q55999670": {
+"f": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2790.jpg",
+"s": 69.3,
+"v3": 1,
+"y": 2023
+},
 "Q56065071": null,
 "Q56070722": null,
 "Q561087": null,
@@ -2933,20 +2986,14 @@
 "jogo": 1,
 "s": 42.7
 },
-"Q56257870": {
-"f": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg",
-"s": 73.0
-},
+"Q56257870": null,
 "Q56289593": {
 "f": "Pedro Gonçalves USMNT v Portugal Mar 31 2026-7.jpg",
 "s": 94.2
 },
 "Q563649": null,
 "Q56378908": null,
-"Q56424307": {
-"f": "FC RB Salzburg gegen SK Sturm Graz (2022-03-13) 56 (cropped).jpg",
-"s": 71.9
-},
+"Q56424307": null,
 "Q56433997": null,
 "Q56599873": {
 "f": "Angelo Preciado Cote D'Ivoire v Ecuador 14 June 2026-31.jpg",
@@ -2954,13 +3001,12 @@
 },
 "Q56633268": null,
 "Q56635612": null,
-"Q56703599": {
-"f": "Daniel Muñoz, Colombia NT presidential send-off, Jun 2026.jpg",
-"s": 75.0
-},
+"Q56703599": null,
 "Q56788302": {
 "f": "Orkun Kökçü 20260121 (2) - cropped version.jpg",
-"s": 77.1
+"s": 77.1,
+"v3": 1,
+"y": 2026
 },
 "Q56826476": null,
 "Q56868118": {
@@ -3005,6 +3051,7 @@
 "s": 51.2
 },
 "Q58447210": null,
+"Q58465451": null,
 "Q5883075": null,
 "Q59205608": null,
 "Q59207116": null,
@@ -3014,7 +3061,9 @@
 },
 "Q59209505": {
 "f": "Jérémy Doku USMNT v Belgium Mar 28 2026-27 (cropped).jpg",
-"s": 81.1
+"s": 97.0,
+"v3": 1,
+"y": 2026
 },
 "Q59255": null,
 "Q59306386": {
@@ -3030,11 +3079,13 @@
 "f": "Julian Alvarez Argentina v Spain 19 July 2026-052 (cropped).jpg",
 "s": 96.0
 },
-"Q59490": null,
-"Q5951550": {
-"f": "Juan Musso Argentina v Spain 19 July 2026-261.jpg",
-"s": 81.3
+"Q59490": {
+"f": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3276 by Stepro.jpg",
+"s": 64.4,
+"v3": 1,
+"y": 2022
 },
+"Q5951550": null,
 "Q59644108": null,
 "Q59784614": null,
 "Q5981833": {
@@ -3099,7 +3150,9 @@
 "Q60842159": null,
 "Q60889488": {
 "f": "Felix Nmecha Ecuador v Germany 25 June 2026-150.jpg",
-"s": 83.7
+"s": 83.8,
+"v3": 1,
+"y": 2026
 },
 "Q610064": null,
 "Q6101038": {
@@ -3113,7 +3166,9 @@
 "Q612073": null,
 "Q615": {
 "f": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg",
-"s": 67.8
+"s": 91.2,
+"v3": 1,
+"y": 2026
 },
 "Q615168": null,
 "Q615668": {
@@ -3139,7 +3194,9 @@
 },
 "Q61744153": {
 "f": "1 Jakub Kiwior arsenal 2025 (cropped).jpg",
-"s": 65.2
+"s": 79.7,
+"v3": 1,
+"y": 2025
 },
 "Q61745498": {
 "f": "Juan Pablo Freytes Everton v Unión La Calera 20230716 01.jpg",
@@ -3184,9 +3241,12 @@
 "f": "João Cancelo USMNT v Portugal Mar 31 2026-30 (cropped).jpg",
 "s": 97.3
 },
+"Q63368196": null,
 "Q63384759": {
 "f": "Martin Zubimendi Argentina v Spain 19 July 2026-012.jpg",
-"s": 84.8
+"s": 91.9,
+"v3": 1,
+"y": 2026
 },
 "Q63465029": null,
 "Q63676": {
@@ -3202,12 +3262,14 @@
 "f": "FC Liefering versus WSG Wattens (24. Mai 2019) 04.jpg",
 "s": 81.2
 },
-"Q64029237": null,
-"Q64167374": null,
-"Q64167417": {
-"f": "Norway Italy - June 2025 A 19 (cropped).jpg",
-"s": 70.4
+"Q64029237": {
+"f": "Manu Kone France v Senegal 16 June 2026-406 (cropped).jpg",
+"s": 94.7,
+"v3": 1,
+"y": 2026
 },
+"Q64167374": null,
+"Q64167417": null,
 "Q6447402": {
 "f": "Emelec 0 River 1 (Ignacio Martín Fernández).jpg",
 "s": 80.8
@@ -3229,10 +3291,7 @@
 "s": 60.1
 },
 "Q65030995": null,
-"Q6509762": {
-"f": "Leandro Trossard 2022.jpg",
-"s": 58.2
-},
+"Q6509762": null,
 "Q65159565": null,
 "Q65378670": {
 "f": "Jhon Arias en Palmeiras - Copa Libertadores 2026.jpg",
@@ -3248,7 +3307,9 @@
 },
 "Q65950315": {
 "f": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28) 38 (cropped).jpg",
-"s": 78.4
+"s": 66.8,
+"v3": 1,
+"y": 2023
 },
 "Q659634": {
 "f": "Deco 21dec2006.jpg",
@@ -3417,7 +3478,9 @@
 },
 "Q7599020": {
 "f": "Stanislav Lobotka 2021.jpg",
-"s": 77.0
+"s": 31.8,
+"v3": 1,
+"y": 2021
 },
 "Q763465": {
 "f": "AUT vs. TUR 2016-03-29 (342).jpg",
@@ -3441,10 +3504,7 @@
 "f": "2016209185719 2016-07-27 Champions for Charity - Sven - 1D X - 0149 - DV3P4742 mod.jpg",
 "s": 95.2
 },
-"Q80892": {
-"f": "Liver-RM (5) (cropped 2).jpg",
-"s": 96.5
-},
+"Q80892": null,
 "Q828203": {
 "antes": "Berti Vogts 1 (cropped).JPG",
 "f": "Aanvoerder Vogts (Borussia MG) met de UEFA-cup, Bestanddeelnr 927-9405.jpg",
@@ -3464,10 +3524,7 @@
 "s": 99.2
 },
 "Q83632882": null,
-"Q83639138": {
-"f": "Igor Thiago Brazil V Morocco 13 June 2026-120 (cropped).jpg",
-"s": 84.8
-},
+"Q83639138": null,
 "Q84314202": null,
 "Q85713528": null,
 "Q85872828": null,
@@ -3496,8 +3553,10 @@
 "s": 62.5
 },
 "Q921324": {
-"f": "Alex Grimaldo Argentina v Spain 19 July 2026-314.jpg",
-"s": 80.8
+"f": "Alex Grimaldo France v Spain 7.24.26-005.jpg",
+"s": 95.6,
+"v3": 1,
+"y": 2026
 },
 "Q921404": {
 "f": "Trossero colon.jpg",
@@ -3551,7 +3610,9 @@
 },
 "Q96105248": {
 "f": "Enzo Fernandez Argentina v Spain 19 July 2026-050 (cropped).jpg",
-"s": 99.0
+"s": 91.4,
+"v3": 1,
+"y": 2026
 },
 "Q9613708": {
 "f": "Talisca 94 Fenerbahçe 20260805 (8) (cropped).JPG",
@@ -3597,7 +3658,12 @@
 "f": "Jorge Ferreira da Silva (Palhinha) 01.jpg",
 "s": 82.0
 },
-"Q97999586": null,
+"Q97999586": {
+"f": "1 Riccardo Calafiori 2026 (cropped).jpg",
+"s": 73.2,
+"v3": 1,
+"y": 2026
+},
 "Q98100512": {
 "f": "Senne Lammens USMNT v Belgium Mar 28 2026-98 (cropped).jpg",
 "s": 71.8
@@ -3610,8 +3676,10 @@
 "Q98649113": null,
 "Q98682558": null,
 "Q98784065": {
-"f": "Ismael Saibari Brazil V Morocco 13 June 2026-152.jpg",
-"s": 80.0
+"f": "Ismael Saibari France v Morocco 9 July 2026-040.jpg",
+"s": 58.2,
+"v3": 1,
+"y": 2026
 },
 "Q98815671": {
 "f": "PierreKalulu2022.jpg",
@@ -3637,10 +3705,7 @@
 "s": 97.7
 },
 "Q99673891": null,
-"Q99760796": {
-"f": "Cole Palmer 2025 FIFA Club World Cup Final.jpg",
-"s": 69.8
-},
+"Q99760796": null,
 "Q999718": null,
 "_era_Q102027": 1,
 "_era_Q10520": 1,
