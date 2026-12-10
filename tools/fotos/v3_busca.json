@@ -1948,6 +1948,17 @@
 "nome": "Kauã Moraes",
 "sem": []
 },
+"Q1363213": {
+"c": [],
+"modo": "libertadores",
+"nome": "Réver",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (64 px)"
+]
+},
 "Q13634114": {
 "c": [],
 "modo": "europa",
@@ -2477,6 +2488,17 @@
 "rosto pequeno (35 px)",
 "rosto pequeno (37 px)",
 "rosto pequeno (42 px)"
+]
+},
+"Q1573556": {
+"c": [],
+"modo": "libertadores",
+"nome": "Leandro Castán",
+"sem": [
+"rosto pequeno (30 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (57 px)"
 ]
 },
 "Q1573563": {
@@ -4035,6 +4057,12 @@
 "nome": "Federico Valverde",
 "sem": []
 },
+"Q195426": {
+"c": [],
+"modo": "libertadores",
+"nome": "Evair",
+"sem": []
+},
 "Q19559974": {
 "c": [],
 "modo": "brasileirao",
@@ -4547,6 +4575,18 @@
 "rosto pequeno (58 px)"
 ]
 },
+"Q2066580": {
+"c": [],
+"modo": "libertadores",
+"nome": "Iarley",
+"sem": []
+},
+"Q2070423": {
+"c": [],
+"modo": "libertadores",
+"nome": "Antônio Carlos",
+"sem": []
+},
 "Q207085": {
 "c": [],
 "modo": "copa",
@@ -4601,6 +4641,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Agustín Rossi",
+"sem": []
+},
+"Q207407": {
+"c": [
+{
+"f": "Elano blumer.jpg",
+"giro": 0.219,
+"nota": 64.3,
+"tam": 269,
+"y": 2009
+}
+],
+"modo": "libertadores",
+"nome": "Elano",
 "sem": []
 },
 "Q20745071": {
@@ -5671,6 +5725,12 @@
 "nome": "Nunes",
 "sem": []
 },
+"Q2457820": {
+"c": [],
+"modo": "libertadores",
+"nome": "Joffre Guerrón",
+"sem": []
+},
 "Q2460408": {
 "c": [],
 "modo": "libertadores",
@@ -5715,6 +5775,12 @@
 "rosto pequeno (57 px)",
 "rosto pequeno (61 px)"
 ]
+},
+"Q2469877": {
+"c": [],
+"modo": "libertadores",
+"nome": "Carlos Germano",
+"sem": []
 },
 "Q2470512": {
 "c": [],
@@ -6228,6 +6294,17 @@
 "modo": "copa",
 "nome": "Grzegorz Lato",
 "sem": []
+},
+"Q2722553": {
+"c": [],
+"modo": "libertadores",
+"nome": "Arouca",
+"sem": [
+"rosto pequeno (22 px)",
+"rosto pequeno (72 px)",
+"rosto pequeno (91 px)",
+"rosto virado (0.78)"
+]
 },
 "Q27310755": {
 "c": [
@@ -7484,6 +7561,12 @@
 "nome": "Marco Tardelli",
 "sem": []
 },
+"Q312687": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mineiro",
+"sem": []
+},
 "Q312772": {
 "c": [],
 "modo": "brasileirao",
@@ -7711,6 +7794,12 @@
 "rosto pequeno (58 px)",
 "rosto pequeno (67 px)"
 ]
+},
+"Q315831": {
+"c": [],
+"modo": "libertadores",
+"nome": "Roque Júnior",
+"sem": []
 },
 "Q315839": {
 "c": [
@@ -7971,6 +8060,12 @@
 "rosto virado (0.28)",
 "rosto virado (0.64)"
 ]
+},
+"Q350288": {
+"c": [],
+"modo": "libertadores",
+"nome": "Germán Burgos",
+"sem": []
 },
 "Q350493": {
 "c": [],
@@ -8264,6 +8359,19 @@
 "nome": "James Rodríguez",
 "sem": []
 },
+"Q369056": {
+"c": [],
+"modo": "libertadores",
+"nome": "Teófilo Gutiérrez",
+"sem": [
+"rosto pequeno (21 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (56 px)"
+]
+},
 "Q371557": {
 "c": [],
 "modo": "copa",
@@ -8334,6 +8442,12 @@
 "c": [],
 "modo": "libertadores",
 "nome": "Adílio",
+"sem": []
+},
+"Q380411": {
+"c": [],
+"modo": "libertadores",
+"nome": "Adílson Batista",
 "sem": []
 },
 "Q3810078": {
@@ -8750,6 +8864,14 @@
 "nome": "Philipp Lahm",
 "sem": []
 },
+"Q437282": {
+"c": [],
+"modo": "libertadores",
+"nome": "Sebastián Battaglia",
+"sem": [
+"rosto pequeno (83 px)"
+]
+},
 "Q43729": {
 "c": [
 {
@@ -8859,6 +8981,12 @@
 ],
 "modo": "europa",
 "nome": "Pedro Porro",
+"sem": []
+},
+"Q440945": {
+"c": [],
+"modo": "libertadores",
+"nome": "Júnior Baiano",
 "sem": []
 },
 "Q44194": {
@@ -9959,6 +10087,20 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q531080": {
+"c": [
+{
+"f": "Tinga2.jpg",
+"giro": 0.012,
+"nota": 96.6,
+"tam": 413,
+"y": 2006
+}
+],
+"modo": "libertadores",
+"nome": "Tinga",
+"sem": []
+},
 "Q531814": {
 "c": [],
 "modo": "copa",
@@ -10145,6 +10287,19 @@
 "rosto pequeno (24 px)",
 "rosto pequeno (43 px)",
 "rosto pequeno (49 px)"
+]
+},
+"Q555391": {
+"c": [],
+"modo": "libertadores",
+"nome": "Danilo",
+"sem": [
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (54 px)",
+"rosto virado (0.33)"
 ]
 },
 "Q55761514": {
@@ -10764,6 +10919,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Sebastián Gómez",
+"sem": []
+},
+"Q5981833": {
+"c": [
+{
+"f": "Lucas alario 2024.jpg",
+"giro": 0.065,
+"nota": 43.5,
+"tam": 162,
+"y": 2024
+}
+],
+"modo": "libertadores",
+"nome": "Lucas Alario",
 "sem": []
 },
 "Q5981950": {
@@ -11903,6 +12072,12 @@
 "rosto virado (0.32)"
 ]
 },
+"Q704960": {
+"c": [],
+"modo": "libertadores",
+"nome": "Celso Ayala",
+"sem": []
+},
 "Q70550": {
 "c": [
 {
@@ -11938,6 +12113,20 @@
 "rosto pequeno (87 px)",
 "rosto pequeno (90 px)"
 ]
+},
+"Q713886": {
+"c": [
+{
+"f": "Жулиано - 5529349765.jpg",
+"giro": 0.028,
+"nota": 51.3,
+"tam": 160,
+"y": 2011
+}
+],
+"modo": "libertadores",
+"nome": "Giuliano",
+"sem": []
 },
 "Q714500": {
 "c": [],
@@ -11977,6 +12166,12 @@
 "sem": [
 "rosto virado (3.94)"
 ]
+},
+"Q73018": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ralf",
+"sem": []
 },
 "Q73082": {
 "c": [],
@@ -12052,6 +12247,12 @@
 ],
 "modo": "copa",
 "nome": "Willian",
+"sem": []
+},
+"Q736416": {
+"c": [],
+"modo": "libertadores",
+"nome": "Damián Manso",
 "sem": []
 },
 "Q74548": {
@@ -12490,6 +12691,18 @@
 "nome": "Mozer",
 "sem": []
 },
+"Q928137": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Ramos",
+"sem": []
+},
+"Q928184": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mauro Galvão",
+"sem": []
+},
 "Q932827": {
 "c": [],
 "modo": "brasileirao",
@@ -12644,6 +12857,26 @@
 "rosto pequeno (93 px)",
 "rosto virado (0.23)"
 ]
+},
+"Q964030": {
+"c": [
+{
+"f": "Emelec 0 River 1 (Leonardo Ponzio).jpg",
+"giro": 0.178,
+"nota": 29.4,
+"tam": 140,
+"y": 2018
+}
+],
+"modo": "libertadores",
+"nome": "Leonardo Ponzio",
+"sem": []
+},
+"Q965316": {
+"c": [],
+"modo": "libertadores",
+"nome": "Rodrigo Mora",
+"sem": []
 },
 "Q96755": {
 "c": [
