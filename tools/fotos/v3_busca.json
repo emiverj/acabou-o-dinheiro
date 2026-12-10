@@ -30,6 +30,27 @@
 "nome": "Lucas Esquivel",
 "sem": []
 },
+"Q101230488": {
+"c": [
+{
+"f": "Breno-lopes-palmeiras-wikipedia-2021 (cropped).jpg",
+"giro": 0.124,
+"nota": 52.5,
+"tam": 230,
+"y": 2021
+},
+{
+"f": "Breno-lopes-palmeiras-wikipedia-2021.jpg",
+"giro": 0.084,
+"nota": 59.8,
+"tam": 233,
+"y": 2021
+}
+],
+"modo": "brasileirao",
+"nome": "Breno Lopes",
+"sem": []
+},
 "Q1033783": {
 "c": [
 {
@@ -126,6 +147,14 @@
 "nome": "John McGinn",
 "sem": []
 },
+"Q105487213": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gastón Benavídez",
+"sem": [
+"rosto pequeno (50 px)"
+]
+},
 "Q105681392": {
 "c": [
 {
@@ -152,6 +181,12 @@
 "rosto virado (0.59)",
 "sem rosto"
 ]
+},
+"Q105977735": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Martins",
+"sem": []
 },
 "Q106625792": {
 "c": [],
@@ -221,6 +256,12 @@
 "rosto incerto",
 "rosto virado (0.33)"
 ]
+},
+"Q108294169": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Joaquín Lavega",
+"sem": []
 },
 "Q108910786": {
 "c": [],
@@ -438,6 +479,12 @@
 "nome": "Giuliano",
 "sem": []
 },
+"Q111983266": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Victor Hugo",
+"sem": []
+},
 "Q112170256": {
 "c": [],
 "modo": "europa",
@@ -484,6 +531,17 @@
 "modo": "brasileirao",
 "nome": "Agustín Giay",
 "sem": []
+},
+"Q112877211": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alejo Veliz",
+"sem": [
+"rosto pequeno (77 px)",
+"rosto pequeno (81 px)",
+"rosto virado (0.60)",
+"rosto virado (0.63)"
+]
 },
 "Q112914550": {
 "c": [],
@@ -605,6 +663,20 @@
 "nome": "Cristiano Ronaldo",
 "sem": []
 },
+"Q116054089": {
+"c": [
+{
+"f": "Alan Minda Cote D'Ivoire v Ecuador 14 June 2026-186.jpg",
+"giro": 0.054,
+"nota": 73.2,
+"tam": 228,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Alan Minda",
+"sem": []
+},
 "Q116215934": {
 "c": [],
 "modo": "brasileirao",
@@ -617,6 +689,12 @@
 "rosto pequeno (48 px)",
 "rosto pequeno (99 px)"
 ]
+},
+"Q116223348": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Damián Bobadilla",
+"sem": []
 },
 "Q116753805": {
 "c": [
@@ -659,6 +737,12 @@
 "nome": "Fermín",
 "sem": []
 },
+"Q117451132": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Álvaro Montoro",
+"sem": []
+},
 "Q118473161": {
 "c": [
 {
@@ -698,6 +782,12 @@
 ],
 "modo": "europa",
 "nome": "Nico O'Reilly",
+"sem": []
+},
+"Q118903038": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Igor Formiga",
 "sem": []
 },
 "Q120334605": {
@@ -755,6 +845,12 @@
 "nome": "Nathaniel Brown",
 "sem": []
 },
+"Q122723624": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kevin Serna",
+"sem": []
+},
 "Q122789696": {
 "c": [
 {
@@ -773,6 +869,12 @@
 "c": [],
 "modo": "europa",
 "nome": "Victor Froholdt",
+"sem": []
+},
+"Q123353427": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Arcanjo",
 "sem": []
 },
 "Q123488359": {
@@ -1029,6 +1131,20 @@
 "nome": "Jonathan Tah",
 "sem": []
 },
+"Q14755607": {
+"c": [
+{
+"f": "Lucas-Evangelista-Palmeiras-Santos-mai26-2.jpg",
+"giro": 0.188,
+"nota": 59.6,
+"tam": 205,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Lucas Evangelista",
+"sem": []
+},
 "Q14831282": {
 "c": [
 {
@@ -1055,6 +1171,20 @@
 ],
 "modo": "europa",
 "nome": "De Gea",
+"sem": []
+},
+"Q15214940": {
+"c": [
+{
+"f": "Manchester United v Brentford, 2 May 2022 (27).jpg",
+"giro": 0.017,
+"nota": 62.1,
+"tam": 143,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Alex Telles",
 "sem": []
 },
 "Q15406583": {
@@ -1207,6 +1337,12 @@
 "rosto virado (0.70)"
 ]
 },
+"Q16229965": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Paulo Henrique",
+"sem": []
+},
 "Q16236537": {
 "c": [
 {
@@ -1233,6 +1369,27 @@
 "rosto pequeno (8 px)",
 "sem rosto"
 ]
+},
+"Q16298050": {
+"c": [
+{
+"f": "Brasileirão A- Corinthians 1 x 1 São Paulo FC - Jonathan Calleri (cropped).jpg",
+"giro": 0.172,
+"nota": 34.1,
+"tam": 212,
+"y": 2022
+},
+{
+"f": "Jonathan-Calleri-Sao-Paulo-Juventude-jun-2022 (cropped).jpg",
+"giro": 0.213,
+"nota": 56.6,
+"tam": 353,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Jonathan Calleri",
+"sem": []
 },
 "Q16302330": {
 "c": [],
@@ -1462,6 +1619,12 @@
 "sem": [
 "rosto virado (0.46)"
 ]
+},
+"Q18278581": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Natanael",
+"sem": []
 },
 "Q18600395": {
 "c": [],
@@ -1979,6 +2142,12 @@
 "nome": "Ousmane Dembélé",
 "sem": []
 },
+"Q20872721": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alexander Barboza",
+"sem": []
+},
 "Q20994118": {
 "c": [
 {
@@ -2220,6 +2389,19 @@
 "nome": "Christian Pulisic",
 "sem": []
 },
+"Q22703917": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Veríssimo",
+"sem": [
+"rosto pequeno (24 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (49 px)"
+]
+},
 "Q22951255": {
 "c": [],
 "modo": "europa",
@@ -2319,6 +2501,27 @@
 ],
 "modo": "europa",
 "nome": "Hans Vanaken",
+"sem": []
+},
+"Q23638974": {
+"c": [
+{
+"f": "Ayrton Lucas 2019 (2).jpg",
+"giro": 0.11,
+"nota": 45.1,
+"tam": 227,
+"y": 2019
+},
+{
+"f": "SPA SOCHI2019 (3).jpg",
+"giro": 0.189,
+"nota": 30.4,
+"tam": 162,
+"y": 2019
+}
+],
+"modo": "brasileirao",
+"nome": "Ayrton Lucas",
 "sem": []
 },
 "Q23759917": {
@@ -2547,6 +2750,20 @@
 ],
 "modo": "europa",
 "nome": "Iago Aspas",
+"sem": []
+},
+"Q26838145": {
+"c": [
+{
+"f": "Luis Sinisterra.png",
+"giro": 0.184,
+"nota": 41.8,
+"tam": 242,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Luis Sinisterra",
 "sem": []
 },
 "Q26838705": {
@@ -3215,6 +3432,20 @@
 "nome": "Lucas Paquetá",
 "sem": []
 },
+"Q30123152": {
+"c": [
+{
+"f": "Emerson-epic-access-02.webp",
+"giro": 0.036,
+"nota": 50.5,
+"tam": 220,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Emerson Royal",
+"sem": []
+},
 "Q30134278": {
 "c": [
 {
@@ -3400,6 +3631,19 @@
 "nome": "Joaquín Piquerez",
 "sem": []
 },
+"Q3538173": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Romero",
+"sem": [
+"rosto pequeno (35 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (59 px)",
+"rosto virado (0.71)"
+]
+},
 "Q35694605": {
 "c": [
 {
@@ -3581,6 +3825,12 @@
 ],
 "modo": "europa",
 "nome": "Omar Alderete",
+"sem": []
+},
+"Q42126337": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Facundo Colidio",
 "sem": []
 },
 "Q4241246": {
@@ -4127,6 +4377,20 @@
 "nome": "Christoph Baumgartner",
 "sem": []
 },
+"Q56070722": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Erick",
+"sem": []
+},
+"Q56164119": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alan Franco",
+"sem": [
+"rosto virado (0.51)"
+]
+},
 "Q56183905": {
 "c": [],
 "modo": "europa",
@@ -4186,6 +4450,14 @@
 "rosto pequeno (36 px)",
 "rosto pequeno (38 px)",
 "rosto pequeno (48 px)"
+]
+},
+"Q56633268": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Henrique",
+"sem": [
+"sem rosto"
 ]
 },
 "Q56635612": {
@@ -4260,6 +4532,20 @@
 ],
 "modo": "europa",
 "nome": "Mohammed Kudus",
+"sem": []
+},
+"Q57387537": {
+"c": [
+{
+"f": "Álvaro Barreal.jpg",
+"giro": 0.015,
+"nota": 53.5,
+"tam": 231,
+"y": 2023
+}
+],
+"modo": "brasileirao",
+"nome": "Álvaro Barreal",
 "sem": []
 },
 "Q58011167": {
@@ -4593,6 +4879,14 @@
 "nome": "Jakub Kiwior",
 "sem": []
 },
+"Q61745498": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Juan Pablo Freytes",
+"sem": [
+"rosto virado (0.25)"
+]
+},
 "Q61780902": {
 "c": [],
 "modo": "europa",
@@ -4790,6 +5084,12 @@
 "nome": "Rayan Cherki",
 "sem": []
 },
+"Q64738587": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Cristian Olivera",
+"sem": []
+},
 "Q64746890": {
 "c": [],
 "modo": "brasileirao",
@@ -4841,6 +5141,20 @@
 ],
 "modo": "brasileirao",
 "nome": "Jhon Arias",
+"sem": []
+},
+"Q65718617": {
+"c": [
+{
+"f": "Khellven-palmeiras-sport-ago-25-3 (cropped).jpg",
+"giro": 0.028,
+"nota": 58.2,
+"tam": 255,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Khellven",
 "sem": []
 },
 "Q65925174": {
@@ -5237,6 +5551,18 @@
 "rosto pequeno (87 px)"
 ]
 },
+"Q85713528": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Cristian Medina",
+"sem": []
+},
+"Q85872828": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Erick Noriega",
+"sem": []
+},
 "Q87268125": {
 "c": [
 {
@@ -5311,6 +5637,19 @@
 "modo": "europa",
 "nome": "Grimaldo",
 "sem": []
+},
+"Q923402": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alan Patrick",
+"sem": [
+"rosto pequeno (19 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (64 px)",
+"rosto pequeno (76 px)"
+]
 },
 "Q94699949": {
 "c": [
