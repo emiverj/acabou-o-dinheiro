@@ -80,6 +80,16 @@
 "outra pessoa ao lado"
 ]
 },
+"Q108159340": {
+"c": [],
+"modo": "europa",
+"nome": "Arda Güler",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto virado (0.33)"
+]
+},
 "Q110258306": {
 "c": [
 {
@@ -302,6 +312,26 @@
 "nome": "Aleksandar Pavlović",
 "sem": []
 },
+"Q123349034": {
+"c": [],
+"modo": "europa",
+"nome": "Victor Froholdt",
+"sem": []
+},
+"Q129109": {
+"c": [
+{
+"f": "Matthias Ginter 2019.jpg",
+"giro": 0.053,
+"nota": 94.5,
+"tam": 444,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Matthias Ginter",
+"sem": []
+},
 "Q129116": {
 "c": [],
 "modo": "europa",
@@ -353,6 +383,27 @@
 "rosto pequeno (40 px)",
 "rosto pequeno (58 px)"
 ]
+},
+"Q13784739": {
+"c": [
+{
+"f": "Kristoffer Ajer Alexander Sorloth Morocco v Norway 7 June 2026-132.jpg",
+"giro": 0.158,
+"nota": 61.2,
+"tam": 157,
+"y": 2026
+},
+{
+"f": "Alexander Sorloth Morocco v Norway 7 June 2026-6.jpg",
+"giro": 0.21,
+"nota": 68.7,
+"tam": 311,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Alexander Sørloth",
+"sem": []
 },
 "Q13865408": {
 "c": [
@@ -424,6 +475,19 @@
 "nome": "De Gea",
 "sem": []
 },
+"Q15406583": {
+"c": [],
+"modo": "europa",
+"nome": "Corentin Tolisso",
+"sem": [
+"rosto incerto",
+"rosto pequeno (109 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (53 px)"
+]
+},
 "Q15521306": {
 "c": [
 {
@@ -436,6 +500,12 @@
 ],
 "modo": "europa",
 "nome": "Bernardo Silva",
+"sem": []
+},
+"Q16147481": {
+"c": [],
+"modo": "europa",
+"nome": "Amir Rrahmani",
 "sem": []
 },
 "Q166317": {
@@ -486,6 +556,20 @@
 "nome": "Martin Ødegaard",
 "sem": []
 },
+"Q16910257": {
+"c": [
+{
+"f": "Schick 2020 RB Leipzig vs Tottenham.jpg",
+"giro": 0.038,
+"nota": 44.7,
+"tam": 153,
+"y": 2020
+}
+],
+"modo": "europa",
+"nome": "Patrik Schick",
+"sem": []
+},
 "Q16911979": {
 "c": [],
 "modo": "europa",
@@ -498,6 +582,20 @@
 "rosto pequeno (42 px)",
 "rosto pequeno (49 px)"
 ]
+},
+"Q17074511": {
+"c": [
+{
+"f": "Ederson Brazil V Morocco 13 June 2026-14 (cropped).jpg",
+"giro": 0.171,
+"nota": 77.7,
+"tam": 415,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ederson",
+"sem": []
 },
 "Q17274709": {
 "c": [],
@@ -723,6 +821,19 @@
 "nome": "Marcus Thuram",
 "sem": []
 },
+"Q19938984": {
+"c": [],
+"modo": "europa",
+"nome": "Manuel Akanji",
+"sem": [
+"rosto pequeno (10 px)",
+"rosto pequeno (11 px)",
+"rosto pequeno (12 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (52 px)",
+"sem rosto"
+]
+},
 "Q19968626": {
 "c": [],
 "modo": "europa",
@@ -838,6 +949,20 @@
 "nome": "Rodri",
 "sem": []
 },
+"Q21039587": {
+"c": [
+{
+"f": "Fabrice Ondoa 2023 Africa Cup of Nations.jpg",
+"giro": 0.104,
+"nota": 56.8,
+"tam": 239,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Anguissa",
+"sem": []
+},
 "Q21130285": {
 "c": [
 {
@@ -892,6 +1017,20 @@
 ],
 "modo": "europa",
 "nome": "Lautaro Martínez",
+"sem": []
+},
+"Q21484766": {
+"c": [
+{
+"f": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2586 by Stepro.jpg",
+"giro": 0.078,
+"nota": 40.4,
+"tam": 116,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Ademola Lookman",
 "sem": []
 },
 "Q21621168": {
@@ -1000,6 +1139,20 @@
 "nome": "Maximilian Mittelstädt",
 "sem": []
 },
+"Q23540953": {
+"c": [
+{
+"f": "Alphonso Davies Canada v Qatar 18 June 2026-007 (cropped).jpg",
+"giro": 0.037,
+"nota": 95.9,
+"tam": 508,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Alphonso Davies",
+"sem": []
+},
 "Q23559699": {
 "c": [
 {
@@ -1062,6 +1215,20 @@
 "nome": "Unai Simón",
 "sem": []
 },
+"Q24084301": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–130.jpg",
+"giro": 0.205,
+"nota": 35.2,
+"tam": 207,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Donyell Malen",
+"sem": []
+},
 "Q25175970": {
 "c": [
 {
@@ -1096,6 +1263,19 @@
 "modo": "europa",
 "nome": "Victor Osimhen",
 "sem": []
+},
+"Q2577379": {
+"c": [],
+"modo": "europa",
+"nome": "Willi Orbán",
+"sem": [
+"rosto pequeno (100 px)",
+"rosto pequeno (108 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (64 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (71 px)"
+]
 },
 "Q26255578": {
 "c": [
@@ -1235,6 +1415,19 @@
 "nome": "Alessandro Bastoni",
 "sem": []
 },
+"Q28699707": {
+"c": [],
+"modo": "europa",
+"nome": "Kim Min Jae",
+"sem": [
+"rosto pequeno (46 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (66 px)"
+]
+},
 "Q28861547": {
 "c": [],
 "modo": "europa",
@@ -1256,6 +1449,20 @@
 "rosto pequeno (51 px)",
 "rosto virado (0.22)"
 ]
+},
+"Q28971436": {
+"c": [
+{
+"f": "Evan Ndicka Cote D'Ivoire v Ecuador 14 June 2026-19.jpg",
+"giro": 0.082,
+"nota": 75.8,
+"tam": 254,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Evan Ndicka",
+"sem": []
 },
 "Q28973528": {
 "c": [],
@@ -1330,6 +1537,27 @@
 ],
 "modo": "europa",
 "nome": "Declan Rice",
+"sem": []
+},
+"Q30055335": {
+"c": [
+{
+"f": "Rafael Leao Croatia v Portugal 2 July 2026-187 (cropped).jpg",
+"giro": 0.061,
+"nota": 93.5,
+"tam": 427,
+"y": 2026
+},
+{
+"f": "Rafael Leao Croatia v Portugal 2 July 2026-187.jpg",
+"giro": 0.042,
+"nota": 86.8,
+"tam": 307,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Rafael Leão",
 "sem": []
 },
 "Q30134278": {
@@ -1812,6 +2040,20 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q56788302": {
+"c": [
+{
+"f": "Orkun Kökçü 20260121 (2) - cropped version.jpg",
+"giro": 0.127,
+"nota": 77.1,
+"tam": 316,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Orkun Kökçü",
+"sem": []
+},
 "Q56868118": {
 "c": [
 {
@@ -1910,6 +2152,20 @@
 "nome": "Julián Alvarez",
 "sem": []
 },
+"Q59490": {
+"c": [
+{
+"f": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3276 by Stepro.jpg",
+"giro": 0.002,
+"nota": 64.4,
+"tam": 148,
+"y": 2022
+}
+],
+"modo": "europa",
+"nome": "Serge Gnabry",
+"sem": []
+},
 "Q59938996": {
 "c": [
 {
@@ -1929,6 +2185,12 @@
 ],
 "modo": "europa",
 "nome": "Eric García",
+"sem": []
+},
+"Q60842159": {
+"c": [],
+"modo": "europa",
+"nome": "Rodrigo Zalazar",
 "sem": []
 },
 "Q60889488": {
@@ -2070,6 +2332,15 @@
 "nome": "Zubimendi",
 "sem": []
 },
+"Q64005114": {
+"c": [],
+"modo": "europa",
+"nome": "João Pedro",
+"sem": [
+"rosto incerto",
+"sem rosto"
+]
+},
 "Q64167417": {
 "c": [],
 "modo": "europa",
@@ -2115,6 +2386,16 @@
 "modo": "europa",
 "nome": "Jude Bellingham",
 "sem": []
+},
+"Q66466886": {
+"c": [],
+"modo": "europa",
+"nome": "Sancet",
+"sem": [
+"rosto pequeno (9 px)",
+"rosto virado (0.30)",
+"sem rosto"
+]
 },
 "Q66606355": {
 "c": [
@@ -2171,6 +2452,27 @@
 "nome": "Vitinha",
 "sem": []
 },
+"Q68676722": {
+"c": [
+{
+"f": "Angelo Stiller Ecuador v Germany 25 June 2026-233 (cropped).jpg",
+"giro": 0.007,
+"nota": 97.4,
+"tam": 506,
+"y": 2026
+},
+{
+"f": "Angelo Stiller Ecuador v Germany 25 June 2026-233.jpg",
+"giro": 0.076,
+"nota": 87.9,
+"tam": 352,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Angelo Stiller",
+"sem": []
+},
 "Q73360": {
 "c": [
 {
@@ -2225,6 +2527,20 @@
 ],
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
+"sem": []
+},
+"Q80892": {
+"c": [
+{
+"f": "FC RB Salzburg v.Real Madrid (Testspiel, 7. August 2019) 43.jpg",
+"giro": 0.193,
+"nota": 32.4,
+"tam": 139,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Isco",
 "sem": []
 },
 "Q87715532": {
@@ -2350,6 +2666,20 @@
 "rosto pequeno (93 px)",
 "rosto virado (0.23)"
 ]
+},
+"Q96755": {
+"c": [
+{
+"f": "Antonio Rudiger Ecuador v Germany 25 June 2026-055 (cropped).jpg",
+"giro": 0.023,
+"nota": 96.3,
+"tam": 461,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Antonio Rüdiger",
+"sem": []
 },
 "Q969725": {
 "c": [
