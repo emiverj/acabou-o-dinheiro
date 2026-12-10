@@ -13,6 +13,7 @@
 #   python3 tools/fotos/v3.py fundo           (nuvem) tira o fundo dos recortes (BiRefNet-portrait), confere a máscara,
 #       grava img/fotos/<QID>.webp (384 px) e escolhidas.json, e monta folhas de revisão em cache/v3_revisao/.
 #       Quem fica sem foto boa perde a foto antiga (carta com camisa) e vai para v3_sem_foto.json.
+#   Fotos aprovadas pelo Marcos (tools/fotos/v3_aprovadas.json) ficam como estão: busca e fundo pulam essas pessoas.
 import json, os, re, sys, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
@@ -25,6 +26,7 @@ def load(f, var):
 def jload(f, d): return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else d
 def jsave(o, f): json.dump(o, open(f + '.tmp', 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True); os.replace(f + '.tmp', f)
 def chave(m, p): return f"{m}|{p['n']}|{p['t']}" if m in ('europa', 'brasileirao') else (f"copa|{p['n']}|{p['y']}" if m == 'copa' else f"libertadores|{p['n']}|{p['t']}|{p['y']}")
+def aprovadas(): return set(jload(os.path.join(HERE, 'v3_aprovadas.json'), {}).get('q', []))  # o Marcos aprovou: não mexer
 def pessoas(modos):
     """QID → dados da pessoa (categoria, foto principal, nascimento, primeira e última carta, se é lenda), na ordem dos modos."""
     I = jload(os.path.join(HERE, 'ident.json'), {}); P = {}
@@ -141,7 +143,7 @@ def busca(modos):
     import recorte as R, v3_proc as V, cv2, numpy as np
     identidade(R, modos)
     P = pessoas(modos); B = jload(FB, {}); os.makedirs(CORTES, exist_ok=True)
-    fila = [q for q in P if q not in B]
+    A = aprovadas(); fila = [q for q in P if q not in B and q not in A]
     print(f'{len(P)} pessoas, {len(fila)} para buscar', flush=True)
     for n, q in enumerate(fila):
         d = P[q]; achou = []; motivos = []; baixadas = 0
@@ -178,9 +180,9 @@ def fundo():
     B = jload(FB, {}); FE = os.path.join(HERE, 'escolhidas.json'); E = jload(FE, {})
     FS = os.path.join(HERE, 'v3_sem_foto.json'); SEM = jload(FS, {})
     OUT = os.path.join(ROOT, 'img', 'fotos'); REV = os.path.join(HERE, 'cache', 'v3_revisao'); os.makedirs(REV, exist_ok=True)
-    feitos = []
+    feitos = []; A = aprovadas()
     for n, (q, b) in enumerate(sorted(B.items(), key=lambda kv: (MODOS.index(kv[1]['modo']), kv[1]['nome']))):
-        if (E.get(q) or {}).get('v3') or q in SEM: continue
+        if (E.get(q) or {}).get('v3') or q in SEM or q in A: continue
         ok = None; mot = list(b['sem'])
         for i, c in enumerate(b['c']):
             fn = os.path.join(CORTES, f'{q}_{i}.webp')
