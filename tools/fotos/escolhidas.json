@@ -56,8 +56,10 @@
 "y": 2026
 },
 "Q10520": {
-"f": "David Beckham UNICEF (cropped).jpg",
-"s": 53.5
+"f": "David Beckham at Madame Tussauds London.jpg",
+"s": 41.6,
+"v3": 1,
+"y": 2008
 },
 "Q105393903": null,
 "Q10547335": null,
@@ -757,9 +759,10 @@
 },
 "Q1640486": null,
 "Q164546": {
-"era": 1,
-"f": "Di stefano argentina (cropped).jpg",
-"s": 72.3
+"f": "Golazo 1965 di stefano.jpg",
+"s": 43.2,
+"v3": 1,
+"y": 1965
 },
 "Q16553648": {
 "f": "Hi-res-8d5016df1ce01db1435ca627d6bfa1af crop north.jpg",
@@ -844,10 +847,10 @@
 "s": 83.5
 },
 "Q171583": {
-"antes": "Bobby Charlton en 1966 160.jpg",
-"era": 1,
-"f": "Bobby Charlton (Inglaterra) - El Gráfico 2229.jpg",
-"s": 74.6
+"f": "Bobby Charlton (1966).jpg",
+"s": 36.2,
+"v3": 1,
+"y": 1966
 },
 "Q17163": {
 "era": 1,
@@ -879,6 +882,7 @@
 "s": 92.5
 },
 "Q1751471": null,
+"Q17515": null,
 "Q17517177": {
 "f": "Rangers v Tottenham Hotspur (James Maddison).jpg",
 "s": 51.5,
@@ -1107,9 +1111,10 @@
 },
 "Q191471": null,
 "Q191492": {
-"era": 1,
 "f": "Bobby moore elgrafico 1970.jpg",
-"s": 50.4
+"s": 81.8,
+"v3": 1,
+"y": 1970
 },
 "Q1918": {
 "f": "Franck Ribery 2019 (cropped).jpg",
@@ -1145,9 +1150,10 @@
 "s": 67.5
 },
 "Q19364": {
-"era": 1,
 "f": "Andrés Guardado1 (cropped).jpg",
-"s": 84.2
+"s": 73.5,
+"v3": 1,
+"y": 2015
 },
 "Q1937": {
 "f": "William Gallas 2018 (2).jpg",
@@ -1262,7 +1268,12 @@
 "f": "Flórián Albert cropped.jpg",
 "s": 95.8
 },
-"Q201860": null,
+"Q201860": {
+"f": "Tim Howard and Clint Dempsey vs Belgium.jpg",
+"s": 36.6,
+"v3": 1,
+"y": 2013
+},
 "Q201900": null,
 "Q20204829": {
 "f": "Norway Italy - June 2025 A 26 (cropped).jpg",
@@ -1713,8 +1724,10 @@
 "s": 54.9
 },
 "Q246417": {
-"f": "Denis Cheryshev 2014.jpg",
-"s": 59.8
+"f": "Cheryshev Denis.jpg",
+"s": 83.6,
+"v3": 1,
+"y": 2018
 },
 "Q2469796": null,
 "Q2469877": null,
@@ -1879,7 +1892,12 @@
 "f": "Ezri Konsa England v Panama 27 June 26-259 (cropped).jpg",
 "s": 87.9
 },
-"Q270890": null,
+"Q270890": {
+"f": "Caniggia sonriente 1988.jpg",
+"s": 54.2,
+"v3": 1,
+"y": 1988
+},
 "Q271557": {
 "antes": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
 "era": 1,
@@ -2360,10 +2378,10 @@
 "s": 80.5
 },
 "Q315839": {
-"antes": "Claudio Gentile.jpg",
 "f": "1974–75 Serie A - SS Lazio v Juventus - Claudio Gentile and Roberto Bettega.jpg",
-"jogo": 1,
-"s": 49.5
+"s": 45.3,
+"v3": 1,
+"y": 1975
 },
 "Q316205": null,
 "Q316436": null,
@@ -2372,7 +2390,12 @@
 "f": "MarioJardel.jpg",
 "s": 67.1
 },
-"Q317885": null,
+"Q317885": {
+"f": "Vertrek Nederlands Elftal vanaf Schiphol ivm Europese Kampioenschappen in Ita, Bestanddeelnr 930-8584.jpg",
+"s": 58.8,
+"v3": 1,
+"y": 1980
+},
 "Q318172": {
 "f": "Hector scarone nacional.jpg",
 "s": 80.6
@@ -2494,10 +2517,10 @@
 },
 "Q3538173": null,
 "Q355923": {
-"antes": "Bruno Conti 1982.jpg",
-"f": "AS Roma 1974-02-10 Bruno Conti (cropped).jpg",
-"jogo": 1,
-"s": 42.5
+"f": "Bruno Conti 1982.jpg",
+"s": 72.1,
+"v3": 1,
+"y": 1982
 },
 "Q3559484": {
 "f": "Matías Kranevitter Zenit.jpg",
@@ -2774,8 +2797,10 @@
 "y": 2026
 },
 "Q44298": {
-"f": "Re-publica 23 - Tag 3 (52957826298) (cropped).jpg",
-"s": 67.8
+"f": "CINvCHI 2017-06-28 - Bastian Schweinsteiger (27329406048) (cropped).jpg",
+"s": 29.5,
+"v3": 1,
+"y": 2017
 },
 "Q44326": null,
 "Q443423": null,
@@ -2824,8 +2849,10 @@
 "s": 82.5
 },
 "Q455462": {
-"f": "Antoine Griezmann (51100409504) (cropped).jpg",
-"s": 78.5
+"f": "Antoine Griezmann Orlando City.jpg",
+"s": 48.2,
+"v3": 1,
+"y": 2026
 },
 "Q455565": null,
 "Q45567": null,
@@ -3454,8 +3481,10 @@
 },
 "Q63465029": null,
 "Q63676": {
-"f": "Arne Friedrich 2019 (cropped).jpg",
-"s": 64.6
+"f": "Arne Friedrich - Hertha BSC Berlin (1).jpg",
+"s": 98.0,
+"v3": 1,
+"y": 2009
 },
 "Q63871021": {
 "f": "1164853 sPICT (cropped).jpg",
@@ -3596,8 +3625,10 @@
 "s": 83.0
 },
 "Q68064": {
-"f": "Cabrini sez.JPG",
-"s": 71.7
+"f": "1970s US Cremonese - Antonio Cabrini.jpg",
+"s": 66.5,
+"v3": 1,
+"y": 1973
 },
 "Q68224438": null,
 "Q68607008": {
@@ -3740,8 +3771,10 @@
 "s": 47.5
 },
 "Q83006": {
-"f": "Spain-Tahiti, Confederations Cup 2013 (02) (Villa crop).jpg",
-"s": 83.6
+"f": "David Villa - 01 (cropped).jpg",
+"s": 86.5,
+"v3": 1,
+"y": 2013
 },
 "Q83329": {
 "f": "Nilton Santos 1 (1956).tif",
