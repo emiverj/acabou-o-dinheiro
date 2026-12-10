@@ -1346,6 +1346,14 @@
 "nome": "Aleksandar Pavlović",
 "sem": []
 },
+"Q1220376": {
+"c": [],
+"modo": "libertadores",
+"nome": "Diego Aguirre",
+"sem": [
+"outra pessoa ao lado"
+]
+},
 "Q122351097": {
 "c": [
 {
@@ -1834,6 +1842,14 @@
 "nome": "Lucca",
 "sem": []
 },
+"Q1341709": {
+"c": [],
+"modo": "libertadores",
+"nome": "Dudu",
+"sem": [
+"rosto virado (0.23)"
+]
+},
 "Q13422031": {
 "c": [],
 "modo": "brasileirao",
@@ -2137,6 +2153,15 @@
 "modo": "brasileirao",
 "nome": "Everton",
 "sem": []
+},
+"Q1408157": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Grohe",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto pequeno (25 px)"
+]
 },
 "Q142794": {
 "c": [
@@ -2699,6 +2724,12 @@
 "rosto pequeno (26 px)",
 "rosto pequeno (29 px)"
 ]
+},
+"Q1640486": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Barovero",
+"sem": []
 },
 "Q164546": {
 "c": [
@@ -3382,6 +3413,27 @@
 "rosto pequeno (33 px)",
 "rosto pequeno (54 px)"
 ]
+},
+"Q1845684": {
+"c": [
+{
+"f": "Palestino - River Plate 20190424 24.jpg",
+"giro": 0.186,
+"nota": 56.5,
+"tam": 176,
+"y": 2019
+},
+{
+"f": "Palestino - River Plate 20190424 25.jpg",
+"giro": 0.194,
+"nota": 58.3,
+"tam": 178,
+"y": 2019
+}
+],
+"modo": "libertadores",
+"nome": "Lucas Pratto",
+"sem": []
 },
 "Q18468006": {
 "c": [],
@@ -4230,6 +4282,25 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Rodinei",
+"sem": []
+},
+"Q2006562": {
+"c": [],
+"modo": "libertadores",
+"nome": "Claudio Marangoni",
+"sem": [
+"rosto pequeno (19 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (50 px)"
+]
+},
+"Q2006606": {
+"c": [],
+"modo": "libertadores",
+"nome": "Néstor Gonçalves",
 "sem": []
 },
 "Q20090180": {
@@ -5582,6 +5653,12 @@
 "nome": "Martin Braithwaite",
 "sem": []
 },
+"Q2445366": {
+"c": [],
+"modo": "libertadores",
+"nome": "Dorval",
+"sem": []
+},
 "Q244799": {
 "c": [],
 "modo": "copa",
@@ -5593,6 +5670,17 @@
 "modo": "libertadores",
 "nome": "Nunes",
 "sem": []
+},
+"Q2460408": {
+"c": [],
+"modo": "libertadores",
+"nome": "Juan Gilberto Funes",
+"sem": [
+"rosto pequeno (102 px)",
+"rosto pequeno (108 px)",
+"rosto pequeno (86 px)",
+"rosto pequeno (91 px)"
+]
 },
 "Q246417": {
 "c": [
@@ -5868,6 +5956,12 @@
 "rosto incerto",
 "rosto pequeno (40 px)"
 ]
+},
+"Q2628435": {
+"c": [],
+"modo": "libertadores",
+"nome": "José Sasía",
+"sem": []
 },
 "Q2635032": {
 "c": [],
@@ -7430,6 +7524,19 @@
 "sem rosto"
 ]
 },
+"Q313082": {
+"c": [],
+"modo": "libertadores",
+"nome": "Diego Alves",
+"sem": [
+"rosto pequeno (25 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (57 px)"
+]
+},
 "Q313170": {
 "c": [],
 "modo": "copa",
@@ -7552,6 +7659,19 @@
 "modo": "copa",
 "nome": "Myung-bo Hong",
 "sem": []
+},
+"Q314099": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jô",
+"sem": [
+"rosto pequeno (19 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (61 px)"
+]
 },
 "Q314227": {
 "c": [],
@@ -7726,6 +7846,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Dino Baggio",
+"sem": []
+},
+"Q3289656": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo Barticciotto",
 "sem": []
 },
 "Q329451": {
@@ -8223,6 +8349,20 @@
 "rosto pequeno (91 px)"
 ]
 },
+"Q3810791": {
+"c": [
+{
+"f": "Chango Cárdenas en racing.jpg",
+"giro": 0.044,
+"nota": 41.6,
+"tam": 146,
+"y": 1969
+}
+],
+"modo": "libertadores",
+"nome": "Juan Carlos Cárdenas",
+"sem": []
+},
 "Q38136": {
 "c": [
 {
@@ -8388,6 +8528,17 @@
 "rosto pequeno (77 px)",
 "rosto virado (0.23)",
 "rosto virado (0.24)"
+]
+},
+"Q4094820": {
+"c": [],
+"modo": "libertadores",
+"nome": "Miguel Borja",
+"sem": [
+"rosto incerto",
+"rosto pequeno (36 px)",
+"rosto virado (0.36)",
+"rosto virado (0.79)"
 ]
 },
 "Q41235": {
@@ -9548,6 +9699,20 @@
 "nome": "Tarcisio Burgnich",
 "sem": []
 },
+"Q5041766": {
+"c": [
+{
+"f": "Carlos Sánchez 2018.jpg",
+"giro": 0.123,
+"nota": 44.7,
+"tam": 130,
+"y": 2018
+}
+],
+"modo": "libertadores",
+"nome": "Carlos Sánchez",
+"sem": []
+},
 "Q50600": {
 "c": [],
 "modo": "copa",
@@ -9837,6 +10002,12 @@
 "rosto pequeno (43 px)"
 ]
 },
+"Q535520": {
+"c": [],
+"modo": "libertadores",
+"nome": "Wilson Piazza",
+"sem": []
+},
 "Q5373286": {
 "c": [],
 "modo": "brasileirao",
@@ -9888,6 +10059,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Felipinho",
+"sem": []
+},
+"Q547441": {
+"c": [],
+"modo": "libertadores",
+"nome": "Jaime Pizarro",
 "sem": []
 },
 "Q5484508": {
@@ -10805,6 +10982,17 @@
 "nome": "Felix Nmecha",
 "sem": []
 },
+"Q610064": {
+"c": [],
+"modo": "libertadores",
+"nome": "Raúl Bernao",
+"sem": [
+"foto borrada (33)",
+"rosto pequeno (45 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (61 px)"
+]
+},
 "Q6110670": {
 "c": [],
 "modo": "copa",
@@ -11222,6 +11410,12 @@
 "rosto pequeno (67 px)"
 ]
 },
+"Q65030995": {
+"c": [],
+"modo": "libertadores",
+"nome": "Igor Jesus",
+"sem": []
+},
 "Q6509762": {
 "c": [
 {
@@ -11518,6 +11712,12 @@
 "rosto virado (0.30)"
 ]
 },
+"Q677135": {
+"c": [],
+"modo": "libertadores",
+"nome": "Francisco Sá",
+"sem": []
+},
 "Q6771886": {
 "c": [],
 "modo": "brasileirao",
@@ -11763,6 +11963,12 @@
 "rosto virado (0.48)",
 "rosto virado (0.55)"
 ]
+},
+"Q720014": {
+"c": [],
+"modo": "libertadores",
+"nome": "Leonel Álvarez",
+"sem": []
 },
 "Q727926": {
 "c": [],
@@ -12114,6 +12320,12 @@
 "rosto pequeno (87 px)"
 ]
 },
+"Q84314202": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcelo",
+"sem": []
+},
 "Q85713528": {
 "c": [],
 "modo": "brasileirao",
@@ -12233,6 +12445,19 @@
 "nome": "Grimaldo",
 "sem": []
 },
+"Q921404": {
+"c": [],
+"modo": "libertadores",
+"nome": "Enzo Trossero",
+"sem": [
+"rosto incerto",
+"rosto pequeno (32 px)",
+"rosto pequeno (77 px)",
+"rosto pequeno (86 px)",
+"rosto pequeno (89 px)",
+"rosto virado (0.49)"
+]
+},
 "Q923402": {
 "c": [],
 "modo": "brasileirao",
@@ -12246,6 +12471,25 @@
 "rosto pequeno (76 px)"
 ]
 },
+"Q926353": {
+"c": [],
+"modo": "libertadores",
+"nome": "Enzo Pérez",
+"sem": [
+"rosto pequeno (26 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (74 px)",
+"rosto pequeno (75 px)"
+]
+},
+"Q927507": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mozer",
+"sem": []
+},
 "Q932827": {
 "c": [],
 "modo": "brasileirao",
@@ -12257,6 +12501,19 @@
 "rosto pequeno (60 px)",
 "rosto pequeno (65 px)",
 "rosto pequeno (73 px)"
+]
+},
+"Q934402": {
+"c": [],
+"modo": "libertadores",
+"nome": "Humberto Maschio",
+"sem": [
+"rosto incerto",
+"rosto pequeno (37 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (57 px)"
 ]
 },
 "Q94699949": {
@@ -12470,6 +12727,12 @@
 "sem": [
 "rosto pequeno (21 px)"
 ]
+},
+"Q977165": {
+"c": [],
+"modo": "libertadores",
+"nome": "William Martínez",
+"sem": []
 },
 "Q979528": {
 "c": [],
