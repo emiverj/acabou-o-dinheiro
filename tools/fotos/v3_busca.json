@@ -57,6 +57,12 @@
 "nome": "Breno Lopes",
 "sem": []
 },
+"Q10289882": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Giovanni Augusto",
+"sem": []
+},
 "Q10312199": {
 "c": [],
 "modo": "brasileirao",
@@ -311,6 +317,12 @@
 "nome": "Gustavo Martins",
 "sem": []
 },
+"Q107013015": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Vini Paulista",
+"sem": []
+},
 "Q107365": {
 "c": [],
 "modo": "europa",
@@ -323,6 +335,12 @@
 "rosto pequeno (62 px)",
 "rosto pequeno (71 px)"
 ]
+},
+"Q107489243": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Paulo",
+"sem": []
 },
 "Q107585758": {
 "c": [],
@@ -671,6 +689,12 @@
 "nome": "Victor Hugo",
 "sem": []
 },
+"Q112075091": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marcos Victor",
+"sem": []
+},
 "Q112082231": {
 "c": [],
 "modo": "brasileirao",
@@ -745,11 +769,25 @@
 "rosto pequeno (101 px)"
 ]
 },
+"Q113169020": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Camutanga",
+"sem": []
+},
 "Q113184832": {
 "c": [],
 "modo": "europa",
 "nome": "Kenan Yıldız",
 "sem": []
+},
+"Q113215516": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Maurício Garcez",
+"sem": [
+"rosto virado (0.83)"
+]
 },
 "Q113488911": {
 "c": [],
@@ -1214,6 +1252,12 @@
 "nome": "Estéban Lepaul",
 "sem": []
 },
+"Q124663099": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ryan Francisco",
+"sem": []
+},
 "Q124745247": {
 "c": [
 {
@@ -1284,6 +1328,15 @@
 "modo": "brasileirao",
 "nome": "Tomás Pérez",
 "sem": []
+},
+"Q12897": {
+"c": [],
+"modo": "copa",
+"nome": "Pelé",
+"sem": [
+"outra pessoa ao lado",
+"rosto virado (0.23)"
+]
 },
 "Q129109": {
 "c": [
@@ -1463,6 +1516,12 @@
 "nome": "Gui Negão",
 "sem": []
 },
+"Q135741903": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Dantas",
+"sem": []
+},
 "Q135971677": {
 "c": [],
 "modo": "brasileirao",
@@ -1524,6 +1583,25 @@
 "rosto pequeno (66 px)"
 ]
 },
+"Q1372491": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Mercado",
+"sem": [
+"foto borrada (48)",
+"rosto pequeno (26 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (72 px)",
+"rosto pequeno (77 px)",
+"rosto pequeno (89 px)"
+]
+},
+"Q137299841": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kauan Toledo",
+"sem": []
+},
 "Q13784739": {
 "c": [
 {
@@ -1579,6 +1657,18 @@
 "nome": "Joshua Kimmich",
 "sem": []
 },
+"Q138711292": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ryan Augusto",
+"sem": []
+},
+"Q139198167": {
+"c": [],
+"modo": "brasileirao",
+"nome": "David Braga",
+"sem": []
+},
 "Q139255427": {
 "c": [],
 "modo": "brasileirao",
@@ -1595,6 +1685,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Ramon Rique",
+"sem": []
+},
+"Q139806664": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luis Osorio",
 "sem": []
 },
 "Q140596527": {
@@ -2139,6 +2235,12 @@
 "rosto pequeno (43 px)",
 "rosto pequeno (80 px)"
 ]
+},
+"Q1709700": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Zé Vitor",
+"sem": []
 },
 "Q17274709": {
 "c": [],
@@ -2913,6 +3015,12 @@
 "nome": "Dayot Upamecano",
 "sem": []
 },
+"Q2073247": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodrigo Moledo",
+"sem": []
+},
 "Q20735677": {
 "c": [],
 "modo": "brasileirao",
@@ -3042,6 +3150,12 @@
 "rosto pequeno (44 px)",
 "rosto pequeno (61 px)"
 ]
+},
+"Q21030271": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Thiago Santos",
+"sem": []
 },
 "Q21039587": {
 "c": [
@@ -3267,6 +3381,19 @@
 "modo": "europa",
 "nome": "Cucurella",
 "sem": []
+},
+"Q22082660": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Robert Arboleda",
+"sem": [
+"rosto pequeno (28 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (57 px)"
+]
 },
 "Q22279773": {
 "c": [
@@ -4164,6 +4291,15 @@
 "nome": "Dean Henderson",
 "sem": []
 },
+"Q28059275": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Fabrizio Angileri",
+"sem": [
+"rosto virado (0.50)",
+"rosto virado (0.68)"
+]
+},
 "Q28065104": {
 "c": [
 {
@@ -4183,6 +4319,14 @@
 "modo": "brasileirao",
 "nome": "Neto Moura",
 "sem": []
+},
+"Q28113226": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Samuel Xavier",
+"sem": [
+"não cabe cabeça e ombros"
+]
 },
 "Q28147578": {
 "c": [],
@@ -4730,6 +4874,20 @@
 "rosto pequeno (80 px)"
 ]
 },
+"Q32187582": {
+"c": [
+{
+"f": "Brasileirão 2022- Corinthians 1x0 Ceará - Bruno Pacheco.jpg",
+"giro": 0.149,
+"nota": 43.4,
+"tam": 114,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Bruno Pacheco",
+"sem": []
+},
 "Q3275904": {
 "c": [
 {
@@ -4899,6 +5057,12 @@
 "rosto virado (0.32)"
 ]
 },
+"Q3612361": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Walter Kannemann",
+"sem": []
+},
 "Q36184031": {
 "c": [
 {
@@ -4925,6 +5089,12 @@
 "rosto pequeno (16 px)",
 "rosto pequeno (8 px)"
 ]
+},
+"Q372643": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Carlos Eduardo",
+"sem": []
 },
 "Q3810078": {
 "c": [],
@@ -5036,6 +5206,15 @@
 "rosto pequeno (17 px)",
 "rosto pequeno (27 px)",
 "rosto pequeno (39 px)"
+]
+},
+"Q4022527": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Yannick Bolasie",
+"sem": [
+"rosto pequeno (106 px)",
+"rosto virado (2.00)"
 ]
 },
 "Q4025436": {
@@ -5412,6 +5591,19 @@
 "nome": "Luka Modrić",
 "sem": []
 },
+"Q484772": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Anderson",
+"sem": [
+"rosto pequeno (37 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (78 px)"
+]
+},
 "Q49561427": {
 "c": [
 {
@@ -5444,6 +5636,12 @@
 ],
 "modo": "europa",
 "nome": "Bruno Fernandes",
+"sem": []
+},
+"Q4979391": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Santos",
 "sem": []
 },
 "Q502898": {
@@ -5498,6 +5696,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Juan Felipe Aguirre",
+"sem": []
+},
+"Q5129312": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Claudinho",
 "sem": []
 },
 "Q51389133": {
@@ -6767,6 +6971,27 @@
 "nome": "Jhon Arias",
 "sem": []
 },
+"Q65666360": {
+"c": [
+{
+"f": "Série A - Palmeiras 1 x 0 Cuiabá - 52227240754.jpg",
+"giro": 0.115,
+"nota": 38.8,
+"tam": 124,
+"y": 2022
+},
+{
+"f": "Série A - Palmeiras 1 x 0 Cuiabá (52226980983) (cropped 1).jpg",
+"giro": 0.102,
+"nota": 65.9,
+"tam": 224,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "João Lucas",
+"sem": []
+},
 "Q65718617": {
 "c": [
 {
@@ -6949,6 +7174,14 @@
 "rosto pequeno (40 px)",
 "rosto pequeno (65 px)",
 "rosto virado (0.38)"
+]
+},
+"Q6696318": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Silva",
+"sem": [
+"rosto pequeno (51 px)"
 ]
 },
 "Q67198835": {
@@ -7172,6 +7405,12 @@
 ],
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
+"sem": []
+},
+"Q76822551": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marcelo Rangel",
 "sem": []
 },
 "Q77896856": {
