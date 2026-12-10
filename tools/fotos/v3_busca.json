@@ -518,6 +518,27 @@
 "nome": "Álvaro Carreras",
 "sem": []
 },
+"Q110053": {
+"c": [
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–048.jpg",
+"giro": 0.099,
+"nota": 58.2,
+"tam": 178,
+"y": 2023
+},
+{
+"f": "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–042.jpg",
+"giro": 0.016,
+"nota": 42.9,
+"tam": 115,
+"y": 2023
+}
+],
+"modo": "copa",
+"nome": "Mats Hummels",
+"sem": []
+},
 "Q110160871": {
 "c": [
 {
@@ -1411,6 +1432,19 @@
 "modo": "brasileirao",
 "nome": "Pedro Lima",
 "sem": []
+},
+"Q1255625": {
+"c": [],
+"modo": "copa",
+"nome": "Samuel Eto'o",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (59 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (98 px)",
+"rosto virado (0.25)",
+"rosto virado (0.31)"
+]
 },
 "Q126365061": {
 "c": [],
@@ -3096,6 +3130,12 @@
 "nome": "Fabien Barthez",
 "sem": []
 },
+"Q191471": {
+"c": [],
+"modo": "copa",
+"nome": "Pedro Cea",
+"sem": []
+},
 "Q191492": {
 "c": [
 {
@@ -3131,6 +3171,18 @@
 "sem": [
 "rosto pequeno (52 px)",
 "rosto virado (0.25)"
+]
+},
+"Q192965": {
+"c": [],
+"modo": "copa",
+"nome": "Juan Román Riquelme",
+"sem": [
+"rosto pequeno (47 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (83 px)",
+"rosto pequeno (98 px)"
 ]
 },
 "Q19345715": {
@@ -3633,6 +3685,27 @@
 "rosto pequeno (44 px)"
 ]
 },
+"Q208104": {
+"c": [
+{
+"f": "Xabi Alonso Training 2017-03 FC Bayern Muenchen-3 (cropped).jpg",
+"giro": 0.11,
+"nota": 45.1,
+"tam": 237,
+"y": 2017
+},
+{
+"f": "Xabi Alonso Training 2017-03 FC Bayern Muenchen-3.jpg",
+"giro": 0.11,
+"nota": 37.4,
+"tam": 141,
+"y": 2017
+}
+],
+"modo": "copa",
+"nome": "Xabi Alonso",
+"sem": []
+},
 "Q20830808": {
 "c": [
 {
@@ -3926,6 +3999,14 @@
 "nome": "Ademola Lookman",
 "sem": []
 },
+"Q214903": {
+"c": [],
+"modo": "copa",
+"nome": "Diego Godín",
+"sem": [
+"rosto pequeno (26 px)"
+]
+},
 "Q21515175": {
 "c": [],
 "modo": "brasileirao",
@@ -4141,6 +4222,19 @@
 "modo": "europa",
 "nome": "Maximilian Mittelstädt",
 "sem": []
+},
+"Q230046": {
+"c": [],
+"modo": "copa",
+"nome": "Gianni Rivera",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (101 px)",
+"rosto pequeno (104 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (74 px)",
+"rosto pequeno (83 px)"
+]
 },
 "Q23041943": {
 "c": [
@@ -4675,6 +4769,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Oldřich Nejedlý",
+"sem": []
+},
+"Q266613": {
+"c": [],
+"modo": "copa",
+"nome": "Wayne Rooney",
 "sem": []
 },
 "Q26838145": {
@@ -5676,6 +5776,14 @@
 "nome": "Félix Torres",
 "sem": []
 },
+"Q309645": {
+"c": [],
+"modo": "copa",
+"nome": "Guillermo Stábile",
+"sem": [
+"rosto virado (0.40)"
+]
+},
 "Q311393": {
 "c": [
 {
@@ -5754,6 +5862,27 @@
 "nome": "Leônidas",
 "sem": []
 },
+"Q311872": {
+"c": [],
+"modo": "copa",
+"nome": "Philippe Coutinho",
+"sem": [
+"cabeça inclinada (19°)",
+"rosto pequeno (16 px)",
+"rosto pequeno (17 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (45 px)"
+]
+},
+"Q312164": {
+"c": [],
+"modo": "copa",
+"nome": "José Nasazzi",
+"sem": [
+"rosto pequeno (72 px)"
+]
+},
 "Q312454": {
 "c": [],
 "modo": "copa",
@@ -5830,6 +5959,12 @@
 "rosto pequeno (67 px)",
 "rosto pequeno (82 px)"
 ]
+},
+"Q313309": {
+"c": [],
+"modo": "copa",
+"nome": "Valentin Ivanov",
+"sem": []
 },
 "Q313316": {
 "c": [
@@ -6137,11 +6272,49 @@
 "nome": "James Rodríguez",
 "sem": []
 },
+"Q371557": {
+"c": [],
+"modo": "copa",
+"nome": "Gyula Grosics",
+"sem": [
+"cabeça inclinada (14°)",
+"rosto pequeno (11 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)"
+]
+},
+"Q372092": {
+"c": [
+{
+"f": "Zito 1958.jpg",
+"giro": 0.043,
+"nota": 53.3,
+"tam": 205,
+"y": 1958
+}
+],
+"modo": "copa",
+"nome": "Zito",
+"sem": []
+},
 "Q372643": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Carlos Eduardo",
 "sem": []
+},
+"Q379": {
+"c": [],
+"modo": "copa",
+"nome": "František Plánička",
+"sem": [
+"rosto incerto",
+"rosto pequeno (43 px)",
+"rosto pequeno (90 px)",
+"sem rosto"
+]
 },
 "Q3810078": {
 "c": [],
@@ -6433,6 +6606,27 @@
 "nome": "Thomas Müller",
 "sem": []
 },
+"Q43682": {
+"c": [
+{
+"f": "Philipp Lahm Training 2017-05 FC Bayern Muenchen-1 (cropped).jpg",
+"giro": 0.141,
+"nota": 52.3,
+"tam": 312,
+"y": 2017
+},
+{
+"f": "Philipp Lahm Training 2017-05 FC Bayern Muenchen-3.jpg",
+"giro": 0.127,
+"nota": 46.6,
+"tam": 165,
+"y": 2017
+}
+],
+"modo": "copa",
+"nome": "Philipp Lahm",
+"sem": []
+},
 "Q43729": {
 "c": [
 {
@@ -6555,6 +6749,20 @@
 ],
 "modo": "europa",
 "nome": "Ferran Torres",
+"sem": []
+},
+"Q44298": {
+"c": [
+{
+"f": "CINvCHI 2017-06-28 - Bastian Schweinsteiger (27329406048) (cropped).jpg",
+"giro": 0.196,
+"nota": 29.5,
+"tam": 152,
+"y": 2017
+}
+],
+"modo": "copa",
+"nome": "Bastian Schweinsteiger",
 "sem": []
 },
 "Q44395063": {
@@ -6703,6 +6911,18 @@
 "rosto pequeno (49 px)",
 "rosto pequeno (59 px)",
 "rosto pequeno (67 px)"
+]
+},
+"Q46347": {
+"c": [],
+"modo": "copa",
+"nome": "Patrick Vieira",
+"sem": [
+"rosto pequeno (77 px)",
+"rosto pequeno (81 px)",
+"rosto virado (0.34)",
+"rosto virado (1.22)",
+"sem rosto"
 ]
 },
 "Q46696898": {
@@ -6974,6 +7194,25 @@
 "rosto pequeno (63 px)",
 "rosto pequeno (78 px)"
 ]
+},
+"Q48892": {
+"c": [],
+"modo": "copa",
+"nome": "Didier Drogba",
+"sem": [
+"foto borrada (23)",
+"outra pessoa ao lado",
+"rosto pequeno (49 px)",
+"rosto pequeno (53 px)",
+"rosto virado (0.23)",
+"rosto virado (0.25)"
+]
+},
+"Q489039": {
+"c": [],
+"modo": "copa",
+"nome": "Raphaël Varane",
+"sem": []
 },
 "Q49561427": {
 "c": [
@@ -8037,6 +8276,15 @@
 "rosto virado (0.93)"
 ]
 },
+"Q616664": {
+"c": [],
+"modo": "copa",
+"nome": "Casemiro",
+"sem": [
+"rosto virado (0.22)",
+"rosto virado (0.29)"
+]
+},
 "Q61744153": {
 "c": [
 {
@@ -8464,6 +8712,15 @@
 "nome": "Benjamin Šeško",
 "sem": []
 },
+"Q659634": {
+"c": [],
+"modo": "copa",
+"nome": "Deco",
+"sem": [
+"rosto incerto",
+"rosto pequeno (49 px)"
+]
+},
 "Q66241169": {
 "c": [
 {
@@ -8750,6 +9007,20 @@
 "nome": "Angelo Stiller",
 "sem": []
 },
+"Q697373": {
+"c": [
+{
+"f": "Ernst Ocwirk 1953.jpg",
+"giro": 0.155,
+"nota": 74.7,
+"tam": 341,
+"y": 1953
+}
+],
+"modo": "copa",
+"nome": "Ernst Ocwirk",
+"sem": []
+},
 "Q69812902": {
 "c": [],
 "modo": "europa",
@@ -8956,6 +9227,20 @@
 "nome": "Weverton",
 "sem": []
 },
+"Q80471": {
+"c": [
+{
+"f": "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Miroslav Klose 01.JPG",
+"giro": 0.045,
+"nota": 93.7,
+"tam": 411,
+"y": 2012
+}
+],
+"modo": "copa",
+"nome": "Miroslav Klose",
+"sem": []
+},
 "Q8078540": {
 "c": [],
 "modo": "brasileirao",
@@ -9008,6 +9293,12 @@
 "rosto pequeno (53 px)",
 "rosto pequeno (63 px)"
 ]
+},
+"Q83488": {
+"c": [],
+"modo": "copa",
+"nome": "Mesut Özil",
+"sem": []
 },
 "Q83632882": {
 "c": [],
