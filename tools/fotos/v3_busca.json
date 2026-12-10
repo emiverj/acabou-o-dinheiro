@@ -57,6 +57,28 @@
 "nome": "Breno Lopes",
 "sem": []
 },
+"Q102027": {
+"c": [],
+"modo": "copa",
+"nome": "Fabio Cannavaro",
+"sem": [
+"rosto incerto",
+"rosto pequeno (34 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (54 px)"
+]
+},
+"Q102331": {
+"c": [],
+"modo": "copa",
+"nome": "Sócrates",
+"sem": [
+"rosto pequeno (109 px)",
+"rosto pequeno (74 px)"
+]
+},
 "Q10289882": {
 "c": [],
 "modo": "brasileirao",
@@ -1186,6 +1208,20 @@
 "nome": "Guga",
 "sem": []
 },
+"Q123118": {
+"c": [
+{
+"f": "Kopa, Franse vortballer, Bestanddeelnr 910-9312.jpg",
+"giro": 0.151,
+"nota": 63.4,
+"tam": 248,
+"y": 1960
+}
+],
+"modo": "copa",
+"nome": "Raymond Kopa",
+"sem": []
+},
 "Q123349034": {
 "c": [],
 "modo": "europa",
@@ -1853,6 +1889,19 @@
 "nome": "Alex Telles",
 "sem": []
 },
+"Q152871": {
+"c": [],
+"modo": "copa",
+"nome": "Karl-Heinz Rummenigge",
+"sem": [
+"cabeça inclinada (26°)",
+"foto borrada (21)",
+"rosto incerto",
+"rosto pequeno (103 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (32 px)"
+]
+},
 "Q15406583": {
 "c": [],
 "modo": "europa",
@@ -2236,6 +2285,14 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q170376": {
+"c": [],
+"modo": "copa",
+"nome": "Gabriel Batistuta",
+"sem": [
+"rosto virado (0.26)"
+]
+},
 "Q17074511": {
 "c": [
 {
@@ -2322,6 +2379,28 @@
 "modo": "brasileirao",
 "nome": "Bruno Duarte",
 "sem": []
+},
+"Q173972": {
+"c": [
+{
+"f": "Tijdens het WK-voetbal waren Gullithoofdjes te koop bij banketbakkerij G.J.C. Vlaar, Gedempte Oude Gracht 3. NL-HlmNHA 54031408.JPG",
+"giro": 0.023,
+"nota": 54.3,
+"tam": 159,
+"y": 1990
+}
+],
+"modo": "copa",
+"nome": "Ruud Gullit",
+"sem": []
+},
+"Q17500": {
+"c": [],
+"modo": "copa",
+"nome": "Xavi",
+"sem": [
+"rosto incerto"
+]
 },
 "Q17505049": {
 "c": [
@@ -2412,6 +2491,27 @@
 "sem rosto"
 ]
 },
+"Q178628": {
+"c": [
+{
+"f": "Paolo rossi elgrafico 1982.jpg",
+"giro": 0.102,
+"nota": 65.5,
+"tam": 269,
+"y": 1982
+},
+{
+"f": "Spagna '82 - Paolo Rossi, Coppa del Mondo.jpg",
+"giro": 0.188,
+"nota": 62.3,
+"tam": 209,
+"y": 1982
+}
+],
+"modo": "copa",
+"nome": "Paolo Rossi",
+"sem": []
+},
 "Q178649": {
 "c": [],
 "modo": "copa",
@@ -2426,6 +2526,20 @@
 "rosto pequeno (52 px)",
 "rosto pequeno (78 px)"
 ]
+},
+"Q180649": {
+"c": [
+{
+"f": "Kempes goal final.jpg",
+"giro": 0.044,
+"nota": 47.7,
+"tam": 116,
+"y": 1978
+}
+],
+"modo": "copa",
+"nome": "Mario Kempes",
+"sem": []
 },
 "Q18199184": {
 "c": [],
@@ -2498,6 +2612,14 @@
 "modo": "brasileirao",
 "nome": "Zé Welison",
 "sem": []
+},
+"Q185389": {
+"c": [],
+"modo": "copa",
+"nome": "Dennis Bergkamp",
+"sem": [
+"não cabe cabeça e ombros"
+]
 },
 "Q18600395": {
 "c": [],
@@ -2587,6 +2709,12 @@
 "rosto pequeno (56 px)",
 "rosto pequeno (59 px)"
 ]
+},
+"Q187125": {
+"c": [],
+"modo": "copa",
+"nome": "Hristo Stoichkov",
+"sem": []
 },
 "Q18891568": {
 "c": [
@@ -2697,6 +2825,26 @@
 "nome": "Adrien Rabiot",
 "sem": []
 },
+"Q189892": {
+"c": [],
+"modo": "copa",
+"nome": "Gheorghe Hagi",
+"sem": []
+},
+"Q191492": {
+"c": [
+{
+"f": "Bobby moore elgrafico 1970.jpg",
+"giro": 0.028,
+"nota": 81.8,
+"tam": 255,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Bobby Moore",
+"sem": []
+},
 "Q192131": {
 "c": [
 {
@@ -2710,6 +2858,15 @@
 "modo": "copa",
 "nome": "Giuseppe Meazza",
 "sem": []
+},
+"Q192749": {
+"c": [],
+"modo": "copa",
+"nome": "Just Fontaine",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto virado (0.25)"
+]
 },
 "Q19345715": {
 "c": [],
@@ -3257,6 +3414,20 @@
 "nome": "Rodri",
 "sem": []
 },
+"Q210102": {
+"c": [
+{
+"f": "Jairzinho Botafogo 1973.jpg",
+"giro": 0.012,
+"nota": 67.2,
+"tam": 311,
+"y": 1973
+}
+],
+"modo": "copa",
+"nome": "Jairzinho",
+"sem": []
+},
 "Q21020124": {
 "c": [],
 "modo": "brasileirao",
@@ -3384,6 +3555,20 @@
 "nome": "Fábio",
 "sem": []
 },
+"Q213879": {
+"c": [
+{
+"f": "Gordon Banks México 70.jpg",
+"giro": 0.033,
+"nota": 77.4,
+"tam": 338,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Gordon Banks",
+"sem": []
+},
 "Q21484126": {
 "c": [
 {
@@ -3489,6 +3674,12 @@
 "sem": [
 "rosto pequeno (30 px)"
 ]
+},
+"Q220283": {
+"c": [],
+"modo": "copa",
+"nome": "Rivellino",
+"sem": []
 },
 "Q22082505": {
 "c": [
@@ -4385,6 +4576,20 @@
 "sem rosto"
 ]
 },
+"Q280306": {
+"c": [
+{
+"f": "Gérson 1970 (cropped).jpg",
+"giro": 0.008,
+"nota": 77.6,
+"tam": 285,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Gérson",
+"sem": []
+},
 "Q28058687": {
 "c": [
 {
@@ -4967,6 +5172,15 @@
 "nome": "Leônidas",
 "sem": []
 },
+"Q312454": {
+"c": [],
+"modo": "copa",
+"nome": "Falcão",
+"sem": [
+"rosto pequeno (41 px)",
+"rosto pequeno (78 px)"
+]
+},
 "Q312486": {
 "c": [],
 "modo": "copa",
@@ -5488,6 +5702,16 @@
 "nome": "Rodrygo",
 "sem": []
 },
+"Q429039": {
+"c": [],
+"modo": "copa",
+"nome": "Roberto Carlos",
+"sem": [
+"foto borrada (37)",
+"rosto pequeno (21 px)",
+"sem rosto"
+]
+},
 "Q43252427": {
 "c": [],
 "modo": "brasileirao",
@@ -5597,6 +5821,12 @@
 "nome": "Gerd Müller",
 "sem": []
 },
+"Q43926": {
+"c": [],
+"modo": "copa",
+"nome": "Andrea Pirlo",
+"sem": []
+},
 "Q44080929": {
 "c": [
 {
@@ -5691,6 +5921,20 @@
 "rosto pequeno (45 px)",
 "rosto pequeno (53 px)"
 ]
+},
+"Q45901": {
+"c": [
+{
+"f": "Thierry Henry in Korea (2007) (2).jpg",
+"giro": 0.045,
+"nota": 48.9,
+"tam": 231,
+"y": 2007
+}
+],
+"modo": "copa",
+"nome": "Thierry Henry",
+"sem": []
 },
 "Q46696898": {
 "c": [],
@@ -5865,6 +6109,27 @@
 "c": [],
 "modo": "copa",
 "nome": "Rivaldo",
+"sem": []
+},
+"Q483629": {
+"c": [
+{
+"f": "Netherlands v sovietunion final 1988 01.jpg",
+"giro": 0.048,
+"nota": 48.8,
+"tam": 179,
+"y": 1988
+},
+{
+"f": "Trainingsstage Nederlands elftal in Noordwijk Marco van Basten volgt training v, Bestanddeelnr 934-2517.jpg",
+"giro": 0.153,
+"nota": 72.7,
+"tam": 308,
+"y": 1988
+}
+],
+"modo": "copa",
+"nome": "Marco van Basten",
 "sem": []
 },
 "Q483837": {
@@ -6082,6 +6347,16 @@
 "rosto pequeno (43 px)",
 "rosto pequeno (45 px)",
 "rosto pequeno (49 px)"
+]
+},
+"Q531814": {
+"c": [],
+"modo": "copa",
+"nome": "Kaká",
+"sem": [
+"rosto pequeno (41 px)",
+"rosto pequeno (77 px)",
+"sem rosto"
 ]
 },
 "Q5340648": {
