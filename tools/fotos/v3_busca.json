@@ -24,6 +24,27 @@
 "nome": "Piero Hincapié",
 "sem": []
 },
+"Q1033783": {
+"c": [
+{
+"f": "Gustavo Gomez France v Paraguay 4 July 2026-029.jpg",
+"giro": 0.016,
+"nota": 96.6,
+"tam": 407,
+"y": 2026
+},
+{
+"f": "Gustavo-Gomez-Palmeiras-Santos-mai26-2.jpg",
+"giro": 0.116,
+"nota": 75.5,
+"tam": 281,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Gustavo Gómez",
+"sem": []
+},
 "Q104414736": {
 "c": [
 {
@@ -70,6 +91,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Flaco López",
+"sem": []
+},
+"Q105393903": {
+"c": [],
+"modo": "brasileirao",
+"nome": "John Kennedy",
 "sem": []
 },
 "Q10547335": {
@@ -418,6 +445,14 @@
 "nome": "Dean Huijsen",
 "sem": []
 },
+"Q112914550": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Robert Renan",
+"sem": [
+"rosto pequeno (101 px)"
+]
+},
 "Q113184832": {
 "c": [],
 "modo": "europa",
@@ -530,6 +565,19 @@
 "nome": "Cristiano Ronaldo",
 "sem": []
 },
+"Q116215934": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Andrés Gómez",
+"sem": [
+"rosto pequeno (33 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (99 px)"
+]
+},
 "Q116753805": {
 "c": [
 {
@@ -549,6 +597,12 @@
 ],
 "modo": "europa",
 "nome": "Ousmane Diomande",
+"sem": []
+},
+"Q117194591": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Erick Pulga",
 "sem": []
 },
 "Q117312887": {
@@ -663,6 +717,12 @@
 "nome": "Victor Froholdt",
 "sem": []
 },
+"Q124357073": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Breno Bidon",
+"sem": []
+},
 "Q124357777": {
 "c": [],
 "modo": "europa",
@@ -681,6 +741,12 @@
 ],
 "modo": "europa",
 "nome": "Robin Risser",
+"sem": []
+},
+"Q126365061": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Evertton Araújo",
 "sem": []
 },
 "Q129109": {
@@ -722,6 +788,12 @@
 "rosto pequeno (45 px)"
 ]
 },
+"Q132471036": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Arthur Dias",
+"sem": []
+},
 "Q133698867": {
 "c": [
 {
@@ -760,6 +832,20 @@
 "rosto pequeno (92 px)"
 ]
 },
+"Q13646572": {
+"c": [
+{
+"f": "Gabriel Barbosa 2022.jpg",
+"giro": 0.012,
+"nota": 84.1,
+"tam": 294,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Gabigol",
+"sem": []
+},
 "Q13784739": {
 "c": [
 {
@@ -793,6 +879,20 @@
 ],
 "modo": "europa",
 "nome": "Joshua Kimmich",
+"sem": []
+},
+"Q142794": {
+"c": [
+{
+"f": "Neymar Junior Brazil V Morocco 13 June 2026-40.jpg",
+"giro": 0.176,
+"nota": 81.6,
+"tam": 420,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Neymar",
 "sem": []
 },
 "Q14327453": {
@@ -1120,6 +1220,14 @@
 "nome": "Patrik Schick",
 "sem": []
 },
+"Q16911636": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Erick Pulgar",
+"sem": [
+"rosto pequeno (28 px)"
+]
+},
 "Q16911979": {
 "c": [],
 "modo": "europa",
@@ -1216,6 +1324,26 @@
 "nome": "Mikel Merino",
 "sem": []
 },
+"Q17619350": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Andreas Pereira",
+"sem": [
+"rosto incerto",
+"rosto pequeno (23 px)",
+"rosto pequeno (41 px)",
+"rosto virado (0.85)",
+"sem rosto"
+]
+},
+"Q18199184": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Léo Pereira",
+"sem": [
+"rosto virado (0.23)"
+]
+},
 "Q18237361": {
 "c": [],
 "modo": "europa",
@@ -1228,6 +1356,20 @@
 "c": [],
 "modo": "europa",
 "nome": "Ivan Provedel",
+"sem": []
+},
+"Q18617137": {
+"c": [
+{
+"f": "Lens - Marseille (22-01-2022) 12.jpg",
+"giro": 0.027,
+"nota": 63.4,
+"tam": 208,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Gerson",
 "sem": []
 },
 "Q18637429": {
@@ -1439,6 +1581,12 @@
 ],
 "modo": "europa",
 "nome": "David Raya",
+"sem": []
+},
+"Q19866008": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marlon Freitas",
 "sem": []
 },
 "Q19882816": {
@@ -1713,6 +1861,16 @@
 "modo": "europa",
 "nome": "Rodri",
 "sem": []
+},
+"Q21020124": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Léo Jardim",
+"sem": [
+"rosto pequeno (81 px)",
+"rosto virado (0.68)",
+"rosto virado (1.17)"
+]
 },
 "Q21027331": {
 "c": [],
@@ -2242,6 +2400,20 @@
 "nome": "Iago Aspas",
 "sem": []
 },
+"Q26838705": {
+"c": [
+{
+"f": "SÉRIE A - PALMEIRAS 0 X 2 ATHLETICO PARANAENSE - Mayke e Agustín Canobbio em 2022.jpg",
+"giro": 0.194,
+"nota": 21.8,
+"tam": 145,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Agustín Canobbio",
+"sem": []
+},
 "Q26924482": {
 "c": [
 {
@@ -2613,6 +2785,12 @@
 "rosto pequeno (61 px)",
 "rosto pequeno (85 px)"
 ]
+},
+"Q28531145": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Fabrício Bruno",
+"sem": []
 },
 "Q28540571": {
 "c": [
@@ -3026,6 +3204,27 @@
 "rosto virado (0.39)"
 ]
 },
+"Q35694605": {
+"c": [
+{
+"f": "Carlos Vinícius 06042025 (1).jpg",
+"giro": 0.089,
+"nota": 57.4,
+"tam": 186,
+"y": 2025
+},
+{
+"f": "Carlos Vinícius 06042025 (2).jpg",
+"giro": 0.073,
+"nota": 57.8,
+"tam": 183,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Carlos Vinícius",
+"sem": []
+},
 "Q357507": {
 "c": [],
 "modo": "europa",
@@ -3202,6 +3401,19 @@
 "nome": "Rodrygo",
 "sem": []
 },
+"Q43252427": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Yuri Alberto",
+"sem": [
+"rosto pequeno (106 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (63 px)"
+]
+},
 "Q43384100": {
 "c": [
 {
@@ -3248,6 +3460,27 @@
 "rosto pequeno (80 px)",
 "rosto pequeno (82 px)"
 ]
+},
+"Q437329": {
+"c": [
+{
+"f": "Danilo at 2026 FIFA World Cup by YantsImages (cropped).jpg",
+"giro": 0.05,
+"nota": 72.1,
+"tam": 372,
+"y": 2026
+},
+{
+"f": "Danilo Brazil V Morocco 13 June 2026-166 (cropped).jpg",
+"giro": 0.022,
+"nota": 56.8,
+"tam": 169,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Danilo",
+"sem": []
 },
 "Q44080929": {
 "c": [
@@ -3468,6 +3701,12 @@
 "nome": "Andrej Kramarić",
 "sem": []
 },
+"Q50622134": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Arthur Cabral",
+"sem": []
+},
 "Q50825738": {
 "c": [
 {
@@ -3576,6 +3815,20 @@
 ],
 "modo": "europa",
 "nome": "Morten Hjulmand",
+"sem": []
+},
+"Q55816003": {
+"c": [
+{
+"f": "LEO ORTIZ X FLU - ONE9 CONTENT - GABRIEL NUFFER 2024-7.jpg",
+"giro": 0.034,
+"nota": 82.8,
+"tam": 290,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Léo Ortiz",
 "sem": []
 },
 "Q55955918": {
@@ -3775,6 +4028,19 @@
 "nome": "Bruno Guimarães",
 "sem": []
 },
+"Q58447210": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Brazão",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto incerto",
+"rosto pequeno (14 px)",
+"rosto pequeno (15 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (52 px)"
+]
+},
 "Q58465451": {
 "c": [
 {
@@ -3936,6 +4202,27 @@
 ],
 "modo": "europa",
 "nome": "Maxence Lacroix",
+"sem": []
+},
+"Q60842120": {
+"c": [
+{
+"f": "Gonzalo Plata Cote D'Ivoire v Ecuador 14 June 2026-12.jpg",
+"giro": 0.01,
+"nota": 74.9,
+"tam": 168,
+"y": 2026
+},
+{
+"f": "Franck Kessie Cote D'Ivoire v Ecuador 14 June 2026-123.jpg",
+"giro": 0.025,
+"nota": 70.8,
+"tam": 131,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Gonzalo Plata",
 "sem": []
 },
 "Q60842159": {
@@ -4236,6 +4523,20 @@
 "c": [],
 "modo": "europa",
 "nome": "De Frutos",
+"sem": []
+},
+"Q65378670": {
+"c": [
+{
+"f": "Jhon Arias en Palmeiras - Copa Libertadores 2026.jpg",
+"giro": 0.049,
+"nota": 79.0,
+"tam": 258,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Jhon Arias",
 "sem": []
 },
 "Q65925174": {
@@ -4922,6 +5223,12 @@
 "rosto pequeno (34 px)",
 "rosto pequeno (41 px)"
 ]
+},
+"Q98940104": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luciano Juba",
+"sem": []
 },
 "Q99296828": {
 "c": [],
