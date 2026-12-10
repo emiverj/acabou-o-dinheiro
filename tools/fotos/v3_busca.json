@@ -929,6 +929,20 @@
 "nome": "Cristiano Ronaldo",
 "sem": []
 },
+"Q11584": {
+"c": [
+{
+"f": "Iker Casillas (19810406491).jpg",
+"giro": 0.039,
+"nota": 53.1,
+"tam": 154,
+"y": 2015
+}
+],
+"modo": "copa",
+"nome": "Iker Casillas",
+"sem": []
+},
 "Q116054089": {
 "c": [
 {
@@ -1113,6 +1127,19 @@
 "nome": "Igor Formiga",
 "sem": []
 },
+"Q11948": {
+"c": [],
+"modo": "copa",
+"nome": "Michael Ballack",
+"sem": [
+"rosto incerto",
+"rosto pequeno (22 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (89 px)",
+"rosto pequeno (91 px)"
+]
+},
 "Q120334605": {
 "c": [],
 "modo": "brasileirao",
@@ -1262,6 +1289,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Lucas Ronier",
+"sem": []
+},
+"Q124086": {
+"c": [
+{
+"f": "Wesley Sneijder (15487233555) (cropped).jpg",
+"giro": 0.104,
+"nota": 40.9,
+"tam": 167,
+"y": 2014
+}
+],
+"modo": "copa",
+"nome": "Wesley Sneijder",
 "sem": []
 },
 "Q124255942": {
@@ -1451,6 +1492,20 @@
 "nome": "Néiser Villarreal",
 "sem": []
 },
+"Q131234": {
+"c": [
+{
+"f": "Toni Kroos Real Madrid 2021.jpg",
+"giro": 0.131,
+"nota": 54.9,
+"tam": 345,
+"y": 2021
+}
+],
+"modo": "copa",
+"nome": "Toni Kroos",
+"sem": []
+},
 "Q131300410": {
 "c": [],
 "modo": "brasileirao",
@@ -1550,6 +1605,27 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Gui Negão",
+"sem": []
+},
+"Q1354960": {
+"c": [
+{
+"f": "Mohamed Salah Argentina v Egypt 7 July 2026-163 (cropped).jpg",
+"giro": 0.043,
+"nota": 92.5,
+"tam": 562,
+"y": 2026
+},
+{
+"f": "Mohamed Salah Argentina v Egypt 7 July 2026-163.jpg",
+"giro": 0.063,
+"nota": 65.0,
+"tam": 160,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Mohamed Salah",
 "sem": []
 },
 "Q135741903": {
@@ -1994,6 +2070,20 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Jajá",
+"sem": []
+},
+"Q15802": {
+"c": [
+{
+"f": "Passarella hijo sebastian.jpg",
+"giro": 0.131,
+"nota": 48.0,
+"tam": 255,
+"y": 1979
+}
+],
+"modo": "copa",
+"nome": "Daniel Passarella",
 "sem": []
 },
 "Q15831118": {
@@ -2518,6 +2608,12 @@
 "nome": "Romário",
 "sem": []
 },
+"Q178683": {
+"c": [],
+"modo": "copa",
+"nome": "Cafu",
+"sem": []
+},
 "Q180642": {
 "c": [],
 "modo": "copa",
@@ -2755,6 +2851,12 @@
 "rosto pequeno (22 px)",
 "rosto pequeno (31 px)"
 ]
+},
+"Q189217": {
+"c": [],
+"modo": "copa",
+"nome": "Davor Šuker",
+"sem": []
 },
 "Q18924954": {
 "c": [],
@@ -3163,6 +3265,12 @@
 "rosto pequeno (56 px)"
 ]
 },
+"Q20110": {
+"c": [],
+"modo": "copa",
+"nome": "Francesco Totti",
+"sem": []
+},
 "Q20204829": {
 "c": [],
 "modo": "europa",
@@ -3569,6 +3677,19 @@
 "nome": "Gordon Banks",
 "sem": []
 },
+"Q214204": {
+"c": [],
+"modo": "copa",
+"nome": "Eden Hazard",
+"sem": [
+"rosto pequeno (30 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (56 px)"
+]
+},
 "Q21484126": {
 "c": [
 {
@@ -3791,6 +3912,20 @@
 ],
 "modo": "europa",
 "nome": "Matty Cash",
+"sem": []
+},
+"Q233819": {
+"c": [
+{
+"f": "Sport, voetballers, portretten, Bestanddeelnr 931-7254.jpg",
+"giro": 0.033,
+"nota": 54.0,
+"tam": 122,
+"y": 1981
+}
+],
+"modo": "copa",
+"nome": "Johan Neeskens",
 "sem": []
 },
 "Q23413053": {
@@ -4245,6 +4380,20 @@
 "nome": "Iago Aspas",
 "sem": []
 },
+"Q26517": {
+"c": [
+{
+"f": "Luis Suárez NE Revolution Inter Miami 7.9.25-053 (cropped).jpg",
+"giro": 0.112,
+"nota": 89.4,
+"tam": 471,
+"y": 2025
+}
+],
+"modo": "copa",
+"nome": "Luis Suárez",
+"sem": []
+},
 "Q26838145": {
 "c": [
 {
@@ -4451,6 +4600,20 @@
 ],
 "modo": "europa",
 "nome": "Trent Alexander-Arnold",
+"sem": []
+},
+"Q276026": {
+"c": [
+{
+"f": "Gigi Riva - Cagliari.jpg",
+"giro": 0.024,
+"nota": 70.3,
+"tam": 246,
+"y": 1975
+}
+],
+"modo": "copa",
+"nome": "Gigi Riva",
 "sem": []
 },
 "Q276091": {
@@ -4920,6 +5083,14 @@
 "nome": "Tomás Cuello",
 "sem": []
 },
+"Q295262": {
+"c": [],
+"modo": "copa",
+"nome": "Carlos Alberto",
+"sem": [
+"rosto pequeno (103 px)"
+]
+},
 "Q295265": {
 "c": [
 {
@@ -4940,6 +5111,15 @@
 "nome": "Scott McTominay",
 "sem": [
 "rosto virado (0.31)"
+]
+},
+"Q296276": {
+"c": [],
+"modo": "copa",
+"nome": "Silvio Piola",
+"sem": [
+"rosto pequeno (83 px)",
+"sem rosto"
 ]
 },
 "Q29783600": {
@@ -5166,6 +5346,34 @@
 "nome": "Félix Torres",
 "sem": []
 },
+"Q311403": {
+"c": [
+{
+"f": "Teófilo Cubillas 1978.jpg",
+"giro": 0.061,
+"nota": 63.6,
+"tam": 271,
+"y": 1978
+}
+],
+"modo": "copa",
+"nome": "Teófilo Cubillas",
+"sem": []
+},
+"Q311407": {
+"c": [
+{
+"f": "Tostão 1970.jpg",
+"giro": 0.124,
+"nota": 44.3,
+"tam": 277,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Tostão",
+"sem": []
+},
 "Q311739": {
 "c": [],
 "modo": "copa",
@@ -5202,6 +5410,12 @@
 "rosto pequeno (57 px)",
 "rosto pequeno (58 px)"
 ]
+},
+"Q312865": {
+"c": [],
+"modo": "copa",
+"nome": "Matthias Sindelar",
+"sem": []
 },
 "Q312886": {
 "c": [],
@@ -5334,6 +5548,12 @@
 "nome": "Alexis Mac Allister",
 "sem": []
 },
+"Q342489": {
+"c": [],
+"modo": "copa",
+"nome": "Careca",
+"sem": []
+},
 "Q348407": {
 "c": [],
 "modo": "europa",
@@ -5361,6 +5581,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Joaquín Piquerez",
+"sem": []
+},
+"Q352611": {
+"c": [],
+"modo": "copa",
+"nome": "Alcides Ghiggia",
 "sem": []
 },
 "Q3538173": {
@@ -5489,6 +5715,12 @@
 "rosto pequeno (11 px)",
 "rosto pequeno (21 px)"
 ]
+},
+"Q368441": {
+"c": [],
+"modo": "copa",
+"nome": "James Rodríguez",
+"sem": []
 },
 "Q372643": {
 "c": [],
@@ -5772,6 +6004,20 @@
 "rosto pequeno (82 px)"
 ]
 },
+"Q43666": {
+"c": [
+{
+"f": "Thomas Müller 2022 (cropped).jpg",
+"giro": 0.006,
+"nota": 65.5,
+"tam": 190,
+"y": 2022
+}
+],
+"modo": "copa",
+"nome": "Thomas Müller",
+"sem": []
+},
 "Q43729": {
 "c": [
 {
@@ -5820,6 +6066,19 @@
 "modo": "copa",
 "nome": "Gerd Müller",
 "sem": []
+},
+"Q43913": {
+"c": [],
+"modo": "copa",
+"nome": "Arjen Robben",
+"sem": [
+"foto borrada (54)",
+"rosto pequeno (51 px)",
+"rosto pequeno (69 px)",
+"rosto pequeno (80 px)",
+"rosto pequeno (89 px)",
+"rosto pequeno (98 px)"
+]
 },
 "Q43926": {
 "c": [],
@@ -5921,6 +6180,20 @@
 "rosto pequeno (45 px)",
 "rosto pequeno (53 px)"
 ]
+},
+"Q455462": {
+"c": [
+{
+"f": "Antoine Griezmann Orlando City.jpg",
+"giro": 0.017,
+"nota": 48.2,
+"tam": 140,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Antoine Griezmann",
+"sem": []
 },
 "Q45901": {
 "c": [
@@ -6083,6 +6356,14 @@
 "nome": "André Luis",
 "sem": []
 },
+"Q47778": {
+"c": [],
+"modo": "copa",
+"nome": "Gary Lineker",
+"sem": [
+"rosto pequeno (47 px)"
+]
+},
 "Q482931": {
 "c": [],
 "modo": "copa",
@@ -6103,6 +6384,19 @@
 "sem": [
 "rosto pequeno (59 px)",
 "rosto pequeno (94 px)"
+]
+},
+"Q483309": {
+"c": [],
+"modo": "copa",
+"nome": "Sergio Ramos",
+"sem": [
+"rosto pequeno (32 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (60 px)"
 ]
 },
 "Q483577": {
@@ -6738,6 +7032,14 @@
 "modo": "europa",
 "nome": "Mohammed Kudus",
 "sem": []
+},
+"Q57079": {
+"c": [],
+"modo": "copa",
+"nome": "Jürgen Klinsmann",
+"sem": [
+"rosto pequeno (71 px)"
+]
 },
 "Q57387537": {
 "c": [
@@ -7838,6 +8140,27 @@
 "nome": "Roberto Baggio",
 "sem": []
 },
+"Q68039": {
+"c": [
+{
+"f": "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193 (cropped).jpg",
+"giro": 0.028,
+"nota": 97.0,
+"tam": 437,
+"y": 1986
+},
+{
+"f": "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193.jpg",
+"giro": 0.112,
+"nota": 72.6,
+"tam": 233,
+"y": 1986
+}
+],
+"modo": "copa",
+"nome": "Zbigniew Boniek",
+"sem": []
+},
 "Q68060": {
 "c": [],
 "modo": "copa",
@@ -8111,6 +8434,27 @@
 ],
 "modo": "europa",
 "nome": "Isco",
+"sem": []
+},
+"Q83006": {
+"c": [
+{
+"f": "David Villa - 01 (cropped).jpg",
+"giro": 0.016,
+"nota": 86.5,
+"tam": 370,
+"y": 2013
+},
+{
+"f": "David Villa - 02.jpg",
+"giro": 0.066,
+"nota": 42.9,
+"tam": 135,
+"y": 2013
+}
+],
+"modo": "copa",
+"nome": "David Villa",
 "sem": []
 },
 "Q83632882": {
