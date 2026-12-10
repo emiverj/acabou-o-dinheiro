@@ -91,6 +91,27 @@
 "nome": "Gustavo Gómez",
 "sem": []
 },
+"Q10394490": {
+"c": [
+{
+"f": "Yago Pikachu - Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835623) (cropped).jpg",
+"giro": 0.163,
+"nota": 59.0,
+"tam": 153,
+"y": 2023
+},
+{
+"f": "Yago Pikachu - Sulamericana CUP 2023 Semifinal - Corinthians x Fortaleza-CE (53554835818) (cropped).jpg",
+"giro": 0.178,
+"nota": 53.6,
+"tam": 149,
+"y": 2023
+}
+],
+"modo": "brasileirao",
+"nome": "Yago Pikachu",
+"sem": []
+},
 "Q104414736": {
 "c": [
 {
@@ -638,11 +659,25 @@
 "nome": "Giuliano",
 "sem": []
 },
+"Q111913921": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Nathan Mendes",
+"sem": []
+},
 "Q111983266": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Victor Hugo",
 "sem": []
+},
+"Q112082231": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Vanderlan",
+"sem": [
+"rosto virado (0.38)"
+]
 },
 "Q112170256": {
 "c": [],
@@ -922,6 +957,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Erick Pulga",
+"sem": []
+},
+"Q117210030": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Pedro Rangel",
 "sem": []
 },
 "Q117289166": {
@@ -1226,6 +1267,12 @@
 "nome": "Jonathan Jesus",
 "sem": []
 },
+"Q126734112": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Vinicinho",
+"sem": []
+},
 "Q127417126": {
 "c": [],
 "modo": "brasileirao",
@@ -1283,6 +1330,12 @@
 "rosto pequeno (45 px)"
 ]
 },
+"Q130452980": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Román Gómez",
+"sem": []
+},
 "Q130635636": {
 "c": [],
 "modo": "brasileirao",
@@ -1328,6 +1381,12 @@
 "sem": [
 "rosto pequeno (50 px)"
 ]
+},
+"Q131935711": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Vinicius Lira",
+"sem": []
 },
 "Q132173087": {
 "c": [],
@@ -1380,6 +1439,12 @@
 "rosto pequeno (58 px)"
 ]
 },
+"Q134149734": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucca",
+"sem": []
+},
 "Q13422031": {
 "c": [],
 "modo": "brasileirao",
@@ -1402,6 +1467,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Huguinho",
+"sem": []
+},
+"Q136118161": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kauê Furquim",
 "sem": []
 },
 "Q136310743": {
@@ -1508,10 +1579,22 @@
 "nome": "Joshua Kimmich",
 "sem": []
 },
+"Q139255427": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Pedro Gabriel",
+"sem": []
+},
 "Q139666519": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Kauã Pascini",
+"sem": []
+},
+"Q139771767": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ramon Rique",
 "sem": []
 },
 "Q140596527": {
@@ -2296,6 +2379,20 @@
 "rosto pequeno (59 px)"
 ]
 },
+"Q18891568": {
+"c": [
+{
+"f": "Vitor Hugo Franchescoli de Souza (2020-21 Süper Lig) - Resim1.png",
+"giro": 0.075,
+"nota": 49.5,
+"tam": 192,
+"y": 2021
+}
+],
+"modo": "brasileirao",
+"nome": "Vitor Hugo",
+"sem": []
+},
 "Q188997": {
 "c": [],
 "modo": "europa",
@@ -2550,6 +2647,14 @@
 "rosto pequeno (56 px)",
 "rosto pequeno (60 px)",
 "rosto pequeno (62 px)"
+]
+},
+"Q19884219": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Yago Felipe",
+"sem": [
+"cabeça inclinada (21°)"
 ]
 },
 "Q19898898": {
@@ -3445,6 +3550,15 @@
 "nome": "Tchê Tchê",
 "sem": []
 },
+"Q24062447": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Thaciano",
+"sem": [
+"rosto incerto",
+"rosto pequeno (66 px)"
+]
+},
 "Q24084301": {
 "c": [
 {
@@ -3479,6 +3593,27 @@
 "sem": [
 "rosto pequeno (79 px)"
 ]
+},
+"Q2440999": {
+"c": [
+{
+"f": "2021 - Q&A SM7 1673 (51652537025).jpg",
+"giro": 0.035,
+"nota": 57.1,
+"tam": 143,
+"y": 2021
+},
+{
+"f": "2021 - Q&A SM7 1817 (51652508340).jpg",
+"giro": 0.127,
+"nota": 60.8,
+"tam": 172,
+"y": 2021
+}
+],
+"modo": "brasileirao",
+"nome": "Martin Braithwaite",
+"sem": []
 },
 "Q2469796": {
 "c": [],
@@ -4186,6 +4321,20 @@
 "nome": "Artur",
 "sem": []
 },
+"Q28777441": {
+"c": [
+{
+"f": "Shaylon atuando pelo São Paulo em 2017 (35660138772) (cropped).jpg",
+"giro": 0.01,
+"nota": 54.5,
+"tam": 252,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Shaylon",
+"sem": []
+},
 "Q28801927": {
 "c": [],
 "modo": "europa",
@@ -4273,6 +4422,19 @@
 "modo": "europa",
 "nome": "Vini Jr.",
 "sem": []
+},
+"Q29169290": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Fernandes",
+"sem": [
+"rosto incerto",
+"rosto pequeno (109 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (76 px)",
+"rosto pequeno (77 px)",
+"rosto virado (0.39)"
+]
 },
 "Q29477702": {
 "c": [],
@@ -4496,6 +4658,20 @@
 ],
 "modo": "europa",
 "nome": "Lisandro Martínez",
+"sem": []
+},
+"Q30916190": {
+"c": [
+{
+"f": "SELECCIÓN ECUATORIANA DE FÚTBOL SUB 20 (32041005832).jpg",
+"giro": 0.031,
+"nota": 94.4,
+"tam": 532,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Félix Torres",
 "sem": []
 },
 "Q312772": {
@@ -5358,6 +5534,22 @@
 "rosto pequeno (44 px)"
 ]
 },
+"Q522418": {
+"c": [],
+"modo": "brasileirao",
+"nome": "André Ramalho",
+"sem": [
+"rosto incerto"
+]
+},
+"Q52418817": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Emanuel Brítez",
+"sem": [
+"outra pessoa ao lado"
+]
+},
 "Q52427585": {
 "c": [
 {
@@ -5430,6 +5622,12 @@
 ],
 "modo": "europa",
 "nome": "Jurriën Timber",
+"sem": []
+},
+"Q5442074": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Felipinho",
 "sem": []
 },
 "Q55055451": {
@@ -6287,6 +6485,16 @@
 "nome": "Leonel Picco",
 "sem": []
 },
+"Q61995785": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Wagner Leonardo",
+"sem": [
+"rosto pequeno (31 px)",
+"rosto pequeno (37 px)",
+"rosto virado (0.60)"
+]
+},
 "Q62015814": {
 "c": [
 {
@@ -6498,6 +6706,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Cristian Olivera",
+"sem": []
+},
+"Q64743783": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Justino",
 "sem": []
 },
 "Q64746890": {
@@ -6767,6 +6981,15 @@
 "rosto pequeno (44 px)",
 "rosto pequeno (53 px)",
 "rosto virado (0.30)"
+]
+},
+"Q6771886": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marllon",
+"sem": [
+"rosto pequeno (43 px)",
+"rosto virado (0.52)"
 ]
 },
 "Q6792066": {
@@ -7091,6 +7314,12 @@
 "nome": "Erick Noriega",
 "sem": []
 },
+"Q86588880": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Pedro Milans",
+"sem": []
+},
 "Q87268125": {
 "c": [
 {
@@ -7177,6 +7406,19 @@
 "rosto pequeno (59 px)",
 "rosto pequeno (64 px)",
 "rosto pequeno (76 px)"
+]
+},
+"Q932827": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Fagner",
+"sem": [
+"rosto pequeno (108 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (73 px)"
 ]
 },
 "Q94699949": {
@@ -7417,6 +7659,12 @@
 "rosto pequeno (59 px)",
 "rosto pequeno (62 px)"
 ]
+},
+"Q98649113": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Monzón",
+"sem": []
 },
 "Q98669392": {
 "c": [],
