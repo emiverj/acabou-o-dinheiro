@@ -1140,6 +1140,14 @@
 "rosto pequeno (91 px)"
 ]
 },
+"Q119562": {
+"c": [],
+"modo": "copa",
+"nome": "Sergio Agüero",
+"sem": [
+"rosto pequeno (102 px)"
+]
+},
 "Q120334605": {
 "c": [],
 "modo": "brasileirao",
@@ -1415,6 +1423,20 @@
 "rosto virado (0.23)"
 ]
 },
+"Q129027": {
+"c": [
+{
+"f": "Photo d'un supporteur de Paul Pogba en Guinée.jpg",
+"giro": 0.01,
+"nota": 61.1,
+"tam": 277,
+"y": 2022
+}
+],
+"modo": "copa",
+"nome": "Paul Pogba",
+"sem": []
+},
 "Q129109": {
 "c": [
 {
@@ -1505,6 +1527,15 @@
 "modo": "copa",
 "nome": "Toni Kroos",
 "sem": []
+},
+"Q131261": {
+"c": [],
+"modo": "copa",
+"nome": "Oliver Kahn",
+"sem": [
+"rosto pequeno (34 px)",
+"rosto virado (0.74)"
+]
 },
 "Q131300410": {
 "c": [],
@@ -2340,6 +2371,19 @@
 "nome": "Martin Ødegaard",
 "sem": []
 },
+"Q169098": {
+"c": [],
+"modo": "copa",
+"nome": "Frank Rijkaard",
+"sem": [
+"rosto incerto",
+"rosto pequeno (25 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (77 px)",
+"rosto pequeno (81 px)"
+]
+},
 "Q16910257": {
 "c": [
 {
@@ -2614,6 +2658,12 @@
 "nome": "Cafu",
 "sem": []
 },
+"Q180326": {
+"c": [],
+"modo": "copa",
+"nome": "Lilian Thuram",
+"sem": []
+},
 "Q180642": {
 "c": [],
 "modo": "copa",
@@ -2812,6 +2862,12 @@
 "nome": "Hristo Stoichkov",
 "sem": []
 },
+"Q188696": {
+"c": [],
+"modo": "copa",
+"nome": "Christian Vieri",
+"sem": []
+},
 "Q18891568": {
 "c": [
 {
@@ -2931,6 +2987,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Gheorghe Hagi",
+"sem": []
+},
+"Q189984": {
+"c": [],
+"modo": "copa",
+"nome": "Franco Baresi",
 "sem": []
 },
 "Q191492": {
@@ -3318,6 +3380,12 @@
 "rosto pequeno (46 px)"
 ]
 },
+"Q204825": {
+"c": [],
+"modo": "copa",
+"nome": "Bebeto",
+"sem": []
+},
 "Q20492591": {
 "c": [],
 "modo": "europa",
@@ -3649,6 +3717,12 @@
 "nome": "Oyarzabal",
 "sem": []
 },
+"Q212738": {
+"c": [],
+"modo": "copa",
+"nome": "Geoff Hurst",
+"sem": []
+},
 "Q213401": {
 "c": [
 {
@@ -3788,6 +3862,19 @@
 "rosto pequeno (80 px)"
 ]
 },
+"Q219390": {
+"c": [],
+"modo": "copa",
+"nome": "Giacinto Facchetti",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (48 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q22004248": {
 "c": [],
 "modo": "europa",
@@ -3876,6 +3963,12 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q227892": {
+"c": [],
+"modo": "copa",
+"nome": "Alessandro Nesta",
+"sem": []
+},
 "Q22951255": {
 "c": [],
 "modo": "europa",
@@ -3926,6 +4019,12 @@
 ],
 "modo": "copa",
 "nome": "Johan Neeskens",
+"sem": []
+},
+"Q2339": {
+"c": [],
+"modo": "copa",
+"nome": "Robin van Persie",
 "sem": []
 },
 "Q23413053": {
@@ -4237,6 +4336,19 @@
 "nome": "Harry Wilson",
 "sem": []
 },
+"Q251683": {
+"c": [],
+"modo": "copa",
+"nome": "Ángel Di María",
+"sem": [
+"rosto incerto",
+"rosto pequeno (101 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (47 px)"
+]
+},
 "Q25175945": {
 "c": [
 {
@@ -4317,6 +4429,16 @@
 "rosto pequeno (71 px)"
 ]
 },
+"Q261534": {
+"c": [],
+"modo": "copa",
+"nome": "Diego Forlán",
+"sem": [
+"rosto pequeno (57 px)",
+"rosto pequeno (70 px)",
+"rosto virado (0.27)"
+]
+},
 "Q26255578": {
 "c": [
 {
@@ -4392,6 +4514,12 @@
 ],
 "modo": "copa",
 "nome": "Luis Suárez",
+"sem": []
+},
+"Q266489": {
+"c": [],
+"modo": "copa",
+"nome": "Oldřich Nejedlý",
 "sem": []
 },
 "Q26838145": {
@@ -4532,6 +4660,20 @@
 ],
 "modo": "europa",
 "nome": "Ezri Konsa",
+"sem": []
+},
+"Q271557": {
+"c": [
+{
+"f": "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928 (Lato cropped).jpg",
+"giro": 0.107,
+"nota": 74.3,
+"tam": 310,
+"y": 1979
+}
+],
+"modo": "copa",
+"nome": "Grzegorz Lato",
 "sem": []
 },
 "Q27310755": {
@@ -5105,6 +5247,14 @@
 "nome": "Sándor Kocsis",
 "sem": []
 },
+"Q295891": {
+"c": [],
+"modo": "copa",
+"nome": "Cláudio Taffarel",
+"sem": [
+"outra pessoa ao lado"
+]
+},
 "Q29624459": {
 "c": [],
 "modo": "europa",
@@ -5158,6 +5308,18 @@
 "rosto pequeno (61 px)",
 "rosto pequeno (68 px)",
 "rosto pequeno (82 px)"
+]
+},
+"Q299693": {
+"c": [],
+"modo": "copa",
+"nome": "Djalma Santos",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (63 px)",
+"rosto virado (0.87)"
 ]
 },
 "Q30007142": {
@@ -5374,6 +5536,15 @@
 "nome": "Tostão",
 "sem": []
 },
+"Q311445": {
+"c": [],
+"modo": "copa",
+"nome": "Vavá",
+"sem": [
+"rosto pequeno (63 px)",
+"rosto virado (0.25)"
+]
+},
 "Q311739": {
 "c": [],
 "modo": "copa",
@@ -5552,6 +5723,20 @@
 "c": [],
 "modo": "copa",
 "nome": "Careca",
+"sem": []
+},
+"Q345702": {
+"c": [
+{
+"f": "Aankomst op Schiphol Deyna ( l.) en trainer Zientara, Bestanddeelnr 923-4329 (Deyna cropped).jpg",
+"giro": 0.017,
+"nota": 74.7,
+"tam": 299,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Kazimierz Deyna",
 "sem": []
 },
 "Q348407": {
@@ -6140,6 +6325,33 @@
 "nome": "Kevin Viveros",
 "sem": []
 },
+"Q44458": {
+"c": [],
+"modo": "copa",
+"nome": "Paul Breitner",
+"sem": [
+"rosto incerto",
+"rosto pequeno (104 px)",
+"rosto pequeno (105 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (37 px)"
+]
+},
+"Q44470": {
+"c": [
+{
+"f": "Het West-Duitse elftal zoals dat tegen Nederland zal uitkomen, Uwe Seeler (kop), Bestanddeelnr 918-9578.jpg",
+"giro": 0.122,
+"nota": 62.6,
+"tam": 149,
+"y": 1966
+}
+],
+"modo": "copa",
+"nome": "Uwe Seeler",
+"sem": []
+},
 "Q4457": {
 "c": [
 {
@@ -6209,10 +6421,29 @@
 "nome": "Thierry Henry",
 "sem": []
 },
+"Q459830": {
+"c": [],
+"modo": "copa",
+"nome": "Steven Gerrard",
+"sem": [
+"rosto pequeno (38 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (49 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q46696898": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Francis Amuzu",
+"sem": []
+},
+"Q46896": {
+"c": [],
+"modo": "copa",
+"nome": "Zlatan Ibrahimović",
 "sem": []
 },
 "Q46951844": {
@@ -7375,6 +7606,18 @@
 "nome": "Maxence Lacroix",
 "sem": []
 },
+"Q60691": {
+"c": [],
+"modo": "copa",
+"nome": "Helmut Rahn",
+"sem": [
+"rosto pequeno (22 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (84 px)",
+"sem rosto"
+]
+},
 "Q60841935": {
 "c": [],
 "modo": "brasileirao",
@@ -8456,6 +8699,16 @@
 "modo": "copa",
 "nome": "David Villa",
 "sem": []
+},
+"Q83329": {
+"c": [],
+"modo": "copa",
+"nome": "Nílton Santos",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (63 px)"
+]
 },
 "Q83632882": {
 "c": [],
