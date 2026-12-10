@@ -30,6 +30,12 @@
 "nome": "Lucas Esquivel",
 "sem": []
 },
+"Q101129365": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Braian Aguirre",
+"sem": []
+},
 "Q101230488": {
 "c": [
 {
@@ -175,6 +181,12 @@
 "nome": "Balde",
 "sem": []
 },
+"Q105714192": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Mateo Ponte",
+"sem": []
+},
 "Q105956269": {
 "c": [],
 "modo": "europa",
@@ -278,10 +290,22 @@
 "nome": "Bruno Zapelli",
 "sem": []
 },
+"Q107598385": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Victor Gabriel",
+"sem": []
+},
 "Q107930811": {
 "c": [],
 "modo": "europa",
 "nome": "Tino Livramento",
+"sem": []
+},
+"Q108010748": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Edson Carioca",
 "sem": []
 },
 "Q108108918": {
@@ -560,6 +584,20 @@
 "nome": "Abdukodir Khusanov",
 "sem": []
 },
+"Q111536451": {
+"c": [
+{
+"f": "Nicolás Fonseca (cropped).jpg",
+"giro": 0.171,
+"nota": 46.0,
+"tam": 139,
+"y": 2023
+}
+],
+"modo": "brasileirao",
+"nome": "Nicolás Fonseca",
+"sem": []
+},
 "Q111672750": {
 "c": [
 {
@@ -751,6 +789,18 @@
 "rosto virado (0.37)"
 ]
 },
+"Q1155889": {
+"c": [],
+"modo": "brasileirao",
+"nome": "André Carrillo",
+"sem": [
+"rosto incerto",
+"rosto pequeno (15 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (73 px)"
+]
+},
 "Q11571": {
 "c": [
 {
@@ -841,6 +891,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Cauan Barros",
+"sem": []
+},
+"Q117031970": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gustavo Neves",
 "sem": []
 },
 "Q117194591": {
@@ -949,6 +1005,20 @@
 "nome": "Alan Lescano",
 "sem": []
 },
+"Q120434440": {
+"c": [
+{
+"f": "Alan Saldivia Copiapó v Colo-Colo 20241110 16.jpg",
+"giro": 0.085,
+"nota": 68.1,
+"tam": 293,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Alan Saldivia",
+"sem": []
+},
 "Q120668096": {
 "c": [],
 "modo": "europa",
@@ -1030,6 +1100,12 @@
 "nome": "Lucas Arcanjo",
 "sem": []
 },
+"Q123399120": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Josué",
+"sem": []
+},
 "Q123406992": {
 "c": [],
 "modo": "brasileirao",
@@ -1058,6 +1134,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Julián Millán",
+"sem": []
+},
+"Q124340471": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Freitas",
 "sem": []
 },
 "Q124357073": {
@@ -1092,6 +1174,27 @@
 "nome": "Marlon",
 "sem": []
 },
+"Q125548367": {
+"c": [
+{
+"f": "Sport 0X0 Náutico Pernambucano BetNacional 2024 Final (53637049908) - Pedro Lima.jpg",
+"giro": 0.013,
+"nota": 80.7,
+"tam": 502,
+"y": 2024
+},
+{
+"f": "Náutico 0X2 Sport Pernambucano BetNacional 2024 Final (53622023116).jpg",
+"giro": 0.028,
+"nota": 45.2,
+"tam": 146,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Pedro Lima",
+"sem": []
+},
 "Q126365061": {
 "c": [],
 "modo": "brasileirao",
@@ -1108,6 +1211,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "João Cruz",
+"sem": []
+},
+"Q128406895": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Tomás Pérez",
 "sem": []
 },
 "Q129109": {
@@ -1338,6 +1447,12 @@
 "nome": "Joshua Kimmich",
 "sem": []
 },
+"Q139666519": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kauã Pascini",
+"sem": []
+},
 "Q140596527": {
 "c": [],
 "modo": "brasileirao",
@@ -1391,6 +1506,20 @@
 ],
 "modo": "brasileirao",
 "nome": "Vitinho",
+"sem": []
+},
+"Q14602686": {
+"c": [
+{
+"f": "Gabriel Paulista 2026 (cropped).jpg",
+"giro": 0.104,
+"nota": 41.8,
+"tam": 191,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Gabriel Paulista",
 "sem": []
 },
 "Q14640027": {
@@ -1495,6 +1624,12 @@
 ],
 "modo": "europa",
 "nome": "Bernardo Silva",
+"sem": []
+},
+"Q15543156": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Niclas Eliasson",
 "sem": []
 },
 "Q15620192": {
@@ -2065,6 +2200,19 @@
 "rosto pequeno (48 px)"
 ]
 },
+"Q189184": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rafael",
+"sem": [
+"rosto incerto",
+"rosto pequeno (17 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (31 px)"
+]
+},
 "Q18924954": {
 "c": [],
 "modo": "europa",
@@ -2249,6 +2397,19 @@
 "nome": "Gustavo Scarpa",
 "sem": []
 },
+"Q19818652": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luan Peres",
+"sem": [
+"foto borrada (39)",
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (44 px)"
+]
+},
 "Q19866008": {
 "c": [],
 "modo": "brasileirao",
@@ -2303,6 +2464,12 @@
 "nome": "Marcus Thuram",
 "sem": []
 },
+"Q19938261": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Ananias",
+"sem": []
+},
 "Q19938984": {
 "c": [],
 "modo": "europa",
@@ -2328,6 +2495,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Bruno Henrique",
+"sem": []
+},
+"Q19965665": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Cauly",
 "sem": []
 },
 "Q19968626": {
@@ -2546,6 +2719,12 @@
 "nome": "Alexander Barboza",
 "sem": []
 },
+"Q20916829": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ademir",
+"sem": []
+},
 "Q20976280": {
 "c": [
 {
@@ -2618,6 +2797,20 @@
 "nome": "Anguissa",
 "sem": []
 },
+"Q210453": {
+"c": [
+{
+"f": "20180610 FIFA Friendly Match Austria vs. Brazil Thiago Silva 850 1582.jpg",
+"giro": 0.154,
+"nota": 86.0,
+"tam": 431,
+"y": 2018
+}
+],
+"modo": "brasileirao",
+"nome": "Thiago Silva",
+"sem": []
+},
 "Q21066260": {
 "c": [],
 "modo": "europa",
@@ -2672,6 +2865,20 @@
 ],
 "modo": "europa",
 "nome": "Oyarzabal",
+"sem": []
+},
+"Q213401": {
+"c": [
+{
+"f": "RC Lens - FC Nantes (25-11-2020) 19.jpg",
+"giro": 0.159,
+"nota": 42.8,
+"tam": 188,
+"y": 2020
+}
+],
+"modo": "brasileirao",
+"nome": "Fábio",
 "sem": []
 },
 "Q21484126": {
@@ -3104,6 +3311,19 @@
 "rosto pequeno (61 px)"
 ]
 },
+"Q2470512": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Allan",
+"sem": [
+"rosto incerto",
+"rosto pequeno (37 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (68 px)"
+]
+},
 "Q2476368": {
 "c": [
 {
@@ -3116,6 +3336,27 @@
 ],
 "modo": "europa",
 "nome": "Harry Wilson",
+"sem": []
+},
+"Q25175945": {
+"c": [
+{
+"f": "Léo Duarte Basaksehir (cropped).jpg",
+"giro": 0.056,
+"nota": 82.3,
+"tam": 300,
+"y": 2022
+},
+{
+"f": "Léo Duarte Basaksehir.jpg",
+"giro": 0.064,
+"nota": 81.5,
+"tam": 292,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Léo Duarte",
 "sem": []
 },
 "Q25175962": {
@@ -3871,6 +4112,12 @@
 "rosto pequeno (36 px)"
 ]
 },
+"Q29951707": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Claudio Spinelli",
+"sem": []
+},
 "Q29962926": {
 "c": [],
 "modo": "europa",
@@ -4365,6 +4612,12 @@
 ],
 "modo": "europa",
 "nome": "Marquinhos",
+"sem": []
+},
+"Q3928977": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rafael Tolói",
 "sem": []
 },
 "Q3940035": {
@@ -5070,6 +5323,12 @@
 "nome": "Erick",
 "sem": []
 },
+"Q5616198": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Guillermo Maripán",
+"sem": []
+},
 "Q56164119": {
 "c": [],
 "modo": "brasileirao",
@@ -5305,6 +5564,12 @@
 ],
 "modo": "europa",
 "nome": "Bruno Guimarães",
+"sem": []
+},
+"Q58414178": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Ramon",
 "sem": []
 },
 "Q58447210": {
@@ -5727,6 +5992,14 @@
 "rosto pequeno (15 px)",
 "rosto pequeno (16 px)",
 "rosto pequeno (18 px)"
+]
+},
+"Q6186603": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jesse Lingard",
+"sem": [
+"rosto incerto"
 ]
 },
 "Q61908191": {
@@ -6783,6 +7056,12 @@
 ],
 "modo": "europa",
 "nome": "Álex Baena",
+"sem": []
+},
+"Q97504370": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Taliari",
 "sem": []
 },
 "Q97608024": {
