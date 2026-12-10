@@ -10,10 +10,10 @@ const LOAD = {
 };
 
 export const MODES = {
-  europa: { name: 'Europa', icon: 'icons/logo-europa.png', list: null, tiers: [84, 91], special: 88, desc: 'Cinco grandes ligas, Champions e Liga Europa' },
-  brasileirao: { name: 'Brasileirão', icon: 'icons/logo-brasileirao.png', list: null, tiers: [82, 87], special: 85, desc: 'Os 20 clubes da Série A 2026' },
-  copa: { name: 'Copa do Mundo', icon: 'icons/logo-copa.png', list: null, tiers: [91, 95], special: 91, desc: 'Lendas de todas as Copas, de 1930 a 2026', versions: true, verLabel: 'Copa do Mundo' },
-  libertadores: { name: 'Libertadores', icon: 'icons/logo-libertadores.png', list: null, tiers: [87, 90], special: 90, desc: 'Campeões da América, de 1960 a 2025', versions: true, verLabel: 'Libertadores' },
+  europa: { name: 'Europa', icon: 'icons/logo-europa.png', list: null, tiers: [84, 91], cores: [[90, 'elite'], [85, 'gold'], [0, 'silver']], special: 88, desc: 'Cinco grandes ligas, Champions e Liga Europa' },
+  brasileirao: { name: 'Brasileirão', icon: 'icons/logo-brasileirao.png', list: null, tiers: [82, 87], cores: [[85, 'gold'], [78, 'verde'], [0, 'silver']], special: 85, desc: 'Os 20 clubes da Série A 2026' },
+  copa: { name: 'Copa do Mundo', icon: 'icons/logo-copa.png', list: null, tiers: [91, 95], cores: [[94, 'prime'], [90, 'icone'], [86, 'ouro-esp'], [83, 'gold'], [0, 'silver']], special: 91, desc: 'Lendas de todas as Copas, de 1930 a 2026', versions: true, verLabel: 'Copa do Mundo' },
+  libertadores: { name: 'Libertadores', icon: 'icons/logo-libertadores.png', list: null, tiers: [87, 90], cores: [[89, 'ouro-escuro'], [85, 'gold'], [0, 'bronze']], special: 90, desc: 'Campeões da América, de 1960 a 2025', versions: true, verLabel: 'Libertadores' },
 };
 // Fotos dos jogadores desligadas (dez/2026, decisão do Marcos): a carta mostra camisa e o campinho, as iniciais.
 // O pipeline de fotos continua em tools/fotos/; para religar, troque para true.
@@ -46,6 +46,8 @@ export function setBase(b) {
 }
 // faixas de craque de cada modo: [lance mínimo de 5%, lance mínimo de 10%] (também usadas para cor da carta e pote)
 export const tiersOf = b => (MODES[b] || MODES.europa).tiers;
+// cor da carta por faixa de OVR (só visual; não mexe no pote nem nos lances): cada modo tem a sua escala em cores
+export const corOf = (b, o) => (MODES[b] || MODES.europa).cores.find(([min]) => o >= min)[1];
 // a partir de que nota os jogadores (não lendas) têm especial, em cada modo
 export const specialOf = b => (MODES[b] || MODES.europa).special;
 export const ovrRange = b => { const l = MODES[pick(b)].list || []; const o = l.map(p => p.o); return o.length ? [Math.min(...o), Math.max(...o)] : [0, 0]; };

@@ -1,6 +1,6 @@
 // Acabou o dinheiro? — interface e sincronização
 import * as E from './engine.js';
-import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf, loadBase, baseReady, onBaseLoaded } from './db.js';
+import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf, corOf, loadBase, baseReady, onBaseLoaded } from './db.js';
 import { openChannel, ONLINE, track } from './net.js';
 import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js';
 import { resultImage } from './share.js';
@@ -690,7 +690,7 @@ function previewAssign(team) {
 
 /* ---------- LEILÃO ---------- */
 function cardHTML(p, hide, scout) {
-  const [t1, t2] = tiersOf(state.settings.base); const tier = hide ? 'neutral' : p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
+  const tier = hide ? 'neutral' : corOf(state.settings.base, p.o);
   const hw = p.h ? `${(p.h / 100).toFixed(2).replace('.', ',')} m${p.w ? ` · ${p.w} kg` : ''}` : '—';
   // atributos só com o Olheiro; sem ele, a faixa do meio mostra seleção/país e altura (ou o ano da versão)
   const mid = scout
@@ -698,10 +698,10 @@ function cardHTML(p, hide, scout) {
       : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
     : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
   const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
-  return `<div class="fc ${tier}${p.rt && !hide ? ' icon' : ''}${p.ft ? '' : ' noft'}${E.habOf(p) ? '' : ' nosp'}" data-ft>
+  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${E.habOf(p) ? '' : ' nosp'}" data-ft>
     <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
     <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>${flagImg(p)}
-      ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}${p.l ? `<div class="fc-ic" title="Lenda: jogador histórico">${ico('lenda')}</div>` : ''}</div>
+      ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}</div>
     <div class="fc-id"><div class="fc-name">${esc(p.n)}</div><div class="fc-club">${club}</div></div>
     ${mid}
     ${p.x ? apelido(p) : ''}
@@ -1039,7 +1039,7 @@ function renderTrades() {
 }
 // carta compacta do mercado de sobras
 function mkCard(id, mt) {
-  const p = P(id), pr = E.freePrice(state, id), [t1, t2] = tiersOf(state.settings.base), tier = p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
+  const p = P(id), pr = E.freePrice(state, id), tier = corOf(state.settings.base, p.o);
   const h = E.HAB[E.habOf(p)], sp = h ? `${ico(E.habOf(p))} ${esc(h.n)}` : '';
   return `<div class="mcard ${tier}"><div class="mc-top"><span class="mc-ft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
     <div class="mc-name">${esc(dn(p))}</div><div class="mc-club">${esc(p.t)}</div>${sp ? `<div class="mc-sp">${sp}</div>` : '<div class="mc-sp none"></div>'}
