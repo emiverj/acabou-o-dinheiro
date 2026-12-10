@@ -1,13 +1,13 @@
 // Acabou o dinheiro? — interface e sincronização
 import * as E from './engine.js';
-import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf, loadBase, baseReady, onBaseLoaded } from './db.js';
+import { PLAYERS, setBase, BASE_NAMES, MODES, ovrRange, tiersOf, corOf, loadBase, baseReady, onBaseLoaded } from './db.js';
 import { openChannel, ONLINE, track } from './net.js';
 import { play, isMuted, setMuted, playAcabou, buzz, confetti } from './sound.js';
 import { resultImage } from './share.js';
 import { rulesHTML } from './rules.js';
 import { jerseySVG, crestColors } from './kits.js';
 import { STADIUMS } from './estadios.js';
-import { specialIcon } from './traits.js';
+import { ico } from './icones.js';
 import { createViewer } from './match.js';
 import { CRESTS, CREST_GROUPS, crestSrc, validCrest, crestsFor, crestGroupsFor } from './escudos.js';
 
@@ -690,17 +690,22 @@ function previewAssign(team) {
 
 /* ---------- LEILÃO ---------- */
 function cardHTML(p, hide, scout) {
-  const [t1, t2] = tiersOf(state.settings.base); const tier = hide ? 'neutral' : p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
-  const alt = p.a.length ? p.a.map(a => E.POS_PT[a] || a).join(' · ') : 'só ' + posLabel(p);
+  const tier = hide ? 'neutral' : corOf(state.settings.base, p.o);
   const hw = p.h ? `${(p.h / 100).toFixed(2).replace('.', ',')} m${p.w ? ` · ${p.w} kg` : ''}` : '—';
-  const rep = scout ? `<div class="pc-scout"><b>🕵️ Relatório do olheiro</b>${p.p === 'GK' ? '<span>Goleiro: o overall é o que conta</span>' : `<div class="ps-grid">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i>${p.s[i]}</span>`).join('')}</div>`}</div>` : '';
-  return `<div class="pcard ${tier}">${rep}
-    <div class="pc-head"><div><div class="pc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="pc-pos">${posLabel(p)}</div></div><div class="pc-nat">${flagImg(p)}<span>${esc(p.c)}</span></div></div>
-    <div class="pc-shirt${p.ft ? ' has-ft' : ''}" data-ft>${jerseySVG(p.t, p.n)}${p.ft ? `<div class="pc-photo">${fotoImg(p, 330, '')}</div>` : ''}</div>
-    <div class="pc-name">${esc(p.n)}</div>
-    ${p.y && p.t === p.c ? '' : `<div class="pc-club">${esc(p.t)}</div>`}
-    ${p.x || E.habOf(p) ? spBlock(p) : '<div class="pc-traits"></div>'}
-    <div class="pc-foot"><div><span>Posições</span><b>${posLabel(p)}${p.a.length ? ' · ' + alt : ''}</b></div><div>${p.y ? `<span>${esc(MODES[state.settings.base].verLabel || 'Ano')}</span><b>${p.y}</b>` : `<span>${p.w ? 'Altura · peso' : 'Altura'}</span><b>${hw}</b>`}</div></div>
+  // atributos só com o Olheiro; sem ele, a faixa do meio mostra seleção/país e altura (ou o ano da versão)
+  const mid = scout
+    ? (p.p === 'GK' ? `<div class="fc-mid scout"><b>🕵️ Goleiro: o overall é o que conta</b></div>`
+      : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
+    : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
+  const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
+  return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${E.habOf(p) ? '' : ' nosp'}" data-ft>
+    <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
+    <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>${flagImg(p)}
+      ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}</div>
+    <div class="fc-id"><div class="fc-name">${esc(p.n)}</div><div class="fc-club">${club}</div></div>
+    ${mid}
+    ${p.x ? apelido(p) : ''}
+    ${E.habOf(p) ? spBlock(p) : ''}
   </div>`;
 }
 // faixa compacta do meu elenco no leilão: vagas por setor da formação e se o jogador do lote encaixa
@@ -721,26 +726,26 @@ function needsHTML(mt, p) {
   }
   return `<div class="nd-row"><span class="nd-t">Seu time · ${E.slots(mt)} ${E.slots(mt) === 1 ? 'vaga' : 'vagas'}</span>${chips}</div>${fit}`;
 }
-// especial: apelido em destaque + a habilidade que ele dá no jogo
-// com apelido: apelido em destaque e a habilidade embaixo; sem apelido: a habilidade em destaque e o efeito embaixo
+// apelido: autógrafo entre aspas sobre a foto (fica separado da habilidade, que é a faixa de baixo da carta)
+const apelido = p => `<div class="fc-apl" title="Apelido"><span>“${esc(p.x)}”</span><svg class="swash" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7.5C28 2.5 62 1.5 97 4.5"/></svg></div>`;
+// habilidade: ícone próprio no patch bordado, nome e o efeito no jogo
+const habIco = p => { const k = E.habOf(p); return k ? `<span class="hab-i" title="${esc(E.HAB[k].n)}: ${esc(E.HAB[k].d)}">${ico(k)}</span>` : ''; };
 function spBlock(p) {
-  const h = E.HAB[E.habOf(p)], tip = h ? esc(h.n) + ': ' + esc(h.d) : '';
-  const [ic, top, sub] = p.x ? [p.xi || specialIcon(p.x), esc(p.x), h ? `${h.i} ${esc(h.n)}` : ''] : [h.i, esc(h.n), esc(h.c || '')];
-  return `<div class="pc-sp${p.x ? '' : ' hab'}" title="${p.x ? esc(p.x) + (tip ? ' · ' + tip : '') : tip}"><span class="sp-ic">${ic}</span><span class="sp-tx"><b>${top}</b>${sub ? `<small>${sub}</small>` : ''}</span>${p.l ? '<span class="sp-lenda" title="Lenda: jogador histórico">👑</span>' : ''}</div>`;
+  const k = E.habOf(p), h = E.HAB[k];
+  return `<div class="pc-sp hab" title="${esc(h.n)}: ${esc(h.d)}"><span class="sp-ic">${ico(k)}</span><span class="sp-tx"><b>${esc(h.n)}</b><small>${esc(h.c || '')}</small></span></div>`;
 }
 // nomes longos diminuem a fonte em vez de quebrar linha (a carta fica sempre da mesma altura)
 function shrinkToFit(el, min) { if (!el) return; let fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 1 && fs > min) { fs -= 1; el.style.fontSize = fs + 'px'; } }
 function fitCard(root) {
   if (!root) return;
-  shrinkToFit(root.querySelector('.pc-name'), 15); shrinkToFit(root.querySelector('.pc-club'), 10); shrinkToFit(root.querySelector('.pc-nat span'), 8);
-  const tr = root.querySelector('.pc-traits'); if (tr) { let fs = 11; while (tr.scrollWidth > tr.clientWidth + 1 && fs > 7) { fs -= 0.5; tr.querySelectorAll('span').forEach(s => { s.style.fontSize = fs + 'px'; s.style.padding = '3px 6px'; }); } }
-  root.querySelectorAll('.pc-foot b').forEach(b => shrinkToFit(b, 9));
+  shrinkToFit(root.querySelector('.fc-name'), 15); shrinkToFit(root.querySelector('.fc-apl span'), 13); shrinkToFit(root.querySelector('.fc-club'), 10);
+  root.querySelectorAll('.fc-mid b').forEach(b => shrinkToFit(b, 9));
 }
 let lastCardNo = -1;
 const flagImg = p => p.f ? `<img class="flag" src="flags/${p.f}.svg" alt="" width="28" height="21">` : '';
-// foto do jogador (Wikimedia Commons, licença livre; créditos em creditos.html). Se não carregar, some e fica a camisa/iniciais.
-const fotoURL = (p, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p.ft)}?width=${w}`;
-const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
+// foto do jogador: recorte sem fundo (img/fotos/<QID>.webp) de uma foto livre da Wikimedia Commons; créditos em creditos.html.\n// Se não carregar, some e fica a camisa/iniciais.
+const fotoURL = p => `img/fotos/${p.ft}.webp`;
+const fotoImg = (p, w, cls) => p.ft ? `<img class="${cls}${p.rt ? ' retro' : ''}" src="${fotoURL(p, w)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('[data-ft]')?.classList.add('noft');this.remove()">` : '';
 const ini = p => esc(dn(p).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase());
 function renderAuction() {
   if (view !== 'auction') {
@@ -879,7 +884,7 @@ function renderAuction() {
     };
   } else $('#mypitch').innerHTML = '';
   const hist = state.history || [];
-  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `${mark(t)} ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
+  const row = (h, i) => { const t = h.team && teamById(h.team); return `<li><span class="n">${i + 1}</span><span class="sft tl-ft${PLAYERS[h.pid].ft ? '' : ' noft'}" data-ft>${fotoImg(PLAYERS[h.pid], 64, '')}<i>${ini(PLAYERS[h.pid])}</i></span><span class="who"><b>${esc(PLAYERS[h.pid].n)}${t ? ` <em class="ovr-mini">${PLAYERS[h.pid].o}</em>` : ''}</b><small>${t ? `${mark(t)} ${esc(t.name)}` : 'sem lance'}</small></span><span class="v">${t ? fmt(h.price) : '—'}</span></li>`; };
   const top = hist.filter(h => h.team).sort((a, b) => b.price - a.price || a.no - b.no).slice(0, 10);
   $('#top10').innerHTML = top.length ? top.map(row).join('') : '<li class="empty">Nenhuma venda ainda</li>';
   const last = hist.slice(-5).reverse();
@@ -1011,7 +1016,7 @@ function renderTrades() {
   setHTML($('#tr-to'), others.map(t => `<option value="${t.id}" ${t.id === ui.tr.to ? 'selected' : ''}>${esc(t.name)}${E.botLike(t) ? ' (bot)' : ''} · ${fmt(t.budget)}${(t.want || []).length ? ' · procura ' + t.want.join('/') : ''}</option>`).join(''));
   // quem procura o setor deste jogador (nos meus: outros times; nos do outro time: eu)
   const wantedBy = (id, side) => { const g = E.POS_GROUP[P(id).p]; return side === 'give' ? others.filter(t => (t.want || []).includes(g)) : (mt && (mt.want || []).includes(g) ? [mt] : []); };
-  const row = (id, side) => { const p = P(id), on = ui.tr[side].includes(id), wb = wantedBy(id, side); return `<label class="tr-p ${on ? 'on' : ''} ${wb.length ? 'wanted' : ''}" data-tp="${side}:${id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[p.p]}</span><span class="pn">${esc(dn(p))}${p.xi ? ` <span title="${esc(p.x)}">${p.xi}</span>` : ''}${state.penal[id] ? ' <i class="st-off">−5</i>' : ''}${wb.length ? `<small class="wb">🔎 ${side === 'give' ? wb.map(t => esc(t.name)).join(', ') + ' procura' : 'você procura'}</small>` : ''}</span></label>`; };
+  const row = (id, side) => { const p = P(id), on = ui.tr[side].includes(id), wb = wantedBy(id, side); return `<label class="tr-p ${on ? 'on' : ''} ${wb.length ? 'wanted' : ''}" data-tp="${side}:${id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[p.p]}</span><span class="pn">${esc(dn(p))}${habIco(p)}${state.penal[id] ? ' <i class="st-off">−5</i>' : ''}${wb.length ? `<small class="wb">🔎 ${side === 'give' ? wb.map(t => esc(t.name)).join(', ') + ' procura' : 'você procura'}</small>` : ''}</span></label>`; };
   const byPos = list => list.slice().sort((a, b) => (P(a).p === 'GK' ? -1 : 0) - (P(b).p === 'GK' ? -1 : 0) || P(b).o - P(a).o);
   if (mt) setHTML($('#tr-mine'), byPos(mt.squad).map(id => row(id, 'give')).join(''));
   if (T) setHTML($('#tr-theirs'), byPos(T.squad).map(id => row(id, 'get')).join(''));
@@ -1034,8 +1039,8 @@ function renderTrades() {
 }
 // carta compacta do mercado de sobras
 function mkCard(id, mt) {
-  const p = P(id), pr = E.freePrice(state, id), [t1, t2] = tiersOf(state.settings.base), tier = p.o >= t2 ? 'elite' : p.o >= t1 ? 'gold' : 'silver';
-  const h = E.HAB[E.habOf(p)], sp = p.x ? `${p.xi} ${esc(p.x)}` : h ? `${h.i} ${esc(h.n)}` : '';
+  const p = P(id), pr = E.freePrice(state, id), tier = corOf(state.settings.base, p.o);
+  const h = E.HAB[E.habOf(p)], sp = h ? `${ico(E.habOf(p))} ${esc(h.n)}` : '';
   return `<div class="mcard ${tier}"><div class="mc-top"><span class="mc-ft${p.ft ? '' : ' noft'}" data-ft>${fotoImg(p, 120, '')}<i>${ini(p)}</i></span><b class="mc-ovr">${p.o}</b><span class="mc-pos">${posLabel(p)}</span>${flagImg(p)}</div>
     <div class="mc-name">${esc(dn(p))}</div><div class="mc-club">${esc(p.t)}</div>${sp ? `<div class="mc-sp">${sp}</div>` : '<div class="mc-sp none"></div>'}
     <div class="mc-foot"><span class="mc-price">${fmt(pr)}</span>${mt ? `<button class="gold" data-sign="${id}" ${mt.budget < pr ? 'disabled' : ''}>Contratar</button>` : ''}</div></div>`;
@@ -1173,7 +1178,7 @@ function showCards() {
       if (!opp) return toast('Você não joga nesta rodada');
       const sl = E.FORMATIONS[opp.formation];
       const rows = opp.lineup.map((id, i) => ({ id, pos: sl[i].pos })).filter(x => x.id != null && x.pos !== 'GK').sort((a, b) => P(b.id).o - P(a.id).o);
-      $('#cc-pick').innerHTML = `<h3 class="lbl" style="margin:14px 0 8px">Quem você vai marcar no ${esc(opp.name)}?</h3><div class="lock-list">${rows.map(x => { const p = P(x.id), h = E.HAB[E.habOf(p)]; return `<button class="lock-row" data-mark="${x.id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[x.pos]}</span><span class="pn">${esc(dn(p))}${h ? ` <small>${h.i} ${esc(h.n)}</small>` : ''}</span></button>`; }).join('')}</div>`;
+      $('#cc-pick').innerHTML = `<h3 class="lbl" style="margin:14px 0 8px">Quem você vai marcar no ${esc(opp.name)}?</h3><div class="lock-list">${rows.map(x => { const p = P(x.id), h = E.HAB[E.habOf(p)]; return `<button class="lock-row" data-mark="${x.id}"><span class="po">${p.o}</span><span class="pp">${E.POS_PT[x.pos]}</span><span class="pn">${esc(dn(p))}${h ? ` <small>${ico(E.habOf(p))} ${esc(h.n)}</small>` : ''}</span></button>`; }).join('')}</div>`;
       $('#cc-pick').querySelectorAll('[data-mark]').forEach(m => m.onclick = () => { act({ type: 'cupcard', card: 'marcacao', target: +m.dataset.mark }); toast('🎯 Marcação em ' + dn(P(+m.dataset.mark))); close(); });
       return;
     }
@@ -1231,7 +1236,7 @@ function teamCard(t, rank) {
 const KIND = { penalti: 'de pênalti', falta: 'de falta', cabeca: 'de cabeça', jogada: '' };
 const minTxt = m => Math.max(1, Math.min(90, Math.floor(m))) + "'";
 const pn = id => esc(dn(P(id)));
-const pnx = id => { const p = P(id); return pn(id) + (p && p.xi ? ` <span title="${esc(p.x)}">${p.xi}</span>` : ''); };
+const pnx = id => { const p = P(id); return pn(id) + (p ? habIco(p) : ''); };
 function evText(e, m) {
   const team = teamById(e.s === 'h' ? m.h : m.a), tName = team ? esc(team.name) : '';
   switch (e.t) {
@@ -1255,7 +1260,7 @@ function squadStatsHTML(t, formation, lineup) {
     if (id == null) return '';
     const p = P(id), pos = slotsF[i] ? slotsF[i].pos : p.p;
     const cells = p.p === 'GK' ? `<td colspan="6" class="gkc">Goleiro: conta o overall</td>` : p.s.map(v => `<td class="${cls(v)}">${v}</td>`).join('');
-    return `<tr><td class="ps">${E.POS_PT[pos] || pos}</td><td class="nm">${esc(dn(p))}${p.x || E.habOf(p) ? ` <span title="${p.x ? esc(p.x) + ' · ' : ''}${E.habOf(p) ? esc(E.HAB[E.habOf(p)].n) + ': ' + esc(E.HAB[E.habOf(p)].d) : ''}">${p.xi || E.HAB[E.habOf(p)].i}</span>` : ''}</td><td class="ov">${p.o}</td>${cells}</tr>`;
+    return `<tr><td class="ps">${E.POS_PT[pos] || pos}</td><td class="nm">${esc(dn(p))}${p.x ? ` <i class="apl-in">“${esc(p.x)}”</i>` : ''}${habIco(p)}</td><td class="ov">${p.o}</td>${cells}</tr>`;
   }).join('');
   return `<div class="sq-force"><span>⚔️ Ataque <b>${R(st.a)}</b></span><span>⚙️ Meio <b>${R(st.m)}</b></span><span>🛡️ Defesa <b>${R(st.d)}</b></span></div>
     <div class="sq-wrap"><table class="sq-stats"><thead><tr><th>Pos</th><th class="nm">Jogador</th><th>OVR</th><th>RIT</th><th>FIN</th><th>PAS</th><th>DRI</th><th>DEF</th><th>FIS</th></tr></thead><tbody>${rows}</tbody></table></div>`;
