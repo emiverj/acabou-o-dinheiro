@@ -154,6 +154,27 @@
 "nome": "Nico Williams",
 "sem": []
 },
+"Q104454": {
+"c": [
+{
+"f": "Mario Goetze Training FC Bayern München-8.jpg",
+"giro": 0.2,
+"nota": 41.1,
+"tam": 127,
+"y": 2016
+},
+{
+"f": "Mario Goetze Training FC Bayern München-4.jpg",
+"giro": 0.216,
+"nota": 25.0,
+"tam": 119,
+"y": 2016
+}
+],
+"modo": "copa",
+"nome": "Mario Götze",
+"sem": []
+},
 "Q104762954": {
 "c": [],
 "modo": "europa",
@@ -1779,6 +1800,12 @@
 "nome": "Mohamed Salah",
 "sem": []
 },
+"Q135625": {
+"c": [],
+"modo": "copa",
+"nome": "Dejan Savićević",
+"sem": []
+},
 "Q135741903": {
 "c": [],
 "modo": "brasileirao",
@@ -1904,6 +1931,27 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Mamady Cissé",
+"sem": []
+},
+"Q138172": {
+"c": [
+{
+"f": "Radamel Falcao García (cropped).jpg",
+"giro": 0.021,
+"nota": 92.2,
+"tam": 386,
+"y": 2019
+},
+{
+"f": "Radamel Falcao García.jpg",
+"giro": 0.014,
+"nota": 80.7,
+"tam": 250,
+"y": 2019
+}
+],
+"modo": "copa",
+"nome": "Radamel Falcao",
 "sem": []
 },
 "Q13865408": {
@@ -2480,6 +2528,20 @@
 "rosto pequeno (29 px)"
 ]
 },
+"Q164546": {
+"c": [
+{
+"f": "Golazo 1965 di stefano.jpg",
+"giro": 0.052,
+"nota": 43.2,
+"tam": 146,
+"y": 1965
+}
+],
+"modo": "copa",
+"nome": "Alfredo Di Stéfano",
+"sem": []
+},
 "Q16553648": {
 "c": [
 {
@@ -2573,6 +2635,12 @@
 ],
 "modo": "copa",
 "nome": "Lev Yashin",
+"sem": []
+},
+"Q168540": {
+"c": [],
+"modo": "copa",
+"nome": "Roger Milla",
 "sem": []
 },
 "Q16902219": {
@@ -2990,6 +3058,27 @@
 "rosto virado (0.23)"
 ]
 },
+"Q182063": {
+"c": [
+{
+"f": "Nicolas Otamendi Argentina v Egypt 7 July 2026-030.jpg",
+"giro": 0.079,
+"nota": 91.9,
+"tam": 397,
+"y": 2026
+},
+{
+"f": "Nicolas Otamendi Lionel Messi Argentina v Egypt 7 July 2026-318.jpg",
+"giro": 0.014,
+"nota": 71.7,
+"tam": 145,
+"y": 2026
+}
+],
+"modo": "copa",
+"nome": "Nicolás Otamendi",
+"sem": []
+},
 "Q18237361": {
 "c": [],
 "modo": "europa",
@@ -3033,6 +3122,12 @@
 "outra pessoa ao lado",
 "sem rosto"
 ]
+},
+"Q1839": {
+"c": [],
+"modo": "copa",
+"nome": "Laurent Blanc",
+"sem": []
 },
 "Q18394141": {
 "c": [
@@ -3227,11 +3322,34 @@
 "nome": "Hristo Stoichkov",
 "sem": []
 },
+"Q187171": {
+"c": [],
+"modo": "copa",
+"nome": "Mario Mandžukić",
+"sem": [
+"rosto pequeno (103 px)",
+"rosto pequeno (13 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (64 px)",
+"rosto pequeno (72 px)"
+]
+},
 "Q187198": {
 "c": [],
 "modo": "copa",
 "nome": "Kenny Dalglish",
 "sem": []
+},
+"Q187238": {
+"c": [],
+"modo": "copa",
+"nome": "Tim Cahill",
+"sem": [
+"rosto pequeno (27 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (40 px)"
+]
 },
 "Q188696": {
 "c": [],
@@ -3411,6 +3529,15 @@
 "nome": "Hugo Lloris",
 "sem": []
 },
+"Q1911": {
+"c": [],
+"modo": "copa",
+"nome": "Olivier Giroud",
+"sem": [
+"rosto virado (0.26)",
+"sem rosto"
+]
+},
 "Q191139": {
 "c": [],
 "modo": "copa",
@@ -3456,6 +3583,12 @@
 ],
 "modo": "copa",
 "nome": "Franck Ribéry",
+"sem": []
+},
+"Q192035": {
+"c": [],
+"modo": "copa",
+"nome": "Iván Zamorano",
 "sem": []
 },
 "Q192131": {
@@ -3835,6 +3968,19 @@
 "rosto pequeno (88 px)"
 ]
 },
+"Q202237": {
+"c": [],
+"modo": "copa",
+"nome": "Landon Donovan",
+"sem": [
+"foto borrada (53)",
+"outra pessoa ao lado",
+"rosto pequeno (11 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (73 px)",
+"rosto pequeno (75 px)"
+]
+},
 "Q202429": {
 "c": [],
 "modo": "copa",
@@ -4023,6 +4169,12 @@
 "rosto pequeno (43 px)",
 "rosto pequeno (44 px)"
 ]
+},
+"Q20806743": {
+"c": [],
+"modo": "copa",
+"nome": "Richarlison",
+"sem": []
 },
 "Q208104": {
 "c": [
@@ -4517,6 +4669,19 @@
 "nome": "Enzo Scifo",
 "sem": []
 },
+"Q222746": {
+"c": [],
+"modo": "copa",
+"nome": "Asamoah Gyan",
+"sem": [
+"rosto pequeno (22 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (39 px)",
+"rosto virado (0.25)",
+"sem rosto"
+]
+},
 "Q22279773": {
 "c": [
 {
@@ -4635,6 +4800,14 @@
 "nome": "Matty Cash",
 "sem": []
 },
+"Q230529": {
+"c": [],
+"modo": "copa",
+"nome": "Fabio Grosso",
+"sem": [
+"rosto pequeno (26 px)"
+]
+},
 "Q233819": {
 "c": [
 {
@@ -4674,6 +4847,12 @@
 ],
 "modo": "europa",
 "nome": "Marcos Senesi",
+"sem": []
+},
+"Q235159": {
+"c": [],
+"modo": "copa",
+"nome": "Giuseppe Bergomi",
 "sem": []
 },
 "Q23540953": {
@@ -4737,6 +4916,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Ayrton Lucas",
+"sem": []
+},
+"Q237494": {
+"c": [],
+"modo": "copa",
+"nome": "René Higuita",
 "sem": []
 },
 "Q23759917": {
@@ -4932,6 +5117,12 @@
 "nome": "Martin Braithwaite",
 "sem": []
 },
+"Q244799": {
+"c": [],
+"modo": "copa",
+"nome": "Peter Shilton",
+"sem": []
+},
 "Q2469796": {
 "c": [],
 "modo": "brasileirao",
@@ -5030,6 +5221,19 @@
 "modo": "europa",
 "nome": "Gabriel",
 "sem": []
+},
+"Q252190": {
+"c": [],
+"modo": "copa",
+"nome": "Xherdan Shaqiri",
+"sem": [
+"foto borrada (54)",
+"rosto pequeno (17 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (59 px)"
+]
 },
 "Q25253293": {
 "c": [
@@ -6357,6 +6561,12 @@
 "rosto pequeno (45 px)"
 ]
 },
+"Q312157": {
+"c": [],
+"modo": "copa",
+"nome": "Raheem Sterling",
+"sem": []
+},
 "Q312164": {
 "c": [],
 "modo": "copa",
@@ -6523,6 +6733,32 @@
 "rosto pequeno (63 px)",
 "rosto pequeno (80 px)"
 ]
+},
+"Q313940": {
+"c": [],
+"modo": "copa",
+"nome": "Myung-bo Hong",
+"sem": []
+},
+"Q314630": {
+"c": [
+{
+"f": "Leonel Sánchez, Estadio, 1961-04-27 (935).jpg",
+"giro": 0.196,
+"nota": 62.7,
+"tam": 295,
+"y": 1961
+}
+],
+"modo": "copa",
+"nome": "Leonel Sánchez",
+"sem": []
+},
+"Q314764": {
+"c": [],
+"modo": "copa",
+"nome": "Dražan Jerković",
+"sem": []
 },
 "Q315839": {
 "c": [
@@ -6767,6 +7003,19 @@
 "modo": "brasileirao",
 "nome": "Carlos Vinícius",
 "sem": []
+},
+"Q3571952": {
+"c": [],
+"modo": "copa",
+"nome": "Yassine Bounou",
+"sem": [
+"rosto pequeno (10 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (82 px)",
+"rosto pequeno (94 px)"
+]
 },
 "Q357507": {
 "c": [],
@@ -7080,6 +7329,12 @@
 "rosto virado (0.24)"
 ]
 },
+"Q41235": {
+"c": [],
+"modo": "copa",
+"nome": "Emilio Butragueño",
+"sem": []
+},
 "Q41533": {
 "c": [],
 "modo": "copa",
@@ -7173,6 +7428,27 @@
 "rosto pequeno (62 px)",
 "rosto pequeno (63 px)"
 ]
+},
+"Q433193": {
+"c": [
+{
+"f": "Dominique Rocheteau.jpg",
+"giro": 0.049,
+"nota": 81.6,
+"tam": 267,
+"y": 1979
+},
+{
+"f": "Trainer Herbin en Rocheteau, Bestanddeelnr 930-5060.jpg",
+"giro": 0.094,
+"nota": 63.9,
+"tam": 139,
+"y": 1979
+}
+],
+"modo": "copa",
+"nome": "Dominique Rocheteau",
+"sem": []
 },
 "Q43384100": {
 "c": [
@@ -7734,6 +8010,14 @@
 "nome": "Gabriel Batista",
 "sem": []
 },
+"Q47516": {
+"c": [],
+"modo": "copa",
+"nome": "Pierre Littbarski",
+"sem": [
+"rosto pequeno (60 px)"
+]
+},
 "Q47526": {
 "c": [],
 "modo": "copa",
@@ -8028,6 +8312,20 @@
 "rosto pequeno (59 px)"
 ]
 },
+"Q50603": {
+"c": [
+{
+"f": "Ji-Sung Park vs Fulham (cropped).jpg",
+"giro": 0.055,
+"nota": 44.3,
+"tam": 156,
+"y": 2010
+}
+],
+"modo": "copa",
+"nome": "Ji-sung Park",
+"sem": []
+},
 "Q50622134": {
 "c": [],
 "modo": "brasileirao",
@@ -8242,6 +8540,19 @@
 "modo": "europa",
 "nome": "Jurriën Timber",
 "sem": []
+},
+"Q54094": {
+"c": [],
+"modo": "copa",
+"nome": "Sami Khedira",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (13 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (53 px)"
+]
 },
 "Q5442074": {
 "c": [],
@@ -9879,6 +10190,21 @@
 "rosto pequeno (21 px)",
 "rosto pequeno (33 px)"
 ]
+},
+"Q706715": {
+"c": [],
+"modo": "copa",
+"nome": "Hristo Bonev",
+"sem": [
+"rosto pequeno (87 px)",
+"rosto pequeno (90 px)"
+]
+},
+"Q714500": {
+"c": [],
+"modo": "copa",
+"nome": "Oscar",
+"sem": []
 },
 "Q71620133": {
 "c": [],
