@@ -57,6 +57,20 @@
 "nome": "Breno Lopes",
 "sem": []
 },
+"Q101764291": {
+"c": [
+{
+"f": "Luiz Henrique Brazil V Morocco 13 June 2026-146.jpg",
+"giro": 0.185,
+"nota": 69.8,
+"tam": 292,
+"y": 2026
+}
+],
+"modo": "libertadores",
+"nome": "Luiz Henrique",
+"sem": []
+},
 "Q102027": {
 "c": [],
 "modo": "copa",
@@ -2056,6 +2070,18 @@
 "nome": "Ryan Augusto",
 "sem": []
 },
+"Q1389230": {
+"c": [],
+"modo": "libertadores",
+"nome": "Juan Ramón Verón",
+"sem": [
+"cabeça inclinada (16°)",
+"rosto pequeno (25 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q139198167": {
 "c": [],
 "modo": "brasileirao",
@@ -2549,6 +2575,12 @@
 "rosto pequeno (97 px)"
 ]
 },
+"Q1617994": {
+"c": [],
+"modo": "libertadores",
+"nome": "Joãozinho",
+"sem": []
+},
 "Q162043": {
 "c": [],
 "modo": "copa",
@@ -2846,6 +2878,19 @@
 "rosto pequeno (21 px)",
 "rosto pequeno (42 px)",
 "rosto pequeno (49 px)"
+]
+},
+"Q16919481": {
+"c": [],
+"modo": "libertadores",
+"nome": "Luan",
+"sem": [
+"rosto pequeno (27 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (63 px)"
 ]
 },
 "Q170376": {
@@ -3908,6 +3953,12 @@
 "rosto pequeno (35 px)"
 ]
 },
+"Q193702": {
+"c": [],
+"modo": "libertadores",
+"nome": "Walter Samuel",
+"sem": []
+},
 "Q19509544": {
 "c": [],
 "modo": "europa",
@@ -3995,6 +4046,12 @@
 ],
 "modo": "europa",
 "nome": "David Raya",
+"sem": []
+},
+"Q196897": {
+"c": [],
+"modo": "libertadores",
+"nome": "Zetti",
 "sem": []
 },
 "Q19709176": {
@@ -5469,6 +5526,12 @@
 "nome": "Peter Shilton",
 "sem": []
 },
+"Q2448647": {
+"c": [],
+"modo": "libertadores",
+"nome": "Nunes",
+"sem": []
+},
 "Q246417": {
 "c": [
 {
@@ -5589,6 +5652,12 @@
 "nome": "Gabriel",
 "sem": []
 },
+"Q2520149": {
+"c": [],
+"modo": "libertadores",
+"nome": "Andrade",
+"sem": []
+},
 "Q252190": {
 "c": [],
 "modo": "copa",
@@ -5621,6 +5690,18 @@
 ],
 "modo": "europa",
 "nome": "Victor Osimhen",
+"sem": []
+},
+"Q2570335": {
+"c": [],
+"modo": "libertadores",
+"nome": "Dirceu Lopes",
+"sem": []
+},
+"Q2570605": {
+"c": [],
+"modo": "libertadores",
+"nome": "Palhinha",
 "sem": []
 },
 "Q257548": {
@@ -6526,6 +6607,12 @@
 "rosto virado (0.39)"
 ]
 },
+"Q293267": {
+"c": [],
+"modo": "libertadores",
+"nome": "Óscar Córdoba",
+"sem": []
+},
 "Q294214": {
 "c": [],
 "modo": "copa",
@@ -6949,6 +7036,12 @@
 "rosto virado (0.40)"
 ]
 },
+"Q309731": {
+"c": [],
+"modo": "libertadores",
+"nome": "Amoroso",
+"sem": []
+},
 "Q310981": {
 "c": [],
 "modo": "copa",
@@ -7306,6 +7399,16 @@
 "sem": [
 "rosto pequeno (63 px)",
 "rosto pequeno (80 px)"
+]
+},
+"Q313835": {
+"c": [],
+"modo": "libertadores",
+"nome": "Paulo Henrique Ganso",
+"sem": [
+"cabeça inclinada (17°)",
+"outra pessoa ao lado",
+"sem rosto"
 ]
 },
 "Q313940": {
@@ -7901,6 +8004,14 @@
 "nome": "Carlos Eduardo",
 "sem": []
 },
+"Q373547": {
+"c": [],
+"modo": "libertadores",
+"nome": "Diego Lugano",
+"sem": [
+"rosto pequeno (23 px)"
+]
+},
 "Q379": {
 "c": [],
 "modo": "copa",
@@ -7911,6 +8022,12 @@
 "rosto pequeno (90 px)",
 "sem rosto"
 ]
+},
+"Q380405": {
+"c": [],
+"modo": "libertadores",
+"nome": "Adílio",
+"sem": []
 },
 "Q3810078": {
 "c": [],
@@ -8706,6 +8823,12 @@
 "rosto pequeno (77 px)"
 ]
 },
+"Q463460": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mauro Ramos",
+"sem": []
+},
 "Q46347": {
 "c": [],
 "modo": "copa",
@@ -9309,6 +9432,14 @@
 "rosto pequeno (73 px)"
 ]
 },
+"Q509491": {
+"c": [],
+"modo": "libertadores",
+"nome": "Pepe",
+"sem": [
+"rosto pequeno (50 px)"
+]
+},
 "Q51060159": {
 "c": [],
 "modo": "brasileirao",
@@ -9542,6 +9673,19 @@
 "nome": "Felipinho",
 "sem": []
 },
+"Q5484508": {
+"c": [],
+"modo": "libertadores",
+"nome": "Franco Armani",
+"sem": [
+"rosto pequeno (12 px)",
+"rosto pequeno (17 px)",
+"rosto pequeno (52 px)",
+"rosto pequeno (56 px)",
+"rosto virado (0.45)",
+"rosto virado (0.46)"
+]
+},
 "Q55055451": {
 "c": [],
 "modo": "brasileirao",
@@ -9757,6 +9901,16 @@
 "nome": "Pedro Gonçalves",
 "sem": []
 },
+"Q563649": {
+"c": [],
+"modo": "libertadores",
+"nome": "Victor",
+"sem": [
+"rosto incerto",
+"rosto pequeno (24 px)",
+"rosto pequeno (49 px)"
+]
+},
 "Q56378908": {
 "c": [],
 "modo": "brasileirao",
@@ -9893,6 +10047,19 @@
 "rosto pequeno (71 px)"
 ]
 },
+"Q57293140": {
+"c": [],
+"modo": "libertadores",
+"nome": "Thiago Almada",
+"sem": [
+"rosto pequeno (29 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (62 px)",
+"rosto virado (0.26)",
+"rosto virado (0.31)",
+"rosto virado (0.39)"
+]
+},
 "Q57387537": {
 "c": [
 {
@@ -10006,6 +10173,15 @@
 "modo": "europa",
 "nome": "Khéphren Thuram",
 "sem": []
+},
+"Q5883075": {
+"c": [],
+"modo": "libertadores",
+"nome": "Gonzalo Martínez",
+"sem": [
+"rosto pequeno (39 px)",
+"rosto virado (0.23)"
+]
 },
 "Q59114305": {
 "c": [
@@ -11214,6 +11390,20 @@
 "nome": "Angelo Stiller",
 "sem": []
 },
+"Q690387": {
+"c": [
+{
+"f": "Luis Artime 2.jpg",
+"giro": 0.193,
+"nota": 81.9,
+"tam": 396,
+"y": 1967
+}
+],
+"modo": "libertadores",
+"nome": "Luis Artime",
+"sem": []
+},
 "Q697373": {
 "c": [
 {
@@ -11328,6 +11518,19 @@
 "rosto virado (3.94)"
 ]
 },
+"Q73082": {
+"c": [],
+"modo": "libertadores",
+"nome": "Paulinho",
+"sem": [
+"rosto pequeno (24 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (54 px)"
+]
+},
 "Q73360": {
 "c": [
 {
@@ -11437,6 +11640,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Marcelo Rangel",
+"sem": []
+},
+"Q772710": {
+"c": [],
+"modo": "libertadores",
+"nome": "Cássio",
 "sem": []
 },
 "Q77896856": {
@@ -11974,6 +12183,14 @@
 "nome": "Emiliano Martínez",
 "sem": []
 },
+"Q976595": {
+"c": [],
+"modo": "libertadores",
+"nome": "Waldemar Victorino",
+"sem": [
+"rosto pequeno (21 px)"
+]
+},
 "Q97999586": {
 "c": [
 {
@@ -12021,6 +12238,27 @@
 "rosto pequeno (59 px)",
 "rosto pequeno (62 px)"
 ]
+},
+"Q984275": {
+"c": [
+{
+"f": "Manga (1971).png",
+"giro": 0.061,
+"nota": 55.8,
+"tam": 171,
+"y": 1971
+},
+{
+"f": "Elftal Nacional (Uruguay) arriveert op doorreis op Schiph keeper Manga met Zuid , Bestanddeelnr 924-8897.jpg",
+"giro": 0.035,
+"nota": 73.0,
+"tam": 169,
+"y": 1971
+}
+],
+"modo": "libertadores",
+"nome": "Manga",
+"sem": []
 },
 "Q98649113": {
 "c": [],
