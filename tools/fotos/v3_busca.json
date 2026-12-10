@@ -215,10 +215,29 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q106638309": {
+"c": [],
+"modo": "brasileirao",
+"nome": "José Andrés Hurtado",
+"sem": [
+"foto borrada (36)",
+"rosto pequeno (51 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (64 px)",
+"rosto pequeno (66 px)",
+"rosto pequeno (72 px)"
+]
+},
 "Q106714098": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Raniele",
+"sem": []
+},
+"Q106766381": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marino Hinestroza",
 "sem": []
 },
 "Q106766554": {
@@ -312,6 +331,12 @@
 "rosto virado (0.25)",
 "rosto virado (0.29)"
 ]
+},
+"Q109224572": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ignacio Sosa",
+"sem": []
 },
 "Q109255453": {
 "c": [],
@@ -800,6 +825,12 @@
 "nome": "Henry Mosquera",
 "sem": []
 },
+"Q116780485": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Mycael",
+"sem": []
+},
 "Q116783462": {
 "c": [],
 "modo": "brasileirao",
@@ -981,6 +1012,12 @@
 "nome": "Robin Roefs",
 "sem": []
 },
+"Q122839902": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Guga",
+"sem": []
+},
 "Q123349034": {
 "c": [],
 "modo": "europa",
@@ -991,6 +1028,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Lucas Arcanjo",
+"sem": []
+},
+"Q123406992": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Johan Rojas",
 "sem": []
 },
 "Q123488359": {
@@ -1132,6 +1175,12 @@
 "nome": "Néiser Villarreal",
 "sem": []
 },
+"Q131390321": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Delfim",
+"sem": []
+},
 "Q131910304": {
 "c": [],
 "modo": "brasileirao",
@@ -1139,6 +1188,12 @@
 "sem": [
 "rosto pequeno (50 px)"
 ]
+},
+"Q132213617": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Iago",
+"sem": []
 },
 "Q132350902": {
 "c": [],
@@ -1190,6 +1245,12 @@
 "rosto pequeno (31 px)",
 "rosto virado (0.57)"
 ]
+},
+"Q134884860": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gui Negão",
+"sem": []
 },
 "Q13634114": {
 "c": [],
@@ -1491,6 +1552,12 @@
 "rosto pequeno (42 px)"
 ]
 },
+"Q1573563": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jajá",
+"sem": []
+},
 "Q15831118": {
 "c": [],
 "modo": "brasileirao",
@@ -1752,6 +1819,19 @@
 "modo": "europa",
 "nome": "Ederson",
 "sem": []
+},
+"Q17086753": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Sergio Rochet",
+"sem": [
+"rosto pequeno (21 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (80 px)"
+]
 },
 "Q17274709": {
 "c": [],
@@ -2935,6 +3015,20 @@
 "rosto pequeno (83 px)"
 ]
 },
+"Q23907269": {
+"c": [
+{
+"f": "José Luis Rodríguez Bebanz.jpg",
+"giro": 0.154,
+"nota": 37.6,
+"tam": 189,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "José Luis Rodríguez",
+"sem": []
+},
 "Q23908113": {
 "c": [
 {
@@ -2948,6 +3042,19 @@
 "modo": "europa",
 "nome": "Unai Simón",
 "sem": []
+},
+"Q24006191": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Igor Vinícius",
+"sem": [
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (92 px)"
+]
 },
 "Q24084301": {
 "c": [
@@ -3500,6 +3607,12 @@
 "nome": "Omar Marmoush",
 "sem": []
 },
+"Q28113125": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Neto Moura",
+"sem": []
+},
 "Q28147578": {
 "c": [],
 "modo": "europa",
@@ -3894,6 +4007,12 @@
 ],
 "modo": "europa",
 "nome": "Ibrahima Konaté",
+"sem": []
+},
+"Q30301948": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Nahuel Ferraresi",
 "sem": []
 },
 "Q30729096": {
@@ -4609,6 +4728,12 @@
 "nome": "Pedro",
 "sem": []
 },
+"Q47495833": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Batista",
+"sem": []
+},
 "Q47537608": {
 "c": [],
 "modo": "brasileirao",
@@ -4780,6 +4905,26 @@
 "rosto pequeno (49 px)"
 ]
 },
+"Q5340648": {
+"c": [
+{
+"f": "Série D 2022- São Bernardo FC 1 x 0 Cianorte - Eduardo Diniz (cropped).jpg",
+"giro": 0.104,
+"nota": 72.3,
+"tam": 291,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Eduardo",
+"sem": []
+},
+"Q5373286": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Emmanuel Martínez",
+"sem": []
+},
 "Q53952196": {
 "c": [
 {
@@ -4945,6 +5090,20 @@
 "rosto pequeno (43 px)",
 "rosto pequeno (47 px)"
 ]
+},
+"Q5621422": {
+"c": [
+{
+"f": "Botafogo-SP x Corinthians - 14-02-2024 - Gustavo Henrique (cropped).jpg",
+"giro": 0.08,
+"nota": 60.5,
+"tam": 183,
+"y": 2024
+}
+],
+"modo": "brasileirao",
+"nome": "Gustavo Henrique",
+"sem": []
 },
 "Q56257870": {
 "c": [],
@@ -5121,6 +5280,12 @@
 "nome": "Maximiliano Araújo",
 "sem": []
 },
+"Q58303243": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Enzo Díaz",
+"sem": []
+},
 "Q58323172": {
 "c": [
 {
@@ -5208,6 +5373,15 @@
 "rosto pequeno (56 px)",
 "rosto pequeno (62 px)",
 "rosto pequeno (95 px)"
+]
+},
+"Q59207905": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Igor Gomes",
+"sem": [
+"rosto pequeno (36 px)",
+"rosto virado (0.37)"
 ]
 },
 "Q59209505": {
@@ -5393,6 +5567,14 @@
 "nome": "Maxence Lacroix",
 "sem": []
 },
+"Q60841935": {
+"c": [],
+"modo": "brasileirao",
+"nome": "José Enamorado",
+"sem": [
+"rosto virado (0.36)"
+]
+},
 "Q60842120": {
 "c": [
 {
@@ -5556,6 +5738,12 @@
 "rosto pequeno (58 px)",
 "sem rosto"
 ]
+},
+"Q61940543": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Leonel Picco",
+"sem": []
 },
 "Q62015814": {
 "c": [
@@ -6044,6 +6232,12 @@
 "nome": "Matz Sels",
 "sem": []
 },
+"Q68224438": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Pec",
+"sem": []
+},
 "Q68607008": {
 "c": [
 {
@@ -6197,6 +6391,12 @@
 ],
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
+"sem": []
+},
+"Q77896856": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Ferreirinha",
 "sem": []
 },
 "Q7800068": {
@@ -6641,6 +6841,27 @@
 "nome": "Senne Lammens",
 "sem": []
 },
+"Q98270254": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Pereira",
+"sem": [
+"cabeça inclinada (31°)",
+"rosto pequeno (49 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (62 px)"
+]
+},
+"Q98669392": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Guzmán Rodríguez",
+"sem": [
+"rosto virado (0.84)"
+]
+},
 "Q98682558": {
 "c": [],
 "modo": "europa",
@@ -6701,6 +6922,12 @@
 "rosto pequeno (58 px)",
 "rosto pequeno (94 px)"
 ]
+},
+"Q99228245": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Bahia",
+"sem": []
 },
 "Q99296828": {
 "c": [],
