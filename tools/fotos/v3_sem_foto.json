@@ -9,20 +9,6 @@
 ],
 "nome": "Hugo Ekitiké"
 },
-"Q104414736": {
-"modo": "europa",
-"motivos": [
-"cabeça cortada no alto"
-],
-"nome": "Nico Williams"
-},
-"Q10547335": {
-"modo": "europa",
-"motivos": [
-"sobra de fundo nas laterais"
-],
-"nome": "John McGinn"
-},
 "Q105956269": {
 "modo": "europa",
 "motivos": [
@@ -73,13 +59,6 @@
 ],
 "nome": "Milos Kerkez"
 },
-"Q111479885": {
-"modo": "europa",
-"motivos": [
-"sobra de fundo nas laterais"
-],
-"nome": "Abdukodir Khusanov"
-},
 "Q113184832": {
 "modo": "europa",
 "motivos": [],
@@ -108,18 +87,6 @@
 "modo": "europa",
 "motivos": [],
 "nome": "Victor Froholdt"
-},
-"Q133903": {
-"modo": "europa",
-"motivos": [
-"rosto incerto",
-"rosto pequeno (18 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (35 px)",
-"rosto pequeno (40 px)",
-"rosto pequeno (58 px)"
-],
-"nome": "Virgil van Dijk"
 },
 "Q150268": {
 "modo": "europa",
@@ -381,18 +348,6 @@
 ],
 "nome": "Moise Kean"
 },
-"Q28531111": {
-"modo": "europa",
-"motivos": [
-"cabeça inclinada (23°)",
-"outra pessoa ao lado",
-"rosto pequeno (108 px)",
-"rosto pequeno (59 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (85 px)"
-],
-"nome": "Luis Díaz"
-},
 "Q28699707": {
 "modo": "europa",
 "motivos": [
@@ -440,13 +395,6 @@
 "rosto pequeno (68 px)"
 ],
 "nome": "Gianluca Mancini"
-},
-"Q29624459": {
-"modo": "europa",
-"motivos": [
-"rosto virado (0.31)"
-],
-"nome": "Scott McTominay"
 },
 "Q29950055": {
 "modo": "europa",
@@ -554,46 +502,10 @@
 ],
 "nome": "Anthony Gordon"
 },
-"Q47170176": {
-"modo": "europa",
-"motivos": [
-"outra pessoa ao lado",
-"rosto pequeno (109 px)",
-"rosto pequeno (28 px)",
-"rosto pequeno (46 px)",
-"rosto pequeno (63 px)",
-"rosto pequeno (65 px)"
-],
-"nome": "Jules Koundé"
-},
 "Q47477260": {
 "modo": "europa",
 "motivos": [],
 "nome": "Luis Milla"
-},
-"Q514427": {
-"modo": "europa",
-"motivos": [
-"cabeça inclinada (14°)",
-"rosto incerto",
-"rosto pequeno (100 px)",
-"rosto pequeno (101 px)",
-"rosto pequeno (38 px)",
-"rosto pequeno (44 px)"
-],
-"nome": "Granit Xhaka"
-},
-"Q52990659": {
-"modo": "europa",
-"motivos": [
-"rosto incerto",
-"rosto pequeno (17 px)",
-"rosto pequeno (39 px)",
-"rosto pequeno (43 px)",
-"rosto pequeno (45 px)",
-"rosto pequeno (49 px)"
-],
-"nome": "Antoine Semenyo"
 },
 "Q53952196": {
 "modo": "europa",
@@ -718,13 +630,6 @@
 ],
 "nome": "Marco Carnesecchi"
 },
-"Q6509762": {
-"modo": "europa",
-"motivos": [
-"sobra de fundo nas laterais"
-],
-"nome": "Leandro Trossard"
-},
 "Q7197034": {
 "modo": "europa",
 "motivos": [
@@ -736,13 +641,6 @@
 "rosto virado (0.55)"
 ],
 "nome": "Piotr Zieliński"
-},
-"Q80892": {
-"modo": "europa",
-"motivos": [
-"cabeça cortada no alto"
-],
-"nome": "Isco"
 },
 "Q83632882": {
 "modo": "europa",
@@ -779,18 +677,6 @@
 "rosto pequeno (83 px)"
 ],
 "nome": "Christos Tzolis"
-},
-"Q96396963": {
-"modo": "europa",
-"motivos": [
-"outra pessoa ao lado",
-"rosto pequeno (53 px)",
-"rosto pequeno (61 px)",
-"rosto pequeno (69 px)",
-"rosto pequeno (93 px)",
-"rosto virado (0.23)"
-],
-"nome": "Nuno Mendes"
 },
 "Q98682558": {
 "modo": "europa",
