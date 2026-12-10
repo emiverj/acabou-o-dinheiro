@@ -834,7 +834,7 @@ export function mkTeam(id, coach, name, bot, idx) {
 // bot com escudo: personalidade do clube. Os gigantes vão atrás de craques (Galáctico); os outros mantêm o jeito sorteado
 // e todos pagam mais pela prata da casa: quem joga (ou jogou) no clube do escudo, ou é do país do clube/seleção.
 export const BIG_CLUBS = ['real-madrid', 'psg', 'manchester-city', 'flamengo', 'palmeiras', 'river-plate', 'boca-juniors', 'sel-brasil', 'sel-argentina', 'sel-franca'];
-const CLUB_ALIAS = { barcelona: ['FC Barcelona'], 'athletic-bilbao': ['Athletic Club'], napoli: ['SSC Napoli'], roma: ['AS Roma'], lazio: ['SS Lazio'], monaco: ['AS Monaco'],
+export const CLUB_ALIAS = { barcelona: ['FC Barcelona'], 'athletic-bilbao': ['Athletic Club'], napoli: ['SSC Napoli'], roma: ['AS Roma'], lazio: ['SS Lazio'], monaco: ['AS Monaco'],
   'rb-bragantino': ['Bragantino'], 'ldu-quito': ['LDU Quito'], 'olympique-de-marseille': ['Marseille'], sevilla: ['Sevilla FC'], valencia: ['Valencia CF'], schalke: ['FC Schalke 04'], lille: ['LOSC Lille'] };
 export function clubPersona(id, crest, old) {
   const orig = (old && (old.orig || (!old.club && old))) || botPersona(); // o jeito sorteado do bot fica guardado para outro escudo

@@ -4,22 +4,22 @@
    "o": 91
   },
   "Khvicha Kvaratskhelia|PSG": {
-   "o": 90
+   "o": 88
   },
   "Vini Jr.|Real Madrid": {
    "o": 89
   },
   "Gabriel|Arsenal": {
-   "o": 89
+   "o": 88
   },
   "Lionel Messi|Inter Miami": {
    "o": 88
   },
   "Raphinha|FC Barcelona": {
-   "o": 91
+   "o": 93
   },
   "Lautaro Martínez|Inter": {
-   "o": 88
+   "o": 87
   },
   "Marquinhos|PSG": {
    "a": [
@@ -28,14 +28,18 @@
    ]
   },
   "Désiré Doué|PSG": {
-   "o": 88
+   "o": 87
   },
   "Julián Alvarez|Atlético de Madrid": {
    "o": 87,
    "pk": 1
   },
   "Federico Dimarco|Inter": {
-   "pk": 1
+   "pk": 1,
+   "a": [
+    "LM",
+    "LWB"
+   ]
   },
   "Dominik Szoboszlai|Liverpool": {
    "pk": 1
@@ -54,16 +58,19 @@
    "n": "Emiliano Martínez"
   },
   "Hakan Çalhanoğlu|Inter": {
-   "pk": 1
+   "pk": 1,
+   "o": 84
   },
   "Grimaldo|Atlético de Madrid": {
    "pk": 1
   },
   "Kevin De Bruyne|SSC Napoli": {
-   "pk": 1
+   "pk": 1,
+   "o": 85
   },
   "Cole Palmer|Chelsea": {
-   "pk": 1
+   "pk": 1,
+   "o": 86
   },
   "Reece James|Chelsea": {
    "pk": 1
@@ -86,10 +93,12 @@
    ]
   },
   "Bernardo Silva|Real Madrid": {
-   "l": 0
+   "l": 0,
+   "o": 84
   },
   "Arda Güler|Real Madrid": {
-   "pk": 1
+   "pk": 1,
+   "o": 85
   },
   "Orkun Kökçü|Beşiktaş": {
    "pk": 1
@@ -100,7 +109,8 @@
    ]
   },
   "James Maddison|Tottenham": {
-   "pk": 1
+   "pk": 1,
+   "o": 82
   },
   "John Stones|Inter": {
    "a": [
@@ -124,6 +134,177 @@
   },
   "Mason Greenwood|Fenerbahçe": {
    "remover": 1
+  },
+  "Harry Kane|Bayern de Munique": {
+   "o": 93
+  },
+  "Jude Bellingham|Real Madrid": {
+   "o": 92
+  },
+  "Lamine Yamal|FC Barcelona": {
+   "o": 93
+  },
+  "Thibaut Courtois|Real Madrid": {
+   "o": 92
+  },
+  "Achraf Hakimi|PSG": {
+   "a": [
+    "RM",
+    "RWB"
+   ]
+  },
+  "Erling Haaland|Manchester City": {
+   "o": 92
+  },
+  "Bruno Fernandes|Manchester United": {
+   "o": 90
+  },
+  "Gianluigi Donnarumma|Manchester City": {
+   "o": 90
+  },
+  "Nuno Mendes|PSG": {
+   "a": [
+    "LM",
+    "LWB"
+   ]
+  },
+  "Michael Olise|Bayern de Munique": {
+   "o": 92
+  },
+  "Virgil van Dijk|Liverpool": {
+   "o": 89
+  },
+  "William Saliba|Arsenal": {
+   "o": 89
+  },
+  "Dayot Upamecano|Bayern de Munique": {
+   "o": 88
+  },
+  "Declan Rice|Arsenal": {
+   "o": 90
+  },
+  "Luis Díaz|Bayern de Munique": {
+   "o": 88
+  },
+  "Florian Wirtz|Liverpool": {
+   "o": 88
+  },
+  "Cristiano Ronaldo|Al-Nassr": {
+   "o": 88
+  },
+  "Bukayo Saka|Arsenal": {
+   "o": 86
+  },
+  "Jamal Musiala|Bayern de Munique": {
+   "o": 86
+  },
+  "Joshua Kimmich|Bayern de Munique": {
+   "o": 88
+  },
+  "Nico Schlotterbeck|Borussia Dortmund": {
+   "o": 86
+  },
+  "Fabián Ruiz|PSG": {
+   "o": 87
+  },
+  "Martin Ødegaard|Arsenal": {
+   "o": 87
+  },
+  "Nicolò Barella|Inter": {
+   "o": 86
+  },
+  "Bruno Guimarães|Arsenal": {
+   "o": 85
+  },
+  "Moisés Caicedo|Chelsea": {
+   "o": 87
+  },
+  "Nico Paz|Como": {
+   "o": 86
+  },
+  "Eduardo Camavinga|Real Madrid": {
+   "o": 85
+  },
+  "Ibrahima Konaté|Real Madrid": {
+   "o": 85
+  },
+  "Fermín|FC Barcelona": {
+   "o": 85
+  },
+  "Bradley Barcola|Liverpool": {
+   "o": 86
+  },
+  "Aurélien Tchouaméni|Real Madrid": {
+   "o": 85
+  },
+  "Ryan Gravenberch|Liverpool": {
+   "o": 84
+  },
+  "Marc Guéhi|Manchester City": {
+   "o": 83
+  },
+  "Serhou Guirassy|Borussia Dortmund": {
+   "o": 85
+  },
+  "Viktor Gyökeres|Arsenal": {
+   "o": 83
+  },
+  "Yan Diomande|Real Madrid": {
+   "o": 85
+  },
+  "Dani Olmo|FC Barcelona": {
+   "o": 84
+  },
+  "Warren Zaïre-Emery|PSG": {
+   "o": 84
+  },
+  "Youri Tielemans|Manchester United": {
+   "o": 83
+  },
+  "Eric García|FC Barcelona": {
+   "o": 82
+  },
+  "Anthony Gordon|FC Barcelona": {
+   "o": 83
+  },
+  "Lewis Hall|Newcastle": {
+   "a": [
+    "LM"
+   ]
+  },
+  "Adrien Rabiot|Milan": {
+   "o": 82
+  },
+  "Karim Adeyemi|FC Barcelona": {
+   "o": 82
+  },
+  "João Pedro|Chelsea": {
+   "a": [
+    "CAM",
+    "LW"
+   ]
+  },
+  "Gavi|FC Barcelona": {
+   "o": 82
+  },
+  "Xavi Simons|Tottenham": {
+   "o": 81
+  },
+  "Kouadio Manu Koné|AS Roma": {
+   "o": 82
+  },
+  "Khéphren Thuram|Juventus": {
+   "o": 81
+  },
+  "Mateo Kovačić|Manchester City": {
+   "o": 81
+  },
+  "Dejan Kulusevski|Tottenham": {
+   "p": "RW",
+   "a": [
+    "CAM",
+    "RM"
+   ]
   }
  },
  "brasileirao": {
@@ -162,7 +343,11 @@
    ]
   },
   "Jhon Arias|Palmeiras": {
-   "o": 86
+   "o": 87,
+   "a": [
+    "RM",
+    "CAM"
+   ]
   },
   "Danilo|Botafogo|h177": {
    "o": 86
@@ -173,7 +358,8 @@
   "Léo Ortiz|Flamengo": {
    "a": [
     "CDM"
-   ]
+   ],
+   "o": 86
   },
   "Neymar|Santos": {
    "o": 89,
@@ -187,16 +373,17 @@
    "o": 84
   },
   "Carlos Miguel|Palmeiras": {
-   "o": 85
+   "o": 86
   },
   "John Kennedy|Fluminense": {
-   "o": 80
+   "o": 77
   },
   "Arthur Cabral|Botafogo": {
    "o": 78
   },
   "Carlos Vinícius|Grêmio": {
-   "o": 83
+   "o": 85,
+   "t": "Vasco"
   },
   "Evertton Araújo|Flamengo": {
    "o": 78
@@ -205,10 +392,10 @@
    "o": 86
   },
   "Gustavo Gómez|Palmeiras": {
-   "o": 84
+   "o": 88
   },
   "Jorginho|Flamengo": {
-   "o": 86,
+   "o": 84,
    "pk": 1
   },
   "Rodrigo Garro|Corinthians": {
@@ -218,17 +405,20 @@
    "o": 79
   },
   "Mateo Cassierra|Atlético-MG": {
-   "o": 76
+   "o": 72
   },
   "Alexander Barboza|Palmeiras": {
-   "o": 81
+   "o": 83
   },
   "Fred|Atlético-MG": {
    "o": 84,
    "pk": 1
   },
   "Memphis Depay|Corinthians": {
-   "o": 83
+   "o": 83,
+   "a": [
+    "CAM"
+   ]
   },
   "Santiago Sosa|Vasco": {
    "o": 81
@@ -249,7 +439,11 @@
    "pk": 1
   },
   "Wallace Yan|Bragantino": {
-   "o": 79
+   "o": 79,
+   "a": [
+    "RW",
+    "LW"
+   ]
   },
   "Gui Negão|Corinthians": {
    "o": 72
@@ -272,7 +466,197 @@
    "pk": 1
   },
   "Walter Kannemann|Grêmio": {
-   "l": 0
+   "l": 0,
+   "o": 75
+  },
+  "Marlon Freitas|Palmeiras": {
+   "o": 85
+  },
+  "Andreas Pereira|Palmeiras": {
+   "o": 84
+  },
+  "Léo Pereira|Flamengo": {
+   "o": 87
+  },
+  "Mauricio|Palmeiras": {
+   "o": 82
+  },
+  "Martinelli|Fluminense": {
+   "o": 84
+  },
+  "Keny Arroyo|Cruzeiro": {
+   "o": 83
+  },
+  "Erick Pulgar|Flamengo": {
+   "o": 84
+  },
+  "Jean Lucas|Bahia": {
+   "o": 83
+  },
+  "Weverton|Grêmio": {
+   "o": 83
+  },
+  "Gabriel Bontempo|Santos": {
+   "o": 83
+  },
+  "Arthur Dias|Athletico-PR": {
+   "o": 84
+  },
+  "Jonathan Jesus|Cruzeiro": {
+   "o": 82
+  },
+  "Ramón Sosa|Palmeiras": {
+   "o": 82,
+   "a": [
+    "LM",
+    "ST"
+   ]
+  },
+  "Léo Jardim|Vasco": {
+   "o": 80
+  },
+  "Agustín Giay|Palmeiras": {
+   "o": 82
+  },
+  "Gonzalo Plata|Flamengo": {
+   "a": [
+    "RM",
+    "ST"
+   ]
+  },
+  "Jefferson Savarino|Fluminense": {
+   "a": [
+    "LM",
+    "CAM"
+   ]
+  },
+  "Rodrigo Nestor|Bahia": {
+   "o": 82
+  },
+  "Alan Lescano|Vasco": {
+   "o": 81
+  },
+  "Benjamín Rollheiser|Santos": {
+   "a": [
+    "RM",
+    "CAM"
+   ]
+  },
+  "Facundo Colidio|Vasco": {
+   "o": 80,
+   "a": [
+    "LW"
+   ]
+  },
+  "Fabrício Bruno|Cruzeiro": {
+   "o": 79
+  },
+  "Álvaro Montoro|Botafogo": {
+   "a": [
+    "LM",
+    "CAM"
+   ]
+  },
+  "Kaio César|Corinthians": {
+   "o": 80
+  },
+  "Thiago Mendes|Vasco": {
+   "o": 81
+  },
+  "Josué|Coritiba": {
+   "o": 80
+  },
+  "Jacy|Coritiba": {
+   "o": 79
+  },
+  "Guillermo Varela|Flamengo": {
+   "o": 79
+  },
+  "Alex Sandro|Flamengo": {
+   "o": 79
+  },
+  "Arthur Gabriel|Palmeiras": {
+   "o": 79
+  },
+  "Marino Hinestroza|Vasco": {
+   "o": 79
+  },
+  "Gabriel Brazão|Santos": {
+   "o": 78
+  },
+  "Matheuzinho|Vitória": {
+   "o": 79
+  },
+  "Emerson Royal|Flamengo": {
+   "o": 77
+  },
+  "Bruno Henrique|Flamengo": {
+   "a": [
+    "LW"
+   ]
+  },
+  "Wallace|Grêmio": {
+   "o": 78
+  },
+  "Arthur Melo|Santos": {
+   "o": 78
+  },
+  "Rony|Santos": {
+   "a": [
+    "LW",
+    "RW"
+   ]
+  },
+  "Tchê Tchê|Vasco": {
+   "o": 77
+  },
+  "Gustavo Henrique|Corinthians": {
+   "o": 77
+  },
+  "Eduardo|Mirassol": {
+   "o": 77
+  },
+  "Thiago Silva|Fluminense": {
+   "o": 77
+  },
+  "Willian Arão|Santos": {
+   "o": 77,
+   "a": [
+    "CDM"
+   ]
+  },
+  "Juan Pablo Freytes|Fluminense": {
+   "o": 76
+  },
+  "Yannick Bolasie|Chapecoense": {
+   "o": 75,
+   "a": [
+    "LW",
+    "RW",
+    "LM",
+    "RM"
+   ]
+  },
+  "Tiago Cóser|Coritiba": {
+   "o": 76
+  },
+  "Danilo|Flamengo": {
+   "a": [
+    "RB",
+    "LB"
+   ]
+  },
+  "Khellven|Palmeiras": {
+   "o": 74
+  },
+  "Diógenes|Santos": {
+   "o": 75
+  },
+  "Rodrigo Castillo|Fluminense": {
+   "o": 73
+  },
+  "Gustavo Marques|Bragantino": {
+   "remover": 1
   }
  },
  "copa": {
@@ -488,7 +872,11 @@
    "o": 88
   },
   "Paul Pogba|França|2018": {
-   "o": 92
+   "o": 92,
+   "a": [
+    "CDM",
+    "CAM"
+   ]
   },
   "Bruno Fernandes|Portugal|2022": {
    "o": 88
@@ -1106,6 +1494,9 @@
   },
   "Jérôme Boateng|Alemanha|2018": {
    "remover": 1
+  },
+  "Kylian Mbappé|França|2018": {
+   "p": "RW"
   }
  },
  "libertadores": {
