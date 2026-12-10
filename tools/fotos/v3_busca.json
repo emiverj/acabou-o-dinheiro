@@ -99,6 +99,12 @@
 "rosto pequeno (54 px)"
 ]
 },
+"Q104839508": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Marcelo",
+"sem": []
+},
 "Q104903216": {
 "c": [
 {
@@ -238,6 +244,12 @@
 "rosto pequeno (62 px)",
 "rosto pequeno (71 px)"
 ]
+},
+"Q107585758": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Zapelli",
+"sem": []
 },
 "Q107930811": {
 "c": [],
@@ -764,10 +776,28 @@
 "nome": "Henry Mosquera",
 "sem": []
 },
+"Q116783462": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kaio César",
+"sem": []
+},
+"Q116985588": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Cauan Barros",
+"sem": []
+},
 "Q117194591": {
 "c": [],
 "modo": "brasileirao",
 "nome": "Erick Pulga",
+"sem": []
+},
+"Q117289166": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kevin Castaño",
 "sem": []
 },
 "Q117312887": {
@@ -790,6 +820,12 @@
 "nome": "Álvaro Montoro",
 "sem": []
 },
+"Q117840813": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Dudu",
+"sem": []
+},
 "Q118473161": {
 "c": [
 {
@@ -809,6 +845,15 @@
 "modo": "brasileirao",
 "nome": "Cuiabano",
 "sem": []
+},
+"Q118593930": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Juan Portilla",
+"sem": [
+"rosto pequeno (50 px)",
+"rosto pequeno (55 px)"
+]
 },
 "Q118645253": {
 "c": [
@@ -936,6 +981,18 @@
 "nome": "Pedro Morisco",
 "sem": []
 },
+"Q123685361": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Ronier",
+"sem": []
+},
+"Q124255942": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Julián Millán",
+"sem": []
+},
 "Q124357073": {
 "c": [],
 "modo": "brasileirao",
@@ -972,6 +1029,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Jonathan Jesus",
+"sem": []
+},
+"Q127417126": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Cruz",
 "sem": []
 },
 "Q129109": {
@@ -1011,6 +1074,14 @@
 "rosto pequeno (33 px)",
 "rosto pequeno (41 px)",
 "rosto pequeno (45 px)"
+]
+},
+"Q130731192": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jemmes",
+"sem": [
+"rosto virado (0.37)"
 ]
 },
 "Q131910304": {
@@ -1117,6 +1188,14 @@
 "modo": "europa",
 "nome": "Alexander Sørloth",
 "sem": []
+},
+"Q138027366": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Arthur Gabriel",
+"sem": [
+"rosto virado (0.33)"
+]
 },
 "Q13865408": {
 "c": [
@@ -1982,6 +2061,27 @@
 "nome": "David Raya",
 "sem": []
 },
+"Q19709176": {
+"c": [
+{
+"f": "Série A - Palmeiras 1 x 0 Cuiabá - Gustavo Scarpa atuando pelo meio de campo.jpg",
+"giro": 0.04,
+"nota": 48.3,
+"tam": 112,
+"y": 2022
+},
+{
+"f": "Gustavo-Scarpa-Palmeiras-Athletico-jul-2022-3.jpg",
+"giro": 0.031,
+"nota": 81.3,
+"tam": 254,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Gustavo Scarpa",
+"sem": []
+},
 "Q19866008": {
 "c": [],
 "modo": "brasileirao",
@@ -2048,6 +2148,20 @@
 "rosto pequeno (52 px)",
 "sem rosto"
 ]
+},
+"Q19956526": {
+"c": [
+{
+"f": "Lance da partida Santos 0 x 1 Sport Recife, válida pela 10ª rodada do Brasileirão 2017 (34673862594) (cropped).jpg",
+"giro": 0.105,
+"nota": 42.6,
+"tam": 185,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Bruno Henrique",
+"sem": []
 },
 "Q19968626": {
 "c": [],
@@ -2855,6 +2969,21 @@
 "rosto pequeno (63 px)",
 "rosto pequeno (64 px)"
 ]
+},
+"Q26263573": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Rojas",
+"sem": [
+"rosto incerto",
+"rosto pequeno (40 px)"
+]
+},
+"Q2635032": {
+"c": [],
+"modo": "brasileirao",
+"nome": "João Victor",
+"sem": []
 },
 "Q26380": {
 "c": [
@@ -3872,6 +4001,14 @@
 "rosto pequeno (91 px)"
 ]
 },
+"Q359160": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jádson",
+"sem": [
+"rosto virado (0.32)"
+]
+},
 "Q36184031": {
 "c": [
 {
@@ -3977,6 +4114,19 @@
 "modo": "europa",
 "nome": "Marquinhos",
 "sem": []
+},
+"Q4025436": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Everton Ribeiro",
+"sem": [
+"rosto pequeno (57 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (71 px)",
+"rosto pequeno (77 px)",
+"rosto virado (0.23)",
+"rosto virado (0.24)"
+]
 },
 "Q41800131": {
 "c": [
@@ -4464,6 +4614,33 @@
 "rosto pequeno (79 px)"
 ]
 },
+"Q55081204": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alerrandro",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (53 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (63 px)",
+"rosto pequeno (66 px)"
+]
+},
+"Q551192": {
+"c": [
+{
+"f": "Alex Sandro Brazil V Morocco 13 June 2026-137 (cropped).jpg",
+"giro": 0.173,
+"nota": 82.3,
+"tam": 459,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Alex Sandro",
+"sem": []
+},
 "Q5550103": {
 "c": [
 {
@@ -4546,6 +4723,12 @@
 ],
 "modo": "europa",
 "nome": "Christoph Baumgartner",
+"sem": []
+},
+"Q56065071": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Júnior Santos",
 "sem": []
 },
 "Q56070722": {
@@ -4670,6 +4853,12 @@
 "nome": "Orkun Kökçü",
 "sem": []
 },
+"Q56826476": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Eric Ramires",
+"sem": []
+},
 "Q56868118": {
 "c": [
 {
@@ -4786,12 +4975,38 @@
 "nome": "Khéphren Thuram",
 "sem": []
 },
+"Q59114305": {
+"c": [
+{
+"f": "Alesson-Cuiaba-Palmeiras-jul-2022.jpg",
+"giro": 0.043,
+"nota": 48.9,
+"tam": 123,
+"y": 2022
+}
+],
+"modo": "brasileirao",
+"nome": "Alesson",
+"sem": []
+},
 "Q59205608": {
 "c": [],
 "modo": "europa",
 "nome": "Antony",
 "sem": [
 "rosto pequeno (67 px)"
+]
+},
+"Q59207116": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luan Cândido",
+"sem": [
+"rosto pequeno (54 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (95 px)"
 ]
 },
 "Q59209505": {
@@ -4889,6 +5104,12 @@
 "nome": "Johan Carbonero",
 "sem": []
 },
+"Q5981950": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Villalba",
+"sem": []
+},
 "Q59914139": {
 "c": [],
 "modo": "europa",
@@ -4964,6 +5185,19 @@
 "modo": "brasileirao",
 "nome": "Gonzalo Plata",
 "sem": []
+},
+"Q60842145": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Menino",
+"sem": [
+"rosto pequeno (32 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (34 px)",
+"rosto virado (0.27)",
+"rosto virado (0.30)",
+"rosto virado (0.32)"
+]
 },
 "Q60842153": {
 "c": [],
@@ -5123,6 +5357,12 @@
 "nome": "Michael Olise",
 "sem": []
 },
+"Q62786": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Hulk",
+"sem": []
+},
 "Q62806839": {
 "c": [],
 "modo": "brasileirao",
@@ -5189,6 +5429,12 @@
 "nome": "Zubimendi",
 "sem": []
 },
+"Q63465029": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Carlos Terán",
+"sem": []
+},
 "Q64005114": {
 "c": [],
 "modo": "europa",
@@ -5231,6 +5477,12 @@
 ],
 "modo": "europa",
 "nome": "Kouadio Manu Koné",
+"sem": []
+},
+"Q64167374": {
+"c": [],
+"modo": "brasileirao",
+"nome": "David Duarte",
 "sem": []
 },
 "Q64167417": {
@@ -5719,6 +5971,27 @@
 "nome": "Hakan Çalhanoğlu",
 "sem": []
 },
+"Q794628": {
+"c": [
+{
+"f": "Felipe-Anderson-Palmeiras-Jacuipense-abr26-2.jpg",
+"giro": 0.208,
+"nota": 46.1,
+"tam": 275,
+"y": 2026
+},
+{
+"f": "Felipe-Anderson-Palmeiras-Jacuipense-abr26-3.jpg",
+"giro": 0.104,
+"nota": 35.8,
+"tam": 130,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Felipe Anderson",
+"sem": []
+},
 "Q795017": {
 "c": [],
 "modo": "europa",
@@ -5744,6 +6017,14 @@
 "modo": "europa",
 "nome": "Maximilian Beier",
 "sem": []
+},
+"Q8078540": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Everson",
+"sem": [
+"rosto pequeno (24 px)"
+]
 },
 "Q80892": {
 "c": [
