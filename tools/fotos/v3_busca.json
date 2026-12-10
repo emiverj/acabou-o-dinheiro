@@ -24,6 +24,12 @@
 "nome": "Piero Hincapié",
 "sem": []
 },
+"Q101084011": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Esquivel",
+"sem": []
+},
 "Q1033783": {
 "c": [
 {
@@ -267,6 +273,20 @@
 "nome": "Álvaro Carreras",
 "sem": []
 },
+"Q110160871": {
+"c": [
+{
+"f": "Ramon Sosa France v Paraguay 4 July 2026-049.jpg",
+"giro": 0.031,
+"nota": 89.4,
+"tam": 357,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Ramón Sosa",
+"sem": []
+},
 "Q110220404": {
 "c": [],
 "modo": "europa",
@@ -443,6 +463,26 @@
 ],
 "modo": "europa",
 "nome": "Dean Huijsen",
+"sem": []
+},
+"Q112567459": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gustavo Marques",
+"sem": []
+},
+"Q112854266": {
+"c": [
+{
+"f": "Agustin-giay-palmeiras-juventude-out2025.jpg",
+"giro": 0.132,
+"nota": 50.3,
+"tam": 245,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Agustín Giay",
 "sem": []
 },
 "Q112914550": {
@@ -633,6 +673,12 @@
 "nome": "Pau Cubarsí",
 "sem": []
 },
+"Q118592236": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Cuiabano",
+"sem": []
+},
 "Q118645253": {
 "c": [
 {
@@ -652,6 +698,18 @@
 ],
 "modo": "europa",
 "nome": "Nico O'Reilly",
+"sem": []
+},
+"Q120334605": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodrigo Castillo",
+"sem": []
+},
+"Q120367509": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alan Lescano",
 "sem": []
 },
 "Q120668096": {
@@ -717,6 +775,12 @@
 "nome": "Victor Froholdt",
 "sem": []
 },
+"Q123488359": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Keny Arroyo",
+"sem": []
+},
 "Q124357073": {
 "c": [],
 "modo": "brasileirao",
@@ -747,6 +811,12 @@
 "c": [],
 "modo": "brasileirao",
 "nome": "Evertton Araújo",
+"sem": []
+},
+"Q126698041": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jonathan Jesus",
 "sem": []
 },
 "Q129109": {
@@ -786,6 +856,14 @@
 "rosto pequeno (33 px)",
 "rosto pequeno (41 px)",
 "rosto pequeno (45 px)"
+]
+},
+"Q131910304": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gabriel Bontempo",
+"sem": [
+"rosto pequeno (50 px)"
 ]
 },
 "Q132471036": {
@@ -916,6 +994,20 @@
 "nome": "Youri Tielemans",
 "sem": []
 },
+"Q14584722": {
+"c": [
+{
+"f": "CSKA Moscow v Basel (5).jpg",
+"giro": 0.184,
+"nota": 66.7,
+"tam": 267,
+"y": 2017
+}
+],
+"modo": "brasileirao",
+"nome": "Vitinho",
+"sem": []
+},
 "Q14640027": {
 "c": [
 {
@@ -1033,6 +1125,19 @@
 "modo": "europa",
 "nome": "Brice Samba",
 "sem": []
+},
+"Q15696665": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucho Acosta",
+"sem": [
+"foto borrada (35)",
+"rosto incerto",
+"rosto pequeno (33 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (42 px)"
+]
 },
 "Q15831118": {
 "c": [],
@@ -1268,6 +1373,12 @@
 "rosto pequeno (67 px)"
 ]
 },
+"Q17381650": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Duarte",
+"sem": []
+},
 "Q17505049": {
 "c": [
 {
@@ -1481,6 +1592,14 @@
 "nome": "Adrien Thomasson",
 "sem": []
 },
+"Q1894022": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Marcos Antônio",
+"sem": [
+"rosto virado (0.32)"
+]
+},
 "Q18962": {
 "c": [
 {
@@ -1663,6 +1782,12 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q20016383": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Mateo Cassierra",
+"sem": []
+},
 "Q20090180": {
 "c": [
 {
@@ -1793,6 +1918,19 @@
 "modo": "europa",
 "nome": "Dayot Upamecano",
 "sem": []
+},
+"Q20735677": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jefferson Savarino",
+"sem": [
+"rosto pequeno (20 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (47 px)"
+]
 },
 "Q20736318": {
 "c": [],
@@ -2303,6 +2441,17 @@
 "modo": "europa",
 "nome": "Harry Wilson",
 "sem": []
+},
+"Q25175962": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Luiz Araújo",
+"sem": [
+"rosto pequeno (36 px)",
+"rosto pequeno (80 px)",
+"rosto virado (0.48)",
+"rosto virado (0.56)"
+]
 },
 "Q25175970": {
 "c": [
@@ -2862,6 +3011,20 @@
 "rosto pequeno (92 px)"
 ]
 },
+"Q28777389": {
+"c": [
+{
+"f": "Artur at Timbers v Dynamo 1 November 2026 02.jpg",
+"giro": 0.108,
+"nota": 77.0,
+"tam": 271,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Artur",
+"sem": []
+},
 "Q28801927": {
 "c": [],
 "modo": "europa",
@@ -2887,6 +3050,12 @@
 "rosto virado (0.27)",
 "rosto virado (0.45)"
 ]
+},
+"Q28955583": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Barbosa",
+"sem": []
 },
 "Q28967995": {
 "c": [],
@@ -2942,6 +3111,12 @@
 ],
 "modo": "europa",
 "nome": "Vini Jr.",
+"sem": []
+},
+"Q29477702": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Tomás Cuello",
 "sem": []
 },
 "Q29624459": {
@@ -3204,6 +3379,27 @@
 "rosto virado (0.39)"
 ]
 },
+"Q35066458": {
+"c": [
+{
+"f": "Joaquin-piquerez-palmeiras-internacional-sep2025.jpg",
+"giro": 0.01,
+"nota": 56.3,
+"tam": 255,
+"y": 2025
+},
+{
+"f": "Joaquin-piquerez-palmeiras-internacional-sep2025-3.jpg",
+"giro": 0.14,
+"nota": 54.1,
+"tam": 316,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Joaquín Piquerez",
+"sem": []
+},
 "Q35694605": {
 "c": [
 {
@@ -3292,6 +3488,19 @@
 "rosto pequeno (15 px)",
 "rosto pequeno (16 px)",
 "rosto pequeno (8 px)"
+]
+},
+"Q3810078": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jorginho",
+"sem": [
+"rosto pequeno (30 px)",
+"rosto pequeno (47 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (87 px)",
+"rosto pequeno (91 px)"
 ]
 },
 "Q38245742": {
@@ -3563,6 +3772,12 @@
 "rosto pequeno (53 px)"
 ]
 },
+"Q46696898": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Francis Amuzu",
+"sem": []
+},
 "Q46951844": {
 "c": [
 {
@@ -3576,6 +3791,19 @@
 "modo": "europa",
 "nome": "Aurélien Tchouaméni",
 "sem": []
+},
+"Q47011424": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Juninho Capixaba",
+"sem": [
+"rosto pequeno (38 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (90 px)",
+"rosto pequeno (97 px)"
+]
 },
 "Q47075606": {
 "c": [
@@ -3624,6 +3852,17 @@
 "modo": "europa",
 "nome": "Marcel Sabitzer",
 "sem": []
+},
+"Q47436345": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Benjamín Rollheiser",
+"sem": [
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (46 px)",
+"sem rosto"
+]
 },
 "Q47477260": {
 "c": [],
@@ -3755,6 +3994,20 @@
 "rosto pequeno (44 px)"
 ]
 },
+"Q52427585": {
+"c": [
+{
+"f": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0019-2.jpg",
+"giro": 0.18,
+"nota": 69.0,
+"tam": 255,
+"y": 2019
+}
+],
+"modo": "brasileirao",
+"nome": "Jean Lucas",
+"sem": []
+},
 "Q52990659": {
 "c": [],
 "modo": "europa",
@@ -3781,6 +4034,14 @@
 "modo": "europa",
 "nome": "Jurriën Timber",
 "sem": []
+},
+"Q55055451": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Renan Lodi",
+"sem": [
+"rosto pequeno (79 px)"
+]
 },
 "Q5550103": {
 "c": [
@@ -4105,6 +4366,16 @@
 "nome": "Bukayo Saka",
 "sem": []
 },
+"Q59359855": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Nicolás Acevedo",
+"sem": [
+"rosto pequeno (61 px)",
+"rosto pequeno (64 px)",
+"rosto virado (0.83)"
+]
+},
 "Q59381180": {
 "c": [
 {
@@ -4148,6 +4419,12 @@
 "não cabe cabeça e ombros",
 "rosto virado (0.28)"
 ]
+},
+"Q59644108": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Johan Carbonero",
+"sem": []
 },
 "Q59914139": {
 "c": [],
@@ -4286,6 +4563,14 @@
 "modo": "europa",
 "nome": "Morgan Rogers",
 "sem": []
+},
+"Q61609728": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodrigo Garro",
+"sem": [
+"rosto virado (0.93)"
+]
 },
 "Q61744153": {
 "c": [
@@ -4474,6 +4759,16 @@
 "rosto virado (0.31)"
 ]
 },
+"Q64577950": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Hugo Souza",
+"sem": [
+"rosto pequeno (31 px)",
+"rosto pequeno (95 px)",
+"rosto virado (0.29)"
+]
+},
 "Q64736321": {
 "c": [
 {
@@ -4494,6 +4789,15 @@
 "modo": "europa",
 "nome": "Rayan Cherki",
 "sem": []
+},
+"Q64746890": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodrigo Nestor",
+"sem": [
+"rosto pequeno (98 px)",
+"rosto virado (0.29)"
+]
 },
 "Q65029955": {
 "c": [],
@@ -4759,6 +5063,12 @@
 "rosto virado (0.26)"
 ]
 },
+"Q69982022": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Bruno Gomes",
+"sem": []
+},
 "Q701297": {
 "c": [],
 "modo": "europa",
@@ -4771,6 +5081,12 @@
 "rosto pequeno (69 px)",
 "rosto virado (0.32)"
 ]
+},
+"Q71620133": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Alexandro Bernabei",
+"sem": []
 },
 "Q7197034": {
 "c": [],
@@ -5132,6 +5448,12 @@
 "nome": "Harry Kane",
 "sem": []
 },
+"Q97355375": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Bidu",
+"sem": []
+},
 "Q97404267": {
 "c": [
 {
@@ -5229,6 +5551,18 @@
 "modo": "brasileirao",
 "nome": "Luciano Juba",
 "sem": []
+},
+"Q99096411": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Isidro Pitta",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (53 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (94 px)"
+]
 },
 "Q99296828": {
 "c": [],
