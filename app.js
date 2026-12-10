@@ -703,7 +703,7 @@ function cardHTML(p, hide, scout) {
     ${cr ? `<img class="fc-wm" src="${cr}" alt="" aria-hidden="true" loading="lazy">` : ''}
     <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
     <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>
-      <div class="fc-badges">${flagImg(p)}${cr ? `<img class="fc-crest" src="${cr}" alt="" title="${esc(p.t)}" loading="lazy">` : ''}</div>
+      <div class="fc-badges">${cr && state.settings.base === 'copa' ? '' : flagImg(p)}${cr ? `<img class="fc-crest" src="${cr}" alt="" title="${esc(p.t)}" loading="lazy">` : ''}</div>
       ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}</div>
     <div class="fc-id"><div class="fc-name">${esc(p.n)}</div>${hab ? `<div class="fc-club">${club}</div>` : ''}</div>
     ${mid}
