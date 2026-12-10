@@ -2535,6 +2535,14 @@
 "rosto virado (0.26)"
 ]
 },
+"Q170452": {
+"c": [],
+"modo": "copa",
+"nome": "Adriano",
+"sem": [
+"sem rosto"
+]
+},
 "Q17074511": {
 "c": [
 {
@@ -2880,6 +2888,14 @@
 "nome": "Zé Welison",
 "sem": []
 },
+"Q185115": {
+"c": [],
+"modo": "copa",
+"nome": "Edgar Davids",
+"sem": [
+"rosto pequeno (108 px)"
+]
+},
 "Q185389": {
 "c": [],
 "modo": "copa",
@@ -2964,6 +2980,27 @@
 "nome": "Fabián Ruiz",
 "sem": []
 },
+"Q186691": {
+"c": [
+{
+"f": "Aankomst Schiphol Russisch elftal sterspeler Blochin (l) met trainer Simoniayev, Bestanddeelnr 929-3735.jpg",
+"giro": 0.002,
+"nota": 69.3,
+"tam": 161,
+"y": 1977
+},
+{
+"f": "Oleg Blokhin 1977.jpg",
+"giro": 0.073,
+"nota": 70.3,
+"tam": 310,
+"y": 1977
+}
+],
+"modo": "copa",
+"nome": "Oleh Blokhin",
+"sem": []
+},
 "Q18670270": {
 "c": [],
 "modo": "europa",
@@ -2981,6 +3018,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Hristo Stoichkov",
+"sem": []
+},
+"Q187198": {
+"c": [],
+"modo": "copa",
+"nome": "Kenny Dalglish",
 "sem": []
 },
 "Q188696": {
@@ -3148,6 +3191,27 @@
 ],
 "modo": "copa",
 "nome": "Bobby Moore",
+"sem": []
+},
+"Q1918": {
+"c": [
+{
+"f": "Franck Ribéry 2637.jpg",
+"giro": 0.024,
+"nota": 90.2,
+"tam": 341,
+"y": 2013
+},
+{
+"f": "Franck Ribéry 2636.jpg",
+"giro": 0.05,
+"nota": 92.6,
+"tam": 388,
+"y": 2013
+}
+],
+"modo": "copa",
+"nome": "Franck Ribéry",
 "sem": []
 },
 "Q192131": {
@@ -3569,6 +3633,12 @@
 "rosto pequeno (57 px)"
 ]
 },
+"Q205499": {
+"c": [],
+"modo": "copa",
+"nome": "Fernando Hierro",
+"sem": []
+},
 "Q2058682": {
 "c": [],
 "modo": "europa",
@@ -3923,6 +3993,12 @@
 "nome": "Geoff Hurst",
 "sem": []
 },
+"Q212854": {
+"c": [],
+"modo": "copa",
+"nome": "Brian Laudrup",
+"sem": []
+},
 "Q213401": {
 "c": [
 {
@@ -4013,6 +4089,14 @@
 "nome": "Agustín Sant'Anna",
 "sem": [
 "rosto virado (0.37)"
+]
+},
+"Q215890": {
+"c": [],
+"modo": "copa",
+"nome": "Dunga",
+"sem": [
+"rosto virado (0.75)"
 ]
 },
 "Q21621168": {
@@ -4388,6 +4472,14 @@
 "sem": [
 "outra pessoa ao lado",
 "rosto pequeno (66 px)"
+]
+},
+"Q237964": {
+"c": [],
+"modo": "copa",
+"nome": "Predrag Mijatović",
+"sem": [
+"sem rosto"
 ]
 },
 "Q23800240": {
@@ -4915,6 +5007,20 @@
 ],
 "modo": "europa",
 "nome": "Ezri Konsa",
+"sem": []
+},
+"Q270890": {
+"c": [
+{
+"f": "Caniggia sonriente 1988.jpg",
+"giro": 0.04,
+"nota": 54.2,
+"tam": 273,
+"y": 1988
+}
+],
+"modo": "copa",
+"nome": "Claudio Caniggia",
 "sem": []
 },
 "Q271557": {
@@ -5474,6 +5580,12 @@
 "rosto virado (0.39)"
 ]
 },
+"Q294444": {
+"c": [],
+"modo": "copa",
+"nome": "Rinat Dasayev",
+"sem": []
+},
 "Q29477702": {
 "c": [],
 "modo": "brasileirao",
@@ -5502,6 +5614,26 @@
 "nome": "Sándor Kocsis",
 "sem": []
 },
+"Q295307": {
+"c": [],
+"modo": "copa",
+"nome": "Salvatore Schillaci",
+"sem": []
+},
+"Q295438": {
+"c": [],
+"modo": "copa",
+"nome": "Marcelo Salas",
+"sem": []
+},
+"Q295559": {
+"c": [],
+"modo": "copa",
+"nome": "Jean Tigana",
+"sem": [
+"rosto pequeno (45 px)"
+]
+},
 "Q295891": {
 "c": [],
 "modo": "copa",
@@ -5526,6 +5658,27 @@
 "rosto pequeno (83 px)",
 "sem rosto"
 ]
+},
+"Q297357": {
+"c": [
+{
+"f": "Dragan Džajić.jpg",
+"giro": 0.007,
+"nota": 68.5,
+"tam": 271,
+"y": 1970
+},
+{
+"f": "Joegoslavisch elftal arriveert op Schiphol nr. 20a link R. Mitic , rechts Djaj, Bestanddeelnr 923-9076.jpg",
+"giro": 0.066,
+"nota": 62.8,
+"tam": 149,
+"y": 1970
+}
+],
+"modo": "copa",
+"nome": "Dragan Džajić",
+"sem": []
 },
 "Q29783600": {
 "c": [],
@@ -5784,6 +5937,15 @@
 "rosto virado (0.40)"
 ]
 },
+"Q310981": {
+"c": [],
+"modo": "copa",
+"nome": "Elías Figueroa",
+"sem": [
+"rosto pequeno (62 px)",
+"rosto pequeno (95 px)"
+]
+},
 "Q311393": {
 "c": [
 {
@@ -5839,6 +6001,12 @@
 "nome": "Ihor Belanov",
 "sem": []
 },
+"Q311424": {
+"c": [],
+"modo": "copa",
+"nome": "Júnior",
+"sem": []
+},
 "Q311445": {
 "c": [],
 "modo": "copa",
@@ -5883,6 +6051,12 @@
 "rosto pequeno (72 px)"
 ]
 },
+"Q312170": {
+"c": [],
+"modo": "copa",
+"nome": "Alain Giresse",
+"sem": []
+},
 "Q312454": {
 "c": [],
 "modo": "copa",
@@ -5900,6 +6074,20 @@
 "rosto pequeno (63 px)",
 "rosto virado (0.46)"
 ]
+},
+"Q312618": {
+"c": [
+{
+"f": "Jan Ceulemans.jpg",
+"giro": 0.036,
+"nota": 93.3,
+"tam": 490,
+"y": 1980
+}
+],
+"modo": "copa",
+"nome": "Jan Ceulemans",
+"sem": []
 },
 "Q312626": {
 "c": [
@@ -5987,6 +6175,19 @@
 "nome": "Romelu Lukaku",
 "sem": []
 },
+"Q313382": {
+"c": [],
+"modo": "copa",
+"nome": "Johnny Rep",
+"sem": [
+"rosto pequeno (52 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (70 px)",
+"rosto pequeno (72 px)"
+]
+},
 "Q313822": {
 "c": [],
 "modo": "europa",
@@ -5995,6 +6196,20 @@
 "rosto pequeno (63 px)",
 "rosto pequeno (80 px)"
 ]
+},
+"Q315839": {
+"c": [
+{
+"f": "1974–75 Serie A - SS Lazio v Juventus - Claudio Gentile and Roberto Bettega.jpg",
+"giro": 0.148,
+"nota": 45.3,
+"tam": 172,
+"y": 1975
+}
+],
+"modo": "copa",
+"nome": "Claudio Gentile",
+"sem": []
 },
 "Q32187582": {
 "c": [
@@ -6104,6 +6319,19 @@
 "nome": "Kazimierz Deyna",
 "sem": []
 },
+"Q346942": {
+"c": [],
+"modo": "copa",
+"nome": "Oscar Ruggeri",
+"sem": [
+"não cabe cabeça e ombros",
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (49 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (77 px)"
+]
+},
 "Q348407": {
 "c": [],
 "modo": "europa",
@@ -6137,6 +6365,12 @@
 "c": [],
 "modo": "copa",
 "nome": "Alcides Ghiggia",
+"sem": []
+},
+"Q353105": {
+"c": [],
+"modo": "copa",
+"nome": "Andrzej Szarmach",
 "sem": []
 },
 "Q3538173": {
@@ -6228,6 +6462,14 @@
 "modo": "brasileirao",
 "nome": "Walter Kannemann",
 "sem": []
+},
+"Q361435": {
+"c": [],
+"modo": "copa",
+"nome": "Tomas Brolin",
+"sem": [
+"rosto virado (0.31)"
+]
 },
 "Q36184031": {
 "c": [
@@ -6931,6 +7173,12 @@
 "nome": "Francis Amuzu",
 "sem": []
 },
+"Q46741": {
+"c": [],
+"modo": "copa",
+"nome": "Leonardo",
+"sem": []
+},
 "Q46896": {
 "c": [],
 "modo": "copa",
@@ -7195,6 +7443,14 @@
 "rosto pequeno (78 px)"
 ]
 },
+"Q487155": {
+"c": [],
+"modo": "copa",
+"nome": "Hugo Sánchez",
+"sem": [
+"rosto virado (0.29)"
+]
+},
 "Q48892": {
 "c": [],
 "modo": "copa",
@@ -7377,6 +7633,14 @@
 "modo": "brasileirao",
 "nome": "Jean Lucas",
 "sem": []
+},
+"Q52876": {
+"c": [],
+"modo": "copa",
+"nome": "Javier Zanetti",
+"sem": [
+"rosto pequeno (52 px)"
+]
 },
 "Q529207": {
 "c": [],
