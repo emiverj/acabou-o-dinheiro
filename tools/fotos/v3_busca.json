@@ -2345,6 +2345,12 @@
 "nome": "Andreas Brehme",
 "sem": []
 },
+"Q159622": {
+"c": [],
+"modo": "copa",
+"nome": "Ali Daei",
+"sem": []
+},
 "Q160206": {
 "c": [],
 "modo": "copa",
@@ -3079,6 +3085,12 @@
 "nome": "Nicolás Otamendi",
 "sem": []
 },
+"Q182314": {
+"c": [],
+"modo": "copa",
+"nome": "Peter Schmeichel",
+"sem": []
+},
 "Q18237361": {
 "c": [],
 "modo": "europa",
@@ -3113,6 +3125,16 @@
 "modo": "brasileirao",
 "nome": "Natanael",
 "sem": []
+},
+"Q182907": {
+"c": [],
+"modo": "copa",
+"nome": "Gianluca Zambrotta",
+"sem": [
+"não cabe cabeça e ombros",
+"rosto pequeno (30 px)",
+"rosto pequeno (70 px)"
+]
 },
 "Q1835": {
 "c": [],
@@ -3156,6 +3178,15 @@
 "modo": "copa",
 "nome": "Sofyan Amrabat",
 "sem": []
+},
+"Q184362": {
+"c": [],
+"modo": "copa",
+"nome": "Claude Makélélé",
+"sem": [
+"rosto pequeno (33 px)",
+"rosto pequeno (54 px)"
+]
 },
 "Q18468006": {
 "c": [],
@@ -3508,6 +3539,12 @@
 "rosto pequeno (51 px)"
 ]
 },
+"Q190608": {
+"c": [],
+"modo": "copa",
+"nome": "Rui Costa",
+"sem": []
+},
 "Q1907": {
 "c": [
 {
@@ -3528,6 +3565,14 @@
 "modo": "copa",
 "nome": "Hugo Lloris",
 "sem": []
+},
+"Q190929": {
+"c": [],
+"modo": "copa",
+"nome": "Maxi Rodríguez",
+"sem": [
+"rosto pequeno (56 px)"
+]
 },
 "Q1911": {
 "c": [],
@@ -3639,6 +3684,12 @@
 "rosto pequeno (98 px)"
 ]
 },
+"Q192974": {
+"c": [],
+"modo": "copa",
+"nome": "Hakan Şükür",
+"sem": []
+},
 "Q19345715": {
 "c": [],
 "modo": "europa",
@@ -3666,6 +3717,20 @@
 "sem": [
 "rosto virado (0.30)"
 ]
+},
+"Q19364": {
+"c": [
+{
+"f": "Andrés Guardado1 (cropped).jpg",
+"giro": 0.012,
+"nota": 73.5,
+"tam": 411,
+"y": 2015
+}
+],
+"modo": "copa",
+"nome": "Andrés Guardado",
+"sem": []
 },
 "Q19509544": {
 "c": [],
@@ -3947,6 +4012,39 @@
 "c": [],
 "modo": "copa",
 "nome": "Francesco Totti",
+"sem": []
+},
+"Q201534": {
+"c": [],
+"modo": "copa",
+"nome": "Flórián Albert",
+"sem": [
+"rosto pequeno (11 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (97 px)"
+]
+},
+"Q201860": {
+"c": [
+{
+"f": "Tim Howard and Clint Dempsey vs Belgium.jpg",
+"giro": 0.152,
+"nota": 36.6,
+"tam": 150,
+"y": 2013
+},
+{
+"f": "Clint Dempsey 2013.jpg",
+"giro": 0.069,
+"nota": 44.0,
+"tam": 193,
+"y": 2013
+}
+],
+"modo": "copa",
+"nome": "Clint Dempsey",
 "sem": []
 },
 "Q201900": {
@@ -5582,6 +5680,20 @@
 "rosto pequeno (99 px)"
 ]
 },
+"Q274872": {
+"c": [
+{
+"f": "WK 74, training Brazilie keeper E Leao tijdens training, Bestanddeelnr 927-2955.jpg",
+"giro": 0.04,
+"nota": 64.2,
+"tam": 122,
+"y": 1974
+}
+],
+"modo": "copa",
+"nome": "Leão",
+"sem": []
+},
 "Q27518278": {
 "c": [
 {
@@ -6191,6 +6303,12 @@
 "nome": "Mathías Villasanti",
 "sem": []
 },
+"Q298190": {
+"c": [],
+"modo": "copa",
+"nome": "Robert Prosinečki",
+"sem": []
+},
 "Q298305": {
 "c": [],
 "modo": "copa",
@@ -6464,6 +6582,12 @@
 "rosto pequeno (95 px)"
 ]
 },
+"Q311035": {
+"c": [],
+"modo": "copa",
+"nome": "Kléberson",
+"sem": []
+},
 "Q311393": {
 "c": [
 {
@@ -6580,6 +6704,14 @@
 "modo": "copa",
 "nome": "Alain Giresse",
 "sem": []
+},
+"Q312408": {
+"c": [],
+"modo": "copa",
+"nome": "Telmo Zarra",
+"sem": [
+"rosto virado (0.24)"
+]
 },
 "Q312454": {
 "c": [],
@@ -6760,6 +6892,19 @@
 "nome": "Dražan Jerković",
 "sem": []
 },
+"Q314856": {
+"c": [],
+"modo": "copa",
+"nome": "Sandro Mazzola",
+"sem": [
+"outra pessoa ao lado",
+"rosto incerto",
+"rosto pequeno (101 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q315839": {
 "c": [
 {
@@ -6778,6 +6923,20 @@
 "c": [],
 "modo": "copa",
 "nome": "Sergio Goycochea",
+"sem": []
+},
+"Q317885": {
+"c": [
+{
+"f": "Vertrek Nederlands Elftal vanaf Schiphol ivm Europese Kampioenschappen in Ita, Bestanddeelnr 930-8584.jpg",
+"giro": 0.155,
+"nota": 58.8,
+"tam": 165,
+"y": 1980
+}
+],
+"modo": "copa",
+"nome": "Arie Haan",
 "sem": []
 },
 "Q318172": {
@@ -6905,6 +7064,12 @@
 ],
 "modo": "copa",
 "nome": "Kazimierz Deyna",
+"sem": []
+},
+"Q346427": {
+"c": [],
+"modo": "copa",
+"nome": "Marc Wilmots",
 "sem": []
 },
 "Q346942": {
@@ -7108,6 +7273,20 @@
 "rosto pequeno (8 px)"
 ]
 },
+"Q363766": {
+"c": [
+{
+"f": "Juventus FC 1956-1957 Kurt Hamrin.jpg",
+"giro": 0.033,
+"nota": 48.9,
+"tam": 135,
+"y": 1956
+}
+],
+"modo": "copa",
+"nome": "Kurt Hamrin",
+"sem": []
+},
 "Q36386": {
 "c": [],
 "modo": "copa",
@@ -7117,6 +7296,20 @@
 "rosto pequeno (11 px)",
 "rosto pequeno (21 px)"
 ]
+},
+"Q366022": {
+"c": [
+{
+"f": "Liverpool-spelers in Hilton, St. John (links) en Roger Hunt kopen kaarten voor t, Bestanddeelnr 919-8539 (cropped).jpg",
+"giro": 0.147,
+"nota": 72.4,
+"tam": 318,
+"y": 1966
+}
+],
+"modo": "copa",
+"nome": "Roger Hunt",
+"sem": []
 },
 "Q368441": {
 "c": [],
@@ -7786,6 +7979,33 @@
 "nome": "Marc Guéhi",
 "sem": []
 },
+"Q448752": {
+"c": [
+{
+"f": "1973–74 Inter Milan - Roberto Boninsegna.jpg",
+"giro": 0.195,
+"nota": 55.2,
+"tam": 443,
+"y": 1973
+}
+],
+"modo": "copa",
+"nome": "Roberto Boninsegna",
+"sem": []
+},
+"Q44917": {
+"c": [],
+"modo": "copa",
+"nome": "Jürgen Grabowski",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (25 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q45179405": {
 "c": [],
 "modo": "europa",
@@ -8299,6 +8519,25 @@
 "nome": "Andrej Kramarić",
 "sem": []
 },
+"Q503171": {
+"c": [],
+"modo": "copa",
+"nome": "Jerzy Gorgoń",
+"sem": []
+},
+"Q503281": {
+"c": [],
+"modo": "copa",
+"nome": "Wim Jansen",
+"sem": [
+"rosto pequeno (100 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (52 px)"
+]
+},
 "Q50600": {
 "c": [],
 "modo": "copa",
@@ -8609,6 +8848,16 @@
 "nome": "Gerard Moreno",
 "sem": []
 },
+"Q555204": {
+"c": [],
+"modo": "copa",
+"nome": "Luis Cubilla",
+"sem": [
+"rosto pequeno (24 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (49 px)"
+]
+},
 "Q55761514": {
 "c": [
 {
@@ -8907,6 +9156,12 @@
 ],
 "modo": "brasileirao",
 "nome": "Álvaro Barreal",
+"sem": []
+},
+"Q57433": {
+"c": [],
+"modo": "copa",
+"nome": "Thomas Berthold",
 "sem": []
 },
 "Q58011167": {
@@ -9208,6 +9463,12 @@
 "nome": "Eric García",
 "sem": []
 },
+"Q599675": {
+"c": [],
+"modo": "copa",
+"nome": "Nwankwo Kanu",
+"sem": []
+},
 "Q60286976": {
 "c": [
 {
@@ -9246,6 +9507,12 @@
 "rosto pequeno (84 px)",
 "sem rosto"
 ]
+},
+"Q608126": {
+"c": [],
+"modo": "copa",
+"nome": "Ladislao Mazurkiewicz",
+"sem": []
 },
 "Q60841935": {
 "c": [],
@@ -10259,6 +10526,27 @@
 ],
 "modo": "europa",
 "nome": "Joško Gvardiol",
+"sem": []
+},
+"Q73480": {
+"c": [
+{
+"f": "Willian 20042025 (3).jpg",
+"giro": 0.126,
+"nota": 78.0,
+"tam": 367,
+"y": 2025
+},
+{
+"f": "Willian 20042025 (5).jpg",
+"giro": 0.167,
+"nota": 79.6,
+"tam": 386,
+"y": 2025
+}
+],
+"modo": "copa",
+"nome": "Willian",
 "sem": []
 },
 "Q74548": {
