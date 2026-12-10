@@ -201,6 +201,12 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q106714098": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Raniele",
+"sem": []
+},
 "Q106766554": {
 "c": [],
 "modo": "europa",
@@ -213,6 +219,12 @@
 "rosto pequeno (65 px)",
 "rosto pequeno (75 px)"
 ]
+},
+"Q107011960": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Gustavo Martins",
+"sem": []
 },
 "Q107365": {
 "c": [],
@@ -263,6 +275,14 @@
 "nome": "Joaquín Lavega",
 "sem": []
 },
+"Q108532924": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Nuno Moreira",
+"sem": [
+"rosto virado (0.59)"
+]
+},
 "Q108910786": {
 "c": [],
 "modo": "europa",
@@ -298,6 +318,27 @@
 ],
 "modo": "europa",
 "nome": "Abde",
+"sem": []
+},
+"Q109349059": {
+"c": [
+{
+"f": "Kerwin Vargas NYCFC v Charlotte 20 Sep 2025-055 (cropped).jpg",
+"giro": 0.193,
+"nota": 80.7,
+"tam": 386,
+"y": 2025
+},
+{
+"f": "Kerwin Vargas NYCFC v Charlotte 20 Sep 2025-126.jpg",
+"giro": 0.125,
+"nota": 36.9,
+"tam": 128,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Kerwin Vargas",
 "sem": []
 },
 "Q110001765": {
@@ -717,6 +758,12 @@
 "nome": "Ousmane Diomande",
 "sem": []
 },
+"Q116753846": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Henry Mosquera",
+"sem": []
+},
 "Q117194591": {
 "c": [],
 "modo": "brasileirao",
@@ -883,6 +930,12 @@
 "nome": "Keny Arroyo",
 "sem": []
 },
+"Q123598489": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Pedro Morisco",
+"sem": []
+},
 "Q124357073": {
 "c": [],
 "modo": "brasileirao",
@@ -968,6 +1021,12 @@
 "rosto pequeno (50 px)"
 ]
 },
+"Q132350902": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Zé Lucas",
+"sem": []
+},
 "Q132471036": {
 "c": [],
 "modo": "brasileirao",
@@ -999,6 +1058,18 @@
 "rosto pequeno (35 px)",
 "rosto pequeno (40 px)",
 "rosto pequeno (58 px)"
+]
+},
+"Q13422031": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Guillermo Varela",
+"sem": [
+"rosto pequeno (11 px)",
+"rosto pequeno (13 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (31 px)",
+"rosto virado (0.57)"
 ]
 },
 "Q13634114": {
@@ -1059,6 +1130,12 @@
 ],
 "modo": "europa",
 "nome": "Joshua Kimmich",
+"sem": []
+},
+"Q140596527": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Everton",
 "sem": []
 },
 "Q142794": {
@@ -1403,6 +1480,20 @@
 "rosto pequeno (26 px)",
 "rosto pequeno (29 px)"
 ]
+},
+"Q16553648": {
+"c": [
+{
+"f": "Hi-res-8d5016df1ce01db1435ca627d6bfa1af crop north.jpg",
+"giro": 0.0,
+"nota": 50.5,
+"tam": 112,
+"y": 2018
+}
+],
+"modo": "brasileirao",
+"nome": "Cristian Pavón",
+"sem": []
 },
 "Q165772": {
 "c": [],
@@ -1755,6 +1846,19 @@
 "nome": "Adrien Thomasson",
 "sem": []
 },
+"Q1894": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Memphis Depay",
+"sem": [
+"rosto pequeno (40 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (69 px)",
+"rosto pequeno (73 px)"
+]
+},
 "Q1894022": {
 "c": [],
 "modo": "brasileirao",
@@ -1808,6 +1912,19 @@
 "modo": "europa",
 "nome": "Federico Valverde",
 "sem": []
+},
+"Q19559974": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Guilherme Arana",
+"sem": [
+"rosto pequeno (12 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (67 px)"
+]
 },
 "Q19560313": {
 "c": [
@@ -2283,6 +2400,14 @@
 "modo": "europa",
 "nome": "Ademola Lookman",
 "sem": []
+},
+"Q21515175": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Agustín Sant'Anna",
+"sem": [
+"rosto virado (0.37)"
+]
 },
 "Q21621168": {
 "c": [
@@ -2764,6 +2889,20 @@
 ],
 "modo": "brasileirao",
 "nome": "Luis Sinisterra",
+"sem": []
+},
+"Q26838147": {
+"c": [
+{
+"f": "(Carlos Cuesta) FORO MADRID ESPAÑA SIN FILTROS. Pablo Casado, Carlos Cuesta, Daniel Lacalle y Jose Luis Martinez Almeida. (45581836112).jpg",
+"giro": 0.116,
+"nota": 67.2,
+"tam": 201,
+"y": 2018
+}
+],
+"modo": "brasileirao",
+"nome": "Carlos Cuesta",
 "sem": []
 },
 "Q26838705": {
@@ -3530,6 +3669,32 @@
 "nome": "Lisandro Martínez",
 "sem": []
 },
+"Q312772": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Fred",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (20 px)",
+"rosto pequeno (28 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (58 px)"
+]
+},
+"Q312886": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Moura",
+"sem": [
+"rosto incerto",
+"rosto pequeno (10 px)",
+"rosto pequeno (11 px)",
+"rosto pequeno (12 px)",
+"rosto pequeno (13 px)",
+"rosto pequeno (14 px)"
+]
+},
 "Q313316": {
 "c": [
 {
@@ -4210,6 +4375,12 @@
 "nome": "Rayan Aït-Nouri",
 "sem": []
 },
+"Q51060159": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Juan Felipe Aguirre",
+"sem": []
+},
 "Q51389133": {
 "c": [
 {
@@ -4429,6 +4600,12 @@
 ],
 "modo": "europa",
 "nome": "Pedro Gonçalves",
+"sem": []
+},
+"Q56378908": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Santiago Sosa",
 "sem": []
 },
 "Q56424307": {
@@ -4788,6 +4965,14 @@
 "nome": "Gonzalo Plata",
 "sem": []
 },
+"Q60842153": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Tetê",
+"sem": [
+"rosto pequeno (57 px)"
+]
+},
 "Q60842159": {
 "c": [],
 "modo": "europa",
@@ -4938,6 +5123,12 @@
 "nome": "Michael Olise",
 "sem": []
 },
+"Q62806839": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Rodrigo Villagra",
+"sem": []
+},
 "Q62960177": {
 "c": [],
 "modo": "europa",
@@ -5061,6 +5252,15 @@
 "rosto pequeno (31 px)",
 "rosto pequeno (95 px)",
 "rosto virado (0.29)"
+]
+},
+"Q64606160": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Reinier",
+"sem": [
+"rosto pequeno (69 px)",
+"rosto virado (0.52)"
 ]
 },
 "Q64736321": {
@@ -5228,6 +5428,40 @@
 ],
 "modo": "europa",
 "nome": "Pedri",
+"sem": []
+},
+"Q66678685": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Piton",
+"sem": [
+"rosto pequeno (108 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (42 px)",
+"rosto pequeno (98 px)",
+"rosto virado (0.48)",
+"rosto virado (0.55)"
+]
+},
+"Q66685601": {
+"c": [
+{
+"f": "Bruno-fuchs-palmeiras-juventude-out2025-4.jpg",
+"giro": 0.211,
+"nota": 47.9,
+"tam": 330,
+"y": 2025
+},
+{
+"f": "Bruno-fuchs-palmeiras-internacional-sep2025.jpg",
+"giro": 0.139,
+"nota": 33.8,
+"tam": 233,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Bruno Fuchs",
 "sem": []
 },
 "Q667596": {
@@ -5672,6 +5906,14 @@
 "nome": "Florian Wirtz",
 "sem": []
 },
+"Q94731943": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Caio Alexandre",
+"sem": [
+"rosto virado (0.33)"
+]
+},
 "Q96072055": {
 "c": [
 {
@@ -5805,6 +6047,27 @@
 ],
 "modo": "europa",
 "nome": "Álex Baena",
+"sem": []
+},
+"Q97608024": {
+"c": [
+{
+"f": "Emiliano-Martinez-palmeiras-internacional-sep2025.jpg",
+"giro": 0.019,
+"nota": 47.0,
+"tam": 204,
+"y": 2025
+},
+{
+"f": "Emiliano-martinez-palmeiras-sport-ago-25-2 (cropped).jpg",
+"giro": 0.053,
+"nota": 77.1,
+"tam": 400,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Emiliano Martínez",
 "sem": []
 },
 "Q97999586": {
