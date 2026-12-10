@@ -96,9 +96,9 @@ def importar(arq=None):
             e = ({'x': x, 'xi': velho.get(k, {}).get('xi') or '★'} if x else {}) | ({'h': hid} if hid else {})
             if k in E and E[k] != e: avisos.append(f'{k} aparece com valores diferentes em duas abas (ficou o da aba {ws.title})')
             E[k] = e
-            if x: apl.setdefault(k.split('|')[0], set()).add(x)
-    for n, xs in apl.items():
-        if len(xs) > 1: avisos.append(f'{n} tem apelidos diferentes entre versões/modos: {", ".join(sorted(xs))}')
+            apl.setdefault(k.split('|')[0], set()).add(x or '(sem apelido)')
+    for n, xs in apl.items():  # só conta cartas que têm especial; '(sem apelido)' entra quando a carta tem só habilidade
+        if len(xs - {'(sem apelido)'}) and len(xs) > 1: avisos.append(f'{n} tem apelidos diferentes entre versões/modos: {", ".join(sorted(xs))}')
     mud = sorted(k for k in set(E) | set(velho) if E.get(k) != velho.get(k))
     E = {k: E[k] for k in [k for k in velho if k in E] + [k for k in E if k not in velho]}  # mantém a ordem do arquivo
     open(FJSON, 'w', encoding='utf-8').write(json.dumps(E, ensure_ascii=False, indent=0))

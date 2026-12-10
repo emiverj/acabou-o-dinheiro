@@ -10,8 +10,6 @@
 "h": "artilheiro"
 },
 "Lamine Yamal|FC Barcelona": {
-"x": "Ryan",
-"xi": "✂️",
 "h": "driblador"
 },
 "Harry Kane|Bayern de Munique": {
@@ -41,8 +39,6 @@
 "h": "garcom"
 },
 "Vitinha|PSG": {
-"x": "Maestrinho",
-"xi": "🎼",
 "h": "garcom"
 },
 "Jude Bellingham|Real Madrid": {
@@ -164,6 +160,8 @@
 "h": "driblador"
 },
 "Julián Alvarez|Atlético de Madrid": {
+"x": "Araña",
+"xi": "★",
 "h": "artilheiro"
 },
 "Scott McTominay|SSC Napoli": {
@@ -188,6 +186,8 @@
 "h": "garcom"
 },
 "Viktor Gyökeres|Arsenal": {
+"x": "Bane",
+"xi": "★",
 "h": "artilheiro"
 },
 "Rayan Cherki|Manchester City": {
@@ -318,6 +318,8 @@
 "h": "driblador"
 },
 "Lisandro Martínez|Manchester United": {
+"x": "Licha",
+"xi": "★",
 "h": "xerife"
 },
 "Omar Marmoush|Tottenham": {
@@ -3264,5 +3266,25 @@
 },
 "Marlon Freitas|Botafogo|2024": {
 "h": "lider"
+},
+"João Pedro|Chelsea": {
+"x": "JP",
+"xi": "★"
+},
+"Rodrygo|Real Madrid": {
+"x": "Rayo",
+"xi": "★"
+},
+"Wayne Rooney|Inglaterra|2010": {
+"x": "Wazza",
+"xi": "★"
+},
+"Wayne Rooney|Inglaterra|2014": {
+"x": "Wazza",
+"xi": "★"
+},
+"Wayne Rooney|Inglaterra|2006": {
+"x": "Wazza",
+"xi": "★"
 }
 }
