@@ -141,6 +141,12 @@
 "nome": "Gustavo Gómez",
 "sem": []
 },
+"Q10383124": {
+"c": [],
+"modo": "libertadores",
+"nome": "Tomás Rolan",
+"sem": []
+},
 "Q10394490": {
 "c": [
 {
@@ -1528,6 +1534,12 @@
 "nome": "Robin Risser",
 "sem": []
 },
+"Q1248192": {
+"c": [],
+"modo": "libertadores",
+"nome": "Bolívar",
+"sem": []
+},
 "Q124830380": {
 "c": [],
 "modo": "brasileirao",
@@ -2453,6 +2465,19 @@
 "rosto pequeno (46 px)",
 "rosto pequeno (52 px)",
 "rosto pequeno (53 px)"
+]
+},
+"Q154623": {
+"c": [],
+"modo": "libertadores",
+"nome": "Lucas Barrios",
+"sem": [
+"foto borrada (46)",
+"rosto pequeno (45 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (95 px)",
+"rosto virado (0.32)",
+"rosto virado (0.43)"
 ]
 },
 "Q15521306": {
@@ -3733,6 +3758,27 @@
 "rosto pequeno (72 px)"
 ]
 },
+"Q18719633": {
+"c": [
+{
+"f": "RAFAEL BORRE (cropped2).jpg",
+"giro": 0.011,
+"nota": 69.6,
+"tam": 346,
+"y": 2019
+},
+{
+"f": "RAFAEL BORRE.jpg",
+"giro": 0.036,
+"nota": 67.1,
+"tam": 355,
+"y": 2019
+}
+],
+"modo": "libertadores",
+"nome": "Rafael Santos Borré",
+"sem": []
+},
 "Q187198": {
 "c": [],
 "modo": "copa",
@@ -4612,6 +4658,27 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q204450": {
+"c": [
+{
+"f": "Final de la Copa CONMEBOL Libertadores en el Estadio Centenario - 20211127dicimouyap0876.jpg",
+"giro": 0.029,
+"nota": 68.1,
+"tam": 121,
+"y": 2021
+},
+{
+"f": "Felipe Melo Libertadores 2021.jpg",
+"giro": 0.052,
+"nota": 81.3,
+"tam": 272,
+"y": 2021
+}
+],
+"modo": "libertadores",
+"nome": "Felipe Melo",
+"sem": []
+},
 "Q204555": {
 "c": [],
 "modo": "libertadores",
@@ -4757,6 +4824,19 @@
 "modo": "brasileirao",
 "nome": "Agustín Rossi",
 "sem": []
+},
+"Q20737387": {
+"c": [],
+"modo": "libertadores",
+"nome": "Davinson Sánchez",
+"sem": [
+"rosto pequeno (38 px)",
+"rosto pequeno (48 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (66 px)",
+"rosto pequeno (67 px)"
+]
 },
 "Q207407": {
 "c": [
@@ -4950,6 +5030,17 @@
 "modo": "europa",
 "nome": "Rodri",
 "sem": []
+},
+"Q20994192": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marlos Moreno",
+"sem": [
+"cabeça inclinada (15°)",
+"rosto pequeno (69 px)",
+"rosto pequeno (79 px)",
+"rosto virado (0.24)"
+]
 },
 "Q209942": {
 "c": [],
@@ -5303,6 +5394,12 @@
 "nome": "José Luis Chilavert",
 "sem": []
 },
+"Q218611": {
+"c": [],
+"modo": "libertadores",
+"nome": "Marcos Rocha",
+"sem": []
+},
 "Q218915": {
 "c": [
 {
@@ -5547,6 +5644,19 @@
 "nome": "Fabão",
 "sem": []
 },
+"Q2316179": {
+"c": [],
+"modo": "libertadores",
+"nome": "Fábio Santos",
+"sem": [
+"foto borrada (44)",
+"rosto pequeno (25 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (51 px)"
+]
+},
 "Q2322197": {
 "c": [],
 "modo": "libertadores",
@@ -5604,6 +5714,20 @@
 "c": [],
 "modo": "copa",
 "nome": "Giuseppe Bergomi",
+"sem": []
+},
+"Q2352244": {
+"c": [
+{
+"f": "Flamengo x Internacional (14984231144) (cropped).jpg",
+"giro": 0.118,
+"nota": 31.7,
+"tam": 166,
+"y": 2014
+}
+],
+"modo": "libertadores",
+"nome": "Chicão",
 "sem": []
 },
 "Q23540953": {
@@ -5937,6 +6061,14 @@
 "nome": "Joffre Guerrón",
 "sem": []
 },
+"Q2459785": {
+"c": [],
+"modo": "libertadores",
+"nome": "Enrique Vidallé",
+"sem": [
+"rosto pequeno (75 px)"
+]
+},
 "Q2460408": {
 "c": [],
 "modo": "libertadores",
@@ -6120,6 +6252,12 @@
 "nome": "José Oscar Flores",
 "sem": []
 },
+"Q2565211": {
+"c": [],
+"modo": "libertadores",
+"nome": "Catalino Rivarola",
+"sem": []
+},
 "Q2565981": {
 "c": [],
 "modo": "libertadores",
@@ -6187,6 +6325,14 @@
 "modo": "libertadores",
 "nome": "Pedrinho",
 "sem": []
+},
+"Q2604244": {
+"c": [],
+"modo": "libertadores",
+"nome": "Hernán Díaz",
+"sem": [
+"rosto pequeno (34 px)"
+]
 },
 "Q261534": {
 "c": [],
@@ -6549,6 +6695,12 @@
 "rosto pequeno (91 px)",
 "rosto virado (0.78)"
 ]
+},
+"Q2723797": {
+"c": [],
+"modo": "libertadores",
+"nome": "Macnelly Torres",
+"sem": []
 },
 "Q27310755": {
 "c": [
@@ -7528,6 +7680,14 @@
 "rosto virado (0.53)"
 ]
 },
+"Q3065508": {
+"c": [],
+"modo": "libertadores",
+"nome": "Vicente Pernía",
+"sem": [
+"rosto pequeno (64 px)"
+]
+},
 "Q30729096": {
 "c": [
 {
@@ -8143,6 +8303,12 @@
 "rosto pequeno (59 px)"
 ]
 },
+"Q321321": {
+"c": [],
+"modo": "libertadores",
+"nome": "Mariano Andújar",
+"sem": []
+},
 "Q32187582": {
 "c": [
 {
@@ -8446,6 +8612,20 @@
 "nome": "Bruno Conti",
 "sem": []
 },
+"Q3559484": {
+"c": [
+{
+"f": "Zen-Kop18 (13).jpg",
+"giro": 0.008,
+"nota": 75.9,
+"tam": 201,
+"y": 2018
+}
+],
+"modo": "libertadores",
+"nome": "Matías Kranevitter",
+"sem": []
+},
 "Q35694605": {
 "c": [
 {
@@ -8707,6 +8887,12 @@
 "nome": "Carlos Eduardo",
 "sem": []
 },
+"Q372755": {
+"c": [],
+"modo": "libertadores",
+"nome": "Leandro Romagnoli",
+"sem": []
+},
 "Q373547": {
 "c": [],
 "modo": "libertadores",
@@ -8792,6 +8978,20 @@
 "sem": [
 "foto borrada (26)",
 "rosto pequeno (107 px)"
+]
+},
+"Q3830364": {
+"c": [],
+"modo": "libertadores",
+"nome": "Leonardo Silva",
+"sem": []
+},
+"Q3840503": {
+"c": [],
+"modo": "libertadores",
+"nome": "Fernandinho",
+"sem": [
+"rosto pequeno (45 px)"
 ]
 },
 "Q3845710": {
@@ -8914,6 +9114,14 @@
 "rosto pequeno (17 px)",
 "rosto pequeno (27 px)",
 "rosto pequeno (39 px)"
+]
+},
+"Q401554": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ramiro Funes Mori",
+"sem": [
+"rosto pequeno (23 px)"
 ]
 },
 "Q4022527": {
@@ -9589,6 +9797,27 @@
 "rosto pequeno (77 px)"
 ]
 },
+"Q462230": {
+"c": [
+{
+"f": "SELECCIÓN PARAGUAY (25895287592) (cropped).jpg",
+"giro": 0.141,
+"nota": 69.6,
+"tam": 360,
+"y": 2016
+},
+{
+"f": "SELECCIÓN PARAGUAY (26016107215).jpg",
+"giro": 0.001,
+"nota": 72.9,
+"tam": 190,
+"y": 2016
+}
+],
+"modo": "libertadores",
+"nome": "Néstor Ortigoza",
+"sem": []
+},
 "Q462819": {
 "c": [
 {
@@ -10034,6 +10263,20 @@
 "c": [],
 "modo": "copa",
 "nome": "Anatoliy Byshovets",
+"sem": []
+},
+"Q488139": {
+"c": [
+{
+"f": "Apresentação Everton (41594353681).jpg",
+"giro": 0.009,
+"nota": 90.5,
+"tam": 318,
+"y": 2018
+}
+],
+"modo": "libertadores",
+"nome": "Everton",
 "sem": []
 },
 "Q48892": {
@@ -10692,6 +10935,17 @@
 "nome": "Míchel",
 "sem": []
 },
+"Q559474": {
+"c": [],
+"modo": "libertadores",
+"nome": "Edu Dracena",
+"sem": [
+"rosto incerto",
+"rosto pequeno (12 px)",
+"rosto pequeno (21 px)",
+"rosto pequeno (23 px)"
+]
+},
 "Q55955918": {
 "c": [
 {
@@ -11175,6 +11429,19 @@
 "nome": "Jérémy Doku",
 "sem": []
 },
+"Q59255": {
+"c": [],
+"modo": "libertadores",
+"nome": "Sandro",
+"sem": [
+"rosto pequeno (100 px)",
+"rosto pequeno (103 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (62 px)"
+]
+},
 "Q59306386": {
 "c": [
 {
@@ -11523,6 +11790,12 @@
 "rosto pequeno (61 px)"
 ]
 },
+"Q6101038": {
+"c": [],
+"modo": "libertadores",
+"nome": "Raúl Savoy",
+"sem": []
+},
 "Q6110670": {
 "c": [],
 "modo": "copa",
@@ -11556,6 +11829,20 @@
 ],
 "modo": "europa",
 "nome": "Lionel Messi",
+"sem": []
+},
+"Q615668": {
+"c": [
+{
+"f": "Lionel Messi Player of the Year 2, 2011 - Rafael Cabral.jpg",
+"giro": 0.194,
+"nota": 61.0,
+"tam": 256,
+"y": 2011
+}
+],
+"modo": "libertadores",
+"nome": "Rafael Cabral",
 "sem": []
 },
 "Q61596074": {
@@ -11715,6 +12002,20 @@
 "sem": [
 "rosto pequeno (59 px)"
 ]
+},
+"Q62733": {
+"c": [
+{
+"f": "Leonardo Damiao (8944143279).jpg",
+"giro": 0.017,
+"nota": 82.8,
+"tam": 330,
+"y": 2012
+}
+],
+"modo": "libertadores",
+"nome": "Leandro Damião",
+"sem": []
 },
 "Q62786": {
 "c": [],
@@ -11881,6 +12182,15 @@
 "rosto pequeno (94 px)",
 "rosto pequeno (95 px)",
 "rosto virado (0.31)"
+]
+},
+"Q6447402": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ignacio Fernández",
+"sem": [
+"rosto pequeno (64 px)",
+"rosto virado (0.40)"
 ]
 },
 "Q64577950": {
@@ -12495,6 +12805,16 @@
 "nome": "Patricio Urrutia",
 "sem": []
 },
+"Q7121685": {
+"c": [],
+"modo": "libertadores",
+"nome": "Pablo Marí",
+"sem": [
+"rosto incerto",
+"rosto pequeno (34 px)",
+"sem rosto"
+]
+},
 "Q713886": {
 "c": [
 {
@@ -12558,6 +12878,25 @@
 "sem": [
 "rosto virado (3.94)"
 ]
+},
+"Q72904": {
+"c": [],
+"modo": "libertadores",
+"nome": "Luiz Adriano",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (22 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (47 px)"
+]
+},
+"Q7290431": {
+"c": [],
+"modo": "libertadores",
+"nome": "Ramón Aguirre Suárez",
+"sem": []
 },
 "Q73018": {
 "c": [],
@@ -13133,6 +13472,12 @@
 "rosto pequeno (57 px)"
 ]
 },
+"Q936134": {
+"c": [],
+"modo": "libertadores",
+"nome": "Luis Fernando Herrera",
+"sem": []
+},
 "Q937809": {
 "c": [],
 "modo": "libertadores",
@@ -13145,6 +13490,12 @@
 "rosto pequeno (66 px)",
 "rosto pequeno (86 px)"
 ]
+},
+"Q938447": {
+"c": [],
+"modo": "libertadores",
+"nome": "Gabriel Mendoza",
+"sem": []
 },
 "Q94699949": {
 "c": [
