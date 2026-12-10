@@ -112,6 +112,19 @@
 "rosto pequeno (41 px)"
 ]
 },
+"Q106766554": {
+"c": [],
+"modo": "europa",
+"nome": "Castello Lukeba",
+"sem": [
+"rosto pequeno (27 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (53 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (75 px)"
+]
+},
 "Q107365": {
 "c": [],
 "modo": "europa",
@@ -155,6 +168,16 @@
 "rosto virado (0.33)"
 ]
 },
+"Q108910786": {
+"c": [],
+"modo": "europa",
+"nome": "Maghnes Akliouche",
+"sem": [
+"foto borrada (42)",
+"rosto virado (0.25)",
+"rosto virado (0.29)"
+]
+},
 "Q109255453": {
 "c": [],
 "modo": "europa",
@@ -167,6 +190,20 @@
 "rosto pequeno (37 px)",
 "rosto pequeno (38 px)"
 ]
+},
+"Q109327842": {
+"c": [
+{
+"f": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38.jpg",
+"giro": 0.185,
+"nota": 82.1,
+"tam": 442,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Abde",
+"sem": []
 },
 "Q110001765": {
 "c": [
@@ -324,6 +361,20 @@
 "rosto pequeno (59 px)",
 "rosto pequeno (75 px)"
 ]
+},
+"Q112184628": {
+"c": [
+{
+"f": "Dean Huijsen 2024.jpg",
+"giro": 0.076,
+"nota": 82.6,
+"tam": 411,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Dean Huijsen",
+"sem": []
 },
 "Q113184832": {
 "c": [],
@@ -840,6 +891,20 @@
 "rosto virado (0.70)"
 ]
 },
+"Q16236537": {
+"c": [
+{
+"f": "Rui Silva USMNT v Portugal Mar 31 2026-14.jpg",
+"giro": 0.153,
+"nota": 74.2,
+"tam": 331,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Rui Silva",
+"sem": []
+},
 "Q16236952": {
 "c": [],
 "modo": "europa",
@@ -872,6 +937,14 @@
 "nome": "Harry Maguire",
 "sem": [
 "rosto virado (0.63)"
+]
+},
+"Q16595441": {
+"c": [],
+"modo": "europa",
+"nome": "Remo Freuler",
+"sem": [
+"rosto pequeno (22 px)"
 ]
 },
 "Q166317": {
@@ -1092,6 +1165,32 @@
 "rosto pequeno (51 px)",
 "rosto pequeno (56 px)",
 "rosto pequeno (59 px)"
+]
+},
+"Q188997": {
+"c": [],
+"modo": "europa",
+"nome": "Wojciech Szczęsny",
+"sem": [
+"rosto incerto",
+"rosto pequeno (18 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (45 px)",
+"rosto pequeno (48 px)"
+]
+},
+"Q18924954": {
+"c": [],
+"modo": "europa",
+"nome": "Lucas Hernández",
+"sem": [
+"rosto incerto",
+"rosto pequeno (13 px)",
+"rosto pequeno (14 px)",
+"rosto pequeno (15 px)",
+"rosto pequeno (16 px)",
+"rosto virado (0.34)"
 ]
 },
 "Q18938815": {
@@ -1363,6 +1462,36 @@
 "rosto pequeno (38 px)"
 ]
 },
+"Q20641306": {
+"c": [
+{
+"f": "Nicolas Pepe Cote D'Ivoire v Ecuador 14 June 2026-30.jpg",
+"giro": 0.053,
+"nota": 92.7,
+"tam": 398,
+"y": 2026
+},
+{
+"f": "Nicolas Pépé Cote D'Ivoire v Ecuador 14 June 2026-23.jpg",
+"giro": 0.026,
+"nota": 91.2,
+"tam": 337,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Nicolas Pépé",
+"sem": []
+},
+"Q20719582": {
+"c": [],
+"modo": "europa",
+"nome": "Mario Hermoso",
+"sem": [
+"rosto pequeno (66 px)",
+"rosto virado (0.27)"
+]
+},
 "Q20723878": {
 "c": [
 {
@@ -1376,6 +1505,19 @@
 "modo": "europa",
 "nome": "Dayot Upamecano",
 "sem": []
+},
+"Q20745071": {
+"c": [],
+"modo": "europa",
+"nome": "Nordi Mukiele",
+"sem": [
+"rosto incerto",
+"rosto pequeno (105 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (44 px)"
+]
 },
 "Q20830808": {
 "c": [
@@ -1737,6 +1879,19 @@
 "nome": "Alexander Isak",
 "sem": []
 },
+"Q23762815": {
+"c": [],
+"modo": "europa",
+"nome": "Dušan Vlahović",
+"sem": [
+"rosto incerto",
+"rosto pequeno (11 px)",
+"rosto pequeno (19 px)",
+"rosto pequeno (20 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (69 px)"
+]
+},
 "Q23771427": {
 "c": [],
 "modo": "europa",
@@ -1808,6 +1963,28 @@
 "rosto pequeno (9 px)",
 "rosto virado (0.33)"
 ]
+},
+"Q24254392": {
+"c": [],
+"modo": "europa",
+"nome": "Dominik Greif",
+"sem": [
+"rosto pequeno (79 px)"
+]
+},
+"Q2476368": {
+"c": [
+{
+"f": "Dan Burn and Harry Wilson 24052026 (1).jpg",
+"giro": 0.164,
+"nota": 29.1,
+"tam": 145,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Harry Wilson",
+"sem": []
 },
 "Q25175970": {
 "c": [
@@ -1884,6 +2061,48 @@
 "rosto pequeno (64 px)"
 ]
 },
+"Q26380": {
+"c": [
+{
+"f": "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 10.jpg",
+"giro": 0.142,
+"nota": 68.3,
+"tam": 249,
+"y": 2018
+},
+{
+"f": "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 18.jpg",
+"giro": 0.02,
+"nota": 80.9,
+"tam": 250,
+"y": 2018
+}
+],
+"modo": "europa",
+"nome": "Iago Aspas",
+"sem": []
+},
+"Q26924482": {
+"c": [
+{
+"f": "Ismaila Sarr France v Senegal 16 June 2026-425 (cropped).jpg",
+"giro": 0.029,
+"nota": 65.7,
+"tam": 314,
+"y": 2026
+},
+{
+"f": "Ismaila Sarr France v Senegal 16 June 2026-348.jpg",
+"giro": 0.05,
+"nota": 69.9,
+"tam": 151,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ismaïla Sarr",
+"sem": []
+},
 "Q26932598": {
 "c": [
 {
@@ -1905,6 +2124,27 @@
 "nome": "Achraf Hakimi",
 "sem": []
 },
+"Q26964668": {
+"c": [
+{
+"f": "Jean-Philippe Mateta France v Senegal 16 June 2026-408 (cropped).jpg",
+"giro": 0.032,
+"nota": 96.5,
+"tam": 406,
+"y": 2026
+},
+{
+"f": "Jean-Philippe Mateta France v Morocco 9 July 2026-204.jpg",
+"giro": 0.12,
+"nota": 61.7,
+"tam": 139,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Jean-Philippe Mateta",
+"sem": []
+},
 "Q27063854": {
 "c": [
 {
@@ -1917,6 +2157,20 @@
 ],
 "modo": "europa",
 "nome": "Ezri Konsa",
+"sem": []
+},
+"Q27310755": {
+"c": [
+{
+"f": "Kai Havertz Ecuador v Germany 25 June 2026-118.jpg",
+"giro": 0.165,
+"nota": 81.1,
+"tam": 395,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Kai Havertz",
 "sem": []
 },
 "Q27476": {
@@ -1960,6 +2214,20 @@
 "nome": "Trent Alexander-Arnold",
 "sem": []
 },
+"Q276091": {
+"c": [
+{
+"f": "Koke 2019.jpg",
+"giro": 0.135,
+"nota": 66.8,
+"tam": 230,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Koke",
+"sem": []
+},
 "Q27663808": {
 "c": [
 {
@@ -1994,6 +2262,32 @@
 "modo": "europa",
 "nome": "Emre Can",
 "sem": []
+},
+"Q27801691": {
+"c": [],
+"modo": "europa",
+"nome": "David Neres",
+"sem": [
+"rosto pequeno (12 px)",
+"rosto pequeno (22 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (39 px)",
+"rosto pequeno (45 px)"
+]
+},
+"Q27839155": {
+"c": [],
+"modo": "europa",
+"nome": "Benjamin White",
+"sem": [
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (32 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (37 px)"
+]
 },
 "Q27881421": {
 "c": [
@@ -2911,6 +3205,27 @@
 "nome": "Rayan Aït-Nouri",
 "sem": []
 },
+"Q51389133": {
+"c": [
+{
+"f": "Lens - Torino FC (02-08-2023) 47 (cropped).jpg",
+"giro": 0.12,
+"nota": 47.8,
+"tam": 256,
+"y": 2023
+},
+{
+"f": "Lens - Torino FC (02-08-2023) 47.jpg",
+"giro": 0.03,
+"nota": 42.5,
+"tam": 143,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Alessandro Buongiorno",
+"sem": []
+},
 "Q514427": {
 "c": [],
 "modo": "europa",
@@ -2949,6 +3264,20 @@
 ],
 "modo": "europa",
 "nome": "Jurriën Timber",
+"sem": []
+},
+"Q5550103": {
+"c": [
+{
+"f": "MIKEL OYARZABAL - SWE v ESP - 2019.10.15.jpg",
+"giro": 0.172,
+"nota": 40.8,
+"tam": 272,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Gerard Moreno",
 "sem": []
 },
 "Q55761514": {
@@ -3728,6 +4057,19 @@
 "sem rosto"
 ]
 },
+"Q673691": {
+"c": [],
+"modo": "europa",
+"nome": "Fabian Schär",
+"sem": [
+"rosto pequeno (15 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (53 px)",
+"rosto virado (0.30)"
+]
+},
 "Q6792066": {
 "c": [
 {
@@ -3794,6 +4136,19 @@
 "rosto pequeno (43 px)",
 "rosto pequeno (46 px)",
 "rosto virado (0.26)"
+]
+},
+"Q701297": {
+"c": [],
+"modo": "europa",
+"nome": "Mateo Kovačić",
+"sem": [
+"outra pessoa ao lado",
+"rosto pequeno (53 px)",
+"rosto pequeno (60 px)",
+"rosto pequeno (67 px)",
+"rosto pequeno (69 px)",
+"rosto virado (0.32)"
 ]
 },
 "Q7197034": {
@@ -3919,6 +4274,20 @@
 "rosto pequeno (87 px)"
 ]
 },
+"Q87268125": {
+"c": [
+{
+"f": "Malick Thiaw Ecuador v Germany 25 June 2026-230 (cropped).jpg",
+"giro": 0.081,
+"nota": 91.4,
+"tam": 443,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Malick Thiaw",
+"sem": []
+},
 "Q87715532": {
 "c": [
 {
@@ -4016,6 +4385,19 @@
 "modo": "europa",
 "nome": "Enzo Fernández",
 "sem": []
+},
+"Q9613708": {
+"c": [],
+"modo": "europa",
+"nome": "Anderson Talisca",
+"sem": [
+"rosto incerto",
+"rosto pequeno (10 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (24 px)",
+"rosto pequeno (25 px)",
+"rosto pequeno (9 px)"
+]
 },
 "Q96182871": {
 "c": [],
@@ -4162,6 +4544,19 @@
 "modo": "europa",
 "nome": "Ismael Saibari",
 "sem": []
+},
+"Q98815671": {
+"c": [],
+"modo": "europa",
+"nome": "Pierre Kalulu",
+"sem": [
+"rosto incerto",
+"rosto pequeno (14 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (34 px)",
+"rosto pequeno (41 px)"
+]
 },
 "Q99296828": {
 "c": [],
