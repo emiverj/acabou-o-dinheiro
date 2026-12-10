@@ -99,6 +99,38 @@
 "sem rosto"
 ]
 },
+"Q106625792": {
+"c": [],
+"modo": "europa",
+"nome": "Nico González",
+"sem": [
+"rosto incerto",
+"rosto pequeno (10 px)",
+"rosto pequeno (23 px)",
+"rosto pequeno (26 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (41 px)"
+]
+},
+"Q107365": {
+"c": [],
+"modo": "europa",
+"nome": "Manuel Neuer",
+"sem": [
+"rosto pequeno (105 px)",
+"rosto pequeno (16 px)",
+"rosto pequeno (29 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (62 px)",
+"rosto pequeno (71 px)"
+]
+},
+"Q107930811": {
+"c": [],
+"modo": "europa",
+"nome": "Tino Livramento",
+"sem": []
+},
 "Q108108918": {
 "c": [],
 "modo": "europa",
@@ -123,6 +155,19 @@
 "rosto virado (0.33)"
 ]
 },
+"Q109255453": {
+"c": [],
+"modo": "europa",
+"nome": "Mario Gila",
+"sem": [
+"rosto pequeno (101 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (37 px)",
+"rosto pequeno (38 px)"
+]
+},
 "Q110001765": {
 "c": [
 {
@@ -136,6 +181,19 @@
 "modo": "europa",
 "nome": "Álvaro Carreras",
 "sem": []
+},
+"Q110220404": {
+"c": [],
+"modo": "europa",
+"nome": "Pubill",
+"sem": [
+"rosto pequeno (35 px)",
+"rosto pequeno (41 px)",
+"rosto virado (0.22)",
+"rosto virado (0.23)",
+"rosto virado (0.34)",
+"rosto virado (0.35)"
+]
 },
 "Q110258306": {
 "c": [
@@ -420,6 +478,14 @@
 "nome": "Nico O'Reilly",
 "sem": []
 },
+"Q120668096": {
+"c": [],
+"modo": "europa",
+"nome": "Michael Kayode",
+"sem": [
+"rosto pequeno (101 px)"
+]
+},
 "Q121068701": {
 "c": [
 {
@@ -441,6 +507,20 @@
 "nome": "Aleksandar Pavlović",
 "sem": []
 },
+"Q122351097": {
+"c": [
+{
+"f": "Nathaniel Brown Ecuador v Germany 25 June 2026-160.jpg",
+"giro": 0.049,
+"nota": 90.1,
+"tam": 362,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Nathaniel Brown",
+"sem": []
+},
 "Q122789696": {
 "c": [
 {
@@ -459,6 +539,20 @@
 "c": [],
 "modo": "europa",
 "nome": "Victor Froholdt",
+"sem": []
+},
+"Q124745247": {
+"c": [
+{
+"f": "Robin Risser France v Morocco 9 July 2026-058.jpg",
+"giro": 0.115,
+"nota": 52.2,
+"tam": 131,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Robin Risser",
 "sem": []
 },
 "Q129109": {
@@ -1000,6 +1094,20 @@
 "rosto pequeno (59 px)"
 ]
 },
+"Q18938815": {
+"c": [
+{
+"f": "Entraînement du RC Lens - 3 juillet 2023 33.jpg",
+"giro": 0.141,
+"nota": 56.5,
+"tam": 272,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Adrien Thomasson",
+"sem": []
+},
 "Q18962": {
 "c": [
 {
@@ -1229,6 +1337,19 @@
 "nome": "John Stones",
 "sem": []
 },
+"Q20492591": {
+"c": [],
+"modo": "europa",
+"nome": "Álex Remiro",
+"sem": [
+"rosto pequeno (25 px)",
+"rosto pequeno (30 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (50 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (57 px)"
+]
+},
 "Q2058682": {
 "c": [],
 "modo": "europa",
@@ -1452,6 +1573,19 @@
 "nome": "Kylian Mbappé",
 "sem": []
 },
+"Q21622039": {
+"c": [],
+"modo": "europa",
+"nome": "Alex Meret",
+"sem": [
+"rosto incerto",
+"rosto pequeno (35 px)",
+"rosto pequeno (44 px)",
+"rosto pequeno (70 px)",
+"rosto pequeno (71 px)",
+"rosto pequeno (80 px)"
+]
+},
 "Q22004248": {
 "c": [],
 "modo": "europa",
@@ -1526,6 +1660,20 @@
 "nome": "Maximilian Mittelstädt",
 "sem": []
 },
+"Q23041943": {
+"c": [
+{
+"f": "Matty Cash (cropped).jpg",
+"giro": 0.05,
+"nota": 94.0,
+"tam": 609,
+"y": 2016
+}
+],
+"modo": "europa",
+"nome": "Matty Cash",
+"sem": []
+},
 "Q23413053": {
 "c": [
 {
@@ -1596,6 +1744,17 @@
 "sem": [
 "outra pessoa ao lado",
 "rosto pequeno (66 px)"
+]
+},
+"Q23800240": {
+"c": [],
+"modo": "europa",
+"nome": "Matthieu Udol",
+"sem": [
+"rosto pequeno (13 px)",
+"rosto virado (0.31)",
+"rosto virado (0.39)",
+"rosto virado (2.17)"
 ]
 },
 "Q23899393": {
@@ -2167,6 +2326,27 @@
 "nome": "Declan Rice",
 "sem": []
 },
+"Q30036972": {
+"c": [
+{
+"f": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+"giro": 0.02,
+"nota": 96.8,
+"tam": 517,
+"y": 2026
+},
+{
+"f": "Pedro Neto USMNT v Portugal Mar 31 2026-48.jpg",
+"giro": 0.022,
+"nota": 97.6,
+"tam": 472,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Pedro Neto",
+"sem": []
+},
 "Q30055335": {
 "c": [
 {
@@ -2200,6 +2380,20 @@
 ],
 "modo": "europa",
 "nome": "Dominik Szoboszlai",
+"sem": []
+},
+"Q30185287": {
+"c": [
+{
+"f": "Mauro junior-1772636704 (cropped).JPG",
+"giro": 0.168,
+"nota": 40.9,
+"tam": 197,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Mauro Júnior",
 "sem": []
 },
 "Q30301454": {
@@ -2465,6 +2659,19 @@
 "nome": "Marquinhos",
 "sem": []
 },
+"Q4241246": {
+"c": [],
+"modo": "europa",
+"nome": "Bryan Cristante",
+"sem": [
+"rosto incerto",
+"rosto pequeno (25 px)",
+"rosto pequeno (30 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (61 px)"
+]
+},
 "Q42728914": {
 "c": [
 {
@@ -2539,6 +2746,19 @@
 "modo": "europa",
 "nome": "Ferran Torres",
 "sem": []
+},
+"Q44395063": {
+"c": [],
+"modo": "europa",
+"nome": "Kaoru Mitoma",
+"sem": [
+"cabeça inclinada (18°)",
+"outra pessoa ao lado",
+"rosto pequeno (24 px)",
+"rosto pequeno (31 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (67 px)"
+]
 },
 "Q44737396": {
 "c": [
@@ -2675,6 +2895,20 @@
 ],
 "modo": "europa",
 "nome": "Bruno Fernandes",
+"sem": []
+},
+"Q50825738": {
+"c": [
+{
+"f": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+"giro": 0.129,
+"nota": 65.4,
+"tam": 242,
+"y": 2024
+}
+],
+"modo": "europa",
+"nome": "Rayan Aït-Nouri",
 "sem": []
 },
 "Q514427": {
@@ -2937,6 +3171,14 @@
 "nome": "Khéphren Thuram",
 "sem": []
 },
+"Q59205608": {
+"c": [],
+"modo": "europa",
+"nome": "Antony",
+"sem": [
+"rosto pequeno (67 px)"
+]
+},
 "Q59209505": {
 "c": [
 {
@@ -3014,6 +3256,19 @@
 "sem": [
 "não cabe cabeça e ombros",
 "rosto virado (0.28)"
+]
+},
+"Q59914139": {
+"c": [],
+"modo": "europa",
+"nome": "Dejan Kulusevski",
+"sem": [
+"rosto incerto",
+"rosto pequeno (16 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (51 px)",
+"rosto pequeno (56 px)",
+"rosto pequeno (61 px)"
 ]
 },
 "Q59938996": {
@@ -3328,6 +3583,16 @@
 "nome": "Rayan Cherki",
 "sem": []
 },
+"Q65029955": {
+"c": [],
+"modo": "europa",
+"nome": "Kaishū Sano",
+"sem": [
+"rosto pequeno (54 px)",
+"rosto pequeno (65 px)",
+"rosto pequeno (67 px)"
+]
+},
 "Q6509762": {
 "c": [
 {
@@ -3340,6 +3605,26 @@
 ],
 "modo": "europa",
 "nome": "Leandro Trossard",
+"sem": []
+},
+"Q65159565": {
+"c": [],
+"modo": "europa",
+"nome": "De Frutos",
+"sem": []
+},
+"Q65925174": {
+"c": [
+{
+"f": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2672 (Xavi Simons).jpg",
+"giro": 0.169,
+"nota": 37.1,
+"tam": 177,
+"y": 2023
+}
+],
+"modo": "europa",
+"nome": "Xavi Simons",
 "sem": []
 },
 "Q65950315": {
@@ -3435,6 +3720,49 @@
 "nome": "Vitinha",
 "sem": []
 },
+"Q67198835": {
+"c": [],
+"modo": "europa",
+"nome": "Jeremie Frimpong",
+"sem": [
+"sem rosto"
+]
+},
+"Q6792066": {
+"c": [
+{
+"f": "Matz Sels USMNT v Belgium Mar 28 2026-12 (cropped).jpg",
+"giro": 0.186,
+"nota": 79.6,
+"tam": 379,
+"y": 2026
+},
+{
+"f": "Matz Sels USMNT v Belgium Mar 28 2026-12.jpg",
+"giro": 0.219,
+"nota": 72.1,
+"tam": 329,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Matz Sels",
+"sem": []
+},
+"Q68607008": {
+"c": [
+{
+"f": "Charles De Ketelaere USMNT v Belgium Mar 28 2026-76 (cropped).jpg",
+"giro": 0.041,
+"nota": 92.8,
+"tam": 368,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Charles De Ketelaere",
+"sem": []
+},
 "Q68676722": {
 "c": [
 {
@@ -3455,6 +3783,18 @@
 "modo": "europa",
 "nome": "Angelo Stiller",
 "sem": []
+},
+"Q69812902": {
+"c": [],
+"modo": "europa",
+"nome": "Micky van de Ven",
+"sem": [
+"foto borrada (33)",
+"outra pessoa ao lado",
+"rosto pequeno (43 px)",
+"rosto pequeno (46 px)",
+"rosto virado (0.26)"
+]
 },
 "Q7197034": {
 "c": [],
@@ -3523,6 +3863,20 @@
 ],
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
+"sem": []
+},
+"Q80314837": {
+"c": [
+{
+"f": "Maximilian Beier Ecuador v Germany 25 June 2026-221.jpg",
+"giro": 0.053,
+"nota": 60.6,
+"tam": 139,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Maximilian Beier",
 "sem": []
 },
 "Q80892": {
