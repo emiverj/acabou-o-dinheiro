@@ -51,6 +51,27 @@
 "rosto pequeno (54 px)"
 ]
 },
+"Q104903216": {
+"c": [
+{
+"f": "Jose Manuel Lopez Argentina v Spain 19 July 2026-272.jpg",
+"giro": 0.187,
+"nota": 72.6,
+"tam": 329,
+"y": 2026
+},
+{
+"f": "Jose Manuel Lopez Argentina v Spain 19 July 2026-272 (cropped).jpg",
+"giro": 0.124,
+"nota": 83.5,
+"tam": 473,
+"y": 2026
+}
+],
+"modo": "brasileirao",
+"nome": "Flaco López",
+"sem": []
+},
 "Q10547335": {
 "c": [
 {
@@ -279,6 +300,27 @@
 "rosto pequeno (57 px)"
 ]
 },
+"Q111016177": {
+"c": [
+{
+"f": "Vitor-roque-palmeiras-internacional-sep2025.jpg",
+"giro": 0.069,
+"nota": 73.0,
+"tam": 365,
+"y": 2025
+},
+{
+"f": "Vitor-roque-palmeiras-internacional-sep2025-2.jpg",
+"giro": 0.081,
+"nota": 52.4,
+"tam": 238,
+"y": 2025
+}
+],
+"modo": "brasileirao",
+"nome": "Vitor Roque",
+"sem": []
+},
 "Q111280241": {
 "c": [
 {
@@ -466,6 +508,14 @@
 "sem rosto"
 ]
 },
+"Q115162374": {
+"c": [],
+"modo": "europa",
+"nome": "Luka Vušković",
+"sem": [
+"rosto virado (0.37)"
+]
+},
 "Q11571": {
 "c": [
 {
@@ -478,6 +528,27 @@
 ],
 "modo": "europa",
 "nome": "Cristiano Ronaldo",
+"sem": []
+},
+"Q116753805": {
+"c": [
+{
+"f": "Ousmane Diomandé Cote D'Ivoire v Ecuador 14 June 2026-58.jpg",
+"giro": 0.219,
+"nota": 78.2,
+"tam": 425,
+"y": 2026
+},
+{
+"f": "Ousmane Diomande Cote D'Ivoire v Ecuador 14 June 2026-55.jpg",
+"giro": 0.073,
+"nota": 87.4,
+"tam": 352,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Ousmane Diomande",
 "sem": []
 },
 "Q117312887": {
@@ -590,6 +661,12 @@
 "c": [],
 "modo": "europa",
 "nome": "Victor Froholdt",
+"sem": []
+},
+"Q124357777": {
+"c": [],
+"modo": "europa",
+"nome": "Estéban Lepaul",
 "sem": []
 },
 "Q124745247": {
@@ -815,6 +892,27 @@
 "nome": "Bernardo Silva",
 "sem": []
 },
+"Q15620192": {
+"c": [
+{
+"f": "Vedat Muriqi 19 Fenerbahçe 20260805 (5).JPG",
+"giro": 0.188,
+"nota": 67.4,
+"tam": 277,
+"y": 2026
+},
+{
+"f": "Vedat Muriqi 19 Fenerbahçe 20260805 (3).JPG",
+"giro": 0.208,
+"nota": 65.7,
+"tam": 255,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Vedat Muriqi",
+"sem": []
+},
 "Q15627817": {
 "c": [
 {
@@ -835,6 +933,19 @@
 "modo": "europa",
 "nome": "Brice Samba",
 "sem": []
+},
+"Q15831118": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Matheus Pereira",
+"sem": [
+"rosto pequeno (55 px)",
+"rosto pequeno (59 px)",
+"rosto pequeno (75 px)",
+"rosto pequeno (93 px)",
+"rosto virado (0.26)",
+"rosto virado (0.38)"
+]
 },
 "Q16056053": {
 "c": [],
@@ -1133,6 +1244,27 @@
 "nome": "Serhou Guirassy",
 "sem": []
 },
+"Q18637804": {
+"c": [
+{
+"f": "Moussa Niakhate France v Senegal 16 June 2026-383.jpg",
+"giro": 0.165,
+"nota": 54.1,
+"tam": 121,
+"y": 2026
+},
+{
+"f": "Moussa Niakhate France v Senegal 16 June 2026-238.jpg",
+"giro": 0.065,
+"nota": 85.5,
+"tam": 356,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Moussa Niakhaté",
+"sem": []
+},
 "Q18637930": {
 "c": [
 {
@@ -1237,6 +1369,14 @@
 "rosto pequeno (55 px)",
 "rosto virado (0.26)",
 "rosto virado (0.54)"
+]
+},
+"Q19362872": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Jorge Carrascal",
+"sem": [
+"rosto virado (0.30)"
 ]
 },
 "Q19509544": {
@@ -1504,6 +1644,12 @@
 ],
 "modo": "europa",
 "nome": "Dayot Upamecano",
+"sem": []
+},
+"Q20736318": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Agustín Rossi",
 "sem": []
 },
 "Q20745071": {
@@ -1865,6 +2011,20 @@
 "nome": "Waldemar Anton",
 "sem": []
 },
+"Q2359678": {
+"c": [
+{
+"f": "Hans Vanaken Belgium v USA 6 July 2026-035.jpg",
+"giro": 0.209,
+"nota": 78.0,
+"tam": 399,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Hans Vanaken",
+"sem": []
+},
 "Q23759917": {
 "c": [
 {
@@ -2145,6 +2305,27 @@
 "nome": "Jean-Philippe Mateta",
 "sem": []
 },
+"Q26973015": {
+"c": [
+{
+"f": "Brahim Diaz France v Morocco 9 July 2026-107.jpg",
+"giro": 0.05,
+"nota": 57.1,
+"tam": 151,
+"y": 2026
+},
+{
+"f": "Brahim Diaz France v Morocco 9 July 2026-035.jpg",
+"giro": 0.14,
+"nota": 44.4,
+"tam": 111,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Brahim",
+"sem": []
+},
 "Q27063854": {
 "c": [
 {
@@ -2172,6 +2353,19 @@
 "modo": "europa",
 "nome": "Kai Havertz",
 "sem": []
+},
+"Q27469970": {
+"c": [],
+"modo": "europa",
+"nome": "Robin Le Normand",
+"sem": [
+"rosto incerto",
+"rosto pequeno (19 px)",
+"rosto pequeno (55 px)",
+"rosto pequeno (58 px)",
+"rosto pequeno (61 px)",
+"rosto pequeno (68 px)"
+]
 },
 "Q27476": {
 "c": [],
@@ -2662,6 +2856,12 @@
 "nome": "Rafael Leão",
 "sem": []
 },
+"Q30089624": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Lucas Paquetá",
+"sem": []
+},
 "Q30134278": {
 "c": [
 {
@@ -2939,6 +3139,14 @@
 "rosto virado (0.31)"
 ]
 },
+"Q39082971": {
+"c": [],
+"modo": "europa",
+"nome": "Julian Chabot",
+"sem": [
+"rosto pequeno (51 px)"
+]
+},
 "Q39230": {
 "c": [
 {
@@ -2951,6 +3159,20 @@
 ],
 "modo": "europa",
 "nome": "Marquinhos",
+"sem": []
+},
+"Q41800131": {
+"c": [
+{
+"f": "Omar Alderete 05092026 (1).jpg",
+"giro": 0.091,
+"nota": 60.7,
+"tam": 344,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Omar Alderete",
 "sem": []
 },
 "Q4241246": {
@@ -2978,6 +3200,27 @@
 ],
 "modo": "europa",
 "nome": "Rodrygo",
+"sem": []
+},
+"Q43384100": {
+"c": [
+{
+"f": "Pau Torres April 2026 (cropped).jpg",
+"giro": 0.209,
+"nota": 47.1,
+"tam": 281,
+"y": 2026
+},
+{
+"f": "Pau Torres April 2026.jpg",
+"giro": 0.214,
+"nota": 32.4,
+"tam": 132,
+"y": 2026
+}
+],
+"modo": "europa",
+"nome": "Pau Torres",
 "sem": []
 },
 "Q43402334": {
@@ -3053,6 +3296,12 @@
 "rosto pequeno (40 px)",
 "rosto pequeno (67 px)"
 ]
+},
+"Q44398304": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kevin Viveros",
+"sem": []
 },
 "Q44737396": {
 "c": [
@@ -3149,6 +3398,20 @@
 "nome": "Luis Milla",
 "sem": []
 },
+"Q47491410": {
+"c": [
+{
+"f": "2023-01-27 Pedro Guilherme Abreu dos Santos (cropped).jpg",
+"giro": 0.097,
+"nota": 34.7,
+"tam": 169,
+"y": 2023
+}
+],
+"modo": "brasileirao",
+"nome": "Pedro",
+"sem": []
+},
 "Q483837": {
 "c": [
 {
@@ -3189,6 +3452,20 @@
 ],
 "modo": "europa",
 "nome": "Bruno Fernandes",
+"sem": []
+},
+"Q502898": {
+"c": [
+{
+"f": "AndrejKramaric.jpg",
+"giro": 0.183,
+"nota": 37.4,
+"tam": 186,
+"y": 2019
+}
+],
+"modo": "europa",
+"nome": "Andrej Kramarić",
 "sem": []
 },
 "Q50825738": {
@@ -3336,6 +3613,19 @@
 "nome": "Christoph Baumgartner",
 "sem": []
 },
+"Q56183905": {
+"c": [],
+"modo": "europa",
+"nome": "Sven Botman",
+"sem": [
+"rosto pequeno (13 px)",
+"rosto pequeno (33 px)",
+"rosto pequeno (36 px)",
+"rosto pequeno (41 px)",
+"rosto pequeno (43 px)",
+"rosto pequeno (47 px)"
+]
+},
 "Q56257870": {
 "c": [],
 "modo": "europa",
@@ -3436,6 +3726,12 @@
 ],
 "modo": "europa",
 "nome": "William Saliba",
+"sem": []
+},
+"Q56876908": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Kaio Jorge",
 "sem": []
 },
 "Q56877051": {
@@ -4049,12 +4345,36 @@
 "nome": "Vitinha",
 "sem": []
 },
+"Q66828825": {
+"c": [],
+"modo": "europa",
+"nome": "Jan Paul van Hecke",
+"sem": [
+"rosto incerto",
+"rosto pequeno (24 px)",
+"rosto pequeno (35 px)",
+"rosto pequeno (40 px)",
+"rosto pequeno (65 px)",
+"rosto virado (0.38)"
+]
+},
 "Q67198835": {
 "c": [],
 "modo": "europa",
 "nome": "Jeremie Frimpong",
 "sem": [
 "sem rosto"
+]
+},
+"Q67222776": {
+"c": [],
+"modo": "brasileirao",
+"nome": "Samuel Lino",
+"sem": [
+"rosto pequeno (55 px)",
+"rosto pequeno (66 px)",
+"rosto pequeno (68 px)",
+"rosto virado (0.23)"
 ]
 },
 "Q673691": {
@@ -4192,6 +4512,20 @@
 "nome": "Joško Gvardiol",
 "sem": []
 },
+"Q74548": {
+"c": [
+{
+"f": "Chris Wood (cropped).jpg",
+"giro": 0.092,
+"nota": 48.0,
+"tam": 198,
+"y": 2025
+}
+],
+"modo": "europa",
+"nome": "Chris Wood",
+"sem": []
+},
 "Q7599020": {
 "c": [
 {
@@ -4219,6 +4553,18 @@
 "modo": "europa",
 "nome": "Hakan Çalhanoğlu",
 "sem": []
+},
+"Q795017": {
+"c": [],
+"modo": "europa",
+"nome": "Alessio Romagnoli",
+"sem": [
+"foto borrada (37)",
+"rosto pequeno (44 px)",
+"rosto pequeno (46 px)",
+"rosto pequeno (57 px)",
+"rosto pequeno (60 px)"
+]
 },
 "Q80314837": {
 "c": [
@@ -4314,6 +4660,25 @@
 ],
 "modo": "europa",
 "nome": "Willian Pacho",
+"sem": []
+},
+"Q891520": {
+"c": [],
+"modo": "europa",
+"nome": "Milan Škriniar",
+"sem": [
+"rosto incerto",
+"rosto pequeno (10 px)",
+"rosto pequeno (18 px)",
+"rosto pequeno (38 px)",
+"rosto pequeno (54 px)",
+"rosto pequeno (56 px)"
+]
+},
+"Q89425815": {
+"c": [],
+"modo": "europa",
+"nome": "Álvaro García",
 "sem": []
 },
 "Q921324": {
