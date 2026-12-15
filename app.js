@@ -287,6 +287,8 @@ function handleAction(a) {
     case 'leave': if (t && state.phase === 'lobby' && a.id !== state.hostId) { state.teams = state.teams.filter(x => x !== t); publish(); } break;
     // estilo: entre as rodadas vale para o próximo jogo; durante o jogo, a partir do próximo lance (e fica para os próximos jogos)
     case 'tactic': if (t && E.TACTICS[a.tactic]) { t.tactic = a.tactic; if (state.cup && state.cup.live) E.liveTactic(state, a.id, a.tactic); publish(); } break;
+    case 'postura': if (t && E.POST_LEVELS.includes(+a.k)) { t.post = +a.k; if (state.cup && state.cup.live) E.livePostura(state, a.id, +a.k); publish(); } break;
+    case 'takers': if (t) { const err = E.setTakers(state, a.id, a.pk == null ? null : +a.pk, a.fk == null ? null : +a.fk); if (err) note(a.id, err); publish(); } break;
     case 'sub': if (t) { const err = E.liveSub(state, a.id, a.out, a.inn); if (err) note(a.id, err); publish(); } break;
     case 'livecard': if (t) { const err = E.useLiveCard(state, a.id, a.card); if (err) note(a.id, err); publish(); } break;
     case 'roundready': if (t && state.phase === 'cup') { E.setRoundReady(state, a.id, !!a.ready); publish(); } break;
@@ -1132,12 +1134,14 @@ function renderLineup() {
       $('#lu-ctrl').innerHTML = `<h2>Formação</h2><div class="lead">Troque à vontade: os jogadores são reposicionados automaticamente.</div>
         <div class="field">${formationSelect('lu-form', ui.draft.formation)}</div>
         <div class="ctrl"><button class="ghost" id="lu-auto">Reorganizar automático</button><button class="ghost" id="lu-best">Sugerir formação</button></div>
+        <div class="field"><label>Postura</label>${postPicker(E.postOf(mt))}</div>
         <div class="field"><label>Estilo de jogo</label>${tacticPicker(mt.tactic, { formation: ui.draft.formation, lineup: ui.draft.lineup.slice(0, 11) })}</div>
+        <div class="field"><label>Cobradores</label><div id="lu-tk">${takersHTML(mt, mt.squad)}</div></div>
         <div class="ctrl"><button class="gold" id="lu-ready">Estou pronto</button><button class="ghost" id="lu-squads">Ver elencos</button></div>`;
       $('#lu-form').onchange = e => { ui.draft.formation = e.target.value; ui.draft.lineup = withBench(E.autoLineup(state, mt.squad, ui.draft.formation), mt.squad); ui.sel = null; sendDraft(); };
       $('#lu-auto').onclick = () => { ui.draft.lineup = withBench(E.autoLineup(state, mt.squad, ui.draft.formation), mt.squad); ui.sel = null; sendDraft(); };
       $('#lu-best').onclick = () => { const b = E.bestFormation(state, mt.squad); ui.draft = { formation: b.name, lineup: withBench(b.lineup, mt.squad) }; $('#lu-form').value = b.name; ui.sel = null; sendDraft(); toast('Sugestão: ' + b.name); };
-      bindTactics($('#lu-ctrl'));
+      bindTactics($('#lu-ctrl')); bindPost($('#lu-ctrl')); bindTakers($('#lu-ctrl'));
       $('#lu-ready').onclick = () => { const m = myTeam(); act({ type: 'ready', ready: !(m && m.ready) }); };
       $('#lu-squads').onclick = showSquads;
     } else $('#lu-ctrl').innerHTML = `<h2>Assistindo</h2><div class="lead">Os técnicos estão escalando os times.</div><button class="ghost" id="lu-squads">Ver elencos</button>`, $('#lu-squads').onclick = showSquads;
@@ -1294,6 +1298,7 @@ function evText(e, m) {
     case 'amarelo': return `🟨 ${mt} Amarelo para ${pn(e.p)} <small>(${tName})</small>`;
     case 'vermelho': return `🟥 ${mt} ${pn(e.p)} ${e.two ? 'leva o segundo amarelo e' : ''} é expulso <small>(${tName})</small>`;
     case 'sub': return `🔁 ${mt} Sai ${pn(e.o)}, entra ${pnx(e.p)} <small>(${tName})</small>`;
+    case 'postura': { const P_ = E.POSTURAS[e.k]; return P_ ? `${e.k > 0 ? '⬆️' : e.k < 0 ? '⬇️' : '⚖️'} ${mt} O ${tName} muda a postura: <b>${P_.n}</b>` : ''; }
     case 'tatica': { const T = E.TACTICS[e.tac]; return T ? `📋 ${mt} O ${tName} muda o estilo: ${T.i} ${T.n}` : ''; }
     case 'carta': { const C = E.LIVE_CARDS[e.card]; return C ? `${C.i} ${mt} O ${tName} usa a carta <b>${C.n}</b>` : ''; }
   }
@@ -1337,6 +1342,27 @@ function fitLabel(k, team) {
 // atualiza os selos de encaixe (a escalação mudou)
 function refreshFit(root, team) { if (root) root.querySelectorAll('[data-fit]').forEach(el => setHTML(el, fitLabel(el.dataset.fit, team))); }
 function bindTactics(root) { root.querySelectorAll('[data-tac]').forEach(b => b.onclick = () => { act({ type: 'tactic', tactic: b.dataset.tac }); root.querySelectorAll('[data-tac]').forEach(x => x.classList.toggle('on', x === b)); toast('Estilo: ' + E.TACTICS[b.dataset.tac].n); }); }
+// postura: de muito defensivo a tudo ao ataque (vale antes e durante o jogo)
+function postPicker(cur, attr = 'data-post') {
+  return `<div class="post-pick">${E.POST_LEVELS.map(k => { const P_ = E.POSTURAS[k]; return `<button ${attr}="${k}" class="${(cur || 0) === k ? 'on' : ''}" title="${esc(P_.c)}"><i class="pbar">${[-2, -1, 0, 1, 2].map(x => `<b class="${(k < 0 ? x >= k && x < 0 : k > 0 ? x <= k && x > 0 : x === 0) ? 'f' : ''}"></b>`).join('')}</i>${P_.n}</button>`; }).join('')}</div>
+    <div class="hint post-hint">${esc(E.POSTURAS[cur || 0].c)}</div>`;
+}
+function bindPost(root, attr = 'data-post') {
+  root.querySelectorAll(`[${attr}]`).forEach(b => b.onclick = () => { const k = +b.getAttribute(attr); act({ type: 'postura', k }); root.querySelectorAll(`[${attr}]`).forEach(x => x.classList.toggle('on', x === b)); const h = root.querySelector('.post-hint'); if (h) h.textContent = E.POSTURAS[k].c; toast('Postura: ' + E.POSTURAS[k].n); });
+}
+const postTag = k => k ? `<span class="tac-tag">${k > 0 ? '⬆️' : '⬇️'} ${E.POSTURAS[k].n}</span>` : '';
+// cobradores de pênalti e de falta: o técnico escolhe; automático = o cobrador oficial ou quem chuta melhor
+function takersHTML(t, ids) {
+  const field = ids.filter(id => id != null && P(id).p !== 'GK').sort((a, b) => P(b).s[1] - P(a).s[1]);
+  const sel = (k, cur) => `<label>${k === 'pk' ? '⚽ Pênaltis' : '🎯 Faltas'}<select data-tk="${k}"><option value="">Automático</option>${field.map(id => `<option value="${id}" ${cur === id ? 'selected' : ''}>${esc(dn(P(id)))} · FIN ${P(id).s[1]}${P(id).pk ? ' · cobrador' : ''}${E.habOf(P(id)) === 'batedor' ? ' · batedor' : ''}</option>`).join('')}</select></label>`;
+  return `<div class="takers">${sel('pk', t.pk ?? null)}${sel('fk', t.fk ?? null)}</div><div class="hint">Se o escolhido não estiver em campo, bate o próximo da fila.</div>`;
+}
+function bindTakers(root) {
+  root.querySelectorAll('[data-tk]').forEach(el => el.onchange = () => {
+    const v = k => { const x = root.querySelector(`[data-tk="${k}"]`).value; return x === '' ? null : +x; };
+    act({ type: 'takers', pk: v('pk'), fk: v('fk') }); toast('Cobradores atualizados');
+  });
+}
 const tacTag = k => { const T = E.TACTICS[k || 'equilibrado']; return `<span class="tac-tag" title="${esc(T.d)}">${T.i} ${T.n}</span>`; };
 function cmpHTML(c) {
   const row = (l, x, y, r) => { const d = x - y; return `<div class="cmp-row"><span class="cl">${l}</span><b class="${d > 0 ? 'up' : d < 0 ? 'down' : ''}">${x}</b><span class="vs">×</span><b class="${d < 0 ? 'up' : d > 0 ? 'down' : ''}">${y}</b><span class="cr">${r}</span></div>`; };
@@ -1365,8 +1391,8 @@ function matchCard(m) {
     ${m.played ? `<div class="scorers"><div>${goals('h')}</div><div>${goals('a')}</div></div>` : ''}${m.played && m.agg ? `<div class="pens">Agregado: ${m.agg[0]} × ${m.agg[1]} · ${esc(teamById(m.adv).name)} na final</div>` : !m.played && m.ida ? `<div class="pens">Ida: ${tn(m.a)} ${m.ida.hg} × ${m.ida.ag} ${tn(m.h)}</div>` : ''}${m.pens ? `<div class="pens">Pênaltis: ${m.pens[0]} × ${m.pens[1]}</div>` : ''}
     ${m.played && m.mvp != null ? `<div class="mvp">⭐ Craque do jogo: <b>${pn(m.mvp)}</b> · nota ${m.r[m.mvp].toFixed(1)}</div>` : ''}
     ${m.played && m.why ? `<div class="why">💬 ${esc(m.why)}</div>` : ''}
-    ${m.played && m.st ? `<details class="mdet"><summary>📊 Estatísticas e duelo de setores</summary><div class="tacs">${tacTag(m.cmp && m.cmp.h.t)}<span>estilos</span>${tacTag(m.cmp && m.cmp.a.t)}</div>${m.cmp ? cmpHTML(m.cmp) : ''}${statBars(m)}</details>` : ''}
-    ${lockTags(m)}${!m.played ? `<div class="tacs">${tacTag(H.tactic)}<span>estilos</span>${tacTag(A.tactic)}</div>${previewCmp(m)}` : ''}</div>`;
+    ${m.played && m.st ? `<details class="mdet"><summary>📊 Estatísticas e duelo de setores</summary><div class="tacs"><span>${tacTag(m.cmp && m.cmp.h.t)}${postTag(m.cmp && m.cmp.h.k)}</span><span>estilos</span><span>${tacTag(m.cmp && m.cmp.a.t)}${postTag(m.cmp && m.cmp.a.k)}</span></div>${m.cmp ? cmpHTML(m.cmp) : ''}${statBars(m)}</details>` : ''}
+    ${lockTags(m)}${!m.played ? `<div class="tacs"><span>${tacTag(H.tactic)}${postTag(E.postOf(H))}</span><span>estilos</span><span>${tacTag(A.tactic)}${postTag(E.postOf(A))}</span></div>${previewCmp(m)}` : ''}</div>`;
 }
 // tabela com o placar parcial da rodada ao vivo
 function liveRows(baseRows, matches, min) {
@@ -1425,13 +1451,13 @@ function renderCup(force) {
     <div>
       ${up.length ? `<div class="panel" style="padding:16px;margin-bottom:14px">${isHost ? speedCtrl(cup.speed || E.LIVE_DEFAULT) : ''}<div class="lbl" style="margin:0 0 8px">Próximos jogos · ${esc(E.nextTitle(state))}</div><div class="matches">${mineFirst(up).map(matchCard).join('')}</div>
         ${readyHTML()}</div>` : ''}
-      ${myTeam() && up.length ? `<div class="panel tac-panel"><div class="lbl" style="margin:0 0 8px">Seu estilo de jogo para esta rodada</div>${tacticPicker(myTeam().tactic, myTeam())}</div>` : ''}
+      ${myTeam() && up.length ? `<div class="panel tac-panel"><div class="lbl" style="margin:0 0 8px">Postura para esta rodada</div>${postPicker(E.postOf(myTeam()))}<div class="lbl" style="margin:14px 0 8px">Estilo de jogo</div>${tacticPicker(myTeam().tactic, myTeam())}<div class="lbl" style="margin:14px 0 8px">Cobradores</div>${takersHTML(myTeam(), myTeam().lineup || [])}</div>` : ''}
       ${cup.last ? `<div class="lbl" style="margin:0 0 8px">Resultados · ${esc(cup.last.title)}</div><div class="matches">${mineFirst(cup.last.matches).map(matchCard).join('')}</div>` : ''}
       <div class="ctrl">${myTeam() && up.length ? '<button class="gold" id="c-form">🧩 Formação e escalação</button>' : ''}${myTeam() && up.length && E.cardsOn(state) ? lockBtn() : ''}${myTeam() ? '<button class="ghost" id="c-mine">📋 Atributos do meu time</button>' : ''}<button class="ghost" id="c-sq">Ver elencos</button></div>
     </div>
     <div class="side"><div class="box">${standingsHTML(90)}</div><div class="box" id="c-stats">${statsHTML(undefined, 3)}</div></div>
   </div>`;
-  $('#c-sq').onclick = showSquads; bindTactics(app); if ($('#c-mine')) $('#c-mine').onclick = showMySquad; if ($('#c-form')) $('#c-form').onclick = showFormEditor; if ($('#c-lock')) $('#c-lock').onclick = showCards;
+  $('#c-sq').onclick = showSquads; bindTactics(app); bindPost(app); bindTakers(app); if ($('#c-mine')) $('#c-mine').onclick = showMySquad; if ($('#c-form')) $('#c-form').onclick = showFormEditor; if ($('#c-lock')) $('#c-lock').onclick = showCards;
   if ($('#c-ready')) $('#c-ready').onclick = () => { const on = !(cup.ready || {})[me.id]; act({ type: 'roundready', ready: on }); if (on) toast('Pronto! A rodada começa quando todos estiverem prontos.'); };
   if (isHost && up.length) {
     app.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { state.cup.speed = +b.dataset.sp; app.querySelectorAll('[data-sp]').forEach(x => x.classList.toggle('on', x === b)); publish(); });
@@ -1539,9 +1565,9 @@ function renderCmd(min) {
   const L = E.liveMatchOf(state, me.id), mt = myTeam();
   if (!L || !mt) { if (ui.cmdKey !== 'off') { ui.cmdKey = 'off'; box.innerHTML = '<h3>Comandar o time</h3><div class="hint">Seu jogo terminou. Nas próximas rodadas você ajusta o time antes do apito.</div>'; } return; }
   const { m, side } = L, bn = E.benchOf(m, side), sub2 = m.subs[side], cards = E.cardsOn(state), h2 = m.sim >= E.H2;
-  const key = JSON.stringify([m.tac[side], m.lu[side], bn, sub2, m.mc && m.mc[side], h2, cards && ['abafa', 'ferrolho'].map(k => E.cardUsed(state, me.id, k))]);
+  const key = JSON.stringify([m.tac[side], (m.post || {})[side], m.ck && m.ck[side], m.lu[side], bn, sub2, m.mc && m.mc[side], h2, cards && ['abafa', 'ferrolho'].map(k => E.cardUsed(state, me.id, k))]);
   if (key === ui.cmdKey) return; ui.cmdKey = key;
-  const keepOut = $('#cmd-out') && $('#cmd-out').value, keepIn = $('#cmd-in') && $('#cmd-in').value;
+  const keepOut = $('#cmd-out') && $('#cmd-out').value, keepIn = $('#cmd-in') && $('#cmd-in').value, tkOpen = box.querySelector('.cmd-tk') && box.querySelector('.cmd-tk').open;
   const slots = E.FORMATIONS[m.fm[side]];
   // goleiros no fim das listas: o mais comum é trocar jogador de linha
   const gkLast = (x, y) => (P(x.id).p === 'GK') - (P(y.id).p === 'GK');
@@ -1557,11 +1583,15 @@ function renderCmd(min) {
     const used = E.cardUsed(state, me.id, k), on = lc && lc.card === k, dis = used || lc || !h2;
     return `<button class="${on ? 'on' : ''}" data-lc="${k}" ${dis ? 'disabled' : ''} title="${esc(C.d)}">${C.i} <b>${C.n}</b><small>${on ? 'em campo' : used ? 'usada' : !h2 ? 'libera no 2º tempo' : esc(C.d.split(': ')[1] || C.d)}</small></button>`; }).join('')}</div>`;
   box.innerHTML = `<div class="cmd-h"><h3>Comandar o time</h3><span class="cmd-n">Substituições ${sub2}/${E.SUB_LIMIT}</span></div>
+    <div class="lbl">Postura</div>${postPicker((m.post || {})[side] || 0, 'data-lpost')}
     <div class="lbl">Estilo de jogo</div><div class="cmd-tac">${E.TACTIC_NAMES.map(k => { const T = E.TACTICS[k]; return `<button data-ltac="${k}" class="${m.tac[side] === k ? 'on' : ''}" title="${esc(T.d)}">${T.i} ${T.n}</button>`; }).join('')}</div>
     ${cardsHTML}<div class="lbl">Substituição</div>${subsHTML}
+    <details class="cmd-tk"><summary class="lbl">Cobradores</summary>${takersHTML({ pk: m.ck && m.ck[side] ? m.ck[side].pk : null, fk: m.ck && m.ck[side] ? m.ck[side].fk : null }, m.lu[side])}</details>
     <div class="hint">As mudanças valem a partir dos próximos minutos do jogo.</div>`;
   if (keepOut && $('#cmd-out') && [...$('#cmd-out').options].some(o => o.value === keepOut)) $('#cmd-out').value = keepOut;
   if (keepIn && $('#cmd-in') && [...$('#cmd-in').options].some(o => o.value === keepIn)) $('#cmd-in').value = keepIn;
+  if (tkOpen) box.querySelector('.cmd-tk').open = true;
+  bindPost(box, 'data-lpost'); bindTakers(box);
   box.querySelectorAll('[data-ltac]').forEach(b => b.onclick = () => { act({ type: 'tactic', tactic: b.dataset.ltac }); toast('Estilo: ' + E.TACTICS[b.dataset.ltac].n); });
   box.querySelectorAll('[data-lc]').forEach(b => b.onclick = () => { act({ type: 'livecard', card: b.dataset.lc }); toast(E.LIVE_CARDS[b.dataset.lc].i + ' ' + E.LIVE_CARDS[b.dataset.lc].n); });
   if ($('#cmd-subgo')) $('#cmd-subgo').onclick = () => { const out = +$('#cmd-out').value, inn = +$('#cmd-in').value; act({ type: 'sub', out, inn }); toast(`🔁 Entra ${dn(P(inn))}, sai ${dn(P(out))}`); };

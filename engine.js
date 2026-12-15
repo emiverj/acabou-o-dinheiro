@@ -227,7 +227,7 @@ export function strength(state, team, ctx) {
     const id = team.lineup[i]; if (id == null) { miss++; return; }
     const p = getP(state, id);
     let sc = slotScore(p, s.pos) + (lk != null && id === lk ? LOCK_BONUS : 0) - (marked(state, id) ? MARCACAO : 0);
-    if (ctx && ctx.t != null) sc *= 1 - fatigue(p, ctx.t - ((ctx.on && ctx.on[id]) || 0));
+    if (ctx && ctx.t != null) sc *= 1 - fatigue(p, ctx.t - ((ctx.on && ctx.on[id]) || 0)) * (1 + 0.2 * Math.max(0, postOf(team)));
     for (const k in SECT[s.pos]) { acc[k][0] += SECT[s.pos][k] * sc; acc[k][1] += SECT[s.pos][k]; }
   });
   const r = {};
@@ -314,8 +314,21 @@ const ASSIST_ROLE = { CAM:1.4, LW:1.3, RW:1.3, LM:1.3, RM:1.3, CM:1, ST:0.8, CF:
 function pickAssist(state, team, scorer) {
   return wpick(onField(state, team).filter(x => x.id !== scorer).map(x => ({ id: x.id, w: (ASSIST_ROLE[x.pos] || 0.5) * Math.pow(x.p.s[2] / 80, 3) * (!marked(state, x.id) && habOf(x.p) === 'garcom' ? 1.8 : 1) })));
 }
-function takers(state, team) {
-  return onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (x.p.pk ? 15 : 0) + (!marked(state, x.id) && habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
+// cobradores: o escolhido pelo técnico (se estiver em campo) bate primeiro; senão, o cobrador oficial e quem chuta melhor
+function takers(state, team, kind) {
+  const list = onField(state, team).filter(x => x.pos !== 'GK').map(x => ({ id: x.id, v: x.p.s[1] + (x.p.pk ? 15 : 0) + (!marked(state, x.id) && habOf(x.p) === 'batedor' ? 20 : 0) })).sort((a, b) => b.v - a.v);
+  const pick = kind === 'fk' ? team.fk : team.pk, i = list.findIndex(z => z.id === pick);
+  if (i > 0) list.unshift(list.splice(i, 1)[0]);
+  return list;
+}
+// quem o técnico escolheu para bater pênalti (pk) e falta (fk); null = automático
+export function setTakers(state, teamId, pk, fk) {
+  const t = T(state, teamId); if (!t) return 'Time inválido';
+  const ok = id => id == null || (t.squad.includes(id) && !isGK(getP(state, id)));
+  if (!ok(pk) || !ok(fk)) return 'Escolha jogadores de linha do seu elenco';
+  t.pk = pk ?? null; t.fk = fk ?? null;
+  const L = liveMatchOf(state, teamId); if (L) { L.m.ck = L.m.ck || {}; L.m.ck[L.side] = { pk: t.pk, fk: t.fk }; }
+  return null;
 }
 const CARD_ROLE = { CB:1.2, CDM:1.5, LB:1, RB:1, LWB:1, RWB:1, CM:0.9, CAM:0.5, LM:0.6, RM:0.6, LW:0.4, RW:0.4, ST:0.5, CF:0.5, GK:0.1 };
 function pickCard(state, team, noGK) { return wpick(onField(state, team).filter(x => !noGK || x.pos !== 'GK').map(x => ({ id: x.id, w: (CARD_ROLE[x.pos] || 0.5) * (x.p.s[5] / 80) * (habOf(x.p) === 'xerife' ? 1.5 : 1) }))); }
@@ -324,15 +337,25 @@ const gkId = team => team.lineup[FORMATIONS[team.formation].findIndex(s => s.pos
 /* Estilos de jogo (táticas): mexem nos setores, na posse e no ritmo da partida */
 export const TACTICS = {
   equilibrado: { n: 'Equilibrado', i: '⚖️', d: 'Sem mudanças: o time joga como foi montado.', a: 0, m: 0, df: 0, pos: 0, sh: 0, fo: 0, off: 0 },
-  ofensivo: { n: 'Ofensivo', i: '🔥', d: 'Até +5 no ataque, defesa −3. Mais chutes, mais impedimentos.', a: 3, m: 0, df: -3, pos: 3, sh: 3, fo: 0, off: 0.8 },
-  retranca: { n: 'Retranca', i: '🧱', d: 'Até +5 na defesa, ataque −3. Menos posse e menos chances para os dois lados.', a: -3, m: -1, df: 3, pos: -7, sh: -3, fo: 2, off: -0.4 },
   posse: { n: 'Toque de bola', i: '🔁', d: 'Até +3 no meio e muito mais posse. Sofre contra o contra-ataque.', a: 0, m: 2, df: 0, pos: 9, sh: -1, fo: -2, off: -0.2 },
-  contra: { n: 'Contra-ataque', i: '⚡', d: 'Abre mão da bola. Ataque forte contra quem é ofensivo ou de toque de bola.', a: 0, m: -1, df: 1, pos: -8, sh: 0, fo: 0, off: 0.6 },
+  contra: { n: 'Contra-ataque', i: '⚡', d: 'Abre mão da bola. Ataque forte contra quem se lança ao ataque, toca a bola ou vai pelas pontas.', a: 0, m: -1, df: 1, pos: -8, sh: 0, fo: 0, off: 0.6 },
   pressao: { n: 'Pressão alta', i: '🏃', d: 'Meio e ataque mais fortes, defesa −1. Mais faltas e cartões; anula o toque de bola.', a: 1, m: 2, df: -1, pos: 3, sh: 1, fo: 4, off: 0.2 },
-  pontas: { n: 'Pelas pontas', i: '↔️', d: 'Jogo aberto pelos lados: ataque mais forte, defesa −1, mais cruzamentos e escanteios. Abre retrancas.', a: 2, m: 0, df: -1, pos: 1, sh: 2, fo: 0, off: 0.3 },
-  aereo: { n: 'Bola na área', i: '✈️', d: 'Bola longa na área: ataque mais forte, meio −2 e muito mais gols de cabeça. Passa por cima da retranca.', a: 2, m: -2, df: 0, pos: -4, sh: 1, fo: 1, off: 0.3 },
+  pontas: { n: 'Pelas pontas', i: '↔️', d: 'Jogo aberto pelos lados: ataque mais forte, defesa −1, mais cruzamentos e escanteios. Abre defesas fechadas.', a: 2, m: 0, df: -1, pos: 1, sh: 2, fo: 0, off: 0.3 },
+  aereo: { n: 'Bola na área', i: '✈️', d: 'Bola longa na área: ataque mais forte, meio −2 e muito mais gols de cabeça. Passa por cima de defesa fechada.', a: 2, m: -2, df: 0, pos: -4, sh: 1, fo: 1, off: 0.3 },
 };
 export const TACTIC_NAMES = Object.keys(TACTICS);
+/* Postura (o quanto o time se arrisca), separada do estilo (como ele joga). Vale antes e durante o jogo.
+   Cada nível tira da defesa e põe no ataque; o time que se lança também cansa mais e deixa espaço para o contra-ataque,
+   e quem se fecha atrás é difícil de furar (menos para quem joga pelas pontas ou na bola aérea). */
+export const POSTURAS = {
+  '-2': { n: 'Muito defensivo', c: 'Defesa +5, ataque −5. Quase não sai, mas segura o placar e puxa contra-ataques de quem se lança.' },
+  '-1': { n: 'Defensivo', c: 'Defesa +2,5, ataque −2,5. Time compacto, difícil de furar.' },
+  '0': { n: 'Equilibrado', c: 'O time joga como foi montado.' },
+  '1': { n: 'Ofensivo', c: 'Ataque +2,5, defesa −2,5. Mais chutes e mais posse, cansa um pouco mais.' },
+  '2': { n: 'Tudo ao ataque', c: 'Ataque +5, defesa −5. Pressão total: muitos chutes, mas deixa a defesa exposta e cansa mais.' },
+};
+export const POST_STEP = 2.5, POST_LEVELS = [-2, -1, 0, 1, 2];
+export const postOf = t => { const k = Math.round(+((t && t.post) || 0)); return Math.max(-2, Math.min(2, k)); };
 const tac = t => TACTICS[t.tactic] || TACTICS.equilibrado;
 /* Encaixe do estilo no elenco: cada estilo depende de atributos de quem está em campo.
    Mede o quanto esses atributos estão acima (ou abaixo) do normal para a posição e o OVR de cada jogador, na base do modo.
@@ -340,8 +363,6 @@ const tac = t => TACTICS[t.tactic] || TACTICS.equilibrado;
 const ATK = new Set(['ST', 'CF', 'LW', 'RW', 'CAM']), MID = new Set(['CM', 'CAM', 'CDM', 'LM', 'RM']), DEFS = new Set(['CB', 'LB', 'RB', 'LWB', 'RWB', 'CDM']);
 const WIDE = new Set(['LW', 'RW', 'LM', 'RM']), FBK = new Set(['LB', 'RB', 'LWB', 'RWB']);
 export const STYLE_FIT = {
-  ofensivo: { who: x => ATK.has(x.pos), at: [1, 3], txt: 'finalização e drible do ataque' },
-  retranca: { who: x => DEFS.has(x.pos), at: [4, 5], txt: 'marcação e físico da defesa' },
   posse: { who: x => MID.has(x.pos), at: [2, 3], txt: 'passe e drible do meio-campo' },
   contra: { who: x => ATK.has(x.pos) || WIDE.has(x.pos), at: [0], txt: 'velocidade do ataque' },
   pressao: { who: x => x.pos !== 'GK', at: [5, 0], txt: 'físico e fôlego do time todo' },
@@ -376,9 +397,12 @@ function botTactics(state, h, a) {
   for (const [t, o] of [[h, a], [a, h]]) {
     if (!botLike(t)) continue;
     const s = strength(state, t), x = strength(state, o), gap = (s.a + s.m + s.d) - (x.a + x.m + x.d);
-    const opts = gap > 6 ? ['ofensivo', 'posse', 'pontas', 'pressao', 'aereo'] : gap < -6 ? ['retranca', 'contra', 'aereo', 'equilibrado'] : ['equilibrado', 'pressao', 'posse', 'pontas', 'contra', 'aereo', 'ofensivo'];
-    const score = k => (k === 'equilibrado' ? 0.15 : styleFit(state, t, k)) + rnd(0, 0.35) + (k === 'contra' && (o.tactic === 'ofensivo' || o.tactic === 'posse') ? 0.4 : 0) + ((k === 'pontas' || k === 'aereo') && o.tactic === 'retranca' ? 0.25 : 0);
+    const opts = gap > 6 ? ['posse', 'pontas', 'pressao', 'aereo'] : gap < -6 ? ['contra', 'aereo', 'equilibrado'] : ['equilibrado', 'pressao', 'posse', 'pontas', 'contra', 'aereo'];
+    const score = k => (k === 'equilibrado' ? 0.15 : styleFit(state, t, k)) + rnd(0, 0.35) + (k === 'contra' && (postOf(o) > 0 || o.tactic === 'posse') ? 0.4 : 0) + ((k === 'pontas' || k === 'aereo') && postOf(o) < 0 ? 0.25 : 0);
     t.tactic = opts.reduce((b, k) => score(k) > score(b) ? k : b, opts[0]);
+    // postura: o mais forte vai para cima, o mais fraco se fecha (com um pouco de jeito de cada bot)
+    t.post = gap > 9 ? 1 : gap < -9 ? -1 : 0;
+    if (t.pers && t.pers.wild) t.post = Math.max(-2, Math.min(2, t.post + pick([-1, 0, 1])));
   }
 }
 // força de cada setor já com o estilo de jogo e o duelo de estilos aplicados
@@ -388,10 +412,13 @@ export function matchup(state, h, a, ch, ca) {
     const T = tac(t), O = tac(o);
     const mult = 1 + 0.65 * styleFit(state, t, t.tactic), up = v => v > 0 ? v * mult : v; // ganho conforme o encaixe, custo inteiro
     s.a += up(T.a); s.m += up(T.m); s.d += up(T.df);
-    if (t.tactic === 'contra' && (o.tactic === 'ofensivo' || o.tactic === 'posse' || o.tactic === 'pontas')) s.a += 3 * mult;
+    if (t.tactic === 'contra') s.a += Math.max(postOf(o) > 0 ? 1.2 * postOf(o) : 0, o.tactic === 'posse' || o.tactic === 'pontas' ? 3 : 0) * mult;
     if (t.tactic === 'pressao' && o.tactic === 'posse') s.m += 2 * mult;
-    if ((t.tactic === 'pontas' || t.tactic === 'aereo') && o.tactic === 'retranca') s.a += 1.5 * mult;
-    if (O && o.tactic === 'retranca' && t.tactic === 'posse') s.a -= 1;
+    // postura: ataque × defesa, e o duelo de posturas
+    const k = postOf(t), ko = postOf(o);
+    s.a += POST_STEP * k; s.d -= POST_STEP * k;
+    if (k < 0 && ko > 0) s.a += 0.8 * Math.min(-k, ko); // espaço para o contra-ataque
+    if (k > 0 && ko < 0) s.a -= (t.tactic === 'pontas' || t.tactic === 'aereo' ? 0.3 : 1) * Math.min(k, -ko); // ônibus estacionado
   };
   apply(sh, h, a); apply(sa, a, h);
   return { h: sh, a: sa };
@@ -430,7 +457,7 @@ export const MISSING = 2.5;
 // cansaço: depois de 55 minutos em campo o jogador rende um pouco menos (quem tem físico alto cansa menos), até −6% aos 90'
 export function fatigue(p, played) { if (!p || !p.s || played <= 55) return 0; return Math.min(0.06, (played - 55) / 35 * Math.max(0.025, 0.05 - (p.s[5] - 75) / 1000)); }
 // visão de um time dentro da partida: a escalação, a formação e o estilo daquele jogo
-const view = (m, side) => ({ id: side === 'h' ? m.h : m.a, formation: m.fm[side], lineup: m.lu[side], tactic: m.tac[side], live: true });
+const view = (m, side) => ({ id: side === 'h' ? m.h : m.a, formation: m.fm[side], lineup: m.lu[side], tactic: m.tac[side], post: (m.post && m.post[side]) || 0, pk: m.ck && m.ck[side] ? m.ck[side].pk : null, fk: m.ck && m.ck[side] ? m.ck[side].fk : null, live: true });
 
 /* Duelos por atributo: cada chance de gol coloca frente a frente quem ataca e quem defende.
    ponta: velocidade e drible do ponta/lateral × velocidade e marcação do lateral do outro lado
@@ -444,7 +471,7 @@ const CH = {
 };
 const TAC_CH = {
   pontas: { ponta: 1.9, aereo: 1.3 }, aereo: { aereo: 2.3, centro: 0.7 }, posse: { centro: 1.4, fora: 0.8 },
-  contra: { centro: 1.3, ponta: 1.2, aereo: 0.8 }, ofensivo: { fora: 1.3, drible: 1.3 }, retranca: { fora: 1.2, falta: 1.2, drible: 0.8 }, pressao: { drible: 1.2, centro: 1.1 },
+  contra: { centro: 1.3, ponta: 1.2, aereo: 0.8 }, pressao: { drible: 1.2, centro: 1.1 },
 };
 const aerialOf = (p, hb) => ((p.h || 182) - 182) * 1.3 + p.s[5] * 0.6 + (p.s[1] || 0) * 0.15 + (hb === 'cabeceador' ? 9 : 0) + (hb === 'xerife' ? 7 : 0);
 // força de cada lado no duelo (com cansaço, Lock In e marcação individual). O duelo mede o perfil: o atributo do lance
@@ -513,7 +540,7 @@ function playChance(state, m, side, t, type, shotK) {
     const ms = fD.filter(x => x.pos === 'CDM' || x.pos === 'CM'); def = ms.length ? ms[Math.floor(Math.random() * ms.length)] : null;
     duel = dv(A, sh, p => p.s[1]) - (def ? dv(D, def, p => (p.s[4] + p.s[5]) / 2) : 0) - B.fora;
   } else { // falta direta
-    const tk = takers(state, A); sh = fA.find(x => x.id === (tk.find(z => getP(state, z.id).pk || habOf(getP(state, z.id)) === 'batedor') || tk[0]).id) || fA[0]; kind = 'falta';
+    const tk = takers(state, A, 'fk'); sh = fA.find(x => x.id === ((A.fk != null && tk[0].id === A.fk ? tk[0] : null) || tk.find(z => getP(state, z.id).pk || habOf(getP(state, z.id)) === 'batedor') || tk[0]).id) || fA[0]; kind = 'falta';
     duel = habOf(sh.p) === 'batedor' && !marked(state, sh.id) ? 10 : 0;
   }
   const gkO = gk ? gk.p.o + (habOf(gk.p) === 'paredao' ? 3 : 0) : B.gk - 25;
@@ -551,16 +578,13 @@ export const LIVE_CARDS = {
   abafa: { n: 'Abafa', i: '📣', d: 'Durante a partida, no 2º tempo: por 15 minutos o time vai todo para cima, +4 no ataque e +1 no meio, −2 na defesa.', a: 4, m: 1, df: -2, dur: 15 },
   ferrolho: { n: 'Ferrolho', i: '🔐', d: 'Durante a partida, no 2º tempo: até o fim do jogo, +4 na defesa e +1 no meio, −2 no ataque.', a: -2, m: 1, df: 4, dur: 999 },
 };
-// força dos dois lados num bloco: escalação do momento, estilos, cansaço, placar e cartas ao vivo
+// força dos dois lados num bloco: escalação do momento, estilos, postura, cansaço e cartas ao vivo
 function blockStrength(state, m, t) {
   const V = { h: view(m, 'h'), a: view(m, 'a') }, dm = dispMin(t);
   const mu = matchup(state, V.h, V.a, { t: dm, on: m.on }, { t: dm, on: m.on });
-  const sc = { h: m.hg, a: m.ag };
+  // reagir ao placar é com o técnico (postura); bots e piloto automático mudam a postura sozinhos (botLive)
   for (const side of ['h', 'a']) {
-    const d = sc[side] - sc[OTH[side]], s = mu[side];
-    // quem está perdendo no 2º tempo se lança (e se expõe); quem está ganhando no fim se fecha
-    if (d < 0 && dm >= 55) { const k = (dm >= 75 ? 1.5 : 1) * (d <= -3 ? 0.4 : 1); s.a += 1.2 * k; s.m += 0.3 * k; s.d -= 1.0 * k; }
-    else if (d > 0 && dm >= 70) { s.a -= 0.6; s.d += 0.8; }
+    const s = mu[side];
     const lc = m.mc && m.mc[side]; if (lc && t >= lc.from && t < lc.to) { const C = LIVE_CARDS[lc.card]; s.a += C.a; s.m += C.m; s.d += C.df; }
   }
   return { V, mu };
@@ -585,7 +609,7 @@ function simBlock(state, m, t0, t1) {
   for (const side of ['h', 'a']) {
     const o = OTH[side], team = V[side];
     const L = Math.min(4.6, (GOAL_ADJ[BASE_NOW()] || 1) * base[side] * Math.exp(0.1 * (pow(mu[side]) - wall(mu[o]))) * star(team) * wall95(V[o]) * hm[side].up * hm[o].down);
-    const TS = tac(team), TO = tac(V[o]), shotK = Math.max(0.5, 1 + (TS.sh - (TO.tactic === 'retranca' ? 1 : 0)) * 0.08);
+    const TS = tac(team), shotK = Math.max(0.5, 1 + (TS.sh + 1.5 * postOf(team) + (postOf(V[o]) < 0 ? postOf(V[o]) : 0)) * 0.08);
     const n = poisson(L * dur / 90 * ph / avgP0(state, team) * shotK);
     for (let i = 0; i < n; i++) moments.push({ t: t0 + Math.random() * dur, side, kind: 'ch', shotK });
     const y = poisson((1.5 + TS.fo * 0.15) * dur / 90);
@@ -637,8 +661,13 @@ function botLive(state, m, side, t0) {
   const team = T(state, side === 'h' ? m.h : m.a); if (!team || !botLike(team)) return;
   const dm = dispMin(t0), d = (side === 'h' ? m.hg - m.ag : m.ag - m.hg), V = view(m, side);
   if (t0 >= H2) {
-    if (d < 0 && dm >= 65 && !['ofensivo', 'pressao', 'pontas'].includes(V.tactic)) { const k = ['ofensivo', 'pressao', 'pontas'].reduce((b, k) => styleFit(state, V, k) > styleFit(state, V, b) ? k : b, 'ofensivo'); setLiveTactic(m, side, k); }
-    else if (d > 0 && dm >= 76 && !['retranca', 'contra'].includes(V.tactic)) setLiveTactic(m, side, styleFit(state, V, 'contra') > styleFit(state, V, 'retranca') ? 'contra' : 'retranca');
+    // postura conforme o placar: atrás, vai para cima (tudo ao ataque no fim); na frente, se fecha
+    const k = postOf(V);
+    if (d < 0) { const want = dm >= 75 && d >= -2 ? 2 : dm >= 55 ? 1 : k; if (want > k) setLivePost(m, side, want); }
+    else if (d > 0) { const want = dm >= 82 && d === 1 ? -2 : dm >= 68 ? -1 : k; if (want < k) setLivePost(m, side, want); }
+    else if (dm >= 80 && m.ko && k < 1 && Math.random() < 0.3) setLivePost(m, side, 1);
+    if (d < 0 && dm >= 65 && !['pressao', 'pontas', 'aereo'].includes(V.tactic)) { const st = ['pressao', 'pontas', 'aereo'].reduce((b, x) => styleFit(state, V, x) > styleFit(state, V, b) ? x : b, 'pressao'); setLiveTactic(m, side, st); }
+    else if (d > 0 && dm >= 76 && V.tactic !== 'contra' && styleFit(state, V, 'contra') > 0) setLiveTactic(m, side, 'contra');
     if (cardsOn(state) && !(m.mc && m.mc[side])) {
       if (d < 0 && dm >= 72 && !cardUsed(state, team.id, 'abafa')) useLiveCard(state, team.id, 'abafa');
       else if (d > 0 && dm >= 78 && !cardUsed(state, team.id, 'ferrolho')) useLiveCard(state, team.id, 'ferrolho');
@@ -657,6 +686,8 @@ function botLive(state, m, side, t0) {
   }
 }
 function setLiveTactic(m, side, k) { if (m.tac[side] === k) return; m.tac[side] = k; liveEvent(m, { t: 'tatica', s: side, tac: k }); }
+function setLivePost(m, side, k) { m.post = m.post || { h: 0, a: 0 }; if (m.post[side] === k) return; m.post[side] = k; liveEvent(m, { t: 'postura', s: side, k }); }
+export function livePostura(state, teamId, k) { const L = liveMatchOf(state, teamId); k = Math.round(+k); if (!L || !POST_LEVELS.includes(k)) return; setLivePost(L.m, L.side, k); }
 function doSub(m, side, out, inn) {
   const i = m.lu[side].indexOf(out); if (i < 0) return false;
   m.lu[side][i] = inn; m.bn[side] = m.bn[side].filter(x => x !== inn); m.subs[side]++; m.ps[inn] = FORMATIONS[m.fm[side]][i].pos;
@@ -700,9 +731,9 @@ export function lineupAt(m, side, t) {
 }
 // estado do jogo no minuto t, para a tela: estilo, substituições feitas e carta ao vivo em vigor
 export function liveSideAt(m, side, t) {
-  let tac = null, subs = 0, card = null;
-  m.ev.forEach(e => { if (e.s !== side || e.m > t) return; if (e.t === 'tatica') tac = e.tac; else if (e.t === 'sub') subs++; else if (e.t === 'carta') card = e.card; });
-  return { tac: tac || (m.cmp && m.cmp[side].t) || m.tac[side], subs, card };
+  let tac = null, subs = 0, card = null, post = null;
+  m.ev.forEach(e => { if (e.s !== side || e.m > t) return; if (e.t === 'tatica') tac = e.tac; else if (e.t === 'sub') subs++; else if (e.t === 'carta') card = e.card; else if (e.t === 'postura') post = e.k; });
+  return { tac: tac || (m.cmp && m.cmp[side].t) || m.tac[side], subs, card, post: post ?? (m.cmp && m.cmp[side].k) ?? 0 };
 }
 // estatísticas parciais durante o jogo (sem sorteio, para não pular na tela): contadas até o minuto t
 export function liveStats(m, t) {
@@ -710,7 +741,8 @@ export function liveStats(m, t) {
   const evs = m.ev.filter(e => e.m <= t);
   const red = s => evs.filter(e => e.t === 'vermelho' && e.s === s).length;
   const tacAt = side => liveSideAt(m, side, t).tac;
-  const pos = Math.round(Math.min(72, Math.max(28, 50 + (C.h.m - C.a.m) * 1.7 + (tac({ tactic: tacAt('h') }).pos - tac({ tactic: tacAt('a') }).pos) * 0.9 + (red('a') - red('h')) * 4)));
+  const postAt = side => liveSideAt(m, side, t).post;
+  const pos = Math.round(Math.min(72, Math.max(28, 50 + (C.h.m - C.a.m) * 1.7 + (tac({ tactic: tacAt('h') }).pos - tac({ tactic: tacAt('a') }).pos) * 0.9 + (postAt('h') - postAt('a')) * 2.5 + (red('a') - red('h')) * 4)));
   const out = {};
   for (const side of ['h', 'a']) {
     const o = OTH[side], my = side === 'h' ? pos : 100 - pos, TS = tac({ tactic: tacAt(side) });
@@ -726,15 +758,16 @@ export function liveStats(m, t) {
 }
 // apito inicial: guarda escalação, banco, formação e estilo daquele jogo
 function kickoff(state, m, H, A, knockout, neutral) {
+  for (const t of [H, A]) if (!TACTICS[t.tactic]) t.tactic = 'equilibrado'; // estilos antigos (Ofensivo e Retranca viraram postura)
   botTactics(state, H, A);
   const bench = t => t.squad.filter(id => !t.lineup.includes(id));
   Object.assign(m, { ev: [], hg: 0, ag: 0, sim: 0, s1: null, s2: null, end: null, lastGoal: null, played: false,
     fm: { h: H.formation, a: A.formation }, lu: { h: H.lineup.slice(), a: A.lineup.slice() }, tac: { h: H.tactic || 'equilibrado', a: A.tactic || 'equilibrado' },
     bn: { h: bench(H), a: bench(A) }, subs: { h: 0, a: 0 }, on: {}, outAt: {}, yc: {}, off: [], mc: {}, pl: { h: H.lineup.slice(), a: A.lineup.slice() },
-    gk: { h: gkId(H), a: gkId(A) }, ko: knockout || null, neutral: !!neutral, big: bigGame(state) || !!knockout });
+    gk: { h: gkId(H), a: gkId(A) }, post: { h: postOf(H), a: postOf(A) }, ck: { h: { pk: H.pk ?? null, fk: H.fk ?? null }, a: { pk: A.pk ?? null, fk: A.fk ?? null } }, ko: knockout || null, neutral: !!neutral, big: bigGame(state) || !!knockout });
   m.ps = {}; for (const [side, t] of [['h', H], ['a', A]]) FORMATIONS[t.formation].forEach((s, i) => { m.ps[t.lineup[i]] = s.pos; });
   const mu = matchup(state, H, A);
-  m.cmp = { h: { a: r1(mu.h.a), m: r1(mu.h.m), d: r1(mu.h.d), t: m.tac.h }, a: { a: r1(mu.a.a), m: r1(mu.a.m), d: r1(mu.a.d), t: m.tac.a } };
+  m.cmp = { h: { a: r1(mu.h.a), m: r1(mu.h.m), d: r1(mu.h.d), t: m.tac.h, k: m.post.h }, a: { a: r1(mu.a.a), m: r1(mu.a.m), d: r1(mu.a.d), t: m.tac.a, k: m.post.a } };
 }
 // avança a partida até o tempo interno `upto` (sem passar do intervalo se `stopHT`)
 function simUntil(state, m, upto, stopHT) {
@@ -751,7 +784,7 @@ function finishMatch(state, m) {
   if (knockout && (agg ? agg[0] === agg[1] : hg === ag)) {
     const sH = strength(state, H), sA = strength(state, A);
     const kp = (s, o, opp) => 0.75 + (s.a - o.d) * 0.004 - (habMult(state, opp).wall ? 0.04 : 0);
-    const th = takers(state, H), ta = takers(state, A); const shoot = []; let ph = 0, pa = 0, i = 0;
+    const th = takers(state, H, 'pk'), ta = takers(state, A, 'pk'); const shoot = []; let ph = 0, pa = 0, i = 0;
     while (true) {
       const kh = Math.random() < kp(sH, sA, A), ka = Math.random() < kp(sA, sH, H);
       shoot.push({ s: 'h', p: th[i % th.length].id, ok: kh }); if (kh) ph++;
@@ -802,7 +835,7 @@ export function playMatch(state, h, a, knockout, neutral) {
 // estatísticas da partida, coerentes com os lances sorteados
 function matchStats(state, m) {
   const out = {}, C = m.cmp;
-  let pos = 50 + (C.h.m - C.a.m) * 1.7 + (tac({ tactic: m.tac.h }).pos - tac({ tactic: m.tac.a }).pos) * 0.9 + rnd(-3, 3);
+  let pos = 50 + (C.h.m - C.a.m) * 1.7 + (tac({ tactic: m.tac.h }).pos - tac({ tactic: m.tac.a }).pos) * 0.9 + ((m.post ? m.post.h : 0) - (m.post ? m.post.a : 0)) * 2.5 + rnd(-3, 3);
   const red = s => m.ev.filter(e => e.t === 'vermelho' && e.s === s).length;
   pos += (red('a') - red('h')) * 4;
   pos = Math.round(Math.min(72, Math.max(28, pos)));
@@ -851,6 +884,9 @@ function whyText(state, m) {
     if (air >= 2) opts.push([4.3, `Pelo alto: ${air} gols de cabeça do ${nm(winS)}.`]);
     if (m.tac[winS] === 'contra' && st[winS].pos < 45) opts.push([4.5, `O contra-ataque funcionou: o ${nm(winS)} venceu com só ${st[winS].pos}% de posse.`]);
     const wt = m.tac[winS], lt = m.tac[l];
+    const wk = m.post ? m.post[winS] : 0;
+    if (wk !== (S[winS].k || 0) && goals.some(e => e.s === winS && m.ev.some(x => x.t === 'postura' && x.s === winS && x.m < e.m))) opts.push([4.5, `A mudança de postura decidiu: o ${nm(winS)} passou a jogar ${POSTURAS[wk].n.toLowerCase()} e o gol veio depois disso.`]);
+    if ((S[winS].k || 0) < 0 && (S[l].k || 0) > 0) opts.push([4.3, `O ${nm(l)} se lançou ao ataque e o ${nm(winS)}, fechado atrás, aproveitou os espaços.`]);
     if (wt !== 'equilibrado' && S[winS].t !== wt) opts.push([4.4, `A mudança do técnico deu certo: o ${nm(winS)} passou para ${TACTICS[wt].n} durante o jogo.`]);
     if (S[winS].t !== 'equilibrado' && S[winS].t === wt && T_[winS] && styleFit(state, { ...T_[winS], tactic: wt }, wt) >= 0.3) opts.push([4.2, `O estilo encaixou: o ${nm(winS)} foi de ${TACTICS[wt].n} e tem ${STYLE_FIT[wt].txt} para isso.`]);
     if (lt !== 'equilibrado' && T_[l] && styleFit(state, { ...T_[l], tactic: lt }, lt) <= -0.3) opts.push([4.1, `O ${nm(l)} apostou em ${TACTICS[lt].n}, mas o elenco não combina com esse estilo (falta ${STYLE_FIT[lt].txt}).`]);
@@ -859,7 +895,7 @@ function whyText(state, m) {
   } else {
     const last = goals[goals.length - 1];
     if (last && dispMin(last.m) >= 85) opts.push([4, `Empate arrancado no fim: o ${nm(last.s)} igualou aos ${minLabel(last.m)}.`]);
-    if (m.tac.h === 'retranca' || m.tac.a === 'retranca') { const s = m.tac.h === 'retranca' ? 'h' : 'a'; opts.push([3, `A retranca do ${nm(s)} funcionou e segurou o empate.`]); }
+    const fech = ['h', 'a'].find(x => m.post && m.post[x] < 0); if (fech) opts.push([3, `O ${nm(fech)} se fechou atrás e segurou o empate.`]);
     if (Math.abs(st.h.shots - st.a.shots) >= 5) { const s = st.h.shots > st.a.shots ? 'h' : 'a'; opts.push([2, `O ${nm(s)} chutou mais (${st[s].shots} × ${st[o(s)].shots}), mas não conseguiu a vitória.`]); }
     opts.push([1, m.hg === 0 ? 'Defesas por cima: ninguém conseguiu furar o bloqueio.' : 'Times equilibrados, empate justo.']);
   }
