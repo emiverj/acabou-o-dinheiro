@@ -1,5 +1,5 @@
 // Campinho 2D da simulação: desenha a partida no minuto informado (visual; o resultado vem do engine)
-import { FORMATIONS, getP } from './engine.js';
+import { FORMATIONS, getP, lineupAt } from './engine.js';
 
 const hash = (...n) => { let h = 2166136261; for (const x of n) { h ^= Math.floor(x * 1000) | 0; h = Math.imul(h, 16777619); } return ((h >>> 0) % 100000) / 100000; };
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -13,7 +13,7 @@ function light(hex) { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >
 
 export function createViewer(canvas) {
   const ctx = canvas.getContext('2d');
-  let M = null, st = null, H = null, A = null, seed = 1, dpr = 1, W = 0, Hh = 0, KH = null, KA = null, trail = [], lastMin = -1;
+  let M = null, nowMin = 0, st = null, H = null, A = null, seed = 1, dpr = 1, W = 0, Hh = 0, KH = null, KA = null, trail = [], lastMin = -1;
 
   function resize() {
     dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -23,12 +23,14 @@ export function createViewer(canvas) {
   }
   // posição base (sem bola) de cada jogador
   function basePos(team, side) {
-    return FORMATIONS[team.formation].map((s, i) => {
+    // ao vivo: a escalação do minuto (com substituições e sem os expulsos)
+    const lu = M && M.pl ? lineupAt(M, side, nowMin) : team.lineup, fm = M && M.fm ? M.fm[side] : team.formation;
+    return FORMATIONS[fm].map((s, i) => {
       const depth = s.y / 100, lat = s.x / 100;
       const x = side === 'h' ? 0.045 + 0.47 * depth : 0.955 - 0.47 * depth;
       const y = side === 'h' ? lat : 1 - lat;
-      return { id: team.lineup[i], pos: s.pos, x, y, n: i + 1 };
-    });
+      return { id: lu[i], pos: s.pos, x, y, n: i + 1 };
+    }).filter(p => p.id != null);
   }
   // quem está com a bola em cada trecho de ~0,5 minuto
   function phaseAt(min) {
@@ -53,6 +55,7 @@ export function createViewer(canvas) {
   }
   function draw(min, ht) {
     if (!M) return;
+    nowMin = min;
     resize();
     const g = ctx; g.setTransform(1, 0, 0, 1, 0, 0);
     // gramado
@@ -140,7 +143,7 @@ export function createViewer(canvas) {
       if (q) { g.font = `800 ${Math.round(Hh * 0.045)}px Archivo, sans-serif`; g.fillText(String(q.n).toUpperCase(), px(.5), py(.565)); }
       g.textBaseline = 'alphabetic';
     }
-    if (ht) { g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, py(.42), W, py(.16)); g.font = `400 ${Math.round(Hh * 0.08)}px Anton, Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText('INTERVALO', px(.5), py(.5)); g.textBaseline = 'alphabetic'; }
+    if (ht) { g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, py(.42), W, py(.16)); g.font = `400 ${Math.round(Hh * 0.08)}px Anton, Impact, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(typeof ht === 'string' ? ht : 'INTERVALO', px(.5), py(.5)); g.textBaseline = 'alphabetic'; }
   }
   return {
     // kits = { h: {p, s}, a: {p, s} } (cores dos escudos); sem escudo, a cor do time. Se as camisas forem parecidas, o visitante joga com a segunda cor.
