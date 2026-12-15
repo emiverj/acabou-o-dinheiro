@@ -993,7 +993,13 @@ function frame() {
     if (left > 0 && left < 295 && ui.alarmMark != null && mark < ui.alarmMark) play('alarm');
     ui.alarmMark = left > 0 ? mark : null;
   } else ui.alarmMark = null;
-  if (state && state.phase === 'trades' && $('#tr-cd')) { const s = Math.max(0, Math.ceil((state.prepEndsAt - hostNow()) / 1000)); $('#tr-cd').textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  if (state && state.phase === 'trades' && $('#tr-cd')) { const s = Math.max(0, Math.ceil((state.prepEndsAt - hostNow()) / 1000)), cd = $('#tr-cd'); cd.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+    // tique-taque do relógio da janela: a cada segundo, mais forte no último minuto; para quando o técnico dá pronto
+    const mt = myTeam();
+    if (s !== ui.tickSec) { ui.tickSec = s;
+      if (s > 0 && mt && !mt.ready) { play('tick', { tac: s % 2 === 0, hot: s <= 60 }); cd.classList.remove('tic'); void cd.offsetWidth; cd.classList.add('tic'); }
+      cd.classList.toggle('hot', s <= 60); }
+  } else ui.tickSec = null;
   if (state && state.phase === 'lineup' && $('#lu-cd')) { const s = Math.max(0, Math.ceil((state.lineupEndsAt - hostNow()) / 1000)); $('#lu-cd').textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
   requestAnimationFrame(frame);
 }
@@ -1042,7 +1048,7 @@ function renderTrades() {
   const waiting = state.teams.filter(t => !E.botLike(t) && !t.ready).length;
   setHTML($('#tr-top'), mt ? `<span>💰 <b>${fmt(mt.budget)}</b></span>${mkOnly ? '' : `<span>🔁 <b>${E.TRADE_LIMIT - left}/${E.TRADE_LIMIT}</b> trocas</span>`}
     <button class="${mt.ready ? 'ghost' : 'gold'}" id="tr-ready">${mt.ready ? 'Pronto ✓' : 'Pronto'}</button><button class="ghost small" id="tr-attr">📋 Atributos</button>
-    ${isHost ? '<button class="ghost small" id="tr-go">Encerrar janela</button>' : ''}${waiting ? `<span class="tr-wait">${waiting} ${waiting > 1 ? 'técnicos' : 'técnico'} decidindo</span>` : ''}` : '');
+    ${waiting ? `<span class="tr-wait">${waiting} ${waiting > 1 ? 'técnicos' : 'técnico'} decidindo</span>` : ''}` : '');
   setHTML($('#tr-wants'), mt ? `<div class="wants-me"><span class="lbl">Seu time procura</span>${E.GROUPS.map(g => `<button class="chip ${(mt.want || []).includes(g) ? 'on' : ''}" data-want="${g}">${g}</button>`).join('')}<small>até 2 setores · todo mundo vê</small></div>
     <div class="wants-all">${E.GROUPS.map(g => { const ts = others.filter(t => (t.want || []).includes(g)); return ts.length ? `<div class="want-g"><b class="wg">Procuram ${g}</b>${ts.map(t => `<span class="want-tag" data-wto="${t.id}">${mark(t)}${esc(t.name)}</span>`).join('')}</div>` : ''; }).join('') || '<span class="empty">Ninguém declarou interesse ainda</span>'}</div>` : '');
   setHTML($('#tr-to'), others.map(t => `<option value="${t.id}" ${t.id === ui.tr.to ? 'selected' : ''}>${esc(t.name)}${E.botLike(t) ? ' (bot)' : ''} · ${fmt(t.budget)}${(t.want || []).length ? ' · procura ' + t.want.join('/') : ''}</option>`).join(''));
@@ -1110,7 +1116,6 @@ function tradeClicks(e) {
   else if (b.dataset.want) { const m = myTeam(); if (!m) return; const w = (m.want || []).slice(); const i = w.indexOf(b.dataset.want); if (i >= 0) w.splice(i, 1); else { w.push(b.dataset.want); if (w.length > 2) w.shift(); } m.want = w; act({ type: 'want', want: w }); renderTrades(); }
   else if (b.id === 'tr-ready') { const m = myTeam(); act({ type: 'ready', ready: !(m && m.ready) }); }
   else if (b.id === 'tr-attr') showMySquad();
-  else if (b.id === 'tr-go' && isHost) { state.teams.forEach(t => t.ready = true); E.tickTrades(state, Date.now()); publish(); }
 }
 function renderLineup() {
   const mt = myTeam();

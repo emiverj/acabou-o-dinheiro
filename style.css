@@ -1173,3 +1173,9 @@ body.has-club::before{content:'';position:fixed;top:0;left:0;right:0;height:4px;
 @keyframes plantao-in{from{transform:translateY(120%);opacity:0}to{transform:none;opacity:1}}
 @media (max-width:640px){ .plantao{font-size:11.5px;left:4px;right:4px;bottom:6px} .plantao .pl-tag{padding:4px 7px} }
 body.light[data-mode] .seg.tiles button.on{background:color-mix(in srgb,var(--gold) 14%,var(--bg2));color:var(--chalk);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+/* relógio da janela de trocas: pulsa a cada segundo e fica vermelho no último minuto */
+#tr-cd{display:inline-block}
+#tr-cd.tic{animation:trtic .35s ease-out}
+#tr-cd.hot{color:var(--bad)}
+@keyframes trtic{0%{transform:scale(1.18)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#tr-cd.tic{animation:none}}
