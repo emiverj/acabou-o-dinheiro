@@ -1273,6 +1273,8 @@ function teamCard(t, rank) {
 const KIND = { penalti: 'de pênalti', falta: 'de falta', cabeca: 'de cabeça', jogada: '' };
 const minTxt = m => E.minLabel(m);
 const pn = id => esc(dn(P(id)));
+// nome curto para listas estreitas: "Senne Lammens" vira "S. Lammens"
+const pns = id => { const n = dn(P(id)) || ''; const w = n.split(' '); return esc(n.length > 12 && w.length > 1 ? w[0][0] + '. ' + w.slice(1).join(' ') : n); };
 const pnx = id => { const p = P(id); return pn(id) + (p ? habIco(p) : ''); };
 // narração: o tipo do lance escolhe o texto; a variação sai do minuto (o mesmo lance tem sempre o mesmo texto em todas as telas)
 const pickTx = (e, list) => list[Math.floor((e.m * 7919 + (e.p || 0)) % list.length)];
@@ -1390,7 +1392,9 @@ function matchCard(m) {
   const H = teamById(m.h), A = teamById(m.a);
   if (!H || !A) return '';
   const mine = m.h === me.id || m.a === me.id;
-  const goals = side => (m.ev || []).filter(e => e.t === 'gol' && e.s === side).map(e => `${pn(e.p)} ${minTxt(e.m)}${e.kind !== 'jogada' ? ' <i>(' + (e.kind === 'penalti' ? 'pên.' : e.kind === 'falta' ? 'falta' : 'cab.') + ')</i>' : ''}`).join('<br>');
+  const goals = side => { const by = new Map();
+    (m.ev || []).filter(e => e.t === 'gol' && e.s === side).forEach(e => { if (!by.has(e.p)) by.set(e.p, []); by.get(e.p).push(`${minTxt(e.m)}${e.kind !== 'jogada' ? ' <i>(' + (e.kind === 'penalti' ? 'pên.' : e.kind === 'falta' ? 'falta' : 'cab.') + ')</i>' : ''}`); });
+    return [...by].map(([p, ms]) => `${pn(p)} ${ms.join(', ')}`).join('<br>'); };
   return `<div class="match ${mine ? 'me' : ''}">${m.g ? `<div class="mtag">${esc(m.g)}</div>` : ''}<div class="mrow"><div class="h ${m.played && m.w === m.h ? 'win' : ''}">${tn(m.h)}</div>
     <div class="score ${m.played ? '' : 'pending'}">${m.played ? m.hg + ' × ' + m.ag : 'vs'}</div><div class="a ${m.played && m.w === m.a ? 'win' : ''}">${tn(m.a)}</div></div>
     ${m.played ? `<div class="scorers"><div>${goals('h')}</div><div>${goals('a')}</div></div>` : ''}${m.played && m.agg ? `<div class="pens">Agregado: ${m.agg[0]} × ${m.agg[1]} · ${esc(teamById(m.adv).name)} na final</div>` : !m.played && m.ida ? `<div class="pens">Ida: ${tn(m.a)} ${m.ida.hg} × ${m.ida.ag} ${tn(m.h)}</div>` : ''}${m.pens ? `<div class="pens">Pênaltis: ${m.pens[0]} × ${m.pens[1]}</div>` : ''}
@@ -1437,7 +1441,7 @@ function statLists(all) {
 }
 function statsHTML(min, n = 3) {
   const L = statLists(E.playerStats(state, min));
-  const row = ([r, v]) => `<li><span class="who">${pn(r.id)}<small>${esc((teamById(r.team) || {}).name || '')}</small></span><span class="v">${v}</span></li>`;
+  const row = ([r, v]) => `<li><span class="who" title="${pn(r.id)}">${pns(r.id)}<small>${esc((teamById(r.team) || {}).name || '')}</small></span><span class="v">${v}</span></li>`;
   return `<h3>Estatísticas</h3><div class="stat-cards">${STAT_CARDS.map(([k, l, ic]) => `<div class="stat-card"><div class="sc-h"><span class="sc-ic">${ic}</span><b>${l}</b></div>
     <ul>${L[k].slice(0, n).map(row).join('') || '<li class="none">Nada ainda</li>'}</ul></div>`).join('')}</div>`;
 }
@@ -1454,11 +1458,12 @@ function renderCup(force) {
   <div class="ah"><h2>${cup.last ? esc(cup.last.title) : 'Campeonato'}</h2><div class="prog">${{ liga:'Pontos corridos', ligafinal:'Pontos corridos + finais', mata:'Mata-mata', grupos:'Grupos + mata-mata' }[cup.format]} · próximo: ${esc(E.nextTitle(state))}</div></div>
   <div class="cgrid">
     <div>
-      ${up.length ? `<div class="panel" style="padding:16px;margin-bottom:14px">${isHost ? speedCtrl(cup.speed || E.LIVE_DEFAULT) : ''}<div class="lbl" style="margin:0 0 8px">Próximos jogos · ${esc(E.nextTitle(state))}</div><div class="matches">${mineFirst(up).map(matchCard).join('')}</div>
-        ${readyHTML()}</div>` : ''}
-      ${myTeam() && up.length ? `<div class="panel tac-panel"><div class="lbl" style="margin:0 0 8px">Postura para esta rodada</div>${postPicker(E.postOf(myTeam()))}<div class="lbl" style="margin:14px 0 8px">Estilo de jogo</div>${tacticPicker(myTeam().tactic, myTeam())}<div class="lbl" style="margin:14px 0 8px">Cobradores</div>${takersHTML(myTeam(), myTeam().lineup || [])}</div>` : ''}
+      ${up.length ? (() => { const mt = myTeam(), mine = mt ? up.filter(m => m.h === mt.id || m.a === mt.id) : [], rest = up.filter(m => !mine.includes(m));
+        return `<div class="panel" style="padding:16px;margin-bottom:14px">${isHost ? speedCtrl(cup.speed || E.LIVE_DEFAULT) : ''}<div class="lbl" style="margin:0 0 8px">${mine.length ? 'Seu jogo' : 'Próximos jogos'} · ${esc(E.nextTitle(state))}</div><div class="matches">${(mine.length ? mine : rest).map(matchCard).join('')}</div>
+        ${mt ? `<div class="tac-panel"><div class="lbl" style="margin:14px 0 8px">Postura para esta rodada</div>${postPicker(E.postOf(mt))}<div class="lbl" style="margin:14px 0 8px">Estilo de jogo</div>${tacticPicker(mt.tactic, mt)}<details class="cmd-tk"><summary class="lbl">Cobradores de pênalti e falta</summary>${takersHTML(mt, mt.lineup || [])}</details></div>` : ''}
+        ${readyHTML()}</div>${mine.length && rest.length ? `<div class="lbl" style="margin:0 0 8px">Outros jogos da rodada</div><div class="matches" style="margin-bottom:14px">${rest.map(matchCard).join('')}</div>` : ''}`; })() : ''}
+      <div class="ctrl" style="margin:0 0 16px">${myTeam() && up.length ? '<button class="gold" id="c-form">🧩 Formação e escalação</button>' : ''}${myTeam() && up.length && E.cardsOn(state) ? lockBtn() : ''}${myTeam() ? '<button class="ghost" id="c-mine">📋 Atributos do meu time</button>' : ''}<button class="ghost" id="c-sq">Ver elencos</button></div>
       ${cup.last ? `<div class="lbl" style="margin:0 0 8px">Resultados · ${esc(cup.last.title)}</div><div class="matches">${mineFirst(cup.last.matches).map(matchCard).join('')}</div>` : ''}
-      <div class="ctrl">${myTeam() && up.length ? '<button class="gold" id="c-form">🧩 Formação e escalação</button>' : ''}${myTeam() && up.length && E.cardsOn(state) ? lockBtn() : ''}${myTeam() ? '<button class="ghost" id="c-mine">📋 Atributos do meu time</button>' : ''}<button class="ghost" id="c-sq">Ver elencos</button></div>
     </div>
     <div class="side"><div class="box">${standingsHTML(90)}</div><div class="box" id="c-stats">${statsHTML(undefined, 3)}</div></div>
   </div>`;
