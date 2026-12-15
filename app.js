@@ -1490,7 +1490,7 @@ function speedCtrl(cur) {
   return `<div class="speedbar"><span class="lbl">Ritmo</span><div class="seg speeds">${E.SPEEDS_LIVE.map(s => `<button data-sp="${s}" class="${cur === s ? 'on' : ''}">${E.LIVE_LABEL[s]}${s === E.LIVE_DEFAULT ? ' <small>padrão</small>' : ''}</button>`).join('')}</div></div>`;
 }
 function liveMatches() { return E.currentRound(state).filter(m => m.h && m.a && m.ev); }
-const LV_TABS = [['feed', 'Lance a lance'], ['est', 'Estatísticas'], ['tab', 'Tabela'], ['gols', 'Gols']];
+const LV_TABS = [['est', 'Estatísticas'], ['tab', 'Tabela'], ['gols', 'Gols']];
 function renderLive(force) {
   const cup = state.cup;
   const ms = liveMatches();
@@ -1498,7 +1498,7 @@ function renderLive(force) {
     view = 'live'; liveKey = cup.live.title; lastNotif = -1; feed = []; ui.cmdKey = ''; ui.chipKey = '';
     const mine = ms.find(m => m.h === me.id || m.a === me.id);
     ui.watch = (mine || ms[0] || {}).h + '|' + (mine || ms[0] || {}).a;
-    ui.lvTab = ui.lvTab || 'feed';
+    if (!LV_TABS.some(([k]) => k === ui.lvTab)) ui.lvTab = 'est';
     app.innerHTML = `
     <div class="ah"><h2>${esc(cup.live.title)}</h2>${isHost ? speedCtrl(cup.live.speed) : '<div class="prog" id="lv-speed"></div>'}</div>
     <div class="lv-mini" id="lv-mini" hidden></div>
@@ -1516,11 +1516,13 @@ function renderLive(force) {
       </div>
       ${mine ? '<div class="lv-cmdw"><div class="box cmd" id="lv-cmd"></div></div>' : ''}
       <div class="lv-side"><div class="lv-side-in">
-        <div class="lv-tabs">${LV_TABS.map(([k, l]) => `<button data-lt="${k}" class="${ui.lvTab === k ? 'on' : ''}">${l}</button>`).join('')}</div>
-        <div class="box tabp" data-tab="feed"><ul class="feed" id="lv-feed"></ul></div>
-        <div class="box tabp" data-tab="est"><div class="why" id="lv-why" style="display:none"></div><div id="lv-mstats"></div></div>
-        <div class="box tabp" data-tab="tab"><div id="lv-table"></div><div id="lv-stats"></div></div>
-        <div class="box tabp" data-tab="gols"><ul class="feed small" id="lv-goals"></ul></div>
+        <div class="box lv-feedbox"><h4 class="lv-h">Lance a lance</h4><div class="lv-scroll"><ul class="feed" id="lv-feed"></ul></div></div>
+        <div class="lv-tabgrp">
+          <div class="lv-tabs">${LV_TABS.map(([k, l]) => `<button data-lt="${k}" class="${ui.lvTab === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+          <div class="box tabp" data-tab="est"><div class="why" id="lv-why" style="display:none"></div><div id="lv-mstats"></div></div>
+          <div class="box tabp" data-tab="tab"><div id="lv-table"></div><div id="lv-stats"></div></div>
+          <div class="box tabp" data-tab="gols"><ul class="feed small" id="lv-goals"></ul></div>
+        </div>
       </div></div>
     </div>`;
     viewer = createViewer($('#pitch2d'));
