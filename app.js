@@ -513,33 +513,34 @@ async function startSolo() {
   track('solo_iniciado', { sala: code, base: settings.base, anfitriao: me.name });
 }
 function renderHome() {
-  view = 'home';
+  view = 'home'; ui.homeTab = ui.homeTab || 'criar';
   const modeSeg = seg('base', Object.entries(MODES).map(([k, m]) => [k, m.name, `<img class="mlogo" src="${m.icon}" alt="" width="46" height="46">`, m.desc]), 'tiles modes');
+  const tab = ui.homeTab;
   app.innerHTML = `
   <div class="hero">
     <div>
       <div class="kicker">Leilão de futebol</div>
       <h1>R$ 100.<br>Onze titulares.<br><em>Acabou o dinheiro?</em></h1>
+      <p class="sub">Monte seu time num leilão com os amigos e dispute um campeonato com partidas ao vivo. De graça e sem cadastro.</p>
       <figure class="quote hide-m"><img src="marcio.jpg" alt="Ilustração em pixel art de um dirigente de cabelos brancos e óculos numa coletiva"><figcaption><b>“Acabou o dinheiro!”</b><span>Márcio Braga, 2009</span></figcaption></figure>
     </div>
     <div class="panel play">
-      <h2>Jogar agora</h2>
-      <div class="lead">Você contra 7 bots: leilão rápido e campeonato de pontos corridos. Uns 10 minutos, sem cadastro.</div>
+      <h2>Escolha o modo</h2>
+      <div class="lead">Vale para jogar sozinho e para criar sala com os amigos.</div>
       <div class="field">${modeSeg}</div>
-      <button class="cta" id="solo">Jogar agora</button>
+      <button class="cta" id="solo">Jogar agora <small>contra 7 bots</small></button>
       <div class="solo-rec" id="solo-rec">${soloLine(ui.settings.base)}</div>
     </div>
   </div>
   <div class="setup">
-    <div class="panel">
+    <div class="panel friends">
       <h2>Jogar com os amigos</h2>
-      <div class="lead">Crie uma sala e mande o código. Você vira o anfitrião: deixe esta aba aberta até o fim da partida.</div>
-      <div class="grid2">
-        <div class="field"><label>Seu nome</label><input type="text" id="f-name" maxlength="18" placeholder="Ex.: Marcos" value="${esc(me.name)}"></div>
-      </div>
-      ${!ONLINE ? `<div class="banner-info">Modo local: o servidor ainda não foi configurado, então a sala só funciona entre abas deste navegador. Dá para testar contra bots normalmente.</div>` : ''}
-      <div class="field"><label>Modo</label>${modeSeg}</div>
-      <details class="more"><summary>Mais opções da sala</summary>
+      <div class="field"><label>Seu nome</label><input type="text" id="f-name" maxlength="18" placeholder="Ex.: Marcos" value="${esc(me.name)}"></div>
+      <div class="htabs" role="tablist"><button data-ht="criar" class="${tab === 'criar' ? 'on' : ''}">Criar sala</button><button data-ht="entrar" class="${tab === 'entrar' ? 'on' : ''}">Entrar com código</button></div>
+      <div class="htab" data-htp="criar" ${tab === 'criar' ? '' : 'hidden'}>
+        <div class="lead">Você vira o anfitrião: mande o código e deixe esta aba aberta até o fim da partida. Modo: <b id="h-mode">${esc(MODES[ui.settings.base].name)}</b>.</div>
+        ${!ONLINE ? `<div class="banner-info">Modo local: o servidor ainda não foi configurado, então a sala só funciona entre abas deste navegador. Dá para testar contra bots normalmente.</div>` : ''}
+        <details class="more"><summary>Mais opções da sala</summary>
       <div class="grid2">
         <div class="field"><label>Orçamento</label>${seg('budget', [['100','R$ 100'],['150','R$ 150'],['200','R$ 200']])}</div>
         <div class="field"><label>Máx. de técnicos</label><select id="f-max">${[2,3,4,5,6,7,8,9,10].map(n => `<option value="${n}" ${+ui.settings.max === n ? 'selected' : ''}>${n} técnicos</option>`).join('')}</select></div>
@@ -555,17 +556,26 @@ function renderHome() {
       <div class="field"><label>Cartas coringa</label>${seg('cards', [['1','Ligadas',ICON.card,'Olheiro no leilão (5×) e 4 cartas no campeonato (Lock In, Jogo da Temporada, Caldeirão e Marcação) e 2 ao vivo (Abafa e Ferrolho)'],['0','Desligadas',ICON.lock2,'Só o leilão e o campeonato']], 'tiles row')}</div>
       <div class="field"><label>Sala</label>${seg('pub', [['1','Pública',ICON.pub,'Aparece em "Salas abertas"'],['0','Privada',ICON.priv,'Só entra quem tem o código']], 'tiles row')}</div>
       </details>
-      <button class="cta" id="create">Criar sala</button>
+        <button class="cta" id="create">Criar sala</button>
+      </div>
+      <div class="htab" data-htp="entrar" ${tab === 'entrar' ? '' : 'hidden'}>
+        <div class="lead">Digite o código que o anfitrião mandou.</div>
+        <div class="field"><input type="text" class="code" id="f-code" maxlength="6" placeholder="ABCDE"></div>
+        <button class="cta" id="join" style="background:var(--chalk)">Entrar</button>
+        <div class="lbl" style="margin:20px 0 6px">Salas abertas</div>
+        <ul class="rooms" id="rooms"></ul>
+      </div>
     </div>
-    <div class="panel">
-      <h2>Entrar numa sala</h2>
-      <div class="lead">Digite o código que o anfitrião mandou.</div>
-      <div class="field"><input type="text" class="code" id="f-code" maxlength="6" placeholder="ABCDE"></div>
-      <button class="cta" id="join" style="background:var(--chalk)">Entrar</button>
-      <h2 style="margin-top:24px;font-size:20px">Salas abertas</h2>
-      <ul class="rooms" id="rooms"></ul>
+    <div class="panel how">
+      <h2>Como funciona</h2>
+      <ol class="how-steps">
+        <li><span class="st-n">1</span><div><b>💸 Leilão ao vivo</b><p>Cada técnico começa com R$ 100. Os jogadores vão a martelo, lote a lote, e quem dá mais leva. Gastou tudo num craque? Acabou o dinheiro.</p></div></li>
+        <li><span class="st-n">2</span><div><b>🧩 Monte o time</b><p>Formação, posição de cada um, postura, estilo de jogo e cobradores. Com a janela de trocas, dá para negociar com os amigos.</p></div></li>
+        <li><span class="st-n">3</span><div><b>⚽ Campeonato ao vivo</b><p>As partidas rolam no campinho em tempo real. Mude a tática, faça substituições e use cartas coringa no meio do jogo.</p></div></li>
+      </ol>
     </div>
   </div>
+  <div class="vitrine-wrap"><div class="vh"><h2>Algumas cartas do modo <span id="v-mode">${esc(MODES[ui.settings.base].name)}</span></h2><small>Craques com apelido e habilidade que muda o jogo</small></div><div class="vitrine" id="vitrine"><div class="empty">Carregando as cartas…</div></div></div>
   <button class="rules-link" id="home-rules">${ICON.book}<span><b>Livro de regras</b><small>Tudo o que você precisa saber antes do martelo bater</small></span><em>Abrir</em></button>
   ${sponsorHTML()}`;
   $('#home-rules').onclick = showRules;
@@ -574,14 +584,29 @@ function renderHome() {
     const b = e.target.closest('button'); if (!b) return;
     const k = sg.dataset.k; ui.settings[k] = b.dataset.v;
     app.querySelectorAll(`.seg[data-k="${k}"] button`).forEach(x => x.classList.toggle('on', x.dataset.v === b.dataset.v));
-    if (k === 'base') { setBase(b.dataset.v); $('#solo-rec').textContent = soloLine(b.dataset.v); }
+    if (k === 'base') { setBase(b.dataset.v); $('#solo-rec').textContent = soloLine(b.dataset.v); $('#h-mode').textContent = MODES[b.dataset.v].name; renderVitrine(); }
   }));
+  app.querySelectorAll('[data-ht]').forEach(b => b.onclick = () => { ui.homeTab = b.dataset.ht; app.querySelectorAll('[data-ht]').forEach(x => x.classList.toggle('on', x === b)); app.querySelectorAll('[data-htp]').forEach(p => p.hidden = p.dataset.htp !== ui.homeTab); if (ui.homeTab === 'entrar') $('#f-code').focus(); });
+  renderVitrine();
   $('#f-max').onchange = e => ui.settings.max = e.target.value;
   $('#solo').onclick = () => startSolo();
   $('#create').onclick = createRoom;
   $('#join').onclick = () => joinRoom($('#f-code').value, false, 'codigo');
   $('#f-code').addEventListener('keydown', e => { if (e.key === 'Enter') joinRoom($('#f-code').value, false, 'codigo'); });
   renderRooms(); ensureLobby();
+}
+// vitrine da home: os craques com apelido do modo escolhido (a base é baixada depois que a página abre)
+function renderVitrine() {
+  const base = ui.settings.base, el = $('#vitrine'); if (!el) return;
+  if ($('#v-mode')) $('#v-mode').textContent = MODES[base].name;
+  const draw = list => {
+    if (view !== 'home' || ui.settings.base !== base || !$('#vitrine')) return;
+    const seen = new Set(), picks = [];
+    for (const p of list.filter(p => p.x && E.habOf(p)).sort((x, y) => y.o - x.o)) { const k = p.id ?? p.n; if (seen.has(k)) continue; seen.add(k); picks.push(p); if (picks.length >= 12) break; }
+    $('#vitrine').innerHTML = picks.map(p => `<div class="v-card">${cardHTML(p)}</div>`).join('');
+  };
+  if (baseReady(base)) draw(MODES[base].list);
+  else setTimeout(() => loadBase(base).then(draw).catch(() => { el.innerHTML = ''; }), document.readyState === 'complete' ? 0 : 800);
 }
 function renderRooms() {
   const el = $('#rooms'); if (!el) return;
@@ -708,20 +733,21 @@ function previewAssign(team) {
 
 /* ---------- LEILÃO ---------- */
 function cardHTML(p, hide, scout) {
-  const tier = hide ? 'neutral' : corOf(state.settings.base, p.o);
+  const base = (state && state.settings.base) || ui.settings.base; // na home (vitrine) ainda não há sala
+  const tier = hide ? 'neutral' : corOf(base, p.o);
   const hw = p.h ? `${(p.h / 100).toFixed(2).replace('.', ',')} m${p.w ? ` · ${p.w} kg` : ''}` : '—';
   // atributos só com o Olheiro; sem ele, a faixa do meio mostra seleção/país e altura (ou o ano da versão)
   const mid = scout
     ? (p.p === 'GK' ? `<div class="fc-mid scout"><b>🕵️ Goleiro: o overall é o que conta</b></div>`
       : `<div class="fc-mid scout fc-stats" title="Relatório do olheiro">${['RIT', 'FIN', 'PAS', 'DRI', 'DEF', 'FIS'].map((k, i) => `<span><i>${k}</i><b>${p.s[i]}</b></span>`).join('')}</div>`)
-    : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${state.settings.base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
-  const vl = MODES[state.settings.base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
+    : `<div class="fc-mid${p.h ? '' : ' one'}"><span><i>${base === 'copa' ? 'Seleção' : 'País'}</i><b>${esc(p.c)}</b></span>${p.h ? `<span><i>${p.w ? 'Altura · peso' : 'Altura'}</i><b>${hw}</b></span>` : ''}</div>`;
+  const vl = MODES[base].verLabel, club = p.y && p.t === p.c ? `${esc(vl || '')} <b>${p.y}</b>` : esc(p.t) + (p.y ? ` · <b>${p.y}</b>` : '');
   const cr = crestOfClub(p.t), hab = E.habOf(p), cor = clubColors(p.t);
   return `<div class="fc ${tier}${p.ft ? '' : ' noft'}${hab ? '' : ' nosp'}" data-ft>
     ${cr ? `<img class="fc-wm" src="${cr}" alt="" aria-hidden="true" loading="lazy">` : ''}
     <div class="fc-art">${jerseySVG(p.t, p.n)}${fotoImg(p, 256, 'fc-ph')}</div>
     <div class="fc-left"><div class="fc-ovr${hide ? ' q' : ''}">${hide ? '?' : p.o}</div><div class="fc-pos">${posLabel(p)}</div>
-      <div class="fc-badges">${cr && state.settings.base === 'copa' ? '' : flagImg(p)}${cr ? `<img class="fc-crest" src="${cr}" alt="" title="${esc(p.t)}" loading="lazy">` : ''}</div>
+      <div class="fc-badges">${cr && base === 'copa' ? '' : flagImg(p)}${cr ? `<img class="fc-crest" src="${cr}" alt="" title="${esc(p.t)}" loading="lazy">` : ''}</div>
       ${p.a.length ? `<div class="fc-alt">${p.a.map(a => E.POS_PT[a] || a).join('<br>')}</div>` : ''}${p.pk ? `<div class="fc-ic" title="Cobrador oficial de pênaltis">${ico('penalti')}</div>` : ''}</div>
     <div class="fc-id"><div class="fc-name">${esc(p.n)}</div>${hab ? `<div class="fc-club">${club}</div>` : ''}</div>
     ${mid}
