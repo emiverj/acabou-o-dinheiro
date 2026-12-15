@@ -984,6 +984,46 @@ img.retro{filter:url(#retro)}
 .tacs>span:first-child,.tacs>span:last-child{display:flex;flex-wrap:wrap;gap:4px}
 .tacs>span:last-child{justify-content:flex-end}
 @media (max-width:640px){ .post-pick{grid-template-columns:repeat(5,minmax(0,1fr))} .post-pick button{font-size:10px;padding:7px 2px} .takers{grid-template-columns:1fr} }
+/* tela da partida: no computador, campinho à esquerda e lance a lance/estatísticas/tabela/gols ao lado, na mesma altura;
+   o painel do técnico vem embaixo, em três colunas. No celular, tudo em uma coluna com as abas presas no topo. */
+.live-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"main side" "cmd cmd";gap:16px;align-items:stretch}
+.lv-main{grid-area:main;min-width:0}
+.lv-main .live-panel{height:100%}
+.lv-side{grid-area:side;position:relative;min-width:0;min-height:420px}
+.lv-side-in{position:absolute;inset:0;display:flex;flex-direction:column;gap:8px}
+.lv-cmdw{grid-area:cmd;min-width:0}
+.lv-tabs{display:flex;gap:4px}
+.lv-tabs button{flex:1;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:8px 4px;font-size:12.5px;font-weight:700}
+.lv-tabs button.on{border-color:var(--gold);color:var(--gold)}
+.live-grid .tabp{display:none}
+.live-grid .tabp.on{display:block;flex:1;min-height:0;overflow:auto}
+.lv-side .stat-cards{grid-template-columns:1fr 1fr}
+.lv-main .tv-wrap{max-width:max(320px,calc((100vh - 330px) * 105 / 68));margin:0 auto}
+.lv-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.lv-foot .reacts{margin:0}
+.kst{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
+.kst div{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:5px 7px;font-size:12px}
+.kst b{font-family:'IBM Plex Mono',monospace;font-size:12.5px}
+.kst span{text-align:center;color:var(--muted);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.cmd-cols{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:18px}
+.cmd-col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.cmd-col .cmd-cards{grid-template-columns:1fr 1fr}
+.cmd .cmd-tk[open] summary,.cmd .cmd-tk summary{margin-top:0}
+@media (max-width:900px){
+  .lv-main .tv-wrap{max-width:none}
+  .live-grid{grid-template-columns:1fr;grid-template-areas:"main" "cmd" "side"}
+  .lv-side{min-height:0}
+  .lv-side-in{position:static}
+  .lv-tabs{position:sticky;top:44px;z-index:6;background:var(--bg);padding:4px 0}
+  .live-grid .tabp.on{overflow:visible}
+  .cmd-cols{grid-template-columns:1fr;gap:10px}
+}
+@media (max-width:640px){
+  .kst{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+  .kst div{grid-template-columns:1fr 1fr;text-align:center;padding:4px 2px;gap:1px 2px}
+  .kst span{font-size:8.5px;order:-1;grid-column:1/-1}
+  .kst b{font-size:11.5px}
+}
 /* rodada ao vivo: pressão, painel do técnico, abas no celular e placar fixo */
 .mom{display:flex;height:5px;border-radius:3px;overflow:hidden;margin:8px 0 0;background:var(--bg2)}
 .mom i{display:block;height:100%;transition:width .6s}
@@ -1003,22 +1043,14 @@ img.retro{filter:url(#retro)}
 .cmd-sub label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);min-width:0}
 .cmd-sub select{background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:9px 8px;color:var(--chalk);font-size:13px;width:100%;text-transform:none;letter-spacing:0;font-weight:600}
 .cmd .hint{margin-top:2px}
-.lv-tabs{display:none}
 .lv-mini{display:none}
 .ready-box{margin-top:12px}
 .ready-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
 .ready-list .rd{border:1px solid var(--line2);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--muted)}
 .ready-list .rd.ok{border-color:var(--ok);color:var(--ok)}
-.live-grid .box{margin-bottom:14px}
 @media (max-width:640px){
   .cmd-sub{grid-template-columns:1fr 1fr}
   .cmd-sub button{grid-column:1/-1}
-  .lv-tabs{display:flex;gap:4px;margin:12px 0 8px;position:sticky;top:44px;z-index:6;background:var(--bg);padding:4px 0}
-  .lv-tabs button{flex:1;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:8px 4px;font-size:12px;font-weight:700}
-  .lv-tabs button.on{border-color:var(--gold);color:var(--gold)}
-  .live-grid .tabp{display:none}
-  .live-grid .tabp.on{display:block}
-  .live-grid .side{gap:0}
   .lv-mini:not([hidden]){display:flex;position:fixed;top:0;left:0;right:0;z-index:20;align-items:center;justify-content:center;gap:8px;padding:9px 10px;background:var(--bg2);border-bottom:1px solid var(--line2);font-size:13px;font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.35)}
   .lv-mini small{color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:11px}
   .tv-wrap .plantao .pl-txt{white-space:normal;overflow:visible}

@@ -1160,8 +1160,7 @@ function renderLineup() {
     refreshFit($('#lu-ctrl'), { formation: ui.draft.formation, lineup: ui.draft.lineup.slice(0, 11) });
   }
   $('#lu-teams').innerHTML = state.teams.map(t => `<div class="prow2" style="grid-template-columns:auto 1fr auto">${mark(t, 18)}<div><div class="nm">${esc(t.name)}</div><small>${esc(t.formation)}</small></div>${t.ready ? '<span class="tag ok">pronto</span>' : '<span class="tag">escalando</span>'}</div>`).join('');
-  $('#lu-host').innerHTML = isHost ? `<button class="gold" id="lu-go">Começar o campeonato agora</button>` : '';
-  if (isHost) $('#lu-go').onclick = () => { E.startCup(state); publish(); };
+  $('#lu-host').innerHTML = '<div class="hint">O campeonato começa quando todos estiverem prontos ou quando o tempo acabar.</div>';
 }
 // editor de formação e escalação entre as rodadas do campeonato (cada mudança vale na hora)
 function showFormEditor(refresh) {
@@ -1381,6 +1380,12 @@ function statBars(m, min) {
     return `<div class="ms-row"><div class="ms-top"><b>${F(x)}</b><span>${l}</span><b>${F(y)}</b></div><div class="ms-bar"><i style="width:${x / tot * 100}%;background:${teamById(m.h).color}"></i><i style="width:${y / tot * 100}%;background:${teamById(m.a).color}"></i></div></div>`;
   }).join('')}</div>`;
 }
+// faixa curta de números do jogo, sempre à vista embaixo do campinho
+function keyStats(m, min) {
+  const S = m.st && m.played && E.matchClock(m, min) === 'fim' ? m.st : (m.cmp && m.pl ? E.liveStats(m, min) : null); if (!S) return '';
+  const it = (l, k, f = v => v) => `<div><b>${f(S.h[k])}</b><span>${l}</span><b>${f(S.a[k])}</b></div>`;
+  return it('Posse', 'pos', v => v + '%') + it('Chutes', 'shots') + it('No gol', 'onT') + it('Escanteios', 'corners') + it('Amarelos', 'ya');
+}
 function matchCard(m) {
   const H = teamById(m.h), A = teamById(m.a);
   if (!H || !A) return '';
@@ -1497,23 +1502,26 @@ function renderLive(force) {
     app.innerHTML = `
     <div class="ah"><h2>${esc(cup.live.title)}</h2>${isHost ? speedCtrl(cup.live.speed) : '<div class="prog" id="lv-speed"></div>'}</div>
     <div class="lv-mini" id="lv-mini" hidden></div>
-    <div class="cgrid live-grid">
-      <div>
+    <div class="live-grid">
+      <div class="lv-main">
         <div class="panel live-panel">
           <div class="sboard" id="sboard"><div class="sb-team" id="sb-h"></div><div class="sb-mid"><div class="sb-score" id="sb-score">0 × 0</div><div class="sb-clock" id="sb-clock">0'</div></div><div class="sb-team" id="sb-a"></div></div>
           <div class="sb-venue" id="sb-venue"></div><div class="tv-wrap"><canvas id="pitch2d" class="pitch2d"></canvas><div class="plantao" id="lv-plantao" hidden></div></div>
           <div class="mom" id="lv-mom" title="Quem está pressionando nos últimos minutos"><i></i><i></i></div>
+          <div class="kst" id="lv-kst"></div>
           <div class="pens-live" id="pens-live"></div>
           <div class="chips-m" id="lv-matches"></div>
-          ${reactBar()}
-          ${isHost && state.solo ? `<div class="ctrl"><button class="ghost" id="lv-skip">Pular para o fim da rodada</button></div>` : ''}
+          <div class="lv-foot">${reactBar()}${isHost && state.solo ? `<button class="ghost small" id="lv-skip">Pular para o fim da rodada</button>` : ''}</div>
         </div>
-        ${mine ? '<div class="box cmd" id="lv-cmd"></div>' : ''}
-        <div class="lv-tabs">${LV_TABS.map(([k, l]) => `<button data-lt="${k}" class="${ui.lvTab === k ? 'on' : ''}">${l}</button>`).join('')}</div>
-        <div class="box tabp" data-tab="feed"><h3>Lance a lance</h3><ul class="feed" id="lv-feed"></ul></div>
-        <div class="box tabp" data-tab="est"><h3>Estatísticas do jogo</h3><div class="why" id="lv-why" style="display:none"></div><div id="lv-mstats"></div></div>
       </div>
-      <div class="side"><div class="box tabp" data-tab="tab" id="lv-table"></div><div class="box tabp" data-tab="tab" id="lv-stats"></div><div class="box tabp" data-tab="gols"><h3>Gols da rodada</h3><ul class="feed small" id="lv-goals"></ul></div></div>
+      ${mine ? '<div class="lv-cmdw"><div class="box cmd" id="lv-cmd"></div></div>' : ''}
+      <div class="lv-side"><div class="lv-side-in">
+        <div class="lv-tabs">${LV_TABS.map(([k, l]) => `<button data-lt="${k}" class="${ui.lvTab === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+        <div class="box tabp" data-tab="feed"><ul class="feed" id="lv-feed"></ul></div>
+        <div class="box tabp" data-tab="est"><div class="why" id="lv-why" style="display:none"></div><div id="lv-mstats"></div></div>
+        <div class="box tabp" data-tab="tab"><div id="lv-table"></div><div id="lv-stats"></div></div>
+        <div class="box tabp" data-tab="gols"><ul class="feed small" id="lv-goals"></ul></div>
+      </div></div>
     </div>`;
     viewer = createViewer($('#pitch2d'));
     const setTab = k => { ui.lvTab = k; app.querySelectorAll('[data-lt]').forEach(b => b.classList.toggle('on', b.dataset.lt === k)); app.querySelectorAll('.tabp').forEach(p => p.classList.toggle('on', p.dataset.tab === k)); };
@@ -1582,12 +1590,13 @@ function renderCmd(min) {
   const cardsHTML = !cards ? '' : `<div class="lbl">Cartas ao vivo <small>· só no 2º tempo, 1 por jogo</small></div><div class="cmd-cards">${Object.entries(E.LIVE_CARDS).map(([k, C]) => {
     const used = E.cardUsed(state, me.id, k), on = lc && lc.card === k, dis = used || lc || !h2;
     return `<button class="${on ? 'on' : ''}" data-lc="${k}" ${dis ? 'disabled' : ''} title="${esc(C.d)}">${C.i} <b>${C.n}</b><small>${on ? 'em campo' : used ? 'usada' : !h2 ? 'libera no 2º tempo' : esc(C.d.split(': ')[1] || C.d)}</small></button>`; }).join('')}</div>`;
-  box.innerHTML = `<div class="cmd-h"><h3>Comandar o time</h3><span class="cmd-n">Substituições ${sub2}/${E.SUB_LIMIT}</span></div>
-    <div class="lbl">Postura</div>${postPicker((m.post || {})[side] || 0, 'data-lpost')}
-    <div class="lbl">Estilo de jogo</div><div class="cmd-tac">${E.TACTIC_NAMES.map(k => { const T = E.TACTICS[k]; return `<button data-ltac="${k}" class="${m.tac[side] === k ? 'on' : ''}" title="${esc(T.d)}">${T.i} ${T.n}</button>`; }).join('')}</div>
-    ${cardsHTML}<div class="lbl">Substituição</div>${subsHTML}
-    <details class="cmd-tk"><summary class="lbl">Cobradores</summary>${takersHTML({ pk: m.ck && m.ck[side] ? m.ck[side].pk : null, fk: m.ck && m.ck[side] ? m.ck[side].fk : null }, m.lu[side])}</details>
-    <div class="hint">As mudanças valem a partir dos próximos minutos do jogo.</div>`;
+  box.innerHTML = `<div class="cmd-h"><h3>Comandar o time</h3><span class="cmd-n">Substituições ${sub2}/${E.SUB_LIMIT} · as mudanças valem nos próximos minutos</span></div>
+    <div class="cmd-cols">
+      <div class="cmd-col"><div class="lbl">Postura</div>${postPicker((m.post || {})[side] || 0, 'data-lpost')}
+        <div class="lbl">Estilo de jogo</div><div class="cmd-tac">${E.TACTIC_NAMES.map(k => { const T = E.TACTICS[k]; return `<button data-ltac="${k}" class="${m.tac[side] === k ? 'on' : ''}" title="${esc(T.d)}">${T.i} ${T.n}</button>`; }).join('')}</div></div>
+      <div class="cmd-col"><div class="lbl">Substituição</div>${subsHTML}${cardsHTML}</div>
+      <div class="cmd-col"><details class="cmd-tk"><summary class="lbl">Cobradores</summary>${takersHTML({ pk: m.ck && m.ck[side] ? m.ck[side].pk : null, fk: m.ck && m.ck[side] ? m.ck[side].fk : null }, m.lu[side])}</details></div>
+    </div>`;
   if (keepOut && $('#cmd-out') && [...$('#cmd-out').options].some(o => o.value === keepOut)) $('#cmd-out').value = keepOut;
   if (keepIn && $('#cmd-in') && [...$('#cmd-in').options].some(o => o.value === keepIn)) $('#cmd-in').value = keepIn;
   if (tkOpen) box.querySelector('.cmd-tk').open = true;
@@ -1646,6 +1655,7 @@ function liveTick(force) {
     if (prev >= 0 && m === wm) { if (e.t === 'gol') play('goal'); else if (e.t === 'penperdido' || e.t === 'defesa') play('ooh'); }
   }));
   $('#lv-mstats').innerHTML = statBars(wm, min);
+  $('#lv-kst').innerHTML = keyStats(wm, min);
   const why = $('#lv-why'); if (why) { const fin = over && wm.played; why.style.display = fin && wm.why ? '' : 'none'; if (fin && wm.why) why.textContent = '💬 ' + wm.why; }
   $('#lv-feed').innerHTML = wm.ev.filter(e => e.m <= min).reverse().map(e => `<li class="ev-${e.t}">${evText(e, wm)}</li>`).join('') || '<li class="empty">Bola rolando…</li>';
   $('#lv-goals').innerHTML = ms.flatMap(m => m.ev.filter(e => (e.t === 'gol' || e.t === 'vermelho') && e.m <= min).map(e => ({ e, m }))).sort((x, y) => y.e.m - x.e.m).map(({ e, m }) => `<li>${evText(e, m)}</li>`).join('') || '<li class="empty">Nenhum gol ainda</li>';
