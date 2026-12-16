@@ -1202,3 +1202,10 @@ body.light[data-mode] .seg.tiles button.on{background:color-mix(in srgb,var(--go
 @media (max-width:900px){ .vitrine .v-card{width:158px} .how .how-steps li{padding:12px} }
 .htabs button{background:transparent;border:0}
 .htabs button.on{background:var(--card)}
+/* espiar o time de outro técnico no leilão */
+.trow.peek{cursor:pointer}
+.trow.peek:hover{border-color:var(--line2)}
+.peek-hint{margin-top:6px;font-size:12px}
+.peek-modal{max-width:560px}
+.peek-stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-bottom:8px}
+.peek-groups{display:flex;gap:6px;margin-bottom:12px}

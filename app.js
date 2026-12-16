@@ -920,11 +920,13 @@ function renderAuction() {
     $('#l-hint').innerHTML = h;
   }
   $('#ffbar').classList.toggle('on', isHost && state.teams.every(t => t.bot || E.slots(t) === 0));
-  $('#tlist').innerHTML = state.teams.map(t => `<div class="trow ${lot && lot.status === 'open' && lot.leader === t.id ? 'lead' : ''} ${t.id === me.id ? 'me' : ''}">
+  $('#tlist').innerHTML = state.teams.map(t => `<div class="trow peek ${lot && lot.status === 'open' && lot.leader === t.id ? 'lead' : ''} ${t.id === me.id ? 'me' : ''}" data-peek="${esc(t.id)}" role="button" tabindex="0" title="Ver o time">
       <div class="tn">${mark(t)}<span>${esc(t.name)}</span></div>
       <div class="tb">${fmt(t.budget)}</div>
       <div class="tsub">${t.bot ? esc(t.coach) + ' · bot' : esc(t.coach)} · ${esc(t.formation)}${statusTag(t)}</div>
-      <div class="tcount">${t.squad.length}/${t.cap || 11} ${E.hasGK(state, t) ? '🧤' : ''}</div></div>`).join('');
+      <div class="tcount">${t.squad.length}/${t.cap || 11} ${E.hasGK(state, t) ? '🧤' : ''}</div></div>`).join('') + '<div class="hint peek-hint">Toque num técnico para ver o time dele.</div>';
+  if (!$('#tlist').dataset.bound) { $('#tlist').dataset.bound = '1'; $('#tlist').addEventListener('click', e => { const r = e.target.closest('[data-peek]'); if (r) showPeek(r.dataset.peek); }); }
+  if (ui.peek && $('#peek-body')) $('#peek-body').innerHTML = peekHTML(ui.peek);
   if (mt) {
     $('#my-title').textContent = `${mt.name} · ${mt.squad.length}/${mt.cap || 11} · gasto ${fmt(state.settings.budget - mt.budget)}`;
     if ($('#aform') && $('#aform').value !== mt.formation && document.activeElement !== $('#aform')) $('#aform').value = mt.formation;
@@ -1281,6 +1283,24 @@ function lockTags(m) {
 function sameSquad(a, b) { return !!a && a.length === b.length && a.slice().sort((x, y) => x - y).join() === b.slice().sort((x, y) => x - y).join(); }
 function sendDraft() { act({ type: 'lineup', formation: ui.draft.formation, lineup: ui.draft.lineup.slice(0, 11) }); renderLineup(); }
 
+// espiar o time de outro técnico durante o leilão: campinho com preços, saldo, vagas por setor e quanto ele ainda pode dar
+function peekHTML(id) {
+  const t = teamById(id); if (!t) return '<div class="lead">Esse técnico saiu da sala.</div>';
+  const lu = withBench((t.lineup && t.lineup.length === 11) ? t.lineup : previewAssign(t), t.squad);
+  const cnt = g => t.squad.filter(x => E.POS_GROUP[P(x).p] === g).length;
+  const hide = state.settings.hideOvr && t.id !== me.id;
+  const avg = t.squad.length && !hide ? (t.squad.reduce((s, x) => s + P(x).o, 0) / t.squad.length).toFixed(1) : null;
+  return `<div class="peek-stats"><span>💰 Saldo <b>${fmt(t.budget)}</b></span><span>Pode dar até <b>${fmt(Math.max(0, E.maxAllowed(t)))}</b></span><span>Vagas <b>${E.slots(t)}</b></span>${avg ? `<span>OVR médio <b>${avg}</b></span>` : ''}</div>
+    <div class="peek-groups">${E.GROUPS.map(g => `<span class="chip">${g} ${cnt(g)}</span>`).join('')}</div>
+    ${t.squad.length ? pitchHTML(lu, t.formation, { prices: t.paid, ovr: !hide }) : '<div class="lead" style="margin:14px 0">Ainda não comprou ninguém.</div>'}`;
+}
+function showPeek(id) {
+  const t = teamById(id); if (!t) return; ui.peek = id;
+  $('#modal').innerHTML = `<div class="modal" id="mbg"><div class="inner peek-modal"><div class="top"><h2>${mark(t)} ${esc(t.name)}</h2><button class="ghost" id="mclose">Fechar</button></div>
+    <div class="lead" style="margin:-4px 0 10px">${esc(t.coach)}${t.bot ? ' · bot' : ''} · ${esc(t.formation)} · atualiza ao vivo</div><div id="peek-body">${peekHTML(id)}</div></div></div>`;
+  const close = () => { ui.peek = null; $('#modal').innerHTML = ''; };
+  $('#mclose').onclick = close; $('#mbg').onclick = e => { if (e.target.id === 'mbg') close(); };
+}
 function showSquads() {
   const ranked = state.teams.slice().sort((a, b) => E.teamOvr(state, b) - E.teamOvr(state, a));
   $('#modal').innerHTML = `<div class="modal" id="mbg"><div class="inner"><div class="top"><h2>Elencos</h2><button class="ghost" id="mclose">Fechar</button></div>
