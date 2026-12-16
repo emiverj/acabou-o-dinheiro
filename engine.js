@@ -590,6 +590,7 @@ function blockStrength(state, m, t) {
   return { V, mu };
 }
 // calibragem da média de gols de cada modo (as réguas de atributos de cada base são diferentes)
+export const EMBALO_MIN = 10, EMBALO_UP = 1.15, EMBALO_DOWN = 0.9;
 const GOAL_ADJ = { europa: 0.99, brasileirao: 1.05, copa: 1.05, libertadores: 1.11 };
 // sorteia um bloco da partida (de t0 a t1, tempo interno)
 function simBlock(state, m, t0, t1) {
@@ -608,7 +609,9 @@ function simBlock(state, m, t0, t1) {
   const moments = [];
   for (const side of ['h', 'a']) {
     const o = OTH[side], team = V[side];
-    const L = Math.min(4.6, (GOAL_ADJ[BASE_NOW()] || 1) * base[side] * Math.exp(0.1 * (pow(mu[side]) - wall(mu[o]))) * star(team) * wall95(V[o]) * hm[side].up * hm[o].down);
+    // embalo: por EMBALO_MIN minutos depois de um gol, quem marcou cresce e quem levou sente o golpe
+    const emb = m.lastGoal != null && t0 - m.lastGoal < EMBALO_MIN ? (m.lastSide === side ? EMBALO_UP : EMBALO_DOWN) : 1;
+    const L = Math.min(4.6, (GOAL_ADJ[BASE_NOW()] || 1) * base[side] * Math.exp(0.1 * (pow(mu[side]) - wall(mu[o]))) * star(team) * wall95(V[o]) * hm[side].up * hm[o].down * emb);
     const TS = tac(team), shotK = Math.max(0.5, 1 + (TS.sh + 1.5 * postOf(team) + (postOf(V[o]) < 0 ? postOf(V[o]) : 0)) * 0.08);
     const n = poisson(L * dur / 90 * ph / avgP0(state, team) * shotK);
     for (let i = 0; i < n; i++) moments.push({ t: t0 + Math.random() * dur, side, kind: 'ch', shotK });
@@ -623,7 +626,7 @@ function simBlock(state, m, t0, t1) {
       const e = playChance(state, m, mo.side, mo.t, chanceType(state, team), mo.shotK); if (!e) continue;
       // gols não saem colados: menos de 2,5 minutos depois de outro gol do jogo, a bola para no goleiro
       if (e.t === 'gol' && m.lastGoal != null && mo.t - m.lastGoal < 2.5) { e.t = 'defesa'; e.gk = gkId(view(m, OTH[mo.side])); delete e.kind; delete e.as; }
-      if (e.t === 'gol') { m.lastGoal = mo.t; if (mo.side === 'h') m.hg++; else m.ag++; }
+      if (e.t === 'gol') { m.lastGoal = mo.t; m.lastSide = mo.side; if (mo.side === 'h') m.hg++; else m.ag++; }
       m.ev.push(e);
     } else {
       const id = pickCard(state, team, mo.kind === 'r'); if (id == null) continue;
@@ -761,7 +764,7 @@ function kickoff(state, m, H, A, knockout, neutral) {
   for (const t of [H, A]) if (!TACTICS[t.tactic]) t.tactic = 'equilibrado'; // estilos antigos (Ofensivo e Retranca viraram postura)
   botTactics(state, H, A);
   const bench = t => t.squad.filter(id => !t.lineup.includes(id));
-  Object.assign(m, { ev: [], hg: 0, ag: 0, sim: 0, s1: null, s2: null, end: null, lastGoal: null, played: false,
+  Object.assign(m, { ev: [], hg: 0, ag: 0, sim: 0, s1: null, s2: null, end: null, lastGoal: null, lastSide: null, played: false,
     fm: { h: H.formation, a: A.formation }, lu: { h: H.lineup.slice(), a: A.lineup.slice() }, tac: { h: H.tactic || 'equilibrado', a: A.tactic || 'equilibrado' },
     bn: { h: bench(H), a: bench(A) }, subs: { h: 0, a: 0 }, on: {}, outAt: {}, yc: {}, off: [], mc: {}, pl: { h: H.lineup.slice(), a: A.lineup.slice() },
     gk: { h: gkId(H), a: gkId(A) }, post: { h: postOf(H), a: postOf(A) }, ck: { h: { pk: H.pk ?? null, fk: H.fk ?? null }, a: { pk: A.pk ?? null, fk: A.fk ?? null } }, ko: knockout || null, neutral: !!neutral, big: bigGame(state) || !!knockout });
@@ -822,7 +825,7 @@ function finishMatch(state, m) {
   m.why = whyText(state, m);
   m.played = true;
   // o que só servia durante o jogo
-  ['sim', 'lastGoal', 'lu', 'bn', 'on', 'outAt', 'yc', 'off', 'ko', 'neutral', 'big'].forEach(k => delete m[k]);
+  ['sim', 'lastGoal', 'lastSide', 'lu', 'bn', 'on', 'outAt', 'yc', 'off', 'ko', 'neutral', 'big'].forEach(k => delete m[k]);
 }
 // partida inteira de uma vez (fora da rodada ao vivo)
 export function playMatch(state, h, a, knockout, neutral) {

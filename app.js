@@ -1685,6 +1685,9 @@ function liveTick(force) {
   $('#sb-score').textContent = `${a} × ${b}`;
   const ct = clockText(wm, min, ht) + (ht ? ' · volta em ' + Math.ceil(E.halftimeLeft(l, now) / 1000) + 's' : '');
   $('#sb-clock').textContent = ct;
+  // embalo: quem marcou nos últimos EMBALO_MIN minutos aparece embalado no placar
+  const lg = wm.ev.filter(e => e.t === 'gol' && e.m <= min).pop(), emb = lg && min - lg.m < E.EMBALO_MIN ? lg.s : null;
+  $('#sb-h').classList.toggle('emb', emb === 'h'); $('#sb-a').classList.toggle('emb', emb === 'a');
   const mini = $('#lv-mini'); if (mini && !mini.hidden) mini.innerHTML = `${tn(wm.h)} <b>${a} × ${b}</b> ${tn(wm.a)} <small>${esc(ct)}</small>`;
   const mo = momentum(wm, min), bars = $('#lv-mom').children;
   bars[0].style.cssText = `width:${mo * 100}%;background:${teamById(wm.h).color}`; bars[1].style.cssText = `width:${(1 - mo) * 100}%;background:${teamById(wm.a).color}`;

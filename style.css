@@ -1161,6 +1161,8 @@ body.light[data-mode=libertadores] :is(.hero h1 em,.logo b,.logo .q){color:#9a50
 body.light[data-mode=libertadores] :is(.field-pitch,.pitch){--gold:#f3c08a}
 /* placar ao vivo com as cores dos clubes */
 .sb-team{border-bottom:4px solid var(--tc,transparent);padding-bottom:6px;box-shadow:0 6px 0 -2px var(--ts,transparent)}
+.sb-team.emb::after{content:"embalado";display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;animation:embIn .4s ease}
+@keyframes embIn{from{opacity:0;transform:translateY(-3px)}}
 /* faixa do clube do técnico no topo da tela (só decoração) */
 body.has-club::before{content:'';position:fixed;top:0;left:0;right:0;height:4px;z-index:50;background:linear-gradient(90deg,var(--club) 0 70%,var(--club2) 70% 100%);pointer-events:none}
 /* transmissão: tarja de plantão por cima do campinho */
