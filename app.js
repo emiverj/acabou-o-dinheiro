@@ -417,7 +417,7 @@ async function joinRoom(c, auto, via) {
   const claim = member && member !== me.id ? member : null;
   const send = () => ch.send('action', { type: 'join', id: me.id, name: me.name, team: me.team, crests: me.crests, claim, via: ui.via });
   send(); clearInterval(joinIv); joinIv = setInterval(send, 1500);
-  setTimeout(() => { if (!state && code === c) { clearInterval(joinIv); joinIv = null; renderNotFound(); } }, 12000);
+  setTimeout(() => { if (!state && code === c) { clearInterval(joinIv); joinIv = null; track('sala_nao_encontrada', { sala: c, via: ui.via }); renderNotFound(); } }, 12000);
 }
 function leaveRoom() {
   if (state && !isHost && state.phase === 'lobby') act({ type: 'leave' });
@@ -433,7 +433,24 @@ function clubAccent() {
   if (k) { document.body.style.setProperty('--club', k.p); document.body.style.setProperty('--club2', k.s); document.body.classList.add('has-club'); }
   else document.body.classList.remove('has-club');
 }
+// medição do funil: cada técnico registra a etapa a que chegou e, no leilão, quando completa 25%, 50% e 75% do elenco.
+// Nada é enviado no fechamento da página (o navegador corta esse envio): a última etapa registrada diz onde a pessoa parou.
+let etapaEnviada = '';
+function trackStep() {
+  const t = state && myTeam(); if (!t) return;
+  const pct = state.phase === 'auction' ? Math.min(75, Math.floor((t.squad || []).length / (t.cap || 11) * 4) * 25) : null;
+  const k = [code, state.phase, pct].join('|'); if (k === etapaEnviada) return;
+  etapaEnviada = k;
+  track('etapa', { sala: code, etapa: state.phase, elenco: pct, base: state.settings.base, solo: !!state.solo, anfitriao: isHost });
+}
+function trackVisit() {
+  try { if (sessionStorage.getItem('acabou-visita-ok')) return; sessionStorage.setItem('acabou-visita-ok', '1'); } catch (e) {}
+  let origem = null; try { const h = document.referrer && new URL(document.referrer).hostname; origem = h && h !== location.hostname ? h : null; } catch (e) {}
+  const u = new URLSearchParams(location.search);
+  track('visita', { entrada: u.has('sala') ? 'convite' : u.has('jogar') ? 'solo' : 'inicio', origem, navegador_idioma: String(navigator.language || '').slice(0, 10), celular: matchMedia('(pointer:coarse)').matches });
+}
 function render() {
+  trackStep();
   clubAccent();
   updateBadge();
   document.body.dataset.view = state ? state.phase : 'home';
@@ -1973,6 +1990,7 @@ fillMail();
 onBaseLoaded(() => { if (state) render(); });
 
 /* ---------- início ---------- */
+trackVisit();
 const q = new URLSearchParams(location.search).get('sala');
 let resumeHost = false; try { const sv = JSON.parse(localStorage.getItem('acabou-host-' + String(q || '').toUpperCase()) || 'null'); resumeHost = !!(sv && sv.hostId === me.id); } catch (e) {}
 const qPlay = new URLSearchParams(location.search).get('jogar');
