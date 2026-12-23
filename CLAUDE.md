@@ -26,4 +26,5 @@
 - Estádios: `estadios.js` (um por escudo; escudo novo precisa de estádio). O placar ao vivo mostra o estádio do mandante.
 - Bots com escudo têm personalidade de clube (`clubPersona` no `engine.js`): gigantes de `BIG_CLUBS` viram Galácticos e todos pagam mais pela prata da casa (clube do escudo ou país dele; `CLUB_ALIAS` liga nomes de escudo aos nomes das bases).
 - Prévia do link (WhatsApp/X): `img/og.jpg` (1200×630) com endereço absoluto em `index.html` (site: https://acabou-o-dinheiro.vercel.app).
-- Versão em espanhol (proposta, dez/2026): plano, decisões pendentes e etapas em `docs/plano-espanhol.md`. Leia antes de mexer em idioma e marque lá o que for concluído.
+- Medição de uso: `track` (`net.js`) grava na tabela `eventos` com `idioma` e `visita` (código aleatório por aba); `trackStep` (`app.js`) registra cada etapa do técnico. Não medir no fechamento da página (`pagehide`): o navegador corta o envio. Dado novo coletado: atualize a frase do rodapé (`index.html`).
+- Versão em espanhol (¿Se acabó el dinero?, dez/2026): plano, decisões pendentes e etapas em `docs/plano-espanhol.md`. Leia antes de mexer em idioma e marque lá o que for concluído.

@@ -42,12 +42,24 @@ export async function openChannel(name, onMsg, opts = {}) {
   };
 }
 
-// Medição de uso: registra eventos anônimos numa tabela "eventos" do Supabase (se ela existir).
+// Código aleatório desta visita: vale só enquanto a aba estiver aberta e não identifica a pessoa.
+// Serve para ligar as etapas de uma mesma visita (chegou → entrou na sala → leilão → campeonato → fim).
+let visita = null;
+function visitId() {
+  if (visita) return visita;
+  try { visita = sessionStorage.getItem('acabou-visita'); } catch (e) {}
+  if (!visita) { visita = Math.random().toString(36).slice(2, 12); try { sessionStorage.setItem('acabou-visita', visita); } catch (e) {} }
+  return visita;
+}
+const idioma = () => ((typeof document !== 'undefined' && document.documentElement.lang) || 'pt').slice(0, 2).toLowerCase();
+
+// Medição de uso: registra eventos numa tabela "eventos" do Supabase (se ela existir).
+// Todo evento leva o idioma do site e o código da visita. Consultas prontas em tools/supabase_eventos.sql.
 export function track(tipo, dados) {
   if (!ONLINE) return;
   try {
     fetch(SUPABASE_URL + '/rest/v1/eventos', { method: 'POST', keepalive: true,
       headers: { apikey: SUPABASE_ANON_KEY, Authorization: 'Bearer ' + SUPABASE_ANON_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-      body: JSON.stringify({ tipo, sala: (dados && dados.sala) || null, dados: { ...(dados || {}), em: new Date().toISOString() } }) }).catch(() => {});
+      body: JSON.stringify({ tipo, sala: (dados && dados.sala) || null, dados: { ...(dados || {}), idioma: idioma(), visita: visitId(), em: new Date().toISOString() } }) }).catch(() => {});
   } catch (e) {}
 }

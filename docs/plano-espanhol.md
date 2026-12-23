@@ -1,6 +1,6 @@
 # Plano: versão em espanhol do Acabou o dinheiro?
 
-Status: proposta de 23/12/2026. Nada do jogo mudou ainda.
+Status em 23/12/2026: nome, Márcio Braga e apelidos decididos; etapa 1 (medição) pronta no código, valendo quando for publicada.
 
 ## Objetivo
 
@@ -16,8 +16,8 @@ A ideia veio de um estudo de caso de produto digital que validou num mercado, le
 | Idioma | Textos escritos direto no código, sem camada de tradução | É a obra principal |
 | Histórico da sala | O anfitrião monta a frase em português e transmite (`addLog`: 7 chamadas no `engine.js`, 2 no `app.js`) | Numa sala mista, todos leriam o idioma do anfitrião |
 | Países e clubes | Os nomes em português também são chave de regra (`casaOf`, `clubPersona`, `CLUB_ALIAS`) | Traduzir só na tela, nunca nas bases |
-| Apelidos | 121 diferentes nos quatro modos | Não dá para traduzir ao pé da letra |
-| Medição | Já registra sala criada, leilão iniciado, solo e campeonato finalizado | Falta o idioma e o ponto em que a pessoa desiste |
+| Apelidos | 121 diferentes nos quatro modos | Ficam como estão (decisão do Marcos) |
+| Medição | Registrava sala criada, leilão iniciado, solo e campeonato finalizado | Faltavam o idioma e o ponto em que a pessoa desiste (etapa 1) |
 
 ## Por onde entrar
 
@@ -30,21 +30,26 @@ A ideia veio de um estudo de caso de produto digital que validou num mercado, le
 
 **Recomendação:** começar pela Argentina e pelo Uruguai, com a Libertadores como modo de abertura. Boca, River, Independiente, Estudiantes, Peñarol e Nacional já têm muitas cartas. A Copa vem em segundo e serve para qualquer país. O Brasileirão vai para o fim da lista. A Espanha fica para depois: sem um modo próprio, tem menos apelo.
 
-## Decisões do Marcos
+## Decisões do Marcos (23/12/2026)
 
-1. **Nome.** Sugestão: **¿Se acabó el dinero?**, que funciona em qualquer país. "¿Se acabó la plata?" tem mais cara de resenha na Argentina, mas soa estranho na Espanha e no México.
-2. **Tratamento.** Sugestão: espanhol neutro, com "tú". O "vos" agrada na Argentina e fecha a porta para o resto.
-3. **Moeda.** Sugestão: `$ 100`, só na tela. O valor do jogo não muda.
-4. **Márcio Braga.** A frase e o áudio não significam nada fora do Brasil. Sugestão: na versão em espanhol, tirar o quadro da citação e usar só o martelo.
-5. **Apelidos.** Sugestão: manter os universais ou já em espanhol (D10S, La Joya, Araña, El Toro) e esconder os outros até haver um equivalente natural.
+1. **Nome:** ¿Se acabó el dinero?
+2. **Márcio Braga:** fica, com foto, frase e áudio. Na versão em espanhol, a frase leva a tradução embaixo.
+3. **Apelidos:** ficam todos como estão, sem traduzir nem esconder.
+
+Ainda em aberto, seguindo a sugestão se ele não disser o contrário:
+
+4. **Tratamento:** espanhol neutro, com "tú".
+5. **Moeda:** `$ 100`, só na tela. O valor do jogo não muda.
 
 ## Etapas
 
 ### 1. Medir (antes de traduzir)
-- [ ] Incluir `idioma` em todos os eventos.
-- [ ] Criar eventos para: abriu a criação de sala, entrou no lobby, saiu no meio do leilão.
-- [ ] Fazer um painel com: visitas → salas → leilões → campeonatos, por idioma e por modo.
+- [x] Incluir `idioma` e o código da visita em todos os eventos.
+- [x] Registrar a visita (por onde entrou, idioma do navegador) e cada etapa a que o técnico chega, com 25%, 50% e 75% do elenco no leilão.
+- [x] Consultas prontas: funil por idioma (8), por modo (9), onde param (10) e de onde vêm (11), em `tools/supabase_eventos.sql`.
+- [ ] Publicar e deixar rodar por 2 semanas.
 - [ ] Anotar os números da versão em português. Eles são a régua do teste.
+- [ ] Decidir se vale um painel visual ou se as consultas bastam.
 
 ### 2. Preparar o código
 - [ ] Criar `i18n.js`, com uma função `t('chave', dados)` e os dicionários `pt` e `es`.
@@ -95,8 +100,8 @@ São pontos de partida, não regra de mercado. Ajustar depois da etapa 1.
 - **Privacidade.** Os eventos guardam o nome do técnico. Para o público da Europa, o mais simples é não registrar nomes na versão em espanhol.
 - **Manutenção.** Toda regra nova passa a exigir texto em dois idiomas.
 
-## Primeiro passo
+## Próximo passo
 
-Etapa 1. Ela melhora o jogo em português mesmo que a versão em espanhol nunca saia.
+Etapa 2: separar os textos do código. Pode andar enquanto a medição junta dados.
 
 Fonte dos limites: https://supabase.com/docs/guides/realtime/limits

@@ -49,3 +49,58 @@ group by 1, 2 order by vezes desc;
 
 -- 7) Quantos instalaram o jogo como app
 select count(*) as instalacoes from public.eventos where tipo = 'app_instalado';
+
+-- 8) FUNIL: de cada 100 visitas, quantas entram numa sala, começam o leilão e terminam o campeonato (por idioma, últimos 28 dias)
+--    Só conta quem abriu o site depois da atualização de dez/2026. Uma aba aberta = uma visita.
+with v as (
+  select dados->>'visita' as visita, min(dados->>'idioma') as idioma,
+         bool_or(tipo = 'visita') as chegou,
+         bool_or(tipo = 'etapa') as sala,
+         bool_or(tipo = 'etapa' and dados->>'etapa' not in ('lobby')) as leilao,
+         bool_or(tipo = 'etapa' and dados->>'etapa' in ('cup', 'end')) as campeonato,
+         bool_or(tipo = 'etapa' and dados->>'etapa' = 'end') as fim
+  from public.eventos
+  where dados ? 'visita' and (dados->>'em')::timestamptz > now() - interval '28 days'
+  group by 1
+)
+select idioma, count(*) as visitas,
+       count(*) filter (where sala) as entraram_em_sala,
+       count(*) filter (where leilao) as jogaram_leilao,
+       count(*) filter (where campeonato) as chegaram_ao_campeonato,
+       count(*) filter (where fim) as terminaram,
+       round(100.0 * count(*) filter (where leilao) / count(*), 1) as pct_visita_leilao,
+       round(100.0 * count(*) filter (where fim) / nullif(count(*) filter (where leilao), 0), 1) as pct_leilao_fim
+from v where chegou group by 1 order by 2 desc;
+
+-- 9) O mesmo funil por modo, separando solo e com amigos (cada técnico em cada sala conta uma vez)
+with p as (
+  select dados->>'visita' as visita, sala, min(dados->>'idioma') as idioma, min(dados->>'base') as modo,
+         bool_or((dados->>'solo')::boolean) as solo,
+         bool_or(dados->>'etapa' <> 'lobby') as leilao, bool_or(dados->>'etapa' = 'end') as fim
+  from public.eventos
+  where tipo = 'etapa' and (dados->>'em')::timestamptz > now() - interval '28 days'
+  group by 1, 2
+)
+select idioma, modo, case when solo then 'solo' else 'com amigos' end as tipo,
+       count(*) as entraram, count(*) filter (where leilao) as jogaram_leilao, count(*) filter (where fim) as terminaram,
+       round(100.0 * count(*) filter (where fim) / nullif(count(*) filter (where leilao), 0), 1) as pct_leilao_fim
+from p group by 1, 2, 3 order by 4 desc;
+
+-- 10) ONDE PARAM: a última etapa de cada visita. "inicio" = não entrou em sala; lobby = sala de espera; auction = leilão;
+--     trades = sobras e trocas; lineup = tática; cup = campeonato; end = foi até o fim.
+--     elenco_pct: quanto do elenco a pessoa já tinha quando parou no meio do leilão (0, 25, 50 ou 75)
+with ult as (
+  select distinct on (dados->>'visita') dados->>'visita' as visita, tipo, dados
+  from public.eventos
+  where tipo in ('visita', 'etapa') and dados ? 'visita' and (dados->>'em')::timestamptz > now() - interval '28 days'
+  order by dados->>'visita', (tipo = 'etapa') desc, (dados->>'em')::timestamptz desc
+)
+select dados->>'idioma' as idioma, coalesce(dados->>'etapa', 'inicio') as parou_em, (dados->>'elenco')::int as elenco_pct,
+       (dados->>'solo')::boolean as solo, count(*) as visitas
+from ult group by 1, 2, 3, 4 order by 5 desc;
+
+-- 11) De onde vêm as visitas e em que idioma está o navegador (já mostra se tem gente de fora chegando)
+select dados->>'navegador_idioma' as navegador, dados->>'entrada' as entrada, coalesce(dados->>'origem', '(direto)') as origem, count(*) as visitas
+from public.eventos
+where tipo = 'visita' and (dados->>'em')::timestamptz > now() - interval '28 days'
+group by 1, 2, 3 order by 4 desc limit 50;
